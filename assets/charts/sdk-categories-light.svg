@@ -84,8 +84,8 @@
 <text x="305.7" y="552" font-size="13" fill="#4D5755">77</text>
 <text x="158.17999999999995" y="580" font-size="13" text-anchor="end" fill="#090A0B">Logging and diagnostics</text>
 <rect x="170.2" y="566" width="84.5" height="18" rx="3" fill="#0088FF"/>
-<rect x="256.7" y="566" width="31.1" height="18" rx="3" fill="#1EA45A"/>
-<text x="295.8" y="580" font-size="13" fill="#4D5755">71</text>
+<rect x="256.7" y="566" width="29.5" height="18" rx="3" fill="#1EA45A"/>
+<text x="294.1" y="580" font-size="13" fill="#4D5755">70</text>
 <text x="158.17999999999995" y="608" font-size="13" text-anchor="end" fill="#090A0B">Serialization</text>
 <rect x="170.2" y="594" width="106.0" height="18" rx="3" fill="#0088FF"/>
 <text x="284.2" y="608" font-size="13" fill="#4D5755">64</text>

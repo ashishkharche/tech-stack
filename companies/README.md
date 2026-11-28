@@ -73,7 +73,7 @@
 | <img src="../assets/icons/ios/382201985.png" width="20" height="20" alt="百度-AI智能搜索 icon"> | [Beijing Baidu Netcom Science & Technology Co.,Ltd](beijing-baidu-netcom-science-technology-co-ltd.md) | 1 | 1 | 0 | 1 | 188 |
 | <img src="../assets/icons/ios/432274380.png" width="20" height="20" alt="知乎 icon"> | [Beijing Zhizhetianxia Technology Co., Ltd.](beijing-zhizhetianxia-technology-co-ltd.md) | 1 | 1 | 0 | 1 | 214 |
 | <img src="../assets/icons/android/ma.safe.bn.jpg" width="20" height="20" alt="Breaking News icon"> | [Beloud.com](beloud-com.md) | 1 | 0 | 1 | 1 | 28 |
-| <img src="../assets/icons/ios/1470373330.png" width="20" height="20" alt="Remini icon"> | [BENDING SPOONS OPERATIONS SPA](bending-spoons-operations-spa.md) | 1 | 1 | 0 | 3 | 87 |
+| <img src="../assets/icons/ios/1470373330.png" width="20" height="20" alt="Remini icon"> | [BENDING SPOONS OPERATIONS SPA](bending-spoons-operations-spa.md) | 1 | 1 | 0 | 4 | 87 |
 | <img src="../assets/icons/ios/1459645446.png" width="20" height="20" alt="BeReal icon"> | [BeReal](bereal.md) | 1 | 1 | 0 | 5 | 123 |
 | <img src="../assets/icons/ios/960335206.png" width="20" height="20" alt="Blinkit icon"> | [BLINK COMMERCE PRIVATE LIMITED](blink-commerce-private-limited.md) | 1 | 1 | 0 | 1 | 58 |
 | <img src="../assets/icons/android/com.booking.png" width="20" height="20" alt="Booking.com icon"> | [Booking.com Hotels & Vacation Rentals](booking-com-hotels-vacation-rentals.md) | 1 | 0 | 1 | 1 | 45 |
@@ -232,7 +232,7 @@
 | <img src="../assets/icons/android/com.sling.airtvmini.png" width="20" height="20" alt="SLING icon"> | [Sling TV](sling-tv.md) | 1 | 0 | 1 | 1 | 27 |
 | <img src="../assets/icons/ios/6757288408.png" width="20" height="20" alt="Treblo icon"> | [Sonauto, inc.](sonauto-inc.md) | 1 | 1 | 0 | 1 | 43 |
 | <img src="../assets/icons/ios/587794258.png" width="20" height="20" alt="Sony LIV icon"> | [SONY PICTURES NETWORKS INDIA PVT LTD](sony-pictures-networks-india-pvt-ltd.md) | 1 | 1 | 0 | 1 | 53 |
-| <img src="../assets/icons/android/com.soundcloud.android.png" width="20" height="20" alt="SoundCloud icon"> | [SoundCloud](soundcloud.md) | 1 | 0 | 1 | 1 | 43 |
+| <img src="../assets/icons/android/com.soundcloud.android.png" width="20" height="20" alt="SoundCloud icon"> | [SoundCloud](soundcloud.md) | 1 | 0 | 1 | 2 | 42 |
 | <img src="../assets/icons/ios/336353151.png" width="20" height="20" alt="SoundCloud icon"> | [SoundCloud Global Limited & Co KG](soundcloud-global-limited-co-kg.md) | 1 | 1 | 0 | 1 | 51 |
 | <img src="../assets/icons/android/com.southwestairlines.mobile.png" width="20" height="20" alt="Southwest Airlines icon"> | [Southwest Airlines](southwest-airlines.md) | 1 | 0 | 1 | 1 | 35 |
 | <img src="../assets/icons/ios/1209815023.png" width="20" height="20" alt="Speechify icon"> | [Speechify Inc.](speechify-inc.md) | 1 | 1 | 0 | 2 | 91 |

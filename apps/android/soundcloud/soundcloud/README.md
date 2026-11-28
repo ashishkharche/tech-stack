@@ -13,13 +13,13 @@
 | Company | [SoundCloud](../../../../companies/soundcloud.md) |
 | Store id | `com.soundcloud.android` |
 | Bundle / package id | `com.soundcloud.android` |
-| Latest version | 2026.05.29-release (analysed 2026-06-19) |
-| Versions tracked | 1 |
-| SDKs in latest version | 43 |
+| Latest version | 2026.11.20-release (analysed 2026-11-28) |
+| Versions tracked | 2 |
+| SDKs in latest version | 42 |
 | Languages | C/C++ (native), Java, Kotlin |
 | UI | Coil, Glide, Jetpack Compose, Lottie, Material Components, Picasso, Rive |
 | Build | Gradle (inferred) |
-| Minimum OS | API 28, targets API 36 |
+| Minimum OS | API 28, targets API 37 |
 | Devices / ABIs | Android |
 | Capabilities | 5 |
 | Declares tracking | Yes |
@@ -41,7 +41,6 @@
 - **Sign-in and auth** (2): Firebase Auth, Google Sign-In / Auth
 - **Feature flags** (2): Firebase Remote Config, Statsig
 - **Anti-fraud and integrity** (1): Play Integrity
-- **Logging and diagnostics** (1): LeakCanary
 - **Maps and location** (1): Google Location
 - **Messaging and push** (1): Firebase Messaging
 - **Payments** (1): Google Play Billing
@@ -58,13 +57,12 @@ Advertising ID, Foreground service, Foreground service: media playback, Notifica
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
+| 2026.11.20-release | 2026-11-28 |  | 42 | +0 / −1 | No | No | [2026.11.20-release.json](2026.11.20-release.json) |
 | 2026.05.29-release | 2026-06-19 |  | 43 |  | No | No | [2026.05.29-release.json](2026.05.29-release.json) |
 
-## Model-written summary
+### SDK changes between versions
 
-> Android SoundCloud client in Kotlin/Java with Jetpack Compose, Rive, ExoPlayer, dynamic DexClassLoader loading, root detection, first-party SoundCloud APIs, and multi-vendor analytics.
-
-<sub>Written by a language model from the detected signals (`inferred[]`). It is commentary, not measurement.</sub>
+- 2026.05.29-release → 2026.11.20-release: removed LeakCanary
 
 ---
 

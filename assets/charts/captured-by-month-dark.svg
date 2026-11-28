@@ -7,17 +7,17 @@
 <rect x="70.53999999999999" y="8" width="12" height="12" rx="3" fill="#3DDC84"/>
 <text x="88.53999999999999" y="18" font-size="13" fill="#A9B2BC">Android</text>
 <line x1="10" y1="200.5" x2="810" y2="200.5" stroke="#262A2D"/>
-<rect x="120.3" y="153.1" width="46.0" height="46.9" rx="2" fill="#0091FF"/>
-<rect x="120.3" y="84.4" width="46.0" height="66.7" rx="2" fill="#3DDC84"/>
-<text x="143.3" y="78.4" font-size="12" text-anchor="middle" fill="#A9B2BC">217</text>
+<rect x="120.3" y="153.4" width="46.0" height="46.6" rx="2" fill="#0091FF"/>
+<rect x="120.3" y="85.2" width="46.0" height="66.2" rx="2" fill="#3DDC84"/>
+<text x="143.3" y="79.2" font-size="12" text-anchor="middle" fill="#A9B2BC">217</text>
 <text x="143.3" y="218.0" font-size="12" text-anchor="middle" fill="#F1F6F3">2026-06</text>
-<rect x="387.0" y="167.5" width="46.0" height="32.5" rx="2" fill="#0091FF"/>
-<rect x="387.0" y="153.6" width="46.0" height="11.9" rx="2" fill="#3DDC84"/>
-<text x="410.0" y="147.6" font-size="12" text-anchor="middle" fill="#A9B2BC">87</text>
+<rect x="387.0" y="167.7" width="46.0" height="32.3" rx="2" fill="#0091FF"/>
+<rect x="387.0" y="154.0" width="46.0" height="11.8" rx="2" fill="#3DDC84"/>
+<text x="410.0" y="148.0" font-size="12" text-anchor="middle" fill="#A9B2BC">87</text>
 <text x="410.0" y="218.0" font-size="12" text-anchor="middle" fill="#F1F6F3">2026-10</text>
-<rect x="653.7" y="105.7" width="46.0" height="94.3" rx="2" fill="#0091FF"/>
-<rect x="653.7" y="54.0" width="46.0" height="49.7" rx="2" fill="#3DDC84"/>
-<text x="676.7" y="48.0" font-size="12" text-anchor="middle" fill="#A9B2BC">274</text>
+<rect x="653.7" y="105.8" width="46.0" height="94.2" rx="2" fill="#0091FF"/>
+<rect x="653.7" y="54.0" width="46.0" height="49.8" rx="2" fill="#3DDC84"/>
+<text x="676.7" y="48.0" font-size="12" text-anchor="middle" fill="#A9B2BC">276</text>
 <text x="676.7" y="218.0" font-size="12" text-anchor="middle" fill="#F1F6F3">2026-11</text>
 </g>
 </svg>

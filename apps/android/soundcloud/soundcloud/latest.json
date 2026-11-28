@@ -15,13 +15,13 @@
       "unknown": false
     }
   },
-  "version": "2026.05.29-release",
+  "version": "2026.11.20-release",
   "public_store_build": true,
   "dates": {
-    "captured_at": "2026-06-19T04:32:33Z",
+    "captured_at": "2026-11-28T20:37:12Z",
     "store_first_seen_at": null,
     "store_updated_at": null,
-    "exported_at": "2026-11-01T19:16:22Z"
+    "exported_at": "2026-11-28T20:55:42Z"
   },
   "source": {
     "kind": "static_binary_analysis",
@@ -36,7 +36,7 @@
     "stale": false
   },
   "stack": {
-    "sdk_count": 43,
+    "sdk_count": 42,
     "languages": [
       "C/C++ (native)",
       "Java",
@@ -307,18 +307,12 @@
         "version": null,
         "category": "feature_flags",
         "confidence": "observed"
-      },
-      {
-        "name": "LeakCanary",
-        "version": null,
-        "category": "debugging",
-        "confidence": "observed"
       }
     ],
     "platform": {
       "min_os": "Android API 28",
       "min_sdk": "28",
-      "target_sdk": "36",
+      "target_sdk": "37",
       "build_sdk": null,
       "xcode": null,
       "device_families": [
@@ -338,13 +332,14 @@
     ],
     "privacy": {
       "declares_tracking": true,
-      "tracking_domain_count": 13,
+      "tracking_domain_count": 12,
       "collected_data_types": [],
       "required_reason_apis": [],
       "android_permissions": [
         "android.permission.ACCESS_ADSERVICES_AD_ID",
         "android.permission.ACCESS_ADSERVICES_ATTRIBUTION",
         "android.permission.ACCESS_ADSERVICES_TOPICS",
+        "android.permission.ACCESS_LOCAL_NETWORK",
         "android.permission.ACCESS_NETWORK_STATE",
         "android.permission.ACCESS_WIFI_STATE",
         "android.permission.DETECT_SCREEN_CAPTURE",
@@ -360,6 +355,7 @@
         "android.permission.USE_CREDENTIALS",
         "android.permission.WAKE_LOCK",
         "android.permission.WRITE_SYNC_SETTINGS",
+        "com.amazon.privacypass.ATTEST",
         "com.android.vending.BILLING",
         "com.google.android.c2dm.permission.RECEIVE",
         "com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE",
@@ -370,30 +366,5 @@
       ]
     }
   },
-  "inferred": [
-    {
-      "kind": "analysis",
-      "method": "model_written_summary_of_detected_signals",
-      "note": "Written by a language model from the analysis; treat as unverified.",
-      "generated_at": "2026-06-10T18:00:19Z",
-      "headline": "Android SoundCloud client in Kotlin/Java with Jetpack Compose, Rive, ExoPlayer, dynamic DexClassLoader loading, root detection, first-party SoundCloud APIs, and multi-vendor analytics.",
-      "insights": [
-        {
-          "theme": "architecture",
-          "title": "Dynamic code loading and reflection",
-          "detail": "Static analysis shows DexClassLoader, in-memory DEX loading, reflection, and Play Core; this supports runtime modularity, feature updates, or anti-tampering mechanisms."
-        },
-        {
-          "theme": "platform",
-          "title": "ExoPlayer media playback",
-          "detail": "Audio streaming relies on ExoPlayer and Media3 with Google Cast; declares multiple foreground services for media playback and projection."
-        },
-        {
-          "theme": "privacy",
-          "title": "Tracking and consent",
-          "detail": "Declares tracking; bundles OneTrust and queries 20+ other apps including messaging and social clients."
-        }
-      ]
-    }
-  ]
+  "inferred": []
 }

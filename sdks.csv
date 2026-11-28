@@ -325,7 +325,6 @@ IQTextView,other,5,5,0,5,ios/butterfly-effect-pte-ltd/manus;ios/chengdu-dance-el
 KakaoSDKCommon,other,5,5,0,5,ios/alibaba/aliexpress;ios/canva/canva-ai-photo-video-editor;ios/meitu-technology-co-ltd/meitu;ios/waldlust-co-ltd/app;ios/worxphere-llc/app
 KaTeX,rendering,5,5,0,0,ios/github/github;ios/notion-labs-incorporated/notion;ios/openai-opco-llc/chatgpt;ios/perplexity-ai-inc/perplexity;ios/skype-communications-s-a-r-l/groupme
 KlarnaPayments,payments,5,5,0,5,ios/airbnb-inc/airbnb;ios/joybuy/joybuy-don-t-just-buy-joybuy;ios/ticketmaster/ticketmaster-buy-sell-tickets;ios/trendyol-com/trendyol;ios/vinted-limited/vinted
-LeakCanary,debugging,5,0,5,5,android/duolingo/duolingo;android/imo-im/imo-international-calls-chat;android/pluto-inc/plutotv;android/soundcloud/soundcloud;android/target-corporation/target
 LocalizedStringKit,other,5,5,0,5,ios/microsoft-corporation/microsoft-copilot;ios/microsoft-corporation/microsoft-onenote;ios/microsoft-corporation/microsoft-teams;ios/microsoft-corporation/microsoft-word;ios/moonshot-ai/kimi
 MessagingAPI,messaging,5,5,0,5,ios/bereal/bereal;ios/fever-labs-inc/fever;ios/life360/life360;ios/live-fast-die-young/lfdy;ios/strava-inc/strava
 MessagingSDK,messaging,5,5,0,5,ios/bereal/bereal;ios/fever-labs-inc/fever;ios/life360/life360;ios/live-fast-die-young/lfdy;ios/strava-inc/strava
@@ -391,6 +390,7 @@ IncogniaTrialWrapper,other,4,4,0,4,ios/ifood/ifood;ios/nextdoor/nextdoor;ios/vin
 IncogniaWrapper,other,4,4,0,4,ios/ifood/ifood;ios/nextdoor/nextdoor;ios/vinted-limited/vinted;ios/yemek-sepeti-elektronik-iletisim-perakende-gida-lojistik-ano/yemeksepeti
 JXSegmentedView,other,4,4,0,4,ios/chengdu-dance-elephant-technology-co-ltd/faceally;ios/skywork-ai-pte-ltd/dramawave;ios/ubiquiti-labs-llc/vn;ios/ys-culture-limited/coindrama
 Kronos,analytics,4,4,0,4,ios/bereal/bereal;ios/deep-flow-software-services/cleanup;ios/the-new-york-times-company/nytimes;ios/yemek-sepeti-elektronik-iletisim-perakende-gida-lojistik-ano/yemeksepeti
+LeakCanary,debugging,4,0,4,4,android/duolingo/duolingo;android/imo-im/imo-international-calls-chat;android/pluto-inc/plutotv;android/target-corporation/target
 libavcodec,media,4,4,0,4,ios/instagram-inc/instagram;ios/instagram-inc/threads;ios/mistral-ai/le-chat;ios/ubiquiti-labs-llc/vn
 libavif,other,4,4,0,4,ios/new-york-road-runners-inc/new-york-road-runners;ios/onskeskyen-aps/gowish;ios/posh-group-inc/posh;ios/reco-social-inc/reco-social
 libavutil,media,4,4,0,4,ios/instagram-inc/instagram;ios/instagram-inc/threads;ios/mistral-ai/le-chat;ios/ubiquiti-labs-llc/vn
