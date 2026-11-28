@@ -1,0 +1,681 @@
+{
+  "schema_version": "1.1",
+  "app": {
+    "name": "Fever: Events & Tickets",
+    "slug": "fever",
+    "platform": "ios",
+    "store": "app_store",
+    "store_id": "497702817",
+    "bundle_id": "com.feverup.iphone",
+    "active": false,
+    "company": {
+      "name": "Fever Labs, Inc.",
+      "slug": "fever-labs-inc",
+      "source": "store_listing_developer",
+      "unknown": false
+    }
+  },
+  "version": "7.258.0",
+  "public_store_build": true,
+  "dates": {
+    "captured_at": "2026-11-27T20:32:46Z",
+    "store_first_seen_at": null,
+    "store_updated_at": null,
+    "exported_at": "2026-11-28T17:48:00Z"
+  },
+  "source": {
+    "kind": "static_binary_analysis",
+    "artifact": "ipa",
+    "tool": "static-analyzer"
+  },
+  "confidence": {
+    "sdk_list_is_floor": true,
+    "binary_encrypted": true,
+    "packed": false,
+    "packers": [],
+    "stale": false
+  },
+  "stack": {
+    "sdk_count": 90,
+    "languages": [
+      "C/C++",
+      "Objective-C",
+      "Swift"
+    ],
+    "frameworks": [
+      "ActivityKit (Live Activities)",
+      "AdServices (Apple Search Ads attribution)",
+      "AdSupport (IDFA)",
+      "App Tracking Transparency (ATT)",
+      "Authentication Services (Sign in with Apple / passkeys)",
+      "AVFoundation (audio/video)",
+      "AVKit",
+      "Combine (reactive)",
+      "Contacts",
+      "Core Data",
+      "Core Image",
+      "Core Location",
+      "Core Motion",
+      "CryptoKit",
+      "DeviceCheck / App Attest",
+      "Local Authentication (Face ID / Touch ID)",
+      "MapKit",
+      "MessageUI (mail / SMS compose)",
+      "Network.framework",
+      "PassKit (Wallet / Apple Pay)",
+      "Photos",
+      "PhotosUI",
+      "SafariServices",
+      "StoreKit (in-app purchase)",
+      "Swift Charts",
+      "SwiftUI",
+      "UIKit",
+      "User Notifications",
+      "Vision",
+      "VisionKit (document/data scanning)"
+    ],
+    "ui_graphics": [
+      "Lottie (animations)",
+      "SwiftUI",
+      "UIKit"
+    ],
+    "build_system": [
+      "Swift Package Manager (SwiftPM)"
+    ],
+    "sdks": [
+      {
+        "name": "Branch",
+        "version": null,
+        "category": "analytics",
+        "confidence": "observed"
+      },
+      {
+        "name": "FacebookAEM",
+        "version": null,
+        "category": "analytics",
+        "confidence": "observed"
+      },
+      {
+        "name": "FacebookCore",
+        "version": null,
+        "category": "analytics",
+        "confidence": "observed"
+      },
+      {
+        "name": "FBAEMKit",
+        "version": "1.0",
+        "category": "analytics",
+        "confidence": "observed"
+      },
+      {
+        "name": "FBSDKCoreKit",
+        "version": "1.0",
+        "category": "analytics",
+        "confidence": "observed"
+      },
+      {
+        "name": "FirebaseAnalytics",
+        "version": "12.19.2",
+        "category": "analytics",
+        "confidence": "observed"
+      },
+      {
+        "name": "GoogleAppMeasurement",
+        "version": "12.19.2",
+        "category": "analytics",
+        "confidence": "observed"
+      },
+      {
+        "name": "GoogleAppMeasurementIdentitySupport",
+        "version": "12.19.2",
+        "category": "analytics",
+        "confidence": "observed"
+      },
+      {
+        "name": "MarketingCloudSDK",
+        "version": "9.0.2",
+        "category": "analytics",
+        "confidence": "observed"
+      },
+      {
+        "name": "GoogleAdsOnDeviceConversion",
+        "version": "3.7.0",
+        "category": "ads",
+        "confidence": "observed"
+      },
+      {
+        "name": "DatadogCore",
+        "version": null,
+        "category": "crash_perf",
+        "confidence": "observed"
+      },
+      {
+        "name": "DatadogCrashReporting",
+        "version": null,
+        "category": "crash_perf",
+        "confidence": "observed"
+      },
+      {
+        "name": "DatadogRUM",
+        "version": null,
+        "category": "crash_perf",
+        "confidence": "observed"
+      },
+      {
+        "name": "FirebaseCrashlytics",
+        "version": null,
+        "category": "crash_perf",
+        "confidence": "observed"
+      },
+      {
+        "name": "PLCrashReporter",
+        "version": null,
+        "category": "crash_perf",
+        "confidence": "observed"
+      },
+      {
+        "name": "Braintree",
+        "version": null,
+        "category": "payments",
+        "confidence": "observed"
+      },
+      {
+        "name": "Checkout3DS",
+        "version": "1.0",
+        "category": "payments",
+        "confidence": "observed"
+      },
+      {
+        "name": "CheckoutEventLoggerKit",
+        "version": "1.0",
+        "category": "payments",
+        "confidence": "observed"
+      },
+      {
+        "name": "ProcessOutCheckout3DS",
+        "version": null,
+        "category": "payments",
+        "confidence": "observed"
+      },
+      {
+        "name": "Stripe",
+        "version": null,
+        "category": "payments",
+        "confidence": "observed"
+      },
+      {
+        "name": "AppAuth",
+        "version": null,
+        "category": "auth",
+        "confidence": "observed"
+      },
+      {
+        "name": "FacebookLogin",
+        "version": null,
+        "category": "auth",
+        "confidence": "observed"
+      },
+      {
+        "name": "FBSDKLoginKit",
+        "version": "1.0",
+        "category": "auth",
+        "confidence": "observed"
+      },
+      {
+        "name": "GoogleSignIn",
+        "version": null,
+        "category": "auth",
+        "confidence": "observed"
+      },
+      {
+        "name": "GTMAppAuth",
+        "version": null,
+        "category": "auth",
+        "confidence": "observed"
+      },
+      {
+        "name": "GTMSessionFetcher",
+        "version": null,
+        "category": "auth",
+        "confidence": "observed"
+      },
+      {
+        "name": "NidThirdPartyLogin",
+        "version": null,
+        "category": "auth",
+        "confidence": "observed"
+      },
+      {
+        "name": "ProcessOut",
+        "version": null,
+        "category": "auth",
+        "confidence": "observed"
+      },
+      {
+        "name": "Alamofire",
+        "version": null,
+        "category": "networking",
+        "confidence": "observed"
+      },
+      {
+        "name": "ZendeskSDKSocketClient",
+        "version": "1.11.0",
+        "category": "networking",
+        "confidence": "observed"
+      },
+      {
+        "name": "MessagingAPI",
+        "version": "5.0.0",
+        "category": "messaging",
+        "confidence": "observed"
+      },
+      {
+        "name": "MessagingSDK",
+        "version": "5.0.0",
+        "category": "messaging",
+        "confidence": "observed"
+      },
+      {
+        "name": "OneSignal",
+        "version": "1.0",
+        "category": "messaging",
+        "confidence": "observed"
+      },
+      {
+        "name": "SupportProvidersSDK",
+        "version": "7.0.0",
+        "category": "messaging",
+        "confidence": "observed"
+      },
+      {
+        "name": "SupportSDK",
+        "version": "7.0.0",
+        "category": "messaging",
+        "confidence": "observed"
+      },
+      {
+        "name": "ZendeskCoreSDK",
+        "version": "4.0.0",
+        "category": "messaging",
+        "confidence": "observed"
+      },
+      {
+        "name": "YouTubeiOSPlayerHelper",
+        "version": null,
+        "category": "media",
+        "confidence": "observed"
+      },
+      {
+        "name": "FBLPromises",
+        "version": null,
+        "category": "firebase",
+        "confidence": "observed"
+      },
+      {
+        "name": "Firebase",
+        "version": null,
+        "category": "firebase",
+        "confidence": "observed"
+      },
+      {
+        "name": "FirebaseCore",
+        "version": null,
+        "category": "firebase",
+        "confidence": "observed"
+      },
+      {
+        "name": "FirebaseCoreInternal",
+        "version": null,
+        "category": "firebase",
+        "confidence": "observed"
+      },
+      {
+        "name": "FirebaseInstallations",
+        "version": null,
+        "category": "firebase",
+        "confidence": "observed"
+      },
+      {
+        "name": "GoogleDataTransport",
+        "version": null,
+        "category": "firebase",
+        "confidence": "observed"
+      },
+      {
+        "name": "GoogleUtilities",
+        "version": null,
+        "category": "firebase",
+        "confidence": "observed"
+      },
+      {
+        "name": "nanopb",
+        "version": null,
+        "category": "firebase",
+        "confidence": "observed"
+      },
+      {
+        "name": "Promises",
+        "version": null,
+        "category": "firebase",
+        "confidence": "observed"
+      },
+      {
+        "name": "CommonUISDK",
+        "version": "8.0.0",
+        "category": "rendering",
+        "confidence": "observed"
+      },
+      {
+        "name": "Kingfisher",
+        "version": null,
+        "category": "rendering",
+        "confidence": "inferred"
+      },
+      {
+        "name": "Lottie",
+        "version": "4.6.0",
+        "category": "rendering",
+        "confidence": "observed"
+      },
+      {
+        "name": "FacebookShare",
+        "version": null,
+        "category": "social",
+        "confidence": "observed"
+      },
+      {
+        "name": "FBSDKShareKit",
+        "version": "1.0",
+        "category": "social",
+        "confidence": "observed"
+      },
+      {
+        "name": "Fingerprint",
+        "version": "2.2.0",
+        "category": "anti_fraud",
+        "confidence": "observed"
+      },
+      {
+        "name": "Forter",
+        "version": "3.2.3",
+        "category": "anti_fraud",
+        "confidence": "observed"
+      },
+      {
+        "name": "PPRiskMagnes",
+        "version": "1.0",
+        "category": "anti_fraud",
+        "confidence": "observed"
+      },
+      {
+        "name": "RecaptchaEnterprise",
+        "version": "1.0",
+        "category": "anti_fraud",
+        "confidence": "observed"
+      },
+      {
+        "name": "Experiment",
+        "version": null,
+        "category": "feature_flags",
+        "confidence": "observed"
+      },
+      {
+        "name": "CocoaLumberjack",
+        "version": null,
+        "category": "debugging",
+        "confidence": "observed"
+      },
+      {
+        "name": "ZendeskSDKLogger",
+        "version": "0.10.0",
+        "category": "debugging",
+        "confidence": "observed"
+      },
+      {
+        "name": "AssetsCommon",
+        "version": null,
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "AssetsFever",
+        "version": null,
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "CardinalMobile",
+        "version": "2.2.5",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "ChatProvidersSDK",
+        "version": "4.0.0",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "ChatSDK",
+        "version": "4.0.0",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "CrashReporter",
+        "version": null,
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "Crypto",
+        "version": null,
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "Fields",
+        "version": "1.0",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "FTRAuth",
+        "version": "1.0.1",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "FTRCommon",
+        "version": "1.0.1",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "Google",
+        "version": null,
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "JSBridge",
+        "version": null,
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "LifetimeTracker",
+        "version": null,
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "LocalizationFever",
+        "version": null,
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "MastercardSonic",
+        "version": "1.1.0",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "Optimizely",
+        "version": null,
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "PayService",
+        "version": "1.0",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "QRCode",
+        "version": null,
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "SDKConfigurations",
+        "version": "3.0.0",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "SFMCSDK",
+        "version": "2.0.1",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "SimplyConnect",
+        "version": "1.0",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "SwiftImageReadWrite",
+        "version": null,
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "Tickets",
+        "version": null,
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "ZendeskSDK",
+        "version": "3.4.0",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "ZendeskSDKConversationKit",
+        "version": "8.0.0",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "ZendeskSDKCoreUtilities",
+        "version": "1.0",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "ZendeskSDKFayeClient",
+        "version": "1.12.0",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "ZendeskSDKGuideKit",
+        "version": "1.0",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "ZendeskSDKHTTPClient",
+        "version": "0.16.1",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "ZendeskSDKMessaging",
+        "version": "2.26.0",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "ZendeskSDKStorage",
+        "version": "1.1.0",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "ZendeskSDKUIComponents",
+        "version": "10.0.0",
+        "category": "other",
+        "confidence": "observed"
+      }
+    ],
+    "platform": {
+      "min_os": "17.0",
+      "min_sdk": null,
+      "target_sdk": null,
+      "build_sdk": "iphoneos27.1",
+      "xcode": "27.1",
+      "device_families": [
+        "iPhone"
+      ],
+      "abis": [],
+      "localization_count": 41
+    },
+    "capabilities": [
+      "Apple Pay",
+      "Associated Domains (Universal Links)",
+      "Background Push",
+      "Push Notifications (APNs)",
+      "Sign in with Apple"
+    ],
+    "privacy": {
+      "declares_tracking": true,
+      "tracking_domain_count": 1,
+      "collected_data_types": [
+        "AudioData",
+        "BrowsingHistory",
+        "CoarseLocation",
+        "CrashData",
+        "DeviceID",
+        "EmailAddress",
+        "Name",
+        "OtherDataTypes",
+        "OtherDiagnosticData",
+        "OtherUsageData",
+        "OtherUserContent",
+        "PaymentInfo",
+        "PerformanceData",
+        "PhoneNumber",
+        "PhotosorVideos",
+        "PhysicalAddress",
+        "PreciseLocation",
+        "ProductInteraction",
+        "PurchaseHistory",
+        "UserID"
+      ],
+      "required_reason_apis": [
+        "DiskSpace",
+        "FileTimestamp",
+        "SystemBootTime",
+        "UserDefaults"
+      ],
+      "android_permissions": []
+    }
+  },
+  "inferred": []
+}

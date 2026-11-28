@@ -4,17 +4,17 @@
 
 The company name is the developer name on the store listing.
 
-**1** apps (1 iOS, 0 Android) · **4** versions · **124** distinct SDKs across their latest versions
+**1** apps (1 iOS, 0 Android) · **5** versions · **123** distinct SDKs across their latest versions
 
 <table>
-<tr><td align="center" valign="top" width="16%"><a href="../apps/ios/bereal/bereal/README.md"><img src="../assets/icons/ios/1459645446.png" width="56" height="56" alt="BeReal icon"></a><br><a href="../apps/ios/bereal/bereal/README.md"><sub><b>BeReal</b></sub></a><br><sub>iOS · 124 SDKs</sub></td></tr>
+<tr><td align="center" valign="top" width="16%"><a href="../apps/ios/bereal/bereal/README.md"><img src="../assets/icons/ios/1459645446.png" width="56" height="56" alt="BeReal icon"></a><br><a href="../apps/ios/bereal/bereal/README.md"><sub><b>BeReal</b></sub></a><br><sub>iOS · 123 SDKs</sub></td></tr>
 </table>
 
 ## Apps
 
 | | App | Platform | Versions | Latest | Analysed | SDKs | Tracked |
 |---|---|---|---|---|---|---|---|
-| <img src="../assets/icons/ios/1459645446.png" width="20" height="20" alt="BeReal icon"> | [BeReal: Photos & Friends Daily](../apps/ios/bereal/bereal/README.md) | iOS | 4 | 4.100.0 | 2026-11-16 | 124 | No |
+| <img src="../assets/icons/ios/1459645446.png" width="20" height="20" alt="BeReal icon"> | [BeReal: Photos & Friends Daily](../apps/ios/bereal/bereal/README.md) | iOS | 5 | 4.143.0 | 2026-11-28 | 123 | No |
 
 ## SDKs by category
 

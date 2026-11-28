@@ -13,8 +13,8 @@
 | Company | [GIE SESAM Vitale](../../../../companies/gie-sesam-vitale.md) |
 | Store id | `1458351041` |
 | Bundle / package id | `fr.sesamvitale.cartevitale.app` |
-| Latest version | 9.2.3 (analysed 2026-11-11) |
-| Versions tracked | 1 |
+| Latest version | 10.5.2 (analysed 2026-11-27) |
+| Versions tracked | 2 |
 | SDKs in latest version | 23 |
 | Languages | C/C++, Objective-C, Swift |
 | UI | Lottie (animations), SwiftUI, UIKit |
@@ -31,7 +31,7 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/charts/apps/ios/gie-sesam-vitale/carte-vitale-dark.svg"><img alt="SDKs by category" src="../../../../assets/charts/apps/ios/gie-sesam-vitale/carte-vitale-light.svg"></picture>
 
 - **Firebase** (10): FBLPromises, Firebase, FirebaseAuth, FirebaseCore, FirebaseCoreInternal, FirebaseInstallations, GoogleDataTransport, GoogleUtilities, nanopb, Promises
-- **Other** (3): OpenSSL 3.6.0001, SVSDK 5.1.7, VideoIDSDK 26.10.5
+- **Other** (3): OpenSSL 3.6.0001, SVSDK 5.1.7, VideoIDSDK 26.10.11
 - **Reactive and async** (3): RxCocoa, RxRelay, RxSwift
 - **Sign-in and auth** (1): GTMSessionFetcher
 - **Crash and performance** (1): FirebaseCrashlytics
@@ -42,9 +42,9 @@
 - **Voice** (1): WebRTC 1.0
 
 <details>
-<summary>Frameworks (19)</summary>
+<summary>Frameworks (18)</summary>
 
-AVFoundation (audio/video), Combine (reactive), Core Bluetooth, Core Data, Core Image, Core NFC, CryptoKit, DeviceCheck / App Attest, Local Authentication (Face ID / Touch ID), MetalKit, MetricKit (diagnostics), Network.framework, PassKit (Wallet / Apple Pay), SafariServices, StoreKit (in-app purchase), SwiftUI, UIKit, User Notifications, Vision
+AVFoundation (audio/video), Combine (reactive), Core Bluetooth, Core Data, Core Image, Core NFC, CryptoKit, DeviceCheck / App Attest, Local Authentication (Face ID / Touch ID), MetalKit, Network.framework, PassKit (Wallet / Apple Pay), SafariServices, StoreKit (in-app purchase), SwiftUI, UIKit, User Notifications, Vision
 
 </details>
 
@@ -59,6 +59,7 @@ Associated Domains (Universal Links), NFC
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
+| 10.5.2 | 2026-11-27 |  | 23 | +0 / −0 | Yes | Yes | [10.5.2.json](10.5.2.json) |
 | 9.2.3 | 2026-11-11 |  | 23 |  | Yes | Yes | [9.2.3.json](9.2.3.json) |
 
 ---

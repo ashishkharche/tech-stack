@@ -13,8 +13,8 @@
 | Company | [Snap Inc](../../../../companies/snap-inc.md) |
 | Store id | `com.snapchat.android` |
 | Bundle / package id | `com.snapchat.android` |
-| Latest version | 14.29.0.50 (analysed 2026-10-24) |
-| Versions tracked | 1 |
+| Latest version | 14.33.1.0 (analysed 2026-11-28) |
+| Versions tracked | 2 |
 | SDKs in latest version | 29 |
 | Languages | C/C++ (native), Java, Kotlin |
 | UI | Fresco, Glide, Jetpack Compose, Material Components |
@@ -55,6 +55,7 @@ Advertising ID, Background location, Biometric auth, Bluetooth, Bluetooth (conne
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
+| 14.33.1.0 | 2026-11-28 |  | 29 | +0 / −0 | No | No | [14.33.1.0.json](14.33.1.0.json) |
 | 14.29.0.50 | 2026-10-24 | 2026-10-21 | 29 |  | No | No | [14.29.0.50.json](14.29.0.50.json) |
 
 ---

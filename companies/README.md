@@ -2,7 +2,7 @@
 
 # Companies
 
-282 companies. Each name is the developer name on the store listing.
+287 companies. Each name is the developer name on the store listing.
 
 | | Company | Apps | iOS | Android | Versions | SDKs (distinct) |
 |---|---|---|---|---|---|---|
@@ -44,7 +44,7 @@
 | <img src="../assets/icons/ios/6752915724.png" width="20" height="20" alt="Kalo icon"> <img src="../assets/icons/ios/6813645709.png" width="20" height="20" alt="Workout Director icon"> | [Shelgaon Ltd](shelgaon-ltd.md) | 2 | 2 | 0 | 2 | 29 |
 | <img src="../assets/icons/android/com.shopify.arrive.png" width="20" height="20" alt="Shop icon"> <img src="../assets/icons/ios/1223471316.png" width="20" height="20" alt="Shop icon"> | [Shopify Inc.](shopify-inc.md) | 2 | 1 | 1 | 6 | 42 |
 | <img src="../assets/icons/ios/6670430706.png" width="20" height="20" alt="DramaWave icon"> <img src="../assets/icons/android/com.freereels.app.png" width="20" height="20" alt="FreeReels icon"> | [SKYWORK AI PTE.LTD.](skywork-ai-pte-ltd.md) | 2 | 1 | 1 | 3 | 124 |
-| <img src="../assets/icons/android/com.snapchat.android.png" width="20" height="20" alt="Snapchat icon"> <img src="../assets/icons/ios/447188370.png" width="20" height="20" alt="Snapchat icon"> | [Snap Inc](snap-inc.md) | 2 | 1 | 1 | 2 | 35 |
+| <img src="../assets/icons/android/com.snapchat.android.png" width="20" height="20" alt="Snapchat icon"> <img src="../assets/icons/ios/447188370.png" width="20" height="20" alt="Snapchat icon"> | [Snap Inc](snap-inc.md) | 2 | 1 | 1 | 3 | 35 |
 | <img src="../assets/icons/android/com.suno.android.png" width="20" height="20" alt="Suno icon"> <img src="../assets/icons/ios/6480136315.png" width="20" height="20" alt="Suno icon"> | [Suno, Inc](suno-inc.md) | 2 | 1 | 1 | 2 | 67 |
 | <img src="../assets/icons/android/org.telegram.messenger.png" width="20" height="20" alt="Telegram icon"> <img src="../assets/icons/ios/686449807.png" width="20" height="20" alt="Telegram Messenger icon"> | [Telegram FZ-LLC](telegram-fz-llc.md) | 2 | 1 | 1 | 3 | 24 |
 | <img src="../assets/icons/android/com.einnovation.temu.png" width="20" height="20" alt="Temu icon"> <img src="../assets/icons/ios/1641486558.png" width="20" height="20" alt="Temu icon"> | [Temu](temu.md) | 2 | 1 | 1 | 3 | 50 |
@@ -74,7 +74,7 @@
 | <img src="../assets/icons/ios/432274380.png" width="20" height="20" alt="知乎 icon"> | [Beijing Zhizhetianxia Technology Co., Ltd.](beijing-zhizhetianxia-technology-co-ltd.md) | 1 | 1 | 0 | 1 | 214 |
 | <img src="../assets/icons/android/ma.safe.bn.jpg" width="20" height="20" alt="Breaking News icon"> | [Beloud.com](beloud-com.md) | 1 | 0 | 1 | 1 | 28 |
 | <img src="../assets/icons/ios/1470373330.png" width="20" height="20" alt="Remini icon"> | [BENDING SPOONS OPERATIONS SPA](bending-spoons-operations-spa.md) | 1 | 1 | 0 | 3 | 87 |
-| <img src="../assets/icons/ios/1459645446.png" width="20" height="20" alt="BeReal icon"> | [BeReal](bereal.md) | 1 | 1 | 0 | 4 | 124 |
+| <img src="../assets/icons/ios/1459645446.png" width="20" height="20" alt="BeReal icon"> | [BeReal](bereal.md) | 1 | 1 | 0 | 5 | 123 |
 | <img src="../assets/icons/ios/960335206.png" width="20" height="20" alt="Blinkit icon"> | [BLINK COMMERCE PRIVATE LIMITED](blink-commerce-private-limited.md) | 1 | 1 | 0 | 1 | 58 |
 | <img src="../assets/icons/android/com.booking.png" width="20" height="20" alt="Booking.com icon"> | [Booking.com Hotels & Vacation Rentals](booking-com-hotels-vacation-rentals.md) | 1 | 0 | 1 | 1 | 45 |
 | <img src="../assets/icons/ios/1463201795.png" width="20" height="20" alt="Bubilet icon"> | [BUBILET BILET BASIM VE DAGITIM ANONIM SIRKETI](bubilet-bilet-basim-ve-dagitim-anonim-sirketi.md) | 1 | 1 | 0 | 1 | 29 |
@@ -106,10 +106,12 @@
 | <img src="../assets/icons/ios/1497498548.png" width="20" height="20" alt="El Corte Inglés icon"> | [El Corte Ingles S.A.](el-corte-ingles-s-a.md) | 1 | 1 | 0 | 1 | 58 |
 | <img src="../assets/icons/ios/382952264.png" width="20" height="20" alt="MyChart icon"> | [Epic](epic.md) | 1 | 1 | 0 | 1 | 0 |
 | <img src="../assets/icons/ios/6759792530.png" width="20" height="20" alt="iAmor Family Location Tracker icon"> | [Esame Marketing Limited](esame-marketing-limited.md) | 1 | 1 | 0 | 1 | 72 |
+| <img src="../assets/icons/ios/497702817.png" width="20" height="20" alt="Fever icon"> | [Fever Labs, Inc.](fever-labs-inc.md) | 1 | 1 | 0 | 1 | 90 |
 | <img src="../assets/icons/ios/6476561442.png" width="20" height="20" alt="FIFA World Cup 2026™ icon"> | [FIFA](fifa.md) | 1 | 1 | 0 | 1 | 69 |
 | <img src="../assets/icons/ios/6744020056.png" width="20" height="20" alt="Flex HRM icon"> | [Flex Applications AB](flex-applications-ab.md) | 1 | 1 | 0 | 1 | 18 |
 | <img src="../assets/icons/ios/742044692.png" width="20" height="20" alt="Flipkart icon"> | [Flipkart Internet Private Limited](flipkart-internet-private-limited.md) | 1 | 1 | 0 | 1 | 46 |
-| <img src="../assets/icons/ios/1458351041.png" width="20" height="20" alt="Carte Vitale icon"> | [GIE SESAM Vitale](gie-sesam-vitale.md) | 1 | 1 | 0 | 1 | 23 |
+| <img src="../assets/icons/ios/1423089781.png" width="20" height="20" alt="Nykaa Man-Men's Shopping App icon"> | [FSN E-COMMERCE VENTURES PRIVATE LIMITED](fsn-e-commerce-ventures-private-limited.md) | 1 | 1 | 0 | 1 | 78 |
+| <img src="../assets/icons/ios/1458351041.png" width="20" height="20" alt="Carte Vitale icon"> | [GIE SESAM Vitale](gie-sesam-vitale.md) | 1 | 1 | 0 | 2 | 23 |
 | <img src="../assets/icons/ios/1477376905.png" width="20" height="20" alt="GitHub icon"> | [GitHub](github.md) | 1 | 1 | 0 | 3 | 65 |
 | <img src="../assets/icons/android/com.airgoat.goat.png" width="20" height="20" alt="GOAT icon"> | [GOAT](goat.md) | 1 | 0 | 1 | 2 | 34 |
 | <img src="../assets/icons/android/com.main.gopuff.png" width="20" height="20" alt="Gopuff icon"> | [Gopuff](gopuff.md) | 1 | 0 | 1 | 1 | 46 |
@@ -141,6 +143,7 @@
 | <img src="../assets/icons/ios/6747077366.png" width="20" height="20" alt="Go JET Rent Scooters icon"> | [JETSHR LTDA](jetshr-ltda.md) | 1 | 1 | 0 | 1 | 55 |
 | <img src="../assets/icons/ios/6740224837.png" width="20" height="20" alt="Joybuy-Don't just buy, Joybuy! icon"> | [Joybuy](joybuy.md) | 1 | 1 | 0 | 1 | 102 |
 | <img src="../assets/icons/ios/1662451643.png" width="20" height="20" alt="Keeta icon"> | [Kangaroo Limited](kangaroo-limited.md) | 1 | 1 | 0 | 1 | 81 |
+| <img src="../assets/icons/ios/6755986190.png" width="20" height="20" alt="NJ Gift Card icon"> | [KANKAN'S COMPASS PTE. LTD.](kankan-s-compass-pte-ltd.md) | 1 | 1 | 0 | 1 | 55 |
 | <img src="../assets/icons/android/me.karmalab.talk.png" width="20" height="20" alt="KARMA Secure Messenger icon"> | [Karmalab Inc.](karmalab-inc.md) | 1 | 0 | 1 | 1 | 26 |
 | <img src="../assets/icons/ios/1484296272.png" width="20" height="20" alt="Knowunity icon"> | [Knowunity GmbH](knowunity-gmbh.md) | 1 | 1 | 0 | 1 | 60 |
 | <img src="../assets/icons/android/com.kohls.mcommerce.opal.png" width="20" height="20" alt="Kohl's icon"> | [Kohls](kohls.md) | 1 | 0 | 1 | 3 | 40 |
@@ -156,6 +159,7 @@
 | <img src="../assets/icons/ios/6812807809.png" width="20" height="20" alt="BeFitWay icon"> | [MARKETING AFFILIATES LTDA](marketing-affiliates-ltda.md) | 1 | 1 | 0 | 1 | 24 |
 | <img src="../assets/icons/android/com.marriott.mrt.png" width="20" height="20" alt="Marriott Bonvoy icon"> | [Marriott International](marriott-international.md) | 1 | 0 | 1 | 1 | 25 |
 | <img src="../assets/icons/ios/1571998974.png" width="20" height="20" alt="Mastodon icon"> | [Mastodon GmbH](mastodon-gmbh.md) | 1 | 1 | 0 | 2 | 14 |
+| <img src="../assets/icons/android/com.mcdonalds.mobileapp.png" width="20" height="20" alt="McDonald's icon"> | [McDonald's Apps](mcdonald-s-apps.md) | 1 | 0 | 1 | 1 | 40 |
 | <img src="../assets/icons/ios/1217507712.png" width="20" height="20" alt="McDonald's icon"> | [McDonald's Global Markets LLC](mcdonald-s-global-markets-llc.md) | 1 | 1 | 0 | 1 | 46 |
 | <img src="../assets/icons/android/com.mcdonalds.app.png" width="20" height="20" alt="McDonald's icon"> | [McDonalds USA, LLC](mcdonalds-usa-llc.md) | 1 | 0 | 1 | 2 | 42 |
 | <img src="../assets/icons/ios/932002377.png" width="20" height="20" alt="drawnames icon"> | [Meetrix Online](meetrix-online.md) | 1 | 1 | 0 | 1 | 37 |
@@ -281,6 +285,7 @@
 | <img src="../assets/icons/ios/6801006288.png" width="20" height="20" alt="CoinDrama icon"> | [YS Culture Limited](ys-culture-limited.md) | 1 | 1 | 0 | 1 | 84 |
 | <img src="../assets/icons/android/com.yum.kfc.png" width="20" height="20" alt="KFC India online ordering app icon"> | [Yum Brands Inc - KFC India Division](yum-brands-inc-kfc-india-division.md) | 1 | 0 | 1 | 1 | 45 |
 | <img src="../assets/icons/android/com.zelle.fmattendance.png" width="20" height="20" alt="Zelle Track icon"> | [Zelle Solutions](zelle-solutions.md) | 1 | 0 | 1 | 1 | 14 |
+| <img src="../assets/icons/ios/6670536058.png" width="20" height="20" alt="District icon"> | [Zomato Media Pvt. Ltd.](zomato-media-pvt-ltd.md) | 1 | 1 | 0 | 1 | 78 |
 | <img src="../assets/icons/ios/546505307.png" width="20" height="20" alt="Zoom Workplace icon"> | [Zoom Communications, Inc.](zoom-communications-inc.md) | 1 | 1 | 0 | 1 | 18 |
 | <img src="../assets/icons/android/com.gowish.app.jpg" width="20" height="20" alt="GoWish icon"> | [Ønskeskyen ApS](nskeskyen-aps.md) | 1 | 0 | 1 | 2 | 30 |
 | <img src="../assets/icons/ios/6741471889.png" width="20" height="20" alt="Mawhiba icon"> | [موهبة](mawhiba.md) | 1 | 1 | 0 | 1 | 18 |

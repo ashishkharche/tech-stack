@@ -15,15 +15,15 @@
 <rect x="158.4" y="54.0" width="46.0" height="102.3" rx="2" fill="#1EA45A"/>
 <text x="181.4" y="48.0" font-size="12" text-anchor="middle" fill="#4D5755">166</text>
 <text x="181.4" y="228.0" font-size="12" text-anchor="middle" fill="#090A0B">20–39</text>
-<rect x="272.7" y="171.5" width="46.0" height="38.5" rx="2" fill="#0088FF"/>
-<rect x="272.7" y="140.5" width="46.0" height="29.0" rx="2" fill="#1EA45A"/>
-<text x="295.7" y="134.5" font-size="12" text-anchor="middle" fill="#4D5755">74</text>
+<rect x="272.7" y="170.5" width="46.0" height="39.5" rx="2" fill="#0088FF"/>
+<rect x="272.7" y="138.6" width="46.0" height="30.0" rx="2" fill="#1EA45A"/>
+<text x="295.7" y="132.6" font-size="12" text-anchor="middle" fill="#4D5755">76</text>
 <text x="295.7" y="228.0" font-size="12" text-anchor="middle" fill="#090A0B">40–59</text>
-<rect x="387.0" y="192.1" width="46.0" height="17.9" rx="2" fill="#0088FF"/>
-<text x="410.0" y="186.1" font-size="12" text-anchor="middle" fill="#4D5755">19</text>
+<rect x="387.0" y="190.3" width="46.0" height="19.7" rx="2" fill="#0088FF"/>
+<text x="410.0" y="184.3" font-size="12" text-anchor="middle" fill="#4D5755">21</text>
 <text x="410.0" y="228.0" font-size="12" text-anchor="middle" fill="#090A0B">60–79</text>
-<rect x="501.3" y="190.3" width="46.0" height="19.7" rx="2" fill="#0088FF"/>
-<text x="524.3" y="184.3" font-size="12" text-anchor="middle" fill="#4D5755">21</text>
+<rect x="501.3" y="189.3" width="46.0" height="20.7" rx="2" fill="#0088FF"/>
+<text x="524.3" y="183.3" font-size="12" text-anchor="middle" fill="#4D5755">22</text>
 <text x="524.3" y="228.0" font-size="12" text-anchor="middle" fill="#090A0B">80–99</text>
 <rect x="615.6" y="199.7" width="46.0" height="10.3" rx="2" fill="#0088FF"/>
 <text x="638.6" y="193.7" font-size="12" text-anchor="middle" fill="#4D5755">11</text>

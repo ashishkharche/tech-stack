@@ -15,13 +15,13 @@
       "unknown": false
     }
   },
-  "version": "9.2.3",
+  "version": "10.5.2",
   "public_store_build": true,
   "dates": {
-    "captured_at": "2026-11-11T08:27:11Z",
+    "captured_at": "2026-11-27T20:20:05Z",
     "store_first_seen_at": null,
     "store_updated_at": null,
-    "exported_at": "2026-11-12T00:31:40Z"
+    "exported_at": "2026-11-28T17:48:00Z"
   },
   "source": {
     "kind": "static_binary_analysis",
@@ -53,7 +53,6 @@
       "DeviceCheck / App Attest",
       "Local Authentication (Face ID / Touch ID)",
       "MetalKit",
-      "MetricKit (diagnostics)",
       "Network.framework",
       "PassKit (Wallet / Apple Pay)",
       "SafariServices",
@@ -206,7 +205,7 @@
       },
       {
         "name": "VideoIDSDK",
-        "version": "26.10.5",
+        "version": "26.10.11",
         "category": "other",
         "confidence": "observed"
       }
@@ -238,6 +237,7 @@
         "EnvironmentScanning",
         "Head",
         "Name",
+        "OtherDataTypes",
         "OtherDiagnosticData",
         "OtherUserContactInfo",
         "PerformanceData",

@@ -13,15 +13,15 @@
 | Company | [BeReal](../../../../companies/bereal.md) |
 | Store id | `1459645446` |
 | Bundle / package id | `AlexisBarreyat.BeReal` |
-| Latest version | 4.100.0 (analysed 2026-11-16) |
-| Versions tracked | 4 |
-| SDKs in latest version | 124 |
+| Latest version | 4.143.0 (analysed 2026-11-28) |
+| Versions tracked | 5 |
+| SDKs in latest version | 123 |
 | Languages | C/C++, Metal (shaders), Objective-C, Swift |
 | UI | Lottie (animations), SwiftUI, UIKit |
 | Build | Swift Package Manager (SwiftPM) |
 | Minimum OS | iOS 17.0 (built with Xcode 26.2, SDK iphoneos26.2) |
 | Devices / ABIs | iPhone |
-| Localisations | 14 |
+| Localisations | 15 |
 | Capabilities | 10 |
 | Declares tracking | Yes |
 | Tracked | No. Kept for history. |
@@ -39,10 +39,10 @@
 - **UI and rendering** (5): CommonUISDK 7.0.0, Kingfisher, Lottie 4.6.1, SDWebImage, SnapKit
 - **Apple frameworks** (3): DequeModule 1.0, InternalCollectionsUtilities 1.0, OrderedCollections 1.0
 - **Sign-in and auth** (3): GTMSessionFetcher, Lock 1.0, SCSDKLoginKit 2.5.0
-- **Logging and diagnostics** (3): Atlantis, Logging 1.0, Proxyman 1.0
 - **Networking** (3): NIO, NIOPosix, NIOSSL
 - **Serialization** (3): ADNSwiftProtobuf, Protobuf 1.0, SwiftProtobuf
 - **Anti-fraud and integrity** (2): RecaptchaEnterprise 1.0, RecaptchaInterop 1.0
+- **Logging and diagnostics** (2): Atlantis, Logging 1.0
 - **Privacy and consent** (2): ConsentViewController 1.0, UserMessagingPlatform 3.1.0
 - **Storage** (2): CorePlatform, YotiSDKFaceTec 3.5.1
 - **Feature flags** (1): Experiment
@@ -67,6 +67,7 @@ App Groups, Associated Domains (Universal Links), Background App Refresh, Backgr
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
+| 4.143.0 | 2026-11-28 |  | 123 | +0 / −1 | Yes | Yes | [4.143.0.json](4.143.0.json) |
 | 4.100.0 | 2026-11-16 |  | 124 | +0 / −0 | Yes | Yes | [4.100.0.json](4.100.0.json) |
 | 4.99.0 | 2026-11-02 | 2026-11-02 | 124 | +16 / −26 | Yes | Yes | [4.99.0.json](4.99.0.json) |
 | 4.79.1 | 2026-06-23 |  | 134 | +4 / −2 | Yes | Yes | [4.79.1.json](4.79.1.json) |
@@ -74,6 +75,7 @@ App Groups, Associated Domains (Universal Links), Background App Refresh, Backgr
 
 ### SDK changes between versions
 
+- 4.100.0 → 4.143.0: removed Proxyman
 - 4.79.1 → 4.99.0: added ADNSwiftProtobuf, BRPushKit, CoreChatData, CoreExtension, Diagnostics, FactoryKit, FeatureChatPresentation, FeatureMusicPresentation, FeatureSharingPresentation, FirebaseAnalytics, GoogleAppMeasurement, GoogleAppMeasurementIdentitySupport, LocalisationKit, PreludeKit, Pubnativenet, VideoGenerationKitDomain; removed AdsGlobalPackage, BRGoogleAdsOnDeviceConversion, BRLogKit, BRPreludeKit, BRVideoKit, ChatData, ChatPresentation, CoreSharingDomain, Datadog, DiagnosticsData, DiagnosticsDomain, Factory, FeaturePOVPresentation, FeatureReactionsPresentation, KeychainAccess, Localisation, MusicPresentation, PAGAdSDK, PushNotificationDomain, RxCocoa, RxRelay, RxSwift, Sentry, UnityAds, WorldCup26Data, WorldCup26Presentation
 - 4.77.2 → 4.79.1: added DiagnosticsData, DiagnosticsDomain, WorldCup26Data, WorldCup26Presentation; removed adapter, BigoADS
 

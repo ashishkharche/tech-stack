@@ -4,7 +4,7 @@
 
 The company name is the developer name on the store listing.
 
-**1** apps (1 iOS, 0 Android) · **1** versions · **23** distinct SDKs across their latest versions
+**1** apps (1 iOS, 0 Android) · **2** versions · **23** distinct SDKs across their latest versions
 
 <table>
 <tr><td align="center" valign="top" width="16%"><a href="../apps/ios/gie-sesam-vitale/carte-vitale/README.md"><img src="../assets/icons/ios/1458351041.png" width="56" height="56" alt="Carte Vitale icon"></a><br><a href="../apps/ios/gie-sesam-vitale/carte-vitale/README.md"><sub><b>Carte Vitale</b></sub></a><br><sub>iOS · 23 SDKs</sub></td></tr>
@@ -14,7 +14,7 @@ The company name is the developer name on the store listing.
 
 | | App | Platform | Versions | Latest | Analysed | SDKs | Tracked |
 |---|---|---|---|---|---|---|---|
-| <img src="../assets/icons/ios/1458351041.png" width="20" height="20" alt="Carte Vitale icon"> | [Carte Vitale](../apps/ios/gie-sesam-vitale/carte-vitale/README.md) | iOS | 1 | 9.2.3 | 2026-11-11 | 23 | No |
+| <img src="../assets/icons/ios/1458351041.png" width="20" height="20" alt="Carte Vitale icon"> | [Carte Vitale](../apps/ios/gie-sesam-vitale/carte-vitale/README.md) | iOS | 2 | 10.5.2 | 2026-11-27 | 23 | No |
 
 ## SDKs by category
 

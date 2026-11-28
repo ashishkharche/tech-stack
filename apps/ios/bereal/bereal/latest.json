@@ -15,13 +15,13 @@
       "unknown": false
     }
   },
-  "version": "4.100.0",
+  "version": "4.143.0",
   "public_store_build": true,
   "dates": {
-    "captured_at": "2026-11-16T08:21:14Z",
+    "captured_at": "2026-11-28T17:08:34Z",
     "store_first_seen_at": null,
     "store_updated_at": null,
-    "exported_at": "2026-11-16T08:51:57Z"
+    "exported_at": "2026-11-28T17:48:00Z"
   },
   "source": {
     "kind": "static_binary_analysis",
@@ -36,7 +36,7 @@
     "stale": false
   },
   "stack": {
-    "sdk_count": 124,
+    "sdk_count": 123,
     "languages": [
       "C/C++",
       "Metal (shaders)",
@@ -495,12 +495,6 @@
         "confidence": "observed"
       },
       {
-        "name": "Proxyman",
-        "version": "1.0",
-        "category": "debugging",
-        "confidence": "observed"
-      },
-      {
         "name": "DequeModule",
         "version": "1.0",
         "category": "apple_std",
@@ -847,7 +841,7 @@
         "iPhone"
       ],
       "abis": [],
-      "localization_count": 14
+      "localization_count": 15
     },
     "capabilities": [
       "App Groups",
