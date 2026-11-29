@@ -2,7 +2,7 @@
 
 # Companies
 
-287 companies. Each name is the developer name on the store listing.
+289 companies. Each name is the developer name on the store listing.
 
 | | Company | Apps | iOS | Android | Versions | SDKs (distinct) |
 |---|---|---|---|---|---|---|
@@ -94,6 +94,7 @@
 | <img src="../assets/icons/ios/1510944943.png" width="20" height="20" alt="Cleanup icon"> | [DEEP FLOW SOFTWARE SERVICES](deep-flow-software-services.md) | 1 | 1 | 0 | 1 | 42 |
 | <img src="../assets/icons/android/com.deepseek.chat.png" width="20" height="20" alt="DeepSeek icon"> | [DeepSeek](deepseek.md) | 1 | 0 | 1 | 1 | 11 |
 | <img src="../assets/icons/ios/518684914.png" width="20" height="20" alt="Depop icon"> | [Depop Ltd](depop-ltd.md) | 1 | 1 | 0 | 1 | 344 |
+| <img src="../assets/icons/ios/6477598076.png" width="20" height="20" alt="MiDNI icon"> | [Dirección General de la Policía](direccion-general-de-la-policia.md) | 1 | 1 | 0 | 1 | 15 |
 | <img src="../assets/icons/ios/1148204349.png" width="20" height="20" alt="Liverpool icon"> | [Distribuidora Liverpool S.A. De C.V.](distribuidora-liverpool-s-a-de-c-v.md) | 1 | 1 | 0 | 2 | 92 |
 | <img src="../assets/icons/ios/925339063.png" width="20" height="20" alt="Doctolib icon"> | [Doctolib](doctolib.md) | 1 | 1 | 0 | 1 | 38 |
 | <img src="../assets/icons/android/com.dominospizza.png" width="20" height="20" alt="Domino's Pizza USA icon"> | [Domino's Pizza LLC](domino-s-pizza-llc.md) | 1 | 0 | 1 | 2 | 23 |
@@ -166,6 +167,7 @@
 | <img src="../assets/icons/ios/416048305.png" width="20" height="20" alt="Meitu icon"> | [Meitu Technology Co., Ltd.](meitu-technology-co-ltd.md) | 1 | 1 | 0 | 1 | 137 |
 | <img src="../assets/icons/android/com.mercadolibre.png" width="20" height="20" alt="Mercado Libre icon"> | [Mercado Libre](mercado-libre.md) | 1 | 0 | 1 | 2 | 44 |
 | <img src="../assets/icons/ios/627410001.png" width="20" height="20" alt="Autofirma App icon"> | [Ministerio de Asuntos Economicos y Transformacion Digital](ministerio-de-asuntos-economicos-y-transformacion-digital.md) | 1 | 1 | 0 | 1 | 0 |
+| <img src="../assets/icons/ios/6836352314.png" width="20" height="20" alt="Elecciones Generales 29N icon"> | [Ministerio del Interior](ministerio-del-interior.md) | 1 | 1 | 0 | 1 | 22 |
 | <img src="../assets/icons/ios/6469515422.png" width="20" height="20" alt="Nusuk icon"> | [Ministry of Hajj and Umrah](ministry-of-hajj-and-umrah.md) | 1 | 1 | 0 | 1 | 87 |
 | <img src="../assets/icons/ios/6754709202.png" width="20" height="20" alt="Q | كيو icon"> | [MOHAMMED BIN HALABI](mohammed-bin-halabi.md) | 1 | 1 | 0 | 1 | 36 |
 | <img src="../assets/icons/android/com.jmireports.bluesky.png" width="20" height="20" alt="BlueSkyVUE icon"> | [MorelandConnect](morelandconnect.md) | 1 | 0 | 1 | 1 | 28 |
@@ -234,7 +236,7 @@
 | <img src="../assets/icons/ios/587794258.png" width="20" height="20" alt="Sony LIV icon"> | [SONY PICTURES NETWORKS INDIA PVT LTD](sony-pictures-networks-india-pvt-ltd.md) | 1 | 1 | 0 | 1 | 53 |
 | <img src="../assets/icons/android/com.soundcloud.android.png" width="20" height="20" alt="SoundCloud icon"> | [SoundCloud](soundcloud.md) | 1 | 0 | 1 | 2 | 42 |
 | <img src="../assets/icons/ios/336353151.png" width="20" height="20" alt="SoundCloud icon"> | [SoundCloud Global Limited & Co KG](soundcloud-global-limited-co-kg.md) | 1 | 1 | 0 | 1 | 51 |
-| <img src="../assets/icons/android/com.southwestairlines.mobile.png" width="20" height="20" alt="Southwest Airlines icon"> | [Southwest Airlines](southwest-airlines.md) | 1 | 0 | 1 | 1 | 35 |
+| <img src="../assets/icons/android/com.southwestairlines.mobile.png" width="20" height="20" alt="Southwest Airlines icon"> | [Southwest Airlines](southwest-airlines.md) | 1 | 0 | 1 | 2 | 33 |
 | <img src="../assets/icons/ios/1209815023.png" width="20" height="20" alt="Speechify icon"> | [Speechify Inc.](speechify-inc.md) | 1 | 1 | 0 | 2 | 91 |
 | <img src="../assets/icons/ios/324684580.png" width="20" height="20" alt="Spotify icon"> | [Spotify](spotify.md) | 1 | 1 | 0 | 2 | 22 |
 | <img src="../assets/icons/android/com.spotify.music.png" width="20" height="20" alt="Spotify icon"> | [Spotify AB](spotify-ab.md) | 1 | 0 | 1 | 1 | 35 |
@@ -289,7 +291,7 @@
 | <img src="../assets/icons/ios/546505307.png" width="20" height="20" alt="Zoom Workplace icon"> | [Zoom Communications, Inc.](zoom-communications-inc.md) | 1 | 1 | 0 | 1 | 18 |
 | <img src="../assets/icons/android/com.gowish.app.jpg" width="20" height="20" alt="GoWish icon"> | [Ønskeskyen ApS](nskeskyen-aps.md) | 1 | 0 | 1 | 2 | 30 |
 | <img src="../assets/icons/ios/6741471889.png" width="20" height="20" alt="Mawhiba icon"> | [موهبة](mawhiba.md) | 1 | 1 | 0 | 1 | 18 |
-| <img src="../assets/icons/ios/1476359069.png" width="20" height="20" alt="MynaApp (formerly Mynaportal) icon"> | [デジタル庁](go.md) | 1 | 1 | 0 | 1 | 167 |
+| <img src="../assets/icons/ios/1476359069.png" width="20" height="20" alt="MynaApp (formerly Mynaportal) icon"> | [デジタル庁](go.md) | 1 | 1 | 0 | 2 | 180 |
 | <img src="../assets/icons/ios/1044283059.png" width="20" height="20" alt="Pinduoduo icon"> | [上海寻梦信息技术有限公司](shanghai-xunmeng-information-technology-co-ltd.md) | 1 | 1 | 0 | 6 | 71 |
 | <img src="../assets/icons/android/com.xingin.xhs.png" width="20" height="20" alt="rednote icon"> | [行吟信息科技(上海)有限公司](xingin-information-technology-shanghai-co-ltd.md) | 1 | 0 | 1 | 1 | 35 |
 | <img src="../assets/icons/ios/6444602589.png" width="20" height="20" alt="모바일 건강보험증 icon"> | [국민건강보험공단](or.md) | 1 | 1 | 0 | 1 | 7 |

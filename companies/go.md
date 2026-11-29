@@ -4,17 +4,17 @@
 
 The company name is the developer name on the store listing.
 
-**1** apps (1 iOS, 0 Android) · **1** versions · **167** distinct SDKs across their latest versions
+**1** apps (1 iOS, 0 Android) · **2** versions · **180** distinct SDKs across their latest versions
 
 <table>
-<tr><td align="center" valign="top" width="16%"><a href="../apps/ios/go/mynaapp-formerly-mynaportal/README.md"><img src="../assets/icons/ios/1476359069.png" width="56" height="56" alt="MynaApp (formerly Mynaportal) icon"></a><br><a href="../apps/ios/go/mynaapp-formerly-mynaportal/README.md"><sub><b>MynaApp (formerly Mynaportal)</b></sub></a><br><sub>iOS · 167 SDKs</sub></td></tr>
+<tr><td align="center" valign="top" width="16%"><a href="../apps/ios/go/mynaapp-formerly-mynaportal/README.md"><img src="../assets/icons/ios/1476359069.png" width="56" height="56" alt="MynaApp (formerly Mynaportal) icon"></a><br><a href="../apps/ios/go/mynaapp-formerly-mynaportal/README.md"><sub><b>MynaApp (formerly Mynaportal)</b></sub></a><br><sub>iOS · 180 SDKs</sub></td></tr>
 </table>
 
 ## Apps
 
 | | App | Platform | Versions | Latest | Analysed | SDKs | Tracked |
 |---|---|---|---|---|---|---|---|
-| <img src="../assets/icons/ios/1476359069.png" width="20" height="20" alt="MynaApp (formerly Mynaportal) icon"> | [MynaApp (formerly Mynaportal)](../apps/ios/go/mynaapp-formerly-mynaportal/README.md) | iOS | 1 | 2026.10.0 | 2026-11-10 | 167 | No |
+| <img src="../assets/icons/ios/1476359069.png" width="20" height="20" alt="MynaApp (formerly Mynaportal) icon"> | [MynaApp (formerly Mynaportal)](../apps/ios/go/mynaapp-formerly-mynaportal/README.md) | iOS | 2 | 2026.11.0 | 2026-11-29 | 180 | No |
 
 ## SDKs by category
 

@@ -13,13 +13,13 @@
 | Company | [Southwest Airlines](../../../../companies/southwest-airlines.md) |
 | Store id | `com.southwestairlines.mobile` |
 | Bundle / package id | `com.southwestairlines.mobile` |
-| Latest version | 13.12.0 (analysed 2026-06-25) |
-| Versions tracked | 1 |
-| SDKs in latest version | 35 |
+| Latest version | 13.24.0 (analysed 2026-11-29) |
+| Versions tracked | 2 |
+| SDKs in latest version | 33 |
 | Languages | C/C++ (native), Java, Kotlin |
-| UI | Coil, Glide, Jetpack Compose, Lottie, Material Components, Picasso |
+| UI | Coil, Glide, Jetpack Compose, Material Components, Picasso |
 | Build | Gradle (inferred) |
-| Minimum OS | API 26, targets API 35 |
+| Minimum OS | API 26, targets API 36 |
 | Devices / ABIs | Android |
 | Capabilities | 13 |
 | Declares tracking | Yes |
@@ -29,19 +29,19 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/charts/apps/android/southwest-airlines/southwest-airlines-dark.svg"><img alt="SDKs by category" src="../../../../assets/charts/apps/android/southwest-airlines/southwest-airlines-light.svg"></picture>
 
-- **UI and rendering** (7): AndroidSVG, Coil, Glide, Jetpack Compose, Lottie, Material Components, Picasso
+- **UI and rendering** (6): AndroidSVG, Coil, Glide, Jetpack Compose, Material Components, Picasso
 - **Analytics** (5): Adobe Experience Platform, Branch, Firebase Analytics, Google App Measurement, Qualtrics
 - **Storage** (4): DataStore, Okio, Room, SQLCipher
 - **Firebase** (3): Firebase, Google DataTransport, Google Play services
 - **Networking** (3): OkHttp, Retrofit, Volley
 - **Maps and location** (2): Google Location, Google Maps
 - **Messaging and push** (2): Airship, Firebase Messaging
-- **Payments** (2): Braintree, PayPal
 - **Reactive and async** (2): Kotlin Coroutines, RxJava
 - **Ads** (1): Google Mobile Ads (AdMob)
 - **Sign-in and auth** (1): Google Sign-In / Auth
 - **Crash and performance** (1): Firebase Crashlytics
 - **Feature flags** (1): Firebase Remote Config
+- **Payments** (1): PayPal
 - **Privacy and consent** (1): OneTrust
 
 <details>
@@ -55,7 +55,12 @@ Advertising ID, Approximate location, Biometric auth, Calendar (read), Calendar 
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
+| 13.24.0 | 2026-11-29 |  | 33 | +0 / −2 | No | No | [13.24.0.json](13.24.0.json) |
 | 13.12.0 | 2026-06-25 |  | 35 |  | No | No | [13.12.0.json](13.12.0.json) |
+
+### SDK changes between versions
+
+- 13.12.0 → 13.24.0: removed Braintree, Lottie
 
 ---
 

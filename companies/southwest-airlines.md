@@ -4,17 +4,17 @@
 
 The company name is the developer name on the store listing.
 
-**1** apps (0 iOS, 1 Android) · **1** versions · **35** distinct SDKs across their latest versions
+**1** apps (0 iOS, 1 Android) · **2** versions · **33** distinct SDKs across their latest versions
 
 <table>
-<tr><td align="center" valign="top" width="16%"><a href="../apps/android/southwest-airlines/southwest-airlines/README.md"><img src="../assets/icons/android/com.southwestairlines.mobile.png" width="56" height="56" alt="Southwest Airlines icon"></a><br><a href="../apps/android/southwest-airlines/southwest-airlines/README.md"><sub><b>Southwest Airlines</b></sub></a><br><sub>Android · 35 SDKs</sub></td></tr>
+<tr><td align="center" valign="top" width="16%"><a href="../apps/android/southwest-airlines/southwest-airlines/README.md"><img src="../assets/icons/android/com.southwestairlines.mobile.png" width="56" height="56" alt="Southwest Airlines icon"></a><br><a href="../apps/android/southwest-airlines/southwest-airlines/README.md"><sub><b>Southwest Airlines</b></sub></a><br><sub>Android · 33 SDKs</sub></td></tr>
 </table>
 
 ## Apps
 
 | | App | Platform | Versions | Latest | Analysed | SDKs | Tracked |
 |---|---|---|---|---|---|---|---|
-| <img src="../assets/icons/android/com.southwestairlines.mobile.png" width="20" height="20" alt="Southwest Airlines icon"> | [Southwest Airlines: Travel App](../apps/android/southwest-airlines/southwest-airlines/README.md) | Android | 1 | 13.12.0 | 2026-06-25 | 35 | No |
+| <img src="../assets/icons/android/com.southwestairlines.mobile.png" width="20" height="20" alt="Southwest Airlines icon"> | [Southwest Airlines: Travel App](../apps/android/southwest-airlines/southwest-airlines/README.md) | Android | 2 | 13.24.0 | 2026-11-29 | 33 | No |
 
 ## SDKs by category
 

@@ -15,13 +15,13 @@
       "unknown": false
     }
   },
-  "version": "2026.10.0",
+  "version": "2026.11.0",
   "public_store_build": true,
   "dates": {
-    "captured_at": "2026-11-10T04:43:01Z",
+    "captured_at": "2026-11-29T04:21:06Z",
     "store_first_seen_at": null,
     "store_updated_at": null,
-    "exported_at": "2026-11-12T00:31:40Z"
+    "exported_at": "2026-11-29T04:55:37Z"
   },
   "source": {
     "kind": "static_binary_analysis",
@@ -36,7 +36,7 @@
     "stale": false
   },
   "stack": {
-    "sdk_count": 167,
+    "sdk_count": 180,
     "languages": [
       "C/C++",
       "Objective-C",
@@ -213,6 +213,12 @@
         "confidence": "observed"
       },
       {
+        "name": "AuthAndSignManagementFeature",
+        "version": null,
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
         "name": "AuthAndSignPhysicalCardReaderFeature",
         "version": null,
         "category": "other",
@@ -334,6 +340,84 @@
       },
       {
         "name": "ChangeIPhoneUserIdentityPasscodeNewInputFeature",
+        "version": null,
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "ChangePhysicalCardTextDataPasscodeCompletionFeature",
+        "version": null,
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "ChangePhysicalCardTextDataPasscodeConfirmationInputFeature",
+        "version": null,
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "ChangePhysicalCardTextDataPasscodeCurrentInputFeature",
+        "version": null,
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "ChangePhysicalCardTextDataPasscodeNewInputFeature",
+        "version": null,
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "ChangePhysicalPasscodePasswordSelectionFeature",
+        "version": null,
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "ChangePhysicalSigningIdentityPasswordCompletionFeature",
+        "version": null,
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "ChangePhysicalSigningIdentityPasswordConfirmationInputFeature",
+        "version": null,
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "ChangePhysicalSigningIdentityPasswordCurrentInputFeature",
+        "version": null,
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "ChangePhysicalSigningIdentityPasswordNewInputFeature",
+        "version": null,
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "ChangePhysicalUserIdentityPasscodeCompletionFeature",
+        "version": null,
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "ChangePhysicalUserIdentityPasscodeConfirmationInputFeature",
+        "version": null,
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "ChangePhysicalUserIdentityPasscodeCurrentInputFeature",
+        "version": null,
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "ChangePhysicalUserIdentityPasscodeNewInputFeature",
         "version": null,
         "category": "other",
         "confidence": "observed"
@@ -598,12 +682,6 @@
       },
       {
         "name": "IPhoneMyNumberCardUserCertificateMenuFeature",
-        "version": null,
-        "category": "other",
-        "confidence": "observed"
-      },
-      {
-        "name": "LegacyMynaportal",
         "version": null,
         "category": "other",
         "confidence": "observed"
