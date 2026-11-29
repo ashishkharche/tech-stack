@@ -13,15 +13,15 @@
 | Company | [SUBWAY Restaurants](../../../../companies/subway-restaurants.md) |
 | Store id | `com.subway.mobile.subwayapp03` |
 | Bundle / package id | `com.subway.mobile.subwayapp03` |
-| Latest version | 101.4.4 (analysed 2026-06-22) |
-| Versions tracked | 1 |
-| SDKs in latest version | 40 |
+| Latest version | 103.1.1 (analysed 2026-11-29) |
+| Versions tracked | 2 |
+| SDKs in latest version | 38 |
 | Languages | C/C++ (native), Java, Kotlin, React Native / JavaScript |
 | UI | Fresco, Glide, Jetpack Compose, Material Components |
 | Build | Gradle (inferred) |
 | Minimum OS | API 29, targets API 36 |
 | Devices / ABIs | Android |
-| Capabilities | 11 |
+| Capabilities | 12 |
 | Declares tracking | Yes |
 | Tracked | No. Kept for history. |
 
@@ -37,22 +37,21 @@
 - **Crash and performance** (2): Sentry, Sentry (native)
 - **Feature flags** (2): LaunchDarkly, Statsig
 - **Maps and location** (2): Google Location, Google Maps
-- **ML and AI** (2): ML Kit, ML Kit (barcode/vision)
 - **Ads** (1): Google Mobile Ads (AdMob)
+- **Anti-fraud and integrity** (1): Play Integrity
 - **Architecture** (1): Redux
 - **Sign-in and auth** (1): Google Sign-In / Auth
 - **AWS** (1): AWS SDK
-- **GraphQL** (1): Apollo GraphQL
 - **Media** (1): Media3 (ExoPlayer)
 - **Messaging and push** (1): Firebase Messaging
-- **Payments** (1): Adyen
+- **ML and AI** (1): ML Kit
 - **Privacy and consent** (1): OneTrust
 - **Reactive and async** (1): Kotlin Coroutines
 
 <details>
-<summary>Capabilities (11)</summary>
+<summary>Capabilities (12)</summary>
 
-Advertising ID, Approximate location, Biometric auth, Draw over other apps, Fingerprint auth, Foreground service, Microphone, Notifications, Precise location, Storage (read), Storage (write)
+Advertising ID, Approximate location, Biometric auth, Camera, Draw over other apps, Fingerprint auth, Foreground service, Microphone, Notifications, Precise location, Storage (read), Storage (write)
 
 </details>
 
@@ -60,7 +59,12 @@ Advertising ID, Approximate location, Biometric auth, Draw over other apps, Fing
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
+| 103.1.1 | 2026-11-29 |  | 38 | +1 / −3 | No | No | [103.1.1.json](103.1.1.json) |
 | 101.4.4 | 2026-06-22 |  | 40 |  | No | No | [101.4.4.json](101.4.4.json) |
+
+### SDK changes between versions
+
+- 101.4.4 → 103.1.1: added Play Integrity; removed Adyen, Apollo GraphQL, ML Kit (barcode/vision)
 
 ---
 

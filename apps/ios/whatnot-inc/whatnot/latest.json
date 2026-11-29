@@ -15,13 +15,13 @@
       "unknown": false
     }
   },
-  "version": "26.45.0",
+  "version": "26.48.1",
   "public_store_build": true,
   "dates": {
-    "captured_at": "2026-11-04T01:11:10Z",
-    "store_first_seen_at": "2026-11-04T00:00:13Z",
-    "store_updated_at": "2026-11-03T14:03:24Z",
-    "exported_at": "2026-11-12T00:31:40Z"
+    "captured_at": "2026-11-29T20:28:08Z",
+    "store_first_seen_at": null,
+    "store_updated_at": null,
+    "exported_at": "2026-11-29T21:02:54Z"
   },
   "source": {
     "kind": "static_binary_analysis",
@@ -36,7 +36,7 @@
     "stale": false
   },
   "stack": {
-    "sdk_count": 349,
+    "sdk_count": 363,
     "languages": [
       "C/C++",
       "Metal (shaders)",
@@ -122,6 +122,12 @@
       },
       {
         "name": "PromoteToolsAnalytics",
+        "version": null,
+        "category": "analytics",
+        "confidence": "observed"
+      },
+      {
+        "name": "SellerLiveAnalyticsImplementation",
         "version": null,
         "category": "analytics",
         "confidence": "observed"
@@ -332,7 +338,7 @@
       },
       {
         "name": "AmazonIVSBroadcast",
-        "version": "1.47.0",
+        "version": "1.48.1",
         "category": "aws",
         "confidence": "observed"
       },
@@ -529,6 +535,12 @@
         "confidence": "observed"
       },
       {
+        "name": "ActivityTabPublicUI",
+        "version": null,
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
         "name": "AddAddress",
         "version": null,
         "category": "other",
@@ -590,7 +602,7 @@
       },
       {
         "name": "aosl",
-        "version": "1.3.9",
+        "version": "1.3.16",
         "category": "other",
         "confidence": "observed"
       },
@@ -655,7 +667,7 @@
         "confidence": "observed"
       },
       {
-        "name": "BreadcrumbsReporter",
+        "name": "BreadcrumbsReporterImplementation",
         "version": null,
         "category": "other",
         "confidence": "observed"
@@ -763,24 +775,6 @@
         "confidence": "observed"
       },
       {
-        "name": "CouponImplementation",
-        "version": null,
-        "category": "other",
-        "confidence": "observed"
-      },
-      {
-        "name": "CouponInterface",
-        "version": null,
-        "category": "other",
-        "confidence": "observed"
-      },
-      {
-        "name": "CouponPublicUI",
-        "version": null,
-        "category": "other",
-        "confidence": "observed"
-      },
-      {
         "name": "CouponsImplementation",
         "version": null,
         "category": "other",
@@ -805,13 +799,37 @@
         "confidence": "observed"
       },
       {
-        "name": "DefaultFeatureValues",
+        "name": "DefaultFeatureValuesImplementation",
+        "version": null,
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "DefaultFeatureValuesInterface",
         "version": null,
         "category": "other",
         "confidence": "observed"
       },
       {
         "name": "DependencyInjection",
+        "version": null,
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "DigitalRepacksImplementation",
+        "version": null,
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "DigitalRepacksInterface",
+        "version": null,
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "DigitalRepacksPublicUI",
         "version": null,
         "category": "other",
         "confidence": "observed"
@@ -997,6 +1015,12 @@
         "confidence": "observed"
       },
       {
+        "name": "HarnessPublicUI",
+        "version": null,
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
         "name": "HomeTab",
         "version": null,
         "category": "other",
@@ -1130,6 +1154,18 @@
       },
       {
         "name": "ListingDetailsInterface",
+        "version": null,
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "ListingDetailsSurfaceImplementation",
+        "version": null,
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "ListingDetailsSurfaceInterface",
         "version": null,
         "category": "other",
         "confidence": "observed"
@@ -1507,6 +1543,18 @@
         "confidence": "observed"
       },
       {
+        "name": "PartyPurchaseManagementImplementation",
+        "version": null,
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "PartyPurchaseManagementInterface",
+        "version": null,
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
         "name": "PartyPurchasePublicUI",
         "version": null,
         "category": "other",
@@ -1741,6 +1789,24 @@
         "confidence": "observed"
       },
       {
+        "name": "SellingHarnessImplementation",
+        "version": null,
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "SellingHarnessInterface",
+        "version": null,
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "SellingHarnessPublicUI",
+        "version": null,
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
         "name": "SellTab",
         "version": null,
         "category": "other",
@@ -1832,6 +1898,12 @@
       },
       {
         "name": "ShortVideoInterface",
+        "version": null,
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "ShortVideoPublicUI",
         "version": null,
         "category": "other",
         "confidence": "observed"
@@ -1964,6 +2036,18 @@
       },
       {
         "name": "Tooltip",
+        "version": null,
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "UnboxedImplementation",
+        "version": null,
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "UnboxedInterface",
         "version": null,
         "category": "other",
         "confidence": "observed"
@@ -2195,7 +2279,7 @@
         "iPhone"
       ],
       "abis": [],
-      "localization_count": 5
+      "localization_count": 7
     },
     "capabilities": [
       "Apple Pay",

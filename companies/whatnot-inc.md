@@ -4,17 +4,17 @@
 
 The company name is the developer name on the store listing.
 
-**1** apps (1 iOS, 0 Android) · **3** versions · **349** distinct SDKs across their latest versions
+**1** apps (1 iOS, 0 Android) · **4** versions · **363** distinct SDKs across their latest versions
 
 <table>
-<tr><td align="center" valign="top" width="16%"><a href="../apps/ios/whatnot-inc/whatnot/README.md"><img src="../assets/icons/ios/1488269261.png" width="56" height="56" alt="Whatnot icon"></a><br><a href="../apps/ios/whatnot-inc/whatnot/README.md"><sub><b>Whatnot</b></sub></a><br><sub>iOS · 349 SDKs</sub></td></tr>
+<tr><td align="center" valign="top" width="16%"><a href="../apps/ios/whatnot-inc/whatnot/README.md"><img src="../assets/icons/ios/1488269261.png" width="56" height="56" alt="Whatnot icon"></a><br><a href="../apps/ios/whatnot-inc/whatnot/README.md"><sub><b>Whatnot</b></sub></a><br><sub>iOS · 363 SDKs</sub></td></tr>
 </table>
 
 ## Apps
 
 | | App | Platform | Versions | Latest | Analysed | SDKs | Tracked |
 |---|---|---|---|---|---|---|---|
-| <img src="../assets/icons/ios/1488269261.png" width="20" height="20" alt="Whatnot icon"> | [Whatnot: Shop, Sell, Connect](../apps/ios/whatnot-inc/whatnot/README.md) | iOS | 3 | 26.45.0 | 2026-11-04 | 349 | No |
+| <img src="../assets/icons/ios/1488269261.png" width="20" height="20" alt="Whatnot icon"> | [Whatnot: Shop, Sell, Connect](../apps/ios/whatnot-inc/whatnot/README.md) | iOS | 4 | 26.48.1 | 2026-11-29 | 363 | No |
 
 ## SDKs by category
 

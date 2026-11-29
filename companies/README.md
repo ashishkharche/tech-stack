@@ -2,7 +2,7 @@
 
 # Companies
 
-290 companies. Each name is the developer name on the store listing.
+292 companies. Each name is the developer name on the store listing.
 
 | | Company | Apps | iOS | Android | Versions | SDKs (distinct) |
 |---|---|---|---|---|---|---|
@@ -85,6 +85,7 @@
 | <img src="../assets/icons/ios/1671705818.png" width="20" height="20" alt="Character AI icon"> | [Character.AI](character-ai.md) | 1 | 1 | 0 | 1 | 74 |
 | <img src="../assets/icons/ios/6618119931.png" width="20" height="20" alt="FaceAlly icon"> | [Chengdu Dance Elephant Technology Co., LTD.](chengdu-dance-elephant-technology-co-ltd.md) | 1 | 1 | 0 | 1 | 36 |
 | <img src="../assets/icons/android/com.chickfila.cfaflagship.png" width="20" height="20" alt="Chick-fil-A® icon"> | [Chick-fil-A, Inc.](chick-fil-a-inc.md) | 1 | 0 | 1 | 2 | 30 |
+| <img src="../assets/icons/ios/873779010.png" width="20" height="20" alt="올리브영 icon"> | [CJ Olive Young Corporation](cj-olive-young-corporation.md) | 1 | 1 | 0 | 1 | 42 |
 | <img src="../assets/icons/android/com.classdojo.android.png" width="20" height="20" alt="ClassDojo icon"> | [ClassDojo](classdojo.md) | 1 | 0 | 1 | 1 | 47 |
 | <img src="../assets/icons/android/io.poshwatch.mobile.png" width="20" height="20" alt="Poshmark Bot icon"> | [Cosmic Kettle Software OÜ](cosmic-kettle-software-ou.md) | 1 | 0 | 1 | 1 | 19 |
 | <img src="../assets/icons/android/com.ms.costco.png" width="20" height="20" alt="MyCostco Employee Portal icon"> | [Costco Wholesale](costco-wholesale.md) | 1 | 0 | 1 | 1 | 32 |
@@ -95,6 +96,7 @@
 | <img src="../assets/icons/ios/1510944943.png" width="20" height="20" alt="Cleanup icon"> | [DEEP FLOW SOFTWARE SERVICES](deep-flow-software-services.md) | 1 | 1 | 0 | 1 | 42 |
 | <img src="../assets/icons/android/com.deepseek.chat.png" width="20" height="20" alt="DeepSeek icon"> | [DeepSeek](deepseek.md) | 1 | 0 | 1 | 1 | 11 |
 | <img src="../assets/icons/ios/518684914.png" width="20" height="20" alt="Depop icon"> | [Depop Ltd](depop-ltd.md) | 1 | 1 | 0 | 1 | 344 |
+| <img src="../assets/icons/ios/1290874013.png" width="20" height="20" alt="Chrono-Course icon"> | [Dilltree Inc](dilltree-inc.md) | 1 | 1 | 0 | 1 | 10 |
 | <img src="../assets/icons/ios/6477598076.png" width="20" height="20" alt="MiDNI icon"> | [Dirección General de la Policía](direccion-general-de-la-policia.md) | 1 | 1 | 0 | 1 | 15 |
 | <img src="../assets/icons/ios/1148204349.png" width="20" height="20" alt="Liverpool icon"> | [Distribuidora Liverpool S.A. De C.V.](distribuidora-liverpool-s-a-de-c-v.md) | 1 | 1 | 0 | 2 | 92 |
 | <img src="../assets/icons/ios/925339063.png" width="20" height="20" alt="Doctolib icon"> | [Doctolib](doctolib.md) | 1 | 1 | 0 | 1 | 38 |
@@ -245,7 +247,7 @@
 | <img src="../assets/icons/ios/6786701577.png" width="20" height="20" alt="mystc SA icon"> | [STC](stc.md) | 1 | 1 | 0 | 1 | 31 |
 | <img src="../assets/icons/ios/6741806791.png" width="20" height="20" alt="Stichting Zevenheuvelenloop icon"> | [Stichting Zevenheuvelenloop](stichting-zevenheuvelenloop.md) | 1 | 1 | 0 | 1 | 15 |
 | <img src="../assets/icons/ios/426826309.png" width="20" height="20" alt="Strava icon"> | [Strava, Inc.](strava-inc.md) | 1 | 1 | 0 | 1 | 50 |
-| <img src="../assets/icons/android/com.subway.mobile.subwayapp03.png" width="20" height="20" alt="Subway® icon"> | [SUBWAY Restaurants](subway-restaurants.md) | 1 | 0 | 1 | 1 | 40 |
+| <img src="../assets/icons/android/com.subway.mobile.subwayapp03.png" width="20" height="20" alt="Subway® icon"> | [SUBWAY Restaurants](subway-restaurants.md) | 1 | 0 | 1 | 2 | 38 |
 | <img src="../assets/icons/ios/911813648.png" width="20" height="20" alt="Microsoft SwiftKey AI Keyboard icon"> | [SwiftKey](swiftkey.md) | 1 | 1 | 0 | 1 | 46 |
 | <img src="../assets/icons/android/com.tacobell.ordering.png" width="20" height="20" alt="Taco Bell Fast Food &amp; Delivery icon"> | [Taco Bell Mobile](taco-bell-mobile.md) | 1 | 0 | 1 | 1 | 44 |
 | <img src="../assets/icons/android/br.com.tapps.goatevolution.png" width="20" height="20" alt="Goat Evolution icon"> | [Tapps Games](tapps-games.md) | 1 | 0 | 1 | 1 | 35 |
@@ -279,7 +281,7 @@
 | <img src="../assets/icons/ios/323229106.png" width="20" height="20" alt="Waze Navigation &amp; Live Traffic icon"> | [Waze Inc.](waze-inc.md) | 1 | 1 | 0 | 1 | 4 |
 | <img src="../assets/icons/ios/414478124.png" width="20" height="20" alt="WeChat icon"> | [WeChat](wechat.md) | 1 | 1 | 0 | 1 | 17 |
 | <img src="../assets/icons/android/com.wendys.nutritiontool.png" width="20" height="20" alt="Wendy’s icon"> | [Wendy's Int'l., LLC](wendy-s-int-l-llc.md) | 1 | 0 | 1 | 1 | 31 |
-| <img src="../assets/icons/ios/1488269261.png" width="20" height="20" alt="Whatnot icon"> | [Whatnot Inc.](whatnot-inc.md) | 1 | 1 | 0 | 3 | 349 |
+| <img src="../assets/icons/ios/1488269261.png" width="20" height="20" alt="Whatnot icon"> | [Whatnot Inc.](whatnot-inc.md) | 1 | 1 | 0 | 4 | 363 |
 | <img src="../assets/icons/ios/382535825.png" width="20" height="20" alt="알바몬 icon"> | [WORXPHERE LLC.](worxphere-llc.md) | 1 | 1 | 0 | 1 | 71 |
 | <img src="../assets/icons/ios/741292507.png" width="20" height="20" alt="rednote icon"> | [Xingin](xingin.md) | 1 | 1 | 0 | 1 | 139 |
 | <img src="../assets/icons/android/com.yelp.android.png" width="20" height="20" alt="Yelp icon"> | [Yelp, Inc](yelp-inc.md) | 1 | 0 | 1 | 1 | 32 |
