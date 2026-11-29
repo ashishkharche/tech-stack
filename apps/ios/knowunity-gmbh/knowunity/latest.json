@@ -15,13 +15,13 @@
       "unknown": false
     }
   },
-  "version": "6.47.1",
+  "version": "6.48.2",
   "public_store_build": true,
   "dates": {
-    "captured_at": "2026-11-19T16:28:22Z",
+    "captured_at": "2026-11-29T16:23:33Z",
     "store_first_seen_at": null,
     "store_updated_at": null,
-    "exported_at": "2026-11-19T16:53:28Z"
+    "exported_at": "2026-11-29T17:01:34Z"
   },
   "source": {
     "kind": "static_binary_analysis",
@@ -106,13 +106,13 @@
       },
       {
         "name": "BrazeKit",
-        "version": "18.2.1",
+        "version": "19.2.0",
         "category": "analytics",
         "confidence": "observed"
       },
       {
         "name": "BrazeLocation",
-        "version": "18.2.1",
+        "version": "19.2.0",
         "category": "analytics",
         "confidence": "observed"
       },
@@ -142,19 +142,19 @@
       },
       {
         "name": "FirebaseAnalytics",
-        "version": "13.0.1",
+        "version": "13.2.0",
         "category": "analytics",
         "confidence": "observed"
       },
       {
         "name": "GoogleAppMeasurement",
-        "version": "13.0.1",
+        "version": "13.2.0",
         "category": "analytics",
         "confidence": "observed"
       },
       {
         "name": "GoogleAppMeasurementIdentitySupport",
-        "version": "13.0.1",
+        "version": "13.2.0",
         "category": "analytics",
         "confidence": "observed"
       },
@@ -178,7 +178,7 @@
       },
       {
         "name": "GoogleAdsOnDeviceConversion",
-        "version": "3.7.0",
+        "version": "3.8.0",
         "category": "ads",
         "confidence": "observed"
       },
@@ -464,7 +464,7 @@
         "iPad"
       ],
       "abis": [],
-      "localization_count": 25
+      "localization_count": 26
     },
     "capabilities": [
       "App Attest",
@@ -474,6 +474,7 @@
       "Background Audio",
       "Background Processing",
       "Background Push",
+      "Communication Notifications",
       "Family Controls / Screen Time",
       "Keychain Sharing",
       "Push Notifications (APNs)",

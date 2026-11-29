@@ -13,16 +13,16 @@
 | Company | [Knowunity GmbH](../../../../companies/knowunity-gmbh.md) |
 | Store id | `1484296272` |
 | Bundle / package id | `de.knowunity.app` |
-| Latest version | 6.47.1 (analysed 2026-11-19) |
-| Versions tracked | 1 |
+| Latest version | 6.48.2 (analysed 2026-11-29) |
+| Versions tracked | 2 |
 | SDKs in latest version | 61 |
 | Languages | C/C++, Flutter / Dart, Objective-C, Swift |
 | UI | SwiftUI, UIKit |
 | Build | Swift Package Manager (SwiftPM) |
 | Minimum OS | iOS 15.5 (built with Xcode 27.0, SDK iphoneos27.0) |
 | Devices / ABIs | iPhone, iPad |
-| Localisations | 25 |
-| Capabilities | 12 |
+| Localisations | 26 |
+| Capabilities | 13 |
 | Declares tracking | Yes |
 | Tracked | No. Kept for history. |
 
@@ -31,9 +31,9 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/charts/apps/ios/knowunity-gmbh/knowunity-dark.svg"><img alt="SDKs by category" src="../../../../assets/charts/apps/ios/knowunity-gmbh/knowunity-light.svg"></picture>
 
 - **Other** (22): ads, apple, avfoundation, c 1.0, calendar, contacts, darwin, FacebookBasics, Flutter 1.0, foundation, gal, gate 1.0, http 1.0, IronSource 9.7.0, IronSourceAdapter 9.7.0, links, MetaAdapter 6.22.0, plus, review, simulator, vibration, wkwebview
-- **Analytics** (11): Adjust 1.0, AdjustSdk, BrazeKit 18.2.1, BrazeLocation 18.2.1, FacebookAEM, FacebookCore, FBAEMKit 1.0, FBSDKCoreKit 1.0, FirebaseAnalytics 13.0.1, GoogleAppMeasurement 13.0.1, GoogleAppMeasurementIdentitySupport 13.0.1
+- **Analytics** (11): Adjust 1.0, AdjustSdk, BrazeKit 19.2.0, BrazeLocation 19.2.0, FacebookAEM, FacebookCore, FBAEMKit 1.0, FBSDKCoreKit 1.0, FirebaseAnalytics 13.2.0, GoogleAppMeasurement 13.2.0, GoogleAppMeasurementIdentitySupport 13.2.0
 - **Firebase** (8): FBLPromises, Firebase, FirebaseCore, FirebaseCoreInternal, FirebaseInstallations, GoogleDataTransport, GoogleUtilities, nanopb
-- **Ads** (5): AppLovin 13.6.4, FBAudienceNetwork 1.0, Google Mobile Ads (AdMob), GoogleAdsOnDeviceConversion 3.7.0, GoogleMobileAds 13.11.0
+- **Ads** (5): AppLovin 13.6.4, FBAudienceNetwork 1.0, Google Mobile Ads (AdMob), GoogleAdsOnDeviceConversion 3.8.0, GoogleMobileAds 13.11.0
 - **Sign-in and auth** (4): AppAuth, GoogleSignIn, GTMAppAuth, GTMSessionFetcher
 - **Messaging and push** (2): BrazeUI, FirebaseMessaging
 - **UI and rendering** (2): PDFium 158.0.8125, SDWebImage
@@ -52,9 +52,9 @@ ActivityKit (Live Activities), AdServices (Apple Search Ads attribution), AdSupp
 </details>
 
 <details>
-<summary>Capabilities (12)</summary>
+<summary>Capabilities (13)</summary>
 
-App Attest, App Groups, Associated Domains (Universal Links), Background App Refresh, Background Audio, Background Processing, Background Push, Family Controls / Screen Time, Keychain Sharing, Push Notifications (APNs), Sign in with Apple, VoIP
+App Attest, App Groups, Associated Domains (Universal Links), Background App Refresh, Background Audio, Background Processing, Background Push, Communication Notifications, Family Controls / Screen Time, Keychain Sharing, Push Notifications (APNs), Sign in with Apple, VoIP
 
 </details>
 
@@ -62,6 +62,7 @@ App Attest, App Groups, Associated Domains (Universal Links), Background App Ref
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
+| 6.48.2 | 2026-11-29 |  | 61 | +0 / −0 | Yes | Yes | [6.48.2.json](6.48.2.json) |
 | 6.47.1 | 2026-11-19 |  | 61 |  | Yes | Yes | [6.47.1.json](6.47.1.json) |
 
 ---

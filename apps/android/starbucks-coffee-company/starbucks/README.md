@@ -13,8 +13,8 @@
 | Company | [Starbucks Coffee Company](../../../../companies/starbucks-coffee-company.md) |
 | Store id | `com.starbucks.mobilecard` |
 | Bundle / package id | `com.starbucks.mobilecard` |
-| Latest version | 6.124 (analysed 2026-06-19) |
-| Versions tracked | 1 |
+| Latest version | 6.136 (analysed 2026-11-29) |
+| Versions tracked | 2 |
 | SDKs in latest version | 28 |
 | Languages | C/C++ (native), Java, Kotlin |
 | UI | Glide, Jetpack Compose, Lottie, Material Components |
@@ -55,13 +55,8 @@ Advertising ID, Approximate location, Biometric auth, Camera, Contacts (read), F
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
+| 6.136 | 2026-11-29 |  | 28 | +0 / −0 | No | No | [6.136.json](6.136.json) |
 | 6.124 | 2026-06-19 |  | 28 |  | No | No | [6.124.json](6.124.json) |
-
-## Model-written summary
-
-> Android Starbucks app in Kotlin/Java using Jetpack Compose, three TFLite ML models, native C++ with Realm, Firebase, New Relic crash reporting and Braintree payments
-
-<sub>Written by a language model from the detected signals (`inferred[]`). It is commentary, not measurement.</sub>
 
 ---
 
