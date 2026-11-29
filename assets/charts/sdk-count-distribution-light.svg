@@ -22,14 +22,14 @@
 <rect x="387.0" y="190.4" width="46.0" height="19.6" rx="2" fill="#0088FF"/>
 <text x="410.0" y="184.4" font-size="12" text-anchor="middle" fill="#4D5755">21</text>
 <text x="410.0" y="228.0" font-size="12" text-anchor="middle" fill="#090A0B">60–79</text>
-<rect x="501.3" y="189.4" width="46.0" height="20.6" rx="2" fill="#0088FF"/>
-<text x="524.3" y="183.4" font-size="12" text-anchor="middle" fill="#4D5755">22</text>
+<rect x="501.3" y="188.5" width="46.0" height="21.5" rx="2" fill="#0088FF"/>
+<text x="524.3" y="182.5" font-size="12" text-anchor="middle" fill="#4D5755">23</text>
 <text x="524.3" y="228.0" font-size="12" text-anchor="middle" fill="#090A0B">80–99</text>
 <rect x="615.6" y="199.7" width="46.0" height="10.3" rx="2" fill="#0088FF"/>
 <text x="638.6" y="193.7" font-size="12" text-anchor="middle" fill="#4D5755">11</text>
 <text x="638.6" y="228.0" font-size="12" text-anchor="middle" fill="#090A0B">100–149</text>
-<rect x="729.9" y="203.5" width="46.0" height="6.5" rx="2" fill="#0088FF"/>
-<text x="752.9" y="197.5" font-size="12" text-anchor="middle" fill="#4D5755">7</text>
+<rect x="729.9" y="202.5" width="46.0" height="7.5" rx="2" fill="#0088FF"/>
+<text x="752.9" y="196.5" font-size="12" text-anchor="middle" fill="#4D5755">8</text>
 <text x="752.9" y="228.0" font-size="12" text-anchor="middle" fill="#090A0B">150+</text>
 </g>
 </svg>

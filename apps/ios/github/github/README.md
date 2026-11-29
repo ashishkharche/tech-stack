@@ -13,8 +13,8 @@
 | Company | [GitHub](../../../../companies/github.md) |
 | Store id | `1477376905` |
 | Bundle / package id | `com.github.stormbreaker.prod` |
-| Latest version | 1.283.0 (analysed 2026-11-08) |
-| Versions tracked | 3 |
+| Latest version | 1.285.0 (analysed 2026-11-29) |
+| Versions tracked | 4 |
 | SDKs in latest version | 65 |
 | Languages | C/C++, Metal (shaders), Objective-C, Swift |
 | UI | SwiftUI, UIKit |
@@ -54,6 +54,7 @@ App Groups, Associated Domains (Universal Links), Background App Refresh, Backgr
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
+| 1.285.0 | 2026-11-29 |  | 65 | +0 / −0 | Yes | Yes | [1.285.0.json](1.285.0.json) |
 | 1.283.0 | 2026-11-08 | 2026-11-05 | 65 | +0 / −0 | Yes | Yes | [1.283.0.json](1.283.0.json) |
 | 1.282.1 | 2026-11-02 | 2026-10-27 | 65 | +0 / −0 | Yes | Yes | [1.282.1.json](1.282.1.json) |
 | 1.282.0 | 2026-10-24 | 2026-10-23 | 65 |  | Yes | Yes | [1.282.0.json](1.282.0.json) |

@@ -13,8 +13,8 @@
 | Company | [TikTok Pte. Ltd.](../../../../companies/tiktok-pte-ltd.md) |
 | Store id | `com.ss.android.ugc.tiktok.pro` |
 | Bundle / package id | `com.ss.android.ugc.tiktok.pro` |
-| Latest version | 47.4.3 (analysed 2026-11-01) |
-| Versions tracked | 1 |
+| Latest version | 47.7.3 (analysed 2026-11-29) |
+| Versions tracked | 2 |
 | SDKs in latest version | 21 |
 | Languages | C/C++ (native), Java, Kotlin |
 | UI | Fresco, Material Components |
@@ -45,6 +45,7 @@
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
+| 47.7.3 | 2026-11-29 |  | 21 | +0 / −0 | No | No | [47.7.3.json](47.7.3.json) |
 | 47.4.3 | 2026-11-01 | 2026-11-02 | 21 |  | No | No | [47.4.3.json](47.4.3.json) |
 
 ---
