@@ -13,13 +13,13 @@
 | Company | [Suno, Inc](../../../../companies/suno-inc.md) |
 | Store id | `com.suno.android` |
 | Bundle / package id | `com.suno.android` |
-| Latest version | 1.94.0 (analysed 2026-10-24) |
-| Versions tracked | 1 |
+| Latest version | 1.98.0 (analysed 2026-11-30) |
+| Versions tracked | 2 |
 | SDKs in latest version | 37 |
 | Languages | C/C++ (native), Java, Kotlin |
 | UI | Coil, Jetpack Compose, Material Components |
 | Build | Gradle (inferred) |
-| Minimum OS | API 29, targets API 36 |
+| Minimum OS | API 32, targets API 36 |
 | Devices / ABIs | Android |
 | Capabilities | 11 |
 | Declares tracking | Yes |
@@ -57,6 +57,7 @@ Advertising ID, Biometric auth, Camera, Fingerprint auth, Foreground service, Fo
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
+| 1.98.0 | 2026-11-30 | 2026-11-17 | 37 | +0 / −0 | No | No | [1.98.0.json](1.98.0.json) |
 | 1.94.0 | 2026-10-24 | 2026-10-20 | 37 |  | No | No | [1.94.0.json](1.94.0.json) |
 
 ---

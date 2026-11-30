@@ -4,7 +4,7 @@
 
 The company name is the developer name on the store listing.
 
-**2** apps (1 iOS, 1 Android) · **2** versions · **67** distinct SDKs across their latest versions
+**2** apps (1 iOS, 1 Android) · **3** versions · **67** distinct SDKs across their latest versions
 
 <table>
 <tr><td align="center" valign="top" width="16%"><a href="../apps/android/suno-inc/suno/README.md"><img src="../assets/icons/android/com.suno.android.png" width="56" height="56" alt="Suno icon"></a><br><a href="../apps/android/suno-inc/suno/README.md"><sub><b>Suno</b></sub></a><br><sub>Android · 37 SDKs</sub></td><td align="center" valign="top" width="16%"><a href="../apps/ios/suno-inc/suno/README.md"><img src="../assets/icons/ios/6480136315.png" width="56" height="56" alt="Suno icon"></a><br><a href="../apps/ios/suno-inc/suno/README.md"><sub><b>Suno</b></sub></a><br><sub>iOS · 35 SDKs</sub></td></tr>
@@ -14,7 +14,7 @@ The company name is the developer name on the store listing.
 
 | | App | Platform | Versions | Latest | Analysed | SDKs | Tracked |
 |---|---|---|---|---|---|---|---|
-| <img src="../assets/icons/android/com.suno.android.png" width="20" height="20" alt="Suno icon"> | [Suno - AI Music & Songs Maker](../apps/android/suno-inc/suno/README.md) | Android | 1 | 1.94.0 | 2026-10-24 | 37 | Yes |
+| <img src="../assets/icons/android/com.suno.android.png" width="20" height="20" alt="Suno icon"> | [Suno - AI Music & Songs Maker](../apps/android/suno-inc/suno/README.md) | Android | 2 | 1.98.0 | 2026-11-30 | 37 | Yes |
 | <img src="../assets/icons/ios/6480136315.png" width="20" height="20" alt="Suno icon"> | [Suno - AI Songs, Music, Lyrics](../apps/ios/suno-inc/suno/README.md) | iOS | 1 | 1.93.0 | 2026-10-24 | 35 | Yes |
 
 ## SDKs by category
