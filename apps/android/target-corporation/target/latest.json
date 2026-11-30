@@ -15,13 +15,13 @@
       "unknown": false
     }
   },
-  "version": "2026.21.0",
+  "version": "2026.44.0",
   "public_store_build": true,
   "dates": {
-    "captured_at": "2026-06-19T04:32:37Z",
+    "captured_at": "2026-11-30T16:41:52Z",
     "store_first_seen_at": null,
     "store_updated_at": null,
-    "exported_at": "2026-11-01T19:16:22Z"
+    "exported_at": "2026-11-30T16:59:51Z"
   },
   "source": {
     "kind": "static_binary_analysis",
@@ -36,7 +36,7 @@
     "stale": false
   },
   "stack": {
-    "sdk_count": 37,
+    "sdk_count": 39,
     "languages": [
       "C/C++ (native)",
       "Java",
@@ -45,7 +45,6 @@
     "frameworks": [],
     "ui_graphics": [
       "Coil",
-      "Glide",
       "Jetpack Compose",
       "Lottie",
       "Material Components"
@@ -54,6 +53,18 @@
       "Gradle (inferred)"
     ],
     "sdks": [
+      {
+        "name": "Adobe Experience Platform",
+        "version": null,
+        "category": "analytics",
+        "confidence": "observed"
+      },
+      {
+        "name": "AppsFlyer",
+        "version": null,
+        "category": "analytics",
+        "confidence": "observed"
+      },
       {
         "name": "Facebook SDK",
         "version": null,
@@ -130,6 +141,12 @@
         "name": "Google Sign-In / Auth",
         "version": null,
         "category": "auth",
+        "confidence": "observed"
+      },
+      {
+        "name": "Ktor",
+        "version": null,
+        "category": "networking",
         "confidence": "observed"
       },
       {
@@ -235,12 +252,6 @@
         "confidence": "observed"
       },
       {
-        "name": "Glide",
-        "version": null,
-        "category": "rendering",
-        "confidence": "observed"
-      },
-      {
         "name": "Jetpack Compose",
         "version": null,
         "category": "rendering",
@@ -259,15 +270,15 @@
         "confidence": "observed"
       },
       {
-        "name": "Firebase Remote Config",
+        "name": "Play Integrity",
         "version": null,
-        "category": "feature_flags",
+        "category": "anti_fraud",
         "confidence": "observed"
       },
       {
-        "name": "Chucker",
+        "name": "Firebase Remote Config",
         "version": null,
-        "category": "debugging",
+        "category": "feature_flags",
         "confidence": "observed"
       },
       {
@@ -280,7 +291,7 @@
     "platform": {
       "min_os": "Android API 28",
       "min_sdk": "28",
-      "target_sdk": "35",
+      "target_sdk": "36",
       "build_sdk": null,
       "xcode": null,
       "device_families": [
@@ -339,29 +350,10 @@
         "com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE",
         "com.google.android.gms.permission.AD_ID",
         "com.google.android.providers.gsf.permission.READ_GSERVICES",
+        "com.samsung.android.mapsagent.permission.READ_APP_INFO",
         "com.target.ui.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
       ]
     }
   },
-  "inferred": [
-    {
-      "kind": "analysis",
-      "method": "model_written_summary_of_detected_signals",
-      "note": "Written by a language model from the analysis; treat as unverified.",
-      "generated_at": "2026-06-10T18:04:18Z",
-      "headline": "Android retail app in Kotlin/Java with Jetpack Compose, ARCore+Filament 3D/AR, first-party Target APIs, dynamic code loading via Play Core, and dual crash reporting.",
-      "insights": [
-        {
-          "theme": "architecture",
-          "title": "Dynamic code and feature loading",
-          "detail": "Declares Play Core for in-app updates/dynamic features and uses DexClassLoader plus reflection, enabling modular runtime code loading and feature delivery."
-        },
-        {
-          "theme": "ui",
-          "title": "Jetpack Compose declarative UI",
-          "detail": "Uses Jetpack Compose with Material Components, plus Glide/Coil for images and Lottie for animations, indicating a modern Android UI stack."
-        }
-      ]
-    }
-  ]
+  "inferred": []
 }

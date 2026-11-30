@@ -13,13 +13,13 @@
 | Company | [Target Corporation](../../../../companies/target-corporation.md) |
 | Store id | `com.target.ui` |
 | Bundle / package id | `com.target.ui` |
-| Latest version | 2026.21.0 (analysed 2026-06-19) |
-| Versions tracked | 1 |
-| SDKs in latest version | 37 |
+| Latest version | 2026.44.0 (analysed 2026-11-30) |
+| Versions tracked | 2 |
+| SDKs in latest version | 39 |
 | Languages | C/C++ (native), Java, Kotlin |
-| UI | Coil, Glide, Jetpack Compose, Lottie, Material Components |
+| UI | Coil, Jetpack Compose, Lottie, Material Components |
 | Build | Gradle (inferred) |
-| Minimum OS | API 28, targets API 35 |
+| Minimum OS | API 28, targets API 36 |
 | Devices / ABIs | Android |
 | Capabilities | 12 |
 | Declares tracking | Yes |
@@ -29,17 +29,18 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/charts/apps/android/target-corporation/target-dark.svg"><img alt="SDKs by category" src="../../../../assets/charts/apps/android/target-corporation/target-light.svg"></picture>
 
-- **UI and rendering** (6): AndroidSVG, Coil, Glide, Jetpack Compose, Lottie, Material Components
-- **Analytics** (4): Facebook SDK, Firebase Analytics, FullStory, Google App Measurement
+- **Analytics** (6): Adobe Experience Platform, AppsFlyer, Facebook SDK, Firebase Analytics, FullStory, Google App Measurement
+- **UI and rendering** (5): AndroidSVG, Coil, Jetpack Compose, Lottie, Material Components
 - **Crash and performance** (4): Bugsnag, Firebase Crashlytics, Firebase Performance, OpenTelemetry
 - **Sign-in and auth** (3): Auth0, Credential Manager, Google Sign-In / Auth
 - **Firebase** (3): Firebase, Google DataTransport, Google Play services
+- **Networking** (3): Ktor, OkHttp, Retrofit
 - **Storage** (3): DataStore, Okio, Room
 - **Ads** (2): Google Ad Manager, Google Mobile Ads (AdMob)
-- **Logging and diagnostics** (2): Chucker, LeakCanary
 - **Maps and location** (2): Google Location, Google Maps
-- **Networking** (2): OkHttp, Retrofit
 - **Reactive and async** (2): Kotlin Coroutines, RxJava
+- **Anti-fraud and integrity** (1): Play Integrity
+- **Logging and diagnostics** (1): LeakCanary
 - **Feature flags** (1): Firebase Remote Config
 - **Media** (1): Media3 (ExoPlayer)
 - **Messaging and push** (1): Firebase Messaging
@@ -56,13 +57,12 @@ Advertising ID, Approximate location, Biometric auth, Bluetooth, Bluetooth (conn
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
+| 2026.44.0 | 2026-11-30 |  | 39 | +4 / −2 | No | No | [2026.44.0.json](2026.44.0.json) |
 | 2026.21.0 | 2026-06-19 |  | 37 |  | No | No | [2026.21.0.json](2026.21.0.json) |
 
-## Model-written summary
+### SDK changes between versions
 
-> Android retail app in Kotlin/Java with Jetpack Compose, ARCore+Filament 3D/AR, first-party Target APIs, dynamic code loading via Play Core, and dual crash reporting.
-
-<sub>Written by a language model from the detected signals (`inferred[]`). It is commentary, not measurement.</sub>
+- 2026.21.0 → 2026.44.0: added Adobe Experience Platform, AppsFlyer, Ktor, Play Integrity; removed Chucker, Glide
 
 ---
 

@@ -4,16 +4,17 @@
 
 The company name is the developer name on the store listing.
 
-**1** apps (1 iOS, 0 Android) · **1** versions · **102** distinct SDKs across their latest versions
+**2** apps (1 iOS, 1 Android) · **2** versions · **136** distinct SDKs across their latest versions
 
 <table>
-<tr><td align="center" valign="top" width="16%"><a href="../apps/ios/joybuy/joybuy-don-t-just-buy-joybuy/README.md"><img src="../assets/icons/ios/6740224837.png" width="56" height="56" alt="Joybuy-Don't just buy, Joybuy! icon"></a><br><a href="../apps/ios/joybuy/joybuy-don-t-just-buy-joybuy/README.md"><sub><b>Joybuy-Don't just buy, Joybuy!</b></sub></a><br><sub>iOS · 102 SDKs</sub></td></tr>
+<tr><td align="center" valign="top" width="16%"><a href="../apps/android/joybuy/joybuy-don-t-just-buy/README.md"><img src="../assets/icons/android/com.joybuy.jdi.png" width="56" height="56" alt="Joybuy-Don't Just Buy! icon"></a><br><a href="../apps/android/joybuy/joybuy-don-t-just-buy/README.md"><sub><b>Joybuy-Don't Just Buy!</b></sub></a><br><sub>Android · 36 SDKs</sub></td><td align="center" valign="top" width="16%"><a href="../apps/ios/joybuy/joybuy-don-t-just-buy-joybuy/README.md"><img src="../assets/icons/ios/6740224837.png" width="56" height="56" alt="Joybuy-Don't just buy, Joybuy! icon"></a><br><a href="../apps/ios/joybuy/joybuy-don-t-just-buy-joybuy/README.md"><sub><b>Joybuy-Don't just buy, Joybuy!</b></sub></a><br><sub>iOS · 102 SDKs</sub></td></tr>
 </table>
 
 ## Apps
 
 | | App | Platform | Versions | Latest | Analysed | SDKs | Tracked |
 |---|---|---|---|---|---|---|---|
+| <img src="../assets/icons/android/com.joybuy.jdi.png" width="20" height="20" alt="Joybuy-Don't Just Buy! icon"> | [Joybuy-Don't Just Buy!](../apps/android/joybuy/joybuy-don-t-just-buy/README.md) | Android | 1 | 1.1.7 | 2026-11-30 | 36 | No |
 | <img src="../assets/icons/ios/6740224837.png" width="20" height="20" alt="Joybuy-Don't just buy, Joybuy! icon"> | [Joybuy-Don't just buy, Joybuy!](../apps/ios/joybuy/joybuy-don-t-just-buy-joybuy/README.md) | iOS | 1 | 1.1.6 | 2026-11-18 | 102 | No |
 
 ## SDKs by category
@@ -21,6 +22,13 @@ The company name is the developer name on the store listing.
 Counted across the latest version of each app.
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="../assets/charts/companies/joybuy-dark.svg"><img alt="SDKs by category" src="../assets/charts/companies/joybuy-light.svg"></picture>
+
+## SDKs shared across their apps
+
+| SDK | Apps |
+|---|---|
+| Facebook SDK | 2 of 2 |
+| Firebase | 2 of 2 |
 
 ---
 

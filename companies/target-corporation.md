@@ -4,17 +4,17 @@
 
 The company name is the developer name on the store listing.
 
-**1** apps (0 iOS, 1 Android) · **1** versions · **37** distinct SDKs across their latest versions
+**1** apps (0 iOS, 1 Android) · **2** versions · **39** distinct SDKs across their latest versions
 
 <table>
-<tr><td align="center" valign="top" width="16%"><a href="../apps/android/target-corporation/target/README.md"><img src="../assets/icons/android/com.target.ui.png" width="56" height="56" alt="Target icon"></a><br><a href="../apps/android/target-corporation/target/README.md"><sub><b>Target</b></sub></a><br><sub>Android · 37 SDKs</sub></td></tr>
+<tr><td align="center" valign="top" width="16%"><a href="../apps/android/target-corporation/target/README.md"><img src="../assets/icons/android/com.target.ui.png" width="56" height="56" alt="Target icon"></a><br><a href="../apps/android/target-corporation/target/README.md"><sub><b>Target</b></sub></a><br><sub>Android · 39 SDKs</sub></td></tr>
 </table>
 
 ## Apps
 
 | | App | Platform | Versions | Latest | Analysed | SDKs | Tracked |
 |---|---|---|---|---|---|---|---|
-| <img src="../assets/icons/android/com.target.ui.png" width="20" height="20" alt="Target icon"> | [Target: Shop. Style. Save.](../apps/android/target-corporation/target/README.md) | Android | 1 | 2026.21.0 | 2026-06-19 | 37 | No |
+| <img src="../assets/icons/android/com.target.ui.png" width="20" height="20" alt="Target icon"> | [Target: Shop. Style. Save.](../apps/android/target-corporation/target/README.md) | Android | 2 | 2026.44.0 | 2026-11-30 | 39 | No |
 
 ## SDKs by category
 
