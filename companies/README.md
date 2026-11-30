@@ -2,7 +2,7 @@
 
 # Companies
 
-294 companies. Each name is the developer name on the store listing.
+295 companies. Each name is the developer name on the store listing.
 
 | | Company | Apps | iOS | Android | Versions | SDKs (distinct) |
 |---|---|---|---|---|---|---|
@@ -220,6 +220,7 @@
 | <img src="../assets/icons/ios/1640745955.png" width="20" height="20" alt="Poe icon"> | [Quora, Inc.](quora-inc.md) | 1 | 1 | 0 | 1 | 22 |
 | <img src="../assets/icons/android/com.rakuten.travel.consumer.png" width="20" height="20" alt="Rakuten Travel icon"> | [Rakuten Group, Inc.](rakuten-group-inc.md) | 1 | 0 | 1 | 2 | 33 |
 | <img src="../assets/icons/ios/6742024490.png" width="20" height="20" alt="Reco Social icon"> | [Reco Social, Inc.](reco-social-inc.md) | 1 | 1 | 0 | 1 | 80 |
+| <img src="../assets/icons/ios/6759487521.png" width="20" height="20" alt="AnySchedule icon"> | [ReleCompany](relecompany.md) | 1 | 1 | 0 | 1 | 32 |
 | <img src="../assets/icons/ios/6809328945.png" width="20" height="20" alt="Masi icon"> | [Rimthan](rimthan.md) | 1 | 1 | 0 | 1 | 27 |
 | <img src="../assets/icons/ios/482066631.png" width="20" height="20" alt="Roku Remote (Official) icon"> | [ROKU INC](roku-inc.md) | 1 | 1 | 0 | 1 | 39 |
 | <img src="../assets/icons/ios/6749303003.png" width="20" height="20" alt="WayShot icon"> | [Romangic Lab LLC](romangic-lab-llc.md) | 1 | 1 | 0 | 1 | 59 |

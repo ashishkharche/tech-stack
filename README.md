@@ -9,7 +9,7 @@
 <!-- ts:begin intro -->
 <p align="center">The SDKs, languages and frameworks in public App Store and Google Play builds, read from the binaries. One JSON file per app version.</p>
 
-<p align="center">415 apps · 601 versions · 294 companies · 5,572 SDKs</p>
+<p align="center">416 apps · 602 versions · 295 companies · 5,572 SDKs</p>
 
 <p align="center"><a href="#how-apps-are-built">Findings</a> · <a href="#explore-the-apps">Browse the apps</a> · <a href="docs/data-notes.md">About the data</a></p>
 
@@ -19,7 +19,7 @@
 <!-- ts:begin story -->
 ## How apps are built
 
-SwiftUI is in 227 of 233 iOS apps, and Jetpack Compose is in 143 of 182 Android apps. 105 apps also use a cross-platform runtime.
+SwiftUI is in 228 of 234 iOS apps, and Jetpack Compose is in 143 of 182 Android apps. 105 apps also use a cross-platform runtime.
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/charts/languages-dark.svg"><img alt="Languages and runtimes" src="assets/charts/languages-light.svg"></picture>
 
@@ -27,7 +27,7 @@ SwiftUI is in 227 of 233 iOS apps, and Jetpack Compose is in 143 of 182 Android 
 
 ## What most apps ship
 
-Firebase is in 277 of 415 apps. 79% of apps ship at least one analytics SDK.
+Firebase is in 278 of 416 apps. 79% of apps ship at least one analytics SDK.
 
 **Most used SDKs**
 
@@ -107,7 +107,7 @@ The most common minimum is iOS 15 and Android API 29. The most common Android ta
 
 ## Who makes the apps
 
-Google and Google LLC share the most apps, with 21 each. 244 of 294 companies have one app each.
+Google and Google LLC share the most apps, with 21 each. 245 of 295 companies have one app each.
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/charts/top-companies-dark.svg"><img alt="Companies with the most apps" src="assets/charts/top-companies-light.svg"></picture>
 
@@ -129,14 +129,14 @@ Google and Google LLC share the most apps, with 21 each. 244 of 294 companies ha
 ### Recently analysed
 
 <table>
-<tr><td align="center" valign="top" width="16%"><a href="apps/android/target-corporation/target/README.md"><img src="assets/icons/android/com.target.ui.png" width="56" height="56" alt="Target icon"></a><br><a href="apps/android/target-corporation/target/README.md"><sub><b>Target</b></sub></a><br><sub>Android · 2026-11-30</sub></td><td align="center" valign="top" width="16%"><a href="apps/android/joybuy/joybuy-don-t-just-buy/README.md"><img src="assets/icons/android/com.joybuy.jdi.png" width="56" height="56" alt="Joybuy-Don't Just Buy! icon"></a><br><a href="apps/android/joybuy/joybuy-don-t-just-buy/README.md"><sub><b>Joybuy-Don't Just Buy!</b></sub></a><br><sub>Android · 2026-11-30</sub></td><td align="center" valign="top" width="16%"><a href="apps/ios/mobile-jump-pte-ltd/vpn/README.md"><img src="assets/icons/ios/1370293473.png" width="56" height="56" alt="VPN icon"></a><br><a href="apps/ios/mobile-jump-pte-ltd/vpn/README.md"><sub><b>VPN</b></sub></a><br><sub>iOS · 2026-11-30</sub></td><td align="center" valign="top" width="16%"><a href="apps/ios/bol-com/bol/README.md"><img src="assets/icons/ios/904894760.png" width="56" height="56" alt="bol icon"></a><br><a href="apps/ios/bol-com/bol/README.md"><sub><b>bol</b></sub></a><br><sub>iOS · 2026-11-30</sub></td><td align="center" valign="top" width="16%"><a href="apps/ios/microsoft-corporation/microsoft-edge/README.md"><img src="assets/icons/ios/1288723196.png" width="56" height="56" alt="Microsoft Edge icon"></a><br><a href="apps/ios/microsoft-corporation/microsoft-edge/README.md"><sub><b>Microsoft Edge</b></sub></a><br><sub>iOS · 2026-11-30</sub></td><td align="center" valign="top" width="16%"><a href="apps/android/suno-inc/suno/README.md"><img src="assets/icons/android/com.suno.android.png" width="56" height="56" alt="Suno icon"></a><br><a href="apps/android/suno-inc/suno/README.md"><sub><b>Suno</b></sub></a><br><sub>Android · 2026-11-30</sub></td></tr>
-<tr><td align="center" valign="top" width="16%"><a href="apps/ios/shanghai-xunmeng-information-technology-co-ltd/pinduoduo/README.md"><img src="assets/icons/ios/1044283059.png" width="56" height="56" alt="Pinduoduo icon"></a><br><a href="apps/ios/shanghai-xunmeng-information-technology-co-ltd/pinduoduo/README.md"><sub><b>Pinduoduo</b></sub></a><br><sub>iOS · 2026-11-30</sub></td><td align="center" valign="top" width="16%"><a href="apps/android/subway-restaurants/subway/README.md"><img src="assets/icons/android/com.subway.mobile.subwayapp03.png" width="56" height="56" alt="Subway® icon"></a><br><a href="apps/android/subway-restaurants/subway/README.md"><sub><b>Subway®</b></sub></a><br><sub>Android · 2026-11-29</sub></td><td align="center" valign="top" width="16%"><a href="apps/ios/dilltree-inc/chrono-course/README.md"><img src="assets/icons/ios/1290874013.png" width="56" height="56" alt="Chrono-Course icon"></a><br><a href="apps/ios/dilltree-inc/chrono-course/README.md"><sub><b>Chrono-Course</b></sub></a><br><sub>iOS · 2026-11-29</sub></td><td align="center" valign="top" width="16%"><a href="apps/ios/cj-olive-young-corporation/app/README.md"><img src="assets/icons/ios/873779010.png" width="56" height="56" alt="올리브영 icon"></a><br><a href="apps/ios/cj-olive-young-corporation/app/README.md"><sub><b>올리브영</b></sub></a><br><sub>iOS · 2026-11-29</sub></td><td align="center" valign="top" width="16%"><a href="apps/ios/whatnot-inc/whatnot/README.md"><img src="assets/icons/ios/1488269261.png" width="56" height="56" alt="Whatnot icon"></a><br><a href="apps/ios/whatnot-inc/whatnot/README.md"><sub><b>Whatnot</b></sub></a><br><sub>iOS · 2026-11-29</sub></td><td align="center" valign="top" width="16%"><a href="apps/android/starbucks-coffee-company/starbucks/README.md"><img src="assets/icons/android/com.starbucks.mobilecard.png" width="56" height="56" alt="Starbucks icon"></a><br><a href="apps/android/starbucks-coffee-company/starbucks/README.md"><sub><b>Starbucks</b></sub></a><br><sub>Android · 2026-11-29</sub></td></tr>
+<tr><td align="center" valign="top" width="16%"><a href="apps/ios/relecompany/anyschedule/README.md"><img src="assets/icons/ios/6759487521.png" width="56" height="56" alt="AnySchedule icon"></a><br><a href="apps/ios/relecompany/anyschedule/README.md"><sub><b>AnySchedule</b></sub></a><br><sub>iOS · 2026-11-30</sub></td><td align="center" valign="top" width="16%"><a href="apps/android/target-corporation/target/README.md"><img src="assets/icons/android/com.target.ui.png" width="56" height="56" alt="Target icon"></a><br><a href="apps/android/target-corporation/target/README.md"><sub><b>Target</b></sub></a><br><sub>Android · 2026-11-30</sub></td><td align="center" valign="top" width="16%"><a href="apps/android/joybuy/joybuy-don-t-just-buy/README.md"><img src="assets/icons/android/com.joybuy.jdi.png" width="56" height="56" alt="Joybuy-Don't Just Buy! icon"></a><br><a href="apps/android/joybuy/joybuy-don-t-just-buy/README.md"><sub><b>Joybuy-Don't Just Buy!</b></sub></a><br><sub>Android · 2026-11-30</sub></td><td align="center" valign="top" width="16%"><a href="apps/ios/mobile-jump-pte-ltd/vpn/README.md"><img src="assets/icons/ios/1370293473.png" width="56" height="56" alt="VPN icon"></a><br><a href="apps/ios/mobile-jump-pte-ltd/vpn/README.md"><sub><b>VPN</b></sub></a><br><sub>iOS · 2026-11-30</sub></td><td align="center" valign="top" width="16%"><a href="apps/ios/bol-com/bol/README.md"><img src="assets/icons/ios/904894760.png" width="56" height="56" alt="bol icon"></a><br><a href="apps/ios/bol-com/bol/README.md"><sub><b>bol</b></sub></a><br><sub>iOS · 2026-11-30</sub></td><td align="center" valign="top" width="16%"><a href="apps/ios/microsoft-corporation/microsoft-edge/README.md"><img src="assets/icons/ios/1288723196.png" width="56" height="56" alt="Microsoft Edge icon"></a><br><a href="apps/ios/microsoft-corporation/microsoft-edge/README.md"><sub><b>Microsoft Edge</b></sub></a><br><sub>iOS · 2026-11-30</sub></td></tr>
+<tr><td align="center" valign="top" width="16%"><a href="apps/android/suno-inc/suno/README.md"><img src="assets/icons/android/com.suno.android.png" width="56" height="56" alt="Suno icon"></a><br><a href="apps/android/suno-inc/suno/README.md"><sub><b>Suno</b></sub></a><br><sub>Android · 2026-11-30</sub></td><td align="center" valign="top" width="16%"><a href="apps/ios/shanghai-xunmeng-information-technology-co-ltd/pinduoduo/README.md"><img src="assets/icons/ios/1044283059.png" width="56" height="56" alt="Pinduoduo icon"></a><br><a href="apps/ios/shanghai-xunmeng-information-technology-co-ltd/pinduoduo/README.md"><sub><b>Pinduoduo</b></sub></a><br><sub>iOS · 2026-11-30</sub></td><td align="center" valign="top" width="16%"><a href="apps/android/subway-restaurants/subway/README.md"><img src="assets/icons/android/com.subway.mobile.subwayapp03.png" width="56" height="56" alt="Subway® icon"></a><br><a href="apps/android/subway-restaurants/subway/README.md"><sub><b>Subway®</b></sub></a><br><sub>Android · 2026-11-29</sub></td><td align="center" valign="top" width="16%"><a href="apps/ios/dilltree-inc/chrono-course/README.md"><img src="assets/icons/ios/1290874013.png" width="56" height="56" alt="Chrono-Course icon"></a><br><a href="apps/ios/dilltree-inc/chrono-course/README.md"><sub><b>Chrono-Course</b></sub></a><br><sub>iOS · 2026-11-29</sub></td><td align="center" valign="top" width="16%"><a href="apps/ios/cj-olive-young-corporation/app/README.md"><img src="assets/icons/ios/873779010.png" width="56" height="56" alt="올리브영 icon"></a><br><a href="apps/ios/cj-olive-young-corporation/app/README.md"><sub><b>올리브영</b></sub></a><br><sub>iOS · 2026-11-29</sub></td><td align="center" valign="top" width="16%"><a href="apps/ios/whatnot-inc/whatnot/README.md"><img src="assets/icons/ios/1488269261.png" width="56" height="56" alt="Whatnot icon"></a><br><a href="apps/ios/whatnot-inc/whatnot/README.md"><sub><b>Whatnot</b></sub></a><br><sub>iOS · 2026-11-29</sub></td></tr>
 </table>
 
 ### All apps
 
 <details>
-<summary>iOS (233 apps)</summary>
+<summary>iOS (234 apps)</summary>
 
 | | App | Company | Latest | SDKs |
 |---|---|---|---|---|
@@ -145,6 +145,7 @@ Google and Google LLC share the most apps, with 21 each. 244 of 294 companies ha
 | <img src="assets/icons/ios/436672029.png" width="20" height="20" alt="AliExpress icon"> | [AliExpress - Shopping App](apps/ios/alibaba/aliexpress/README.md) | [Alibaba](companies/alibaba.md) | 8.180.0 | 61 |
 | <img src="assets/icons/ios/510855668.png" width="20" height="20" alt="Amazon Music icon"> | [Amazon Music: Songs & Podcasts](apps/ios/amzn-mobile-llc/amazon-music/README.md) | [AMZN Mobile LLC](companies/amzn-mobile-llc.md) | 26.17.0 | 72 |
 | <img src="assets/icons/ios/545519333.png" width="20" height="20" alt="Amazon Prime Video icon"> | [Amazon Prime Video](apps/ios/amzn-mobile-llc/amazon-prime-video/README.md) | [AMZN Mobile LLC](companies/amzn-mobile-llc.md) | 10.134 | 48 |
+| <img src="assets/icons/ios/6759487521.png" width="20" height="20" alt="AnySchedule icon"> | [AnySchedule - Shared Calendar](apps/ios/relecompany/anyschedule/README.md) | [ReleCompany](companies/relecompany.md) | 20261126003 | 32 |
 | <img src="assets/icons/ios/379693831.png" width="20" height="20" alt="Audible icon"> | [Audible: Audiobooks & Podcasts](apps/ios/audible-inc/audible/README.md) | [Audible, Inc.](companies/audible-inc.md) | 4.71.1 | 29 |
 | <img src="assets/icons/ios/380897313.png" width="20" height="20" alt="Australia Post icon"> | [Australia Post](apps/ios/australia-post/australia-post/README.md) | [Australia Post](companies/australia-post.md) | 7.12.1 | 26 |
 | <img src="assets/icons/ios/627410001.png" width="20" height="20" alt="Autofirma App icon"> | [Autofirma App](apps/ios/ministerio-de-asuntos-economicos-y-transformacion-digital/autofirma-app/README.md) | [Ministerio de Asuntos Economicos y Transformacion Digital](companies/ministerio-de-asuntos-economicos-y-transformacion-digital.md) | 1.9 | 0 |

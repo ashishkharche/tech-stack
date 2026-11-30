@@ -8,40 +8,40 @@
 <text x="259.63999999999993" y="18" font-size="13" fill="#A9B2BC">Android</text>
 <text x="169.09999999999994" y="48" font-size="13" text-anchor="end" fill="#F1F6F3">Objective-C</text>
 <rect x="181.1" y="34" width="568.9" height="18" rx="3" fill="#0091FF"/>
-<text x="758.0" y="48" font-size="13" fill="#A9B2BC">233</text>
+<text x="758.0" y="48" font-size="13" fill="#A9B2BC">234</text>
 <text x="169.09999999999994" y="76" font-size="13" text-anchor="end" fill="#F1F6F3">Swift</text>
 <rect x="181.1" y="62" width="568.9" height="18" rx="3" fill="#0091FF"/>
-<text x="758.0" y="76" font-size="13" fill="#A9B2BC">233</text>
+<text x="758.0" y="76" font-size="13" fill="#A9B2BC">234</text>
 <text x="169.09999999999994" y="104" font-size="13" text-anchor="end" fill="#F1F6F3">C/C++</text>
 <rect x="181.1" y="90" width="566.5" height="18" rx="3" fill="#0091FF"/>
-<text x="755.6" y="104" font-size="13" fill="#A9B2BC">232</text>
+<text x="755.6" y="104" font-size="13" fill="#A9B2BC">233</text>
 <text x="169.09999999999994" y="132" font-size="13" text-anchor="end" fill="#F1F6F3">Java</text>
-<rect x="181.1" y="118" width="444.4" height="18" rx="3" fill="#3DDC84"/>
-<text x="633.5" y="132" font-size="13" fill="#A9B2BC">182</text>
+<rect x="181.1" y="118" width="442.5" height="18" rx="3" fill="#3DDC84"/>
+<text x="631.6" y="132" font-size="13" fill="#A9B2BC">182</text>
 <text x="169.09999999999994" y="160" font-size="13" text-anchor="end" fill="#F1F6F3">C/C++ (native)</text>
-<rect x="181.1" y="146" width="432.2" height="18" rx="3" fill="#3DDC84"/>
-<text x="621.3" y="160" font-size="13" fill="#A9B2BC">177</text>
+<rect x="181.1" y="146" width="430.3" height="18" rx="3" fill="#3DDC84"/>
+<text x="619.4" y="160" font-size="13" fill="#A9B2BC">177</text>
 <text x="169.09999999999994" y="188" font-size="13" text-anchor="end" fill="#F1F6F3">Kotlin</text>
-<rect x="181.1" y="174" width="429.7" height="18" rx="3" fill="#3DDC84"/>
-<text x="618.8" y="188" font-size="13" fill="#A9B2BC">176</text>
+<rect x="181.1" y="174" width="427.9" height="18" rx="3" fill="#3DDC84"/>
+<text x="617.0" y="188" font-size="13" fill="#A9B2BC">176</text>
 <text x="169.09999999999994" y="216" font-size="13" text-anchor="end" fill="#F1F6F3">Metal (shaders)</text>
-<rect x="181.1" y="202" width="334.5" height="18" rx="3" fill="#0091FF"/>
-<text x="523.6" y="216" font-size="13" fill="#A9B2BC">137</text>
+<rect x="181.1" y="202" width="333.1" height="18" rx="3" fill="#0091FF"/>
+<text x="522.2" y="216" font-size="13" fill="#A9B2BC">137</text>
 <text x="169.09999999999994" y="244" font-size="13" text-anchor="end" fill="#F1F6F3">React Native / JavaScript</text>
-<rect x="181.1" y="230" width="102.5" height="18" rx="3" fill="#0091FF"/>
-<rect x="285.6" y="230" width="78.6" height="18" rx="3" fill="#3DDC84"/>
-<text x="372.2" y="244" font-size="13" fill="#A9B2BC">75</text>
+<rect x="181.1" y="230" width="102.1" height="18" rx="3" fill="#0091FF"/>
+<rect x="285.2" y="230" width="78.2" height="18" rx="3" fill="#3DDC84"/>
+<text x="371.4" y="244" font-size="13" fill="#A9B2BC">75</text>
 <text x="169.09999999999994" y="272" font-size="13" text-anchor="end" fill="#F1F6F3">Flutter / Dart</text>
-<rect x="181.1" y="258" width="39.1" height="18" rx="3" fill="#0091FF"/>
-<rect x="222.2" y="258" width="20.0" height="18" rx="3" fill="#3DDC84"/>
-<text x="250.1" y="272" font-size="13" fill="#A9B2BC">25</text>
+<rect x="181.1" y="258" width="38.9" height="18" rx="3" fill="#0091FF"/>
+<rect x="222.0" y="258" width="19.9" height="18" rx="3" fill="#3DDC84"/>
+<text x="249.9" y="272" font-size="13" fill="#A9B2BC">25</text>
 <text x="169.09999999999994" y="300" font-size="13" text-anchor="end" fill="#F1F6F3">Unity (C# / IL2CPP)</text>
 <rect x="181.1" y="286" width="7.3" height="18" rx="3" fill="#0091FF"/>
-<rect x="190.4" y="286" width="17.5" height="18" rx="3" fill="#3DDC84"/>
-<text x="216.0" y="300" font-size="13" fill="#A9B2BC">11</text>
+<rect x="190.4" y="286" width="17.4" height="18" rx="3" fill="#3DDC84"/>
+<text x="215.8" y="300" font-size="13" fill="#A9B2BC">11</text>
 <text x="169.09999999999994" y="328" font-size="13" text-anchor="end" fill="#F1F6F3">Kotlin Multiplatform</text>
-<rect x="181.1" y="314" width="24.4" height="18" rx="3" fill="#0091FF"/>
-<text x="213.5" y="328" font-size="13" fill="#A9B2BC">10</text>
+<rect x="181.1" y="314" width="24.3" height="18" rx="3" fill="#0091FF"/>
+<text x="213.4" y="328" font-size="13" fill="#A9B2BC">10</text>
 <text x="169.09999999999994" y="356" font-size="13" text-anchor="end" fill="#F1F6F3">Cordova (web)</text>
 <rect x="181.1" y="342" width="7.3" height="18" rx="3" fill="#3DDC84"/>
 <text x="196.4" y="356" font-size="13" fill="#A9B2BC">3</text>

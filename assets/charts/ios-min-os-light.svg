@@ -24,8 +24,8 @@
 <rect x="637.0" y="102.3" width="46.0" height="87.7" rx="2" fill="#0088FF"/>
 <text x="660.0" y="96.3" font-size="12" text-anchor="middle" fill="#4D5755">37</text>
 <text x="660.0" y="208.0" font-size="12" text-anchor="middle" fill="#090A0B">iOS 18</text>
-<rect x="737.0" y="182.9" width="46.0" height="7.1" rx="2" fill="#0088FF"/>
-<text x="760.0" y="176.9" font-size="12" text-anchor="middle" fill="#4D5755">3</text>
+<rect x="737.0" y="180.5" width="46.0" height="9.5" rx="2" fill="#0088FF"/>
+<text x="760.0" y="174.5" font-size="12" text-anchor="middle" fill="#4D5755">4</text>
 <text x="760.0" y="208.0" font-size="12" text-anchor="middle" fill="#090A0B">iOS 26</text>
 </g>
 </svg>
