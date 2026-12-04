@@ -50,8 +50,12 @@ Camera, Foreground service, NFC, Notifications, Phone / carrier info, Storage (w
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
-| 1.18.40 | 2026-11-04 | 2026-09-24 | 16 | +0 / −0 | No | No | [1.18.40.json](1.18.40.json) |
-| 1.18.38 | 2026-06-19 |  | 16 |  | No | No | [1.18.38.json](1.18.38.json) |
+| 1.18.40 | 2026-11-04 | 2026-09-24 | 16 | +0 / −1 | No | No | [1.18.40.json](1.18.40.json) |
+| 1.18.38 | 2026-06-19 |  | 17 |  | No | No | [1.18.38.json](1.18.38.json) |
+
+### SDK changes between versions
+
+- 1.18.38 → 1.18.40: removed Play Install Referrer
 
 ---
 

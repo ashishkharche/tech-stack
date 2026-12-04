@@ -21,7 +21,7 @@
     "captured_at": "2026-06-19T04:31:48Z",
     "store_first_seen_at": null,
     "store_updated_at": null,
-    "exported_at": "2026-11-12T00:31:40Z"
+    "exported_at": "2026-12-04T21:11:22Z"
   },
   "source": {
     "kind": "static_binary_analysis",
@@ -36,7 +36,7 @@
     "stale": false
   },
   "stack": {
-    "sdk_count": 24,
+    "sdk_count": 26,
     "languages": [
       "C/C++ (native)",
       "Java",
@@ -50,6 +50,7 @@
       "Picasso"
     ],
     "build_system": [
+      "Android Gradle Plugin 7.4.2",
       "Gradle (inferred)"
     ],
     "sdks": [
@@ -61,7 +62,7 @@
       },
       {
         "name": "Firebase Analytics",
-        "version": null,
+        "version": "21.3.0",
         "category": "analytics",
         "confidence": "observed"
       },
@@ -72,9 +73,21 @@
         "confidence": "observed"
       },
       {
+        "name": "Play Install Referrer",
+        "version": null,
+        "category": "analytics",
+        "confidence": "observed"
+      },
+      {
         "name": "Braintree",
         "version": null,
         "category": "payments",
+        "confidence": "observed"
+      },
+      {
+        "name": "AppAuth",
+        "version": null,
+        "category": "auth",
         "confidence": "observed"
       },
       {
@@ -97,7 +110,7 @@
       },
       {
         "name": "OkHttp",
-        "version": null,
+        "version": "4.9.0",
         "category": "networking",
         "confidence": "observed"
       },
@@ -115,7 +128,7 @@
       },
       {
         "name": "Google Maps",
-        "version": null,
+        "version": "17.0.0",
         "category": "maps",
         "confidence": "observed"
       },
@@ -157,7 +170,7 @@
       },
       {
         "name": "Google DataTransport",
-        "version": null,
+        "version": "3.1.8",
         "category": "firebase",
         "confidence": "observed"
       },

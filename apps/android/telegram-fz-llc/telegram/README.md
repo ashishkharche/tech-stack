@@ -18,7 +18,7 @@
 | SDKs in latest version | 22 |
 | Languages | C/C++ (native), Java, Kotlin |
 | UI | Android Views (inferred) |
-| Build | Gradle (inferred) |
+| Build | Android Gradle Plugin 8.6.1, Gradle (inferred) |
 | Minimum OS | API 23, targets API 35 |
 | Devices / ABIs | Android |
 | Capabilities | 25 |
@@ -29,17 +29,17 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/charts/apps/android/telegram-fz-llc/telegram-dark.svg"><img alt="SDKs by category" src="../../../../assets/charts/apps/android/telegram-fz-llc/telegram-light.svg"></picture>
 
-- **Firebase** (3): Firebase, Google DataTransport, Google Play services
-- **Anti-fraud and integrity** (2): Play Integrity, reCAPTCHA
+- **Firebase** (3): Firebase, Google DataTransport 3.1.8, Google Play services
+- **Anti-fraud and integrity** (2): Play Integrity 1.4.0, reCAPTCHA 18.7.1
 - **Sign-in and auth** (2): Credential Manager, Google Sign-In / Auth
-- **Maps and location** (2): Google Location, Google Maps
+- **Maps and location** (2): Google Location 21.0.1, Google Maps 18.1.0
 - **Media** (2): ExoPlayer, Google Cast
 - **ML and AI** (2): ML Kit, Mobile Vision
-- **Payments** (2): Google Play Billing, Stripe
+- **Payments** (2): Google Play Billing 7.1.1, Stripe
 - **UI and rendering** (2): jLaTeXMath, Markwon
 - **Analytics** (1): Firebase Analytics
-- **Feature flags** (1): Firebase Remote Config
-- **Messaging and push** (1): Firebase Messaging
+- **Feature flags** (1): Firebase Remote Config 21.0.1
+- **Messaging and push** (1): Firebase Messaging 22.0.0
 - **Reactive and async** (1): Kotlin Coroutines
 - **Voice** (1): WebRTC
 

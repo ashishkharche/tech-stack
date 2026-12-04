@@ -60,12 +60,12 @@ Advertising ID, Approximate location, Biometric auth, Camera, Fingerprint auth, 
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
-| 9.39.2 | 2026-11-03 |  | 47 | +1 / −2 | No | No | [9.39.2.json](9.39.2.json) |
-| 9.19.1 | 2026-06-19 |  | 48 |  | No | No | [9.19.1.json](9.19.1.json) |
+| 9.39.2 | 2026-11-03 |  | 47 | +1 / −4 | No | No | [9.39.2.json](9.39.2.json) |
+| 9.19.1 | 2026-06-19 |  | 50 |  | No | No | [9.19.1.json](9.19.1.json) |
 
 ### SDK changes between versions
 
-- 9.19.1 → 9.39.2: added Cronet; removed AWS SDK, Volley
+- 9.19.1 → 9.39.2: added Cronet; removed AWS SDK, kotlinx.serialization, Play Install Referrer, Volley
 
 ---
 

@@ -4,17 +4,17 @@
 
 The company name is the developer name on the store listing.
 
-**1** apps (0 iOS, 1 Android) · **1** versions · **13** distinct SDKs across their latest versions
+**1** apps (0 iOS, 1 Android) · **1** versions · **14** distinct SDKs across their latest versions
 
 <table>
-<tr><td align="center" valign="top" width="16%"><a href="../apps/android/affirm-quest/affirm-quest/README.md"><img src="../assets/icons/android/io.affirmquest.app.png" width="56" height="56" alt="Affirm Quest icon"></a><br><a href="../apps/android/affirm-quest/affirm-quest/README.md"><sub><b>Affirm Quest</b></sub></a><br><sub>Android · 13 SDKs</sub></td></tr>
+<tr><td align="center" valign="top" width="16%"><a href="../apps/android/affirm-quest/affirm-quest/README.md"><img src="../assets/icons/android/io.affirmquest.app.png" width="56" height="56" alt="Affirm Quest icon"></a><br><a href="../apps/android/affirm-quest/affirm-quest/README.md"><sub><b>Affirm Quest</b></sub></a><br><sub>Android · 14 SDKs</sub></td></tr>
 </table>
 
 ## Apps
 
 | | App | Platform | Versions | Latest | Analysed | SDKs | Tracked |
 |---|---|---|---|---|---|---|---|
-| <img src="../assets/icons/android/io.affirmquest.app.png" width="20" height="20" alt="Affirm Quest icon"> | [Affirm Quest](../apps/android/affirm-quest/affirm-quest/README.md) | Android | 1 | 1.2.7 | 2026-06-19 | 13 | No |
+| <img src="../assets/icons/android/io.affirmquest.app.png" width="20" height="20" alt="Affirm Quest icon"> | [Affirm Quest](../apps/android/affirm-quest/affirm-quest/README.md) | Android | 1 | 1.2.7 | 2026-06-19 | 14 | No |
 
 ## SDKs by category
 

@@ -15,7 +15,7 @@
 | Bundle / package id | `com.google.android.apps.maps` |
 | Latest version | 26.22.04.920688788 (analysed 2026-06-19) |
 | Versions tracked | 1 |
-| SDKs in latest version | 22 |
+| SDKs in latest version | 26 |
 | Languages | C/C++ (native), Java, Kotlin |
 | UI | Coil, Glide, Jetpack Compose, Lottie, Material Components |
 | Build | Gradle (inferred) |
@@ -29,16 +29,16 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/charts/apps/android/google-llc/google-maps-dark.svg"><img alt="SDKs by category" src="../../../../assets/charts/apps/android/google-llc/google-maps-light.svg"></picture>
 
-- **UI and rendering** (5): Coil, Glide, Jetpack Compose, Lottie, Material Components
-- **ML and AI** (4): ML Kit, Mobile Vision, TensorFlow, TensorFlow Lite
+- **UI and rendering** (7): Coil, Glide, Jetpack Compose, Litho, Lottie, Material Components, Yoga
+- **ML and AI** (5): ARCore, ML Kit, Mobile Vision, TensorFlow, TensorFlow Lite
 - **Analytics** (2): Firebase Analytics, Google App Measurement
 - **Firebase** (2): Firebase, Google Play services
 - **Maps and location** (2): Google Location, Google Maps
 - **Networking** (2): Cronet, Cronet (Google)
+- **Reactive and async** (2): Kotlin Coroutines, RxJava
 - **Sign-in and auth** (1): Google Sign-In / Auth
 - **Media** (1): Media3 (ExoPlayer)
 - **Messaging and push** (1): Firebase Messaging
-- **Reactive and async** (1): Kotlin Coroutines
 - **Storage** (1): Room
 
 <details>
@@ -52,7 +52,7 @@ Activity / fitness recognition, Advertising ID, Approximate location, Background
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
-| 26.22.04.920688788 | 2026-06-19 |  | 22 |  | No | No | [26.22.04.920688788.json](26.22.04.920688788.json) |
+| 26.22.04.920688788 | 2026-06-19 |  | 26 |  | No | No | [26.22.04.920688788.json](26.22.04.920688788.json) |
 
 ---
 

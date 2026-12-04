@@ -4,17 +4,17 @@
 
 The company name is the developer name on the store listing.
 
-**1** apps (0 iOS, 1 Android) · **1** versions · **26** distinct SDKs across their latest versions
+**1** apps (0 iOS, 1 Android) · **1** versions · **28** distinct SDKs across their latest versions
 
 <table>
-<tr><td align="center" valign="top" width="16%"><a href="../apps/android/karmalab-inc/karma-secure-messenger/README.md"><img src="../assets/icons/android/me.karmalab.talk.png" width="56" height="56" alt="KARMA Secure Messenger icon"></a><br><a href="../apps/android/karmalab-inc/karma-secure-messenger/README.md"><sub><b>KARMA Secure Messenger</b></sub></a><br><sub>Android · 26 SDKs</sub></td></tr>
+<tr><td align="center" valign="top" width="16%"><a href="../apps/android/karmalab-inc/karma-secure-messenger/README.md"><img src="../assets/icons/android/me.karmalab.talk.png" width="56" height="56" alt="KARMA Secure Messenger icon"></a><br><a href="../apps/android/karmalab-inc/karma-secure-messenger/README.md"><sub><b>KARMA Secure Messenger</b></sub></a><br><sub>Android · 28 SDKs</sub></td></tr>
 </table>
 
 ## Apps
 
 | | App | Platform | Versions | Latest | Analysed | SDKs | Tracked |
 |---|---|---|---|---|---|---|---|
-| <img src="../assets/icons/android/me.karmalab.talk.png" width="20" height="20" alt="KARMA Secure Messenger icon"> | [KARMA Secure Messenger](../apps/android/karmalab-inc/karma-secure-messenger/README.md) | Android | 1 | 0.9.8.0 | 2026-06-19 | 26 | No |
+| <img src="../assets/icons/android/me.karmalab.talk.png" width="20" height="20" alt="KARMA Secure Messenger icon"> | [KARMA Secure Messenger](../apps/android/karmalab-inc/karma-secure-messenger/README.md) | Android | 1 | 0.9.8.0 | 2026-06-19 | 28 | No |
 
 ## SDKs by category
 

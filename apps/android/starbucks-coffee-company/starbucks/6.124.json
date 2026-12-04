@@ -21,7 +21,7 @@
     "captured_at": "2026-06-19T04:32:35Z",
     "store_first_seen_at": null,
     "store_updated_at": null,
-    "exported_at": "2026-11-01T19:16:22Z"
+    "exported_at": "2026-12-04T21:11:22Z"
   },
   "source": {
     "kind": "static_binary_analysis",
@@ -36,7 +36,7 @@
     "stale": false
   },
   "stack": {
-    "sdk_count": 28,
+    "sdk_count": 32,
     "languages": [
       "C/C++ (native)",
       "Java",
@@ -50,6 +50,7 @@
       "Material Components"
     ],
     "build_system": [
+      "Android Gradle Plugin 8.9.1",
       "Gradle (inferred)"
     ],
     "sdks": [
@@ -67,12 +68,18 @@
       },
       {
         "name": "Firebase Analytics",
-        "version": null,
+        "version": "22.5.0",
         "category": "analytics",
         "confidence": "observed"
       },
       {
         "name": "Google App Measurement",
+        "version": null,
+        "category": "analytics",
+        "confidence": "observed"
+      },
+      {
+        "name": "mParticle",
         "version": null,
         "category": "analytics",
         "confidence": "observed"
@@ -115,7 +122,7 @@
       },
       {
         "name": "OkHttp",
-        "version": null,
+        "version": "5.3.2",
         "category": "networking",
         "confidence": "observed"
       },
@@ -139,13 +146,13 @@
       },
       {
         "name": "Google Location",
-        "version": null,
+        "version": "21.3.0",
         "category": "maps",
         "confidence": "observed"
       },
       {
         "name": "Google Maps",
-        "version": null,
+        "version": "19.2.0",
         "category": "maps",
         "confidence": "observed"
       },
@@ -162,6 +169,18 @@
         "confidence": "observed"
       },
       {
+        "name": "RxJava",
+        "version": null,
+        "category": "reactive",
+        "confidence": "observed"
+      },
+      {
+        "name": "DataStore",
+        "version": null,
+        "category": "storage",
+        "confidence": "observed"
+      },
+      {
         "name": "Okio",
         "version": null,
         "category": "storage",
@@ -171,6 +190,12 @@
         "name": "Realm",
         "version": null,
         "category": "storage",
+        "confidence": "observed"
+      },
+      {
+        "name": "kotlinx.serialization",
+        "version": null,
+        "category": "serialization",
         "confidence": "observed"
       },
       {

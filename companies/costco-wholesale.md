@@ -4,17 +4,17 @@
 
 The company name is the developer name on the store listing.
 
-**1** apps (0 iOS, 1 Android) · **1** versions · **32** distinct SDKs across their latest versions
+**1** apps (0 iOS, 1 Android) · **1** versions · **36** distinct SDKs across their latest versions
 
 <table>
-<tr><td align="center" valign="top" width="16%"><a href="../apps/android/costco-wholesale/mycostco-employee-portal/README.md"><img src="../assets/icons/android/com.ms.costco.png" width="56" height="56" alt="MyCostco Employee Portal icon"></a><br><a href="../apps/android/costco-wholesale/mycostco-employee-portal/README.md"><sub><b>MyCostco Employee Portal</b></sub></a><br><sub>Android · 32 SDKs</sub></td></tr>
+<tr><td align="center" valign="top" width="16%"><a href="../apps/android/costco-wholesale/mycostco-employee-portal/README.md"><img src="../assets/icons/android/com.ms.costco.png" width="56" height="56" alt="MyCostco Employee Portal icon"></a><br><a href="../apps/android/costco-wholesale/mycostco-employee-portal/README.md"><sub><b>MyCostco Employee Portal</b></sub></a><br><sub>Android · 36 SDKs</sub></td></tr>
 </table>
 
 ## Apps
 
 | | App | Platform | Versions | Latest | Analysed | SDKs | Tracked |
 |---|---|---|---|---|---|---|---|
-| <img src="../assets/icons/android/com.ms.costco.png" width="20" height="20" alt="MyCostco Employee Portal icon"> | [MyCostco Employee Portal](../apps/android/costco-wholesale/mycostco-employee-portal/README.md) | Android | 1 | 19.2.0 | 2026-06-19 | 32 | No |
+| <img src="../assets/icons/android/com.ms.costco.png" width="20" height="20" alt="MyCostco Employee Portal icon"> | [MyCostco Employee Portal](../apps/android/costco-wholesale/mycostco-employee-portal/README.md) | Android | 1 | 19.2.0 | 2026-06-19 | 36 | No |
 
 ## SDKs by category
 

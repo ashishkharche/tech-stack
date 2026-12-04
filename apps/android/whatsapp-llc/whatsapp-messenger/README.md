@@ -54,12 +54,12 @@ Advertising ID, Approximate location, Biometric auth, Bluetooth, Bluetooth (conn
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
-| 2.26.41.77 | 2026-10-23 | 2026-10-24 | 24 | +0 / −1 | No | No | [2.26.41.77.json](2.26.41.77.json) |
-| 2.26.21.75 | 2026-06-19 |  | 25 |  | No | No | [2.26.21.75.json](2.26.21.75.json) |
+| 2.26.41.77 | 2026-10-23 | 2026-10-24 | 24 | +0 / −4 | No | No | [2.26.41.77.json](2.26.41.77.json) |
+| 2.26.21.75 | 2026-06-19 |  | 28 |  | No | No | [2.26.21.75.json](2.26.21.75.json) |
 
 ### SDK changes between versions
 
-- 2.26.21.75 → 2.26.41.77: removed reCAPTCHA
+- 2.26.21.75 → 2.26.41.77: removed kotlinx.serialization, Litho, reCAPTCHA, Yoga
 
 ---
 

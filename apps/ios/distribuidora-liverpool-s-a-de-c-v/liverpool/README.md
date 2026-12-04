@@ -13,13 +13,13 @@
 | Company | [Distribuidora Liverpool S.A. De C.V.](../../../../companies/distribuidora-liverpool-s-a-de-c-v.md) |
 | Store id | `1148204349` |
 | Bundle / package id | `mx.com.liverpool.appcliente` |
-| Latest version | 10.9.6 (analysed 2026-11-22) |
-| Versions tracked | 2 |
-| SDKs in latest version | 92 |
+| Latest version | 10.9.7 (analysed 2026-12-04) |
+| Versions tracked | 3 |
+| SDKs in latest version | 93 |
 | Languages | C/C++, Objective-C, Swift |
 | UI | Lottie (animations), SwiftUI, UIKit |
 | Build | Swift Package Manager (SwiftPM) |
-| Minimum OS | iOS 15.0 (built with Xcode 27.1, SDK iphoneos27.1) |
+| Minimum OS | iOS 15.0 (built with Xcode 26.4, SDK iphoneos26.4) |
 | Devices / ABIs | iPhone |
 | Localisations | 2 |
 | Capabilities | 12 |
@@ -30,7 +30,7 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/charts/apps/ios/distribuidora-liverpool-s-a-de-c-v/liverpool-dark.svg"><img alt="SDKs by category" src="../../../../assets/charts/apps/ios/distribuidora-liverpool-s-a-de-c-v/liverpool-light.svg"></picture>
 
-- **Other** (48): absl 1.20250512.2, abslWrapper, BambuserCommerceSDK 1.0, Cdp 3.0.2, D1 4.2.1, DespegarWebKit 3.5.6, Dynatrace 8.349.1, Eureka 5.3.6, Evergage 1.5.0, EzioMobile 1.0, FlixMediaSDK 1.0, GoogleTagManager 9.2.0, helper 1.0.4, HTMLKit 4.2.0, InAppMessagingFeatureSDK 1.0.0, IncdOnboarding 5.43.0, IQKeyboardManagerSwift 6.5.6, JewelSDK, JWTDecode 3.1.0, Kanna, KVNProgress 2.3.5, lib 1.2.2, MDFInternationalization 3.0.0, MDFTextAccessibility 2.0.1, MedalliaDigitalSDK 4.10.0, NVActivityIndicatorView 5.1.1, ObjectMapper 3.5.3, opensslWrapper, PocketClientVoice, PocketDesignSystem, PocketInsurancesiOS, PocketMisComprasiOS, Popover 1.3.0, PushFeatureSDK 2.0.0, QMNative 1.202609.0, QMNativeSwiftUI 1.0, SantaLetter, SecureLogAPI 1.5.0, SFMCSDK 4.0.2, SimpleKeychain 1.1.0, SpreadsheetView 0.9.1, SwiftKeychainWrapper 4.0.1, TMXBehavioSec 1.0, TMXProfiling 1.0, TMXProfilingConnections 1.0, UPCarouselFlowLayout 1.1.2, WebWidget 0.5.2, WultraSSLPinning 1.4.0
+- **Other** (49): absl 1.20250512.2, abslWrapper, BambuserCommerceSDK 1.0, Cdp 3.0.2, D1 4.2.1, DespegarWebKit 3.5.6, Dynatrace 8.349.1, DynatraceSessionReplay 8.349.1, Eureka 5.3.6, Evergage 1.5.0, EzioMobile 1.0, FlixMediaSDK 1.0, GoogleTagManager 9.2.0, helper 1.0.4, HTMLKit 4.2.0, InAppMessagingFeatureSDK 1.0.0, IncdOnboarding 5.43.0, IQKeyboardManagerSwift 6.5.6, JewelSDK, JWTDecode 3.1.0, Kanna, KVNProgress 2.3.5, lib 1.2.2, MDFInternationalization 3.0.0, MDFTextAccessibility 2.0.1, MedalliaDigitalSDK 4.10.0, NVActivityIndicatorView 5.1.1, ObjectMapper 3.5.3, opensslWrapper, PocketClientVoice, PocketDesignSystem, PocketInsurancesiOS, PocketMisComprasiOS, Popover 1.3.0, PushFeatureSDK 2.0.0, QMNative 1.202609.0, QMNativeSwiftUI 1.0, SantaLetter, SecureLogAPI 1.5.0, SFMCSDK 4.0.2, SimpleKeychain 1.1.0, SpreadsheetView 0.9.1, SwiftKeychainWrapper 4.0.1, TMXBehavioSec 1.0, TMXProfiling 1.0, TMXProfilingConnections 1.0, UPCarouselFlowLayout 1.1.2, WebWidget 0.5.2, WultraSSLPinning 1.4.0
 - **Firebase** (14): abseil, FBLPromises, Firebase, FirebaseAuth, FirebaseCore, FirebaseCoreInternal, FirebaseFirestore, FirebaseInstallations, FirebaseRemoteConfig, GoogleDataTransport, GoogleUtilities, gRPC, leveldb, nanopb
 - **Analytics** (9): AppsFlyerLib 1.0, FacebookAEM, FacebookCore, FBAEMKit 1.0, FBSDKCoreKit 1.0, FirebaseAnalytics 13.0.1, GoogleAppMeasurement 13.0.1, GoogleAppMeasurementIdentitySupport 13.0.1, MarketingCloudSDK 11.0.2
 - **UI and rendering** (7): FloatingPanel 2.8.6, Lottie 3.3.0, MaterialComponents 124.2.0, SDWebImage, SDWebImageSwiftUI, SnapKit 5.6.0, SwiftMessages 5.0.1
@@ -61,8 +61,13 @@ App Attest, App Groups, Apple Pay, Associated Domains (Universal Links), Backgro
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
+| 10.9.7 | 2026-12-04 |  | 93 | +1 / −0 | Yes | Yes | [10.9.7.json](10.9.7.json) |
 | 10.9.6 | 2026-11-22 |  | 92 | +0 / −0 | Yes | Yes | [10.9.6.json](10.9.6.json) |
 | 10.9.5 | 2026-11-14 |  | 92 |  | Yes | Yes | [10.9.5.json](10.9.5.json) |
+
+### SDK changes between versions
+
+- 10.9.6 → 10.9.7: added DynatraceSessionReplay
 
 ---
 

@@ -15,7 +15,7 @@
 | Bundle / package id | `com.google.android.googlequicksearchbox` |
 | Latest version | 17.28.32.ve.arm64 (analysed 2026-06-19) |
 | Versions tracked | 1 |
-| SDKs in latest version | 27 |
+| SDKs in latest version | 31 |
 | Languages | C/C++ (native), Java, Kotlin |
 | UI | Coil, Glide, Jetpack Compose, Lottie, Material Components |
 | Build | Gradle (inferred) |
@@ -29,10 +29,10 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/charts/apps/android/google-llc/google-dark.svg"><img alt="SDKs by category" src="../../../../assets/charts/apps/android/google-llc/google-light.svg"></picture>
 
-- **UI and rendering** (5): Coil, Glide, Jetpack Compose, Lottie, Material Components
-- **ML and AI** (3): ML Kit, ML Kit (barcode/vision), Mobile Vision
+- **UI and rendering** (7): Coil, Glide, Jetpack Compose, Litho, Lottie, Material Components, Yoga
+- **ML and AI** (4): ARCore, ML Kit, ML Kit (barcode/vision), Mobile Vision
+- **Ads** (3): Google Ad Manager, Google Mobile Ads (AdMob), Interactive Media Ads
 - **Networking** (3): Cronet, Cronet (Chromium net), Cronet (Google)
-- **Ads** (2): Google Ad Manager, Google Mobile Ads (AdMob)
 - **Analytics** (2): Firebase Analytics, Google App Measurement
 - **Firebase** (2): Firebase, Google Play services
 - **Maps and location** (2): Google Location, Google Maps
@@ -54,7 +54,7 @@ Advertising ID, Approximate location, Background location, Bluetooth, Bluetooth 
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
-| 17.28.32.ve.arm64 | 2026-06-19 |  | 27 |  | No | No | [17.28.32.ve.arm64.json](17.28.32.ve.arm64.json) |
+| 17.28.32.ve.arm64 | 2026-06-19 |  | 31 |  | No | No | [17.28.32.ve.arm64.json](17.28.32.ve.arm64.json) |
 
 ---
 

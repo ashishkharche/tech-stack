@@ -21,7 +21,7 @@
     "captured_at": "2026-06-19T04:33:17Z",
     "store_first_seen_at": null,
     "store_updated_at": null,
-    "exported_at": "2026-11-12T00:31:40Z"
+    "exported_at": "2026-12-04T21:11:22Z"
   },
   "source": {
     "kind": "static_binary_analysis",
@@ -36,7 +36,7 @@
     "stale": false
   },
   "stack": {
-    "sdk_count": 4,
+    "sdk_count": 5,
     "languages": [
       "C/C++ (native)",
       "Java"
@@ -46,6 +46,7 @@
       "Android Views (inferred)"
     ],
     "build_system": [
+      "Android Gradle Plugin 8.1.1",
       "Gradle (inferred)",
       "R8 / ProGuard (name obfuscation detected)"
     ],
@@ -64,7 +65,7 @@
       },
       {
         "name": "OkHttp",
-        "version": null,
+        "version": "3.12.11",
         "category": "networking",
         "confidence": "observed"
       },
@@ -72,6 +73,12 @@
         "name": "Room",
         "version": null,
         "category": "storage",
+        "confidence": "observed"
+      },
+      {
+        "name": "Jetpack Compose",
+        "version": null,
+        "category": "rendering",
         "confidence": "observed"
       }
     ],

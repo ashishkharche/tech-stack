@@ -15,10 +15,10 @@
 | Bundle / package id | `com.cbs.ott` |
 | Latest version | 16.12.0 (analysed 2026-06-23) |
 | Versions tracked | 1 |
-| SDKs in latest version | 24 |
+| SDKs in latest version | 29 |
 | Languages | C/C++ (native), Java, Kotlin |
 | UI | Glide, Jetpack Compose, Material Components |
-| Build | Gradle (inferred) |
+| Build | Android Gradle Plugin 9.1.0, Gradle (inferred) |
 | Minimum OS | API 28, targets API 36 |
 | Devices / ABIs | Android |
 | Capabilities | 4 |
@@ -29,19 +29,21 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/charts/apps/android/cbs-interactive-inc/paramount-com-cbs-ott-dark.svg"><img alt="SDKs by category" src="../../../../assets/charts/apps/android/cbs-interactive-inc/paramount-com-cbs-ott-light.svg"></picture>
 
-- **Analytics** (3): Adobe Experience Platform, comScore, Kochava
-- **Firebase** (3): Firebase, Google DataTransport, Google Play services
-- **Networking** (3): Ktor, OkHttp, Retrofit
+- **Analytics** (4): Adobe Experience Platform, comScore, Kochava, Play Install Referrer
+- **Firebase** (3): Firebase, Google DataTransport 3.1.9, Google Play services
+- **Networking** (3): Ktor, OkHttp 5.3.2, Retrofit
 - **UI and rendering** (3): Glide, Jetpack Compose, Material Components
+- **Storage** (3): DataStore, Okio, Room
+- **Ads** (2): Google Mobile Ads (AdMob), Interactive Media Ads
 - **Media** (2): Google Cast, Media3 (ExoPlayer)
 - **Messaging and push** (2): Braze, Firebase Messaging
-- **Storage** (2): Okio, Room
-- **Ads** (1): Google Mobile Ads (AdMob)
 - **Sign-in and auth** (1): Google Sign-In / Auth
 - **Crash and performance** (1): New Relic
-- **Maps and location** (1): Google Location
-- **Payments** (1): Google Play Billing
+- **Maps and location** (1): Google Location 21.3.0
+- **Payments** (1): Google Play Billing 7.0.0
 - **Privacy and consent** (1): OneTrust
+- **Reactive and async** (1): Kotlin Coroutines
+- **Serialization** (1): kotlinx.serialization
 
 <details>
 <summary>Capabilities (4)</summary>
@@ -54,7 +56,7 @@ Advertising ID, Foreground service, Microphone, Notifications
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
-| 16.12.0 | 2026-06-23 |  | 24 |  | No | No | [16.12.0.json](16.12.0.json) |
+| 16.12.0 | 2026-06-23 |  | 29 |  | No | No | [16.12.0.json](16.12.0.json) |
 
 ## Model-written summary
 

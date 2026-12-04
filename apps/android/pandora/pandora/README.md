@@ -56,12 +56,12 @@ Advertising ID, Bluetooth, Bluetooth (connect), Foreground service, Foreground s
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
-| 2611.3 | 2026-11-25 |  | 35 | +1 / −0 | No | No | [2611.3.json](2611.3.json) |
-| 2606.1 | 2026-06-19 |  | 34 |  | Yes | No | [2606.1.json](2606.1.json) |
+| 2611.3 | 2026-11-25 |  | 35 | +1 / −4 | No | No | [2611.3.json](2611.3.json) |
+| 2606.1 | 2026-06-19 |  | 38 |  | Yes | No | [2606.1.json](2606.1.json) |
 
 ### SDK changes between versions
 
-- 2606.1 → 2611.3: added Lottie
+- 2606.1 → 2611.3: added Lottie; removed kotlinx.serialization, Picasso, Play Install Referrer, Snap Creative Kit
 
 ---
 

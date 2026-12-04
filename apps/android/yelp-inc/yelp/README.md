@@ -13,13 +13,13 @@
 | Company | [Yelp, Inc](../../../../companies/yelp-inc.md) |
 | Store id | `com.yelp.android` |
 | Bundle / package id | `com.yelp.android` |
-| Latest version | 26.24.0-28262402 (analysed 2026-06-19) |
-| Versions tracked | 1 |
-| SDKs in latest version | 32 |
+| Latest version | 26.49.0-28264902 (analysed 2026-12-04) |
+| Versions tracked | 2 |
+| SDKs in latest version | 34 |
 | Languages | C/C++ (native), Java, Kotlin |
 | UI | Glide, Jetpack Compose, Lottie, Material Components |
 | Build | Gradle (inferred) |
-| Minimum OS | API 28, targets API 35 |
+| Minimum OS | API 28, targets API 36 |
 | Devices / ABIs | Android |
 | Capabilities | 11 |
 | Declares tracking | Yes |
@@ -34,12 +34,13 @@
 - **Firebase** (3): Firebase, Google DataTransport, Google Play services
 - **Reactive and async** (3): Kotlin Coroutines, RxJava, RxJava 3
 - **Sign-in and auth** (2): Credential Manager, Google Sign-In / Auth
+- **Crash and performance** (2): Bugsnag, OpenTelemetry
 - **Maps and location** (2): Google Location, Google Maps
 - **Messaging and push** (2): Braze, Firebase Messaging
 - **Networking** (2): OkHttp, Retrofit
 - **Storage** (2): DataStore, Room
 - **Ads** (1): Google Mobile Ads (AdMob)
-- **Crash and performance** (1): Bugsnag
+- **Anti-fraud and integrity** (1): Play Integrity
 - **Logging and diagnostics** (1): Chucker
 - **GraphQL** (1): Apollo GraphQL
 - **Media** (1): Media3 (ExoPlayer)
@@ -58,7 +59,12 @@ Advertising ID, Approximate location, Background location, Camera, Contacts (rea
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
-| 26.24.0-28262402 | 2026-06-19 |  | 32 |  | No | No | [26.24.0-28262402.json](26.24.0-28262402.json) |
+| 26.49.0-28264902 | 2026-12-04 |  | 34 | +2 / −7 | No | No | [26.49.0-28264902.json](26.49.0-28264902.json) |
+| 26.24.0-28262402 | 2026-06-19 |  | 39 |  | No | No | [26.24.0-28262402.json](26.24.0-28262402.json) |
+
+### SDK changes between versions
+
+- 26.24.0-28262402 → 26.49.0-28264902: added OpenTelemetry, Play Integrity; removed Brightcove, intellij-markdown, Koin, kotlinx.serialization, Okio, Play Install Referrer, PubNub
 
 ---
 

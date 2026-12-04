@@ -15,10 +15,10 @@
 | Bundle / package id | `com.zelle.fmattendance` |
 | Latest version | 1.0.1 (analysed 2026-06-19) |
 | Versions tracked | 1 |
-| SDKs in latest version | 14 |
+| SDKs in latest version | 15 |
 | Languages | C/C++ (native), Flutter / Dart, Java, Kotlin |
 | UI | Material Components |
-| Build | Gradle (inferred), R8 / ProGuard (name obfuscation detected) |
+| Build | Android Gradle Plugin 7.3.0, Gradle (inferred), R8 / ProGuard (name obfuscation detected) |
 | Minimum OS | API 23, targets API 34 |
 | Devices / ABIs | Android |
 | Capabilities | 6 |
@@ -29,12 +29,13 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/charts/apps/android/zelle-solutions/zelle-track-dark.svg"><img alt="SDKs by category" src="../../../../assets/charts/apps/android/zelle-solutions/zelle-track-light.svg"></picture>
 
-- **Sign-in and auth** (3): Credential Manager, Firebase Auth, Google Sign-In / Auth
+- **Sign-in and auth** (3): Credential Manager, Firebase Auth 23.0.0, Google Sign-In / Auth
 - **Firebase** (3): Firebase, Google DataTransport, Google Play services
-- **Analytics** (2): Firebase Analytics, Google App Measurement
-- **Anti-fraud and integrity** (2): Play Integrity, reCAPTCHA
-- **Maps and location** (2): Google Location, Google Maps
+- **Analytics** (2): Firebase Analytics 22.0.0, Google App Measurement
+- **Anti-fraud and integrity** (2): Play Integrity 1.2.0, reCAPTCHA 18.4.0
+- **Maps and location** (2): Google Location 21.2.0, Google Maps 18.2.0
 - **Messaging and push** (1): Firebase Messaging
+- **Reactive and async** (1): Kotlin Coroutines
 - **UI and rendering** (1): Material Components
 
 <details>
@@ -48,7 +49,7 @@ Advertising ID, Approximate location, Notifications, Precise location, Storage (
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
-| 1.0.1 | 2026-06-19 |  | 14 |  | Yes | No | [1.0.1.json](1.0.1.json) |
+| 1.0.1 | 2026-06-19 |  | 15 |  | Yes | No | [1.0.1.json](1.0.1.json) |
 
 ---
 

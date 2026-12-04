@@ -15,10 +15,10 @@
 | Bundle / package id | `com.main.gopuff` |
 | Latest version | 12.12.0 (analysed 2026-06-30) |
 | Versions tracked | 1 |
-| SDKs in latest version | 46 |
+| SDKs in latest version | 51 |
 | Languages | C/C++ (native), Java, Kotlin, React Native / JavaScript |
 | UI | Fresco, Glide, Jetpack Compose, Lottie, Material Components |
-| Build | Gradle (inferred), R8 / ProGuard (name obfuscation detected) |
+| Build | Android Gradle Plugin 8.13.0, Gradle (inferred), R8 / ProGuard (name obfuscation detected) |
 | Minimum OS | API 26, targets API 36 |
 | Devices / ABIs | Android |
 | Capabilities | 16 |
@@ -29,22 +29,23 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/charts/apps/android/gopuff/gopuff-dark.svg"><img alt="SDKs by category" src="../../../../assets/charts/apps/android/gopuff/gopuff-light.svg"></picture>
 
-- **UI and rendering** (9): AndroidSVG, FlashList, Fresco, Glide, Jetpack Compose, Lottie, Material Components, React Native Reanimated, react-native-svg
-- **Analytics** (6): Amplitude, AppsFlyer, Branch, Facebook SDK, Firebase Analytics, Google App Measurement
+- **UI and rendering** (11): AndroidSVG, FlashList, FrameAnimation, Fresco, Glide, Jetpack Compose, Lottie, Material Components, React Native Reanimated, react-native-svg, Yoga
+- **Analytics** (7): Amplitude, AppsFlyer, Branch, Facebook SDK, Firebase Analytics 23.0.0, Google App Measurement, Play Install Referrer
 - **Crash and performance** (4): Datadog, Datadog (native), Firebase Crashlytics, Firebase Performance
 - **Sign-in and auth** (3): Credential Manager, Facebook Login, Google Sign-In / Auth
 - **Firebase** (3): Firebase, Google DataTransport, Google Play services
 - **ML and AI** (3): ML Kit, TensorFlow, TensorFlow Lite
+- **Payments** (3): Braintree, Google Play Billing, Stripe
 - **Feature flags** (2): Firebase Remote Config, Split
-- **Maps and location** (2): Google Location, Google Maps
+- **Maps and location** (2): Google Location 21.3.0, Google Maps 19.1.0
 - **Messaging and push** (2): Braze, Firebase Messaging
-- **Networking** (2): axios, OkHttp
-- **Payments** (2): Braintree, Stripe
+- **Networking** (2): axios, OkHttp 4.12.0
 - **Reactive and async** (2): Kotlin Coroutines, RxJava
 - **Storage** (2): DataStore, Room
 - **Ads** (1): Google Mobile Ads (AdMob)
-- **Anti-fraud and integrity** (1): Play Integrity
+- **Anti-fraud and integrity** (1): Play Integrity 1.6.0
 - **Media** (1): Media3 (ExoPlayer)
+- **Serialization** (1): kotlinx.serialization
 - **Social** (1): Facebook Share
 
 <details>
@@ -58,7 +59,7 @@ Advertising ID, Approximate location, Biometric auth, Bluetooth, Bluetooth (conn
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
-| 12.12.0 | 2026-06-30 |  | 46 |  | Yes | No | [12.12.0.json](12.12.0.json) |
+| 12.12.0 | 2026-06-30 |  | 51 |  | Yes | No | [12.12.0.json](12.12.0.json) |
 
 ## Model-written summary
 

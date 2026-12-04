@@ -4,18 +4,18 @@
 
 The company name is the developer name on the store listing.
 
-**2** apps (0 iOS, 2 Android) · **2** versions · **43** distinct SDKs across their latest versions
+**2** apps (0 iOS, 2 Android) · **2** versions · **51** distinct SDKs across their latest versions
 
 <table>
-<tr><td align="center" valign="top" width="16%"><a href="../apps/android/amazon-mobile-llc/amazon-shopping/README.md"><img src="../assets/icons/android/com.amazon.mShop.android.shopping.png" width="56" height="56" alt="Amazon Shopping icon"></a><br><a href="../apps/android/amazon-mobile-llc/amazon-shopping/README.md"><sub><b>Amazon Shopping</b></sub></a><br><sub>Android · 39 SDKs</sub></td><td align="center" valign="top" width="16%"><a href="../apps/android/amazon-mobile-llc/prime-video/README.md"><img src="../assets/icons/android/com.amazon.avod.thirdpartyclient.png" width="56" height="56" alt="Prime Video icon"></a><br><a href="../apps/android/amazon-mobile-llc/prime-video/README.md"><sub><b>Prime Video</b></sub></a><br><sub>Android · 29 SDKs</sub></td></tr>
+<tr><td align="center" valign="top" width="16%"><a href="../apps/android/amazon-mobile-llc/amazon-shopping/README.md"><img src="../assets/icons/android/com.amazon.mShop.android.shopping.png" width="56" height="56" alt="Amazon Shopping icon"></a><br><a href="../apps/android/amazon-mobile-llc/amazon-shopping/README.md"><sub><b>Amazon Shopping</b></sub></a><br><sub>Android · 47 SDKs</sub></td><td align="center" valign="top" width="16%"><a href="../apps/android/amazon-mobile-llc/prime-video/README.md"><img src="../assets/icons/android/com.amazon.avod.thirdpartyclient.png" width="56" height="56" alt="Prime Video icon"></a><br><a href="../apps/android/amazon-mobile-llc/prime-video/README.md"><sub><b>Prime Video</b></sub></a><br><sub>Android · 32 SDKs</sub></td></tr>
 </table>
 
 ## Apps
 
 | | App | Platform | Versions | Latest | Analysed | SDKs | Tracked |
 |---|---|---|---|---|---|---|---|
-| <img src="../assets/icons/android/com.amazon.mShop.android.shopping.png" width="20" height="20" alt="Amazon Shopping icon"> | [Amazon Shopping](../apps/android/amazon-mobile-llc/amazon-shopping/README.md) | Android | 1 | 32.11.0.100 | 2026-06-23 | 39 | No |
-| <img src="../assets/icons/android/com.amazon.avod.thirdpartyclient.png" width="20" height="20" alt="Prime Video icon"> | [Prime Video](../apps/android/amazon-mobile-llc/prime-video/README.md) | Android | 1 | 3.0.456.747 | 2026-06-23 | 29 | No |
+| <img src="../assets/icons/android/com.amazon.mShop.android.shopping.png" width="20" height="20" alt="Amazon Shopping icon"> | [Amazon Shopping](../apps/android/amazon-mobile-llc/amazon-shopping/README.md) | Android | 1 | 32.11.0.100 | 2026-06-23 | 47 | No |
+| <img src="../assets/icons/android/com.amazon.avod.thirdpartyclient.png" width="20" height="20" alt="Prime Video icon"> | [Prime Video](../apps/android/amazon-mobile-llc/prime-video/README.md) | Android | 1 | 3.0.456.747 | 2026-06-23 | 32 | No |
 
 ## SDKs by category
 
@@ -27,6 +27,7 @@ Counted across the latest version of each app.
 
 | SDK | Apps |
 |---|---|
+| Amazon Ads | 2 of 2 |
 | AWS SDK | 2 of 2 |
 | Bugsnag | 2 of 2 |
 | Coil | 2 of 2 |
@@ -44,9 +45,8 @@ Counted across the latest version of each app.
 | Google Sign-In / Auth | 2 of 2 |
 | Jetpack Compose | 2 of 2 |
 | Kotlin Coroutines | 2 of 2 |
+| kotlinx.serialization | 2 of 2 |
 | Lottie | 2 of 2 |
-| Material Components | 2 of 2 |
-| Media3 (ExoPlayer) | 2 of 2 |
 
 ---
 

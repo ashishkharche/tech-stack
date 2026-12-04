@@ -4,17 +4,17 @@
 
 The company name is the developer name on the store listing.
 
-**1** apps (0 iOS, 1 Android) · **1** versions · **25** distinct SDKs across their latest versions
+**1** apps (0 iOS, 1 Android) · **1** versions · **29** distinct SDKs across their latest versions
 
 <table>
-<tr><td align="center" valign="top" width="16%"><a href="../apps/android/marriott-international/marriott-bonvoy/README.md"><img src="../assets/icons/android/com.marriott.mrt.png" width="56" height="56" alt="Marriott Bonvoy icon"></a><br><a href="../apps/android/marriott-international/marriott-bonvoy/README.md"><sub><b>Marriott Bonvoy</b></sub></a><br><sub>Android · 25 SDKs</sub></td></tr>
+<tr><td align="center" valign="top" width="16%"><a href="../apps/android/marriott-international/marriott-bonvoy/README.md"><img src="../assets/icons/android/com.marriott.mrt.png" width="56" height="56" alt="Marriott Bonvoy icon"></a><br><a href="../apps/android/marriott-international/marriott-bonvoy/README.md"><sub><b>Marriott Bonvoy</b></sub></a><br><sub>Android · 29 SDKs</sub></td></tr>
 </table>
 
 ## Apps
 
 | | App | Platform | Versions | Latest | Analysed | SDKs | Tracked |
 |---|---|---|---|---|---|---|---|
-| <img src="../assets/icons/android/com.marriott.mrt.png" width="20" height="20" alt="Marriott Bonvoy icon"> | [Marriott Bonvoy: Book Hotels](../apps/android/marriott-international/marriott-bonvoy/README.md) | Android | 1 | 10.68.0 | 2026-06-28 | 25 | No |
+| <img src="../assets/icons/android/com.marriott.mrt.png" width="20" height="20" alt="Marriott Bonvoy icon"> | [Marriott Bonvoy: Book Hotels](../apps/android/marriott-international/marriott-bonvoy/README.md) | Android | 1 | 10.68.0 | 2026-06-28 | 29 | No |
 
 ## SDKs by category
 

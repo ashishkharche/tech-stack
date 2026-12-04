@@ -21,7 +21,7 @@
     "captured_at": "2026-06-19T04:33:08Z",
     "store_first_seen_at": null,
     "store_updated_at": null,
-    "exported_at": "2026-11-12T00:31:40Z"
+    "exported_at": "2026-12-04T21:11:22Z"
   },
   "source": {
     "kind": "static_binary_analysis",
@@ -36,7 +36,7 @@
     "stale": false
   },
   "stack": {
-    "sdk_count": 25,
+    "sdk_count": 28,
     "languages": [
       "C/C++ (native)",
       "Java",
@@ -55,7 +55,7 @@
     "sdks": [
       {
         "name": "Google Play Billing",
-        "version": null,
+        "version": "7.1.1",
         "category": "payments",
         "confidence": "observed"
       },
@@ -91,13 +91,13 @@
       },
       {
         "name": "Google Location",
-        "version": null,
+        "version": "18.0.0",
         "category": "maps",
         "confidence": "observed"
       },
       {
         "name": "Google Maps",
-        "version": null,
+        "version": "18.2.0",
         "category": "maps",
         "confidence": "observed"
       },
@@ -138,6 +138,12 @@
         "confidence": "observed"
       },
       {
+        "name": "kotlinx.serialization",
+        "version": null,
+        "category": "serialization",
+        "confidence": "observed"
+      },
+      {
         "name": "Firebase",
         "version": null,
         "category": "firebase",
@@ -145,7 +151,7 @@
       },
       {
         "name": "Google DataTransport",
-        "version": null,
+        "version": "3.1.8",
         "category": "firebase",
         "confidence": "observed"
       },
@@ -174,6 +180,12 @@
         "confidence": "observed"
       },
       {
+        "name": "Litho",
+        "version": null,
+        "category": "rendering",
+        "confidence": "observed"
+      },
+      {
         "name": "Lottie",
         "version": null,
         "category": "rendering",
@@ -186,6 +198,12 @@
         "confidence": "observed"
       },
       {
+        "name": "Yoga",
+        "version": null,
+        "category": "rendering",
+        "confidence": "observed"
+      },
+      {
         "name": "WebRTC",
         "version": null,
         "category": "voice",
@@ -193,13 +211,13 @@
       },
       {
         "name": "Play Integrity",
-        "version": null,
+        "version": "1.4.0",
         "category": "anti_fraud",
         "confidence": "observed"
       },
       {
         "name": "reCAPTCHA",
-        "version": null,
+        "version": "18.4.0",
         "category": "anti_fraud",
         "confidence": "observed"
       }

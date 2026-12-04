@@ -15,10 +15,10 @@
 | Bundle / package id | `com.classdojo.android` |
 | Latest version | 8.59.0 (analysed 2026-06-19) |
 | Versions tracked | 1 |
-| SDKs in latest version | 47 |
+| SDKs in latest version | 51 |
 | Languages | C/C++ (native), Java, Kotlin, React Native / JavaScript |
 | UI | Coil, Fresco, Jetpack Compose, Lottie, Material Components |
-| Build | Gradle (inferred), R8 / ProGuard (name obfuscation detected) |
+| Build | Android Gradle Plugin 8.11.0, Gradle (inferred), R8 / ProGuard (name obfuscation detected) |
 | Minimum OS | API 26, targets API 36 |
 | Devices / ABIs | Android |
 | Capabilities | 7 |
@@ -29,23 +29,24 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/charts/apps/android/classdojo/classdojo-dark.svg"><img alt="SDKs by category" src="../../../../assets/charts/apps/android/classdojo/classdojo-light.svg"></picture>
 
-- **UI and rendering** (8): AndroidSVG, Coil, Fresco, Jetpack Compose, Lottie, Material Components, React Native Reanimated, react-native-svg
-- **Analytics** (6): Amplitude, AppsFlyer, Branch, Firebase Analytics, Google App Measurement, Mixpanel
+- **UI and rendering** (9): AndroidSVG, Coil, Fresco, Jetpack Compose, Lottie, Material Components, React Native Reanimated, react-native-svg, Yoga
+- **Analytics** (6): Amplitude, AppsFlyer, Branch, Firebase Analytics 23.0.0, Google App Measurement, Mixpanel
 - **Crash and performance** (6): Datadog, Datadog (native), Firebase Crashlytics, Firebase Performance, Sentry, Sentry (native)
-- **Networking** (4): Ktor, OkHttp, Retrofit, TanStack Query
+- **Networking** (4): Ktor, OkHttp 4.12.0, Retrofit, TanStack Query
+- **Storage** (4): DataStore, Okio, Realm, Room
 - **Firebase** (3): Firebase, Google DataTransport, Google Play services
-- **Payments** (3): Google Play Billing, RevenueCat, Stripe
-- **Storage** (3): DataStore, Realm, Room
+- **Payments** (3): Google Play Billing 8.0.0, RevenueCat, Stripe
+- **Ads** (2): Google Mobile Ads (AdMob), Interactive Media Ads
 - **Architecture** (2): CodePush, Redux
 - **Feature flags** (2): Firebase Remote Config, Statsig
-- **Maps and location** (2): Google Location, Google Maps
+- **Maps and location** (2): Google Location 19.0.0, Google Maps 18.0.2
 - **Reactive and async** (2): Kotlin Coroutines, RxJava
-- **Ads** (1): Google Mobile Ads (AdMob)
-- **Anti-fraud and integrity** (1): Play Integrity
+- **Anti-fraud and integrity** (1): Play Integrity 1.4.0
 - **Sign-in and auth** (1): Google Sign-In / Auth
 - **Media** (1): Media3 (ExoPlayer)
 - **Messaging and push** (1): Firebase Messaging
 - **ML and AI** (1): ML Kit
+- **Serialization** (1): kotlinx.serialization
 
 <details>
 <summary>Capabilities (7)</summary>
@@ -58,7 +59,7 @@ Biometric auth, Camera, Foreground service, Microphone, Notifications, Storage (
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
-| 8.59.0 | 2026-06-19 |  | 47 |  | Yes | No | [8.59.0.json](8.59.0.json) |
+| 8.59.0 | 2026-06-19 |  | 51 |  | Yes | No | [8.59.0.json](8.59.0.json) |
 
 ---
 

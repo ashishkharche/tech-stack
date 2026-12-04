@@ -15,13 +15,13 @@
       "unknown": false
     }
   },
-  "version": "9.1.52.1394",
+  "version": "9.2.4.2659",
   "public_store_build": true,
   "dates": {
-    "captured_at": "2026-06-23T03:59:47Z",
+    "captured_at": "2026-12-02T19:29:15Z",
     "store_first_seen_at": null,
     "store_updated_at": null,
-    "exported_at": "2026-11-12T00:31:40Z"
+    "exported_at": "2026-12-04T21:11:22Z"
   },
   "source": {
     "kind": "static_binary_analysis",
@@ -36,7 +36,7 @@
     "stale": false
   },
   "stack": {
-    "sdk_count": 35,
+    "sdk_count": 38,
     "languages": [
       "C/C++ (native)",
       "Java",
@@ -47,7 +47,8 @@
       "Coil",
       "Jetpack Compose",
       "Lottie",
-      "Material Components"
+      "Material Components",
+      "Rive"
     ],
     "build_system": [
       "Gradle (inferred)"
@@ -78,6 +79,18 @@
         "confidence": "observed"
       },
       {
+        "name": "Google App Measurement",
+        "version": null,
+        "category": "analytics",
+        "confidence": "observed"
+      },
+      {
+        "name": "Play Install Referrer",
+        "version": null,
+        "category": "analytics",
+        "confidence": "observed"
+      },
+      {
         "name": "Google Mobile Ads (AdMob)",
         "version": null,
         "category": "ads",
@@ -91,13 +104,13 @@
       },
       {
         "name": "Firebase Crashlytics",
-        "version": null,
+        "version": "19.3.0",
         "category": "crash_perf",
         "confidence": "observed"
       },
       {
         "name": "Google Play Billing",
-        "version": null,
+        "version": "8.3.0",
         "category": "payments",
         "confidence": "observed"
       },
@@ -127,12 +140,18 @@
       },
       {
         "name": "OkHttp",
-        "version": null,
+        "version": "5.5.1",
         "category": "networking",
         "confidence": "observed"
       },
       {
         "name": "Retrofit",
+        "version": null,
+        "category": "networking",
+        "confidence": "observed"
+      },
+      {
+        "name": "Volley",
         "version": null,
         "category": "networking",
         "confidence": "observed"
@@ -145,7 +164,7 @@
       },
       {
         "name": "Google Maps",
-        "version": null,
+        "version": "18.1.0",
         "category": "maps",
         "confidence": "observed"
       },
@@ -163,18 +182,6 @@
       },
       {
         "name": "ML Kit",
-        "version": null,
-        "category": "ml_ai",
-        "confidence": "observed"
-      },
-      {
-        "name": "TensorFlow",
-        "version": null,
-        "category": "ml_ai",
-        "confidence": "observed"
-      },
-      {
-        "name": "TensorFlow Lite",
         "version": null,
         "category": "ml_ai",
         "confidence": "observed"
@@ -210,6 +217,12 @@
         "confidence": "observed"
       },
       {
+        "name": "kotlinx.serialization",
+        "version": null,
+        "category": "serialization",
+        "confidence": "observed"
+      },
+      {
         "name": "Firebase",
         "version": null,
         "category": "firebase",
@@ -217,7 +230,7 @@
       },
       {
         "name": "Google DataTransport",
-        "version": null,
+        "version": "3.3.0",
         "category": "firebase",
         "confidence": "observed"
       },
@@ -252,14 +265,20 @@
         "confidence": "observed"
       },
       {
-        "name": "Play Integrity",
+        "name": "Rive",
         "version": null,
+        "category": "rendering",
+        "confidence": "observed"
+      },
+      {
+        "name": "Play Integrity",
+        "version": "1.4.0",
         "category": "anti_fraud",
         "confidence": "observed"
       },
       {
         "name": "reCAPTCHA",
-        "version": null,
+        "version": "18.9.3",
         "category": "anti_fraud",
         "confidence": "observed"
       }
@@ -267,17 +286,14 @@
     "platform": {
       "min_os": "Android API 24",
       "min_sdk": "24",
-      "target_sdk": "36",
+      "target_sdk": "37",
       "build_sdk": null,
       "xcode": null,
       "device_families": [
         "Android"
       ],
       "abis": [
-        "arm64-v8a",
-        "armeabi-v7a",
-        "x86",
-        "x86_64"
+        "armeabi-v7a"
       ],
       "localization_count": null
     },
@@ -291,6 +307,8 @@
       "Foreground service",
       "Foreground service: media playback",
       "Media: audio",
+      "Media: images",
+      "Media: video",
       "Microphone",
       "NFC",
       "Notifications",
@@ -333,6 +351,9 @@
         "android.permission.POST_NOTIFICATIONS",
         "android.permission.READ_EXTERNAL_STORAGE",
         "android.permission.READ_MEDIA_AUDIO",
+        "android.permission.READ_MEDIA_IMAGES",
+        "android.permission.READ_MEDIA_VIDEO",
+        "android.permission.READ_MEDIA_VISUAL_USER_SELECTED",
         "android.permission.READ_PHONE_STATE",
         "android.permission.RECEIVE_BOOT_COMPLETED",
         "android.permission.RECORD_AUDIO",

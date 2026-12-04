@@ -13,9 +13,9 @@
 | Company | [Pizza Hut Inc](../../../../companies/pizza-hut-inc.md) |
 | Store id | `com.yum.pizzahut` |
 | Bundle / package id | `com.yum.pizzahut` |
-| Latest version | 6.1.10 (analysed 2026-06-19) |
-| Versions tracked | 1 |
-| SDKs in latest version | 45 |
+| Latest version | 6.1.18 (analysed 2026-12-04) |
+| Versions tracked | 2 |
+| SDKs in latest version | 40 |
 | Languages | C/C++ (native), Java, Kotlin, React Native / JavaScript |
 | UI | Coil, Fresco, Glide, Jetpack Compose, Material Components |
 | Build | Gradle (inferred), R8 / ProGuard (name obfuscation detected) |
@@ -30,20 +30,18 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/charts/apps/android/pizza-hut-inc/pizza-hut-dark.svg"><img alt="SDKs by category" src="../../../../assets/charts/apps/android/pizza-hut-inc/pizza-hut-light.svg"></picture>
 
 - **UI and rendering** (9): AndroidSVG, Coil, FlashList, Fresco, Glide, Jetpack Compose, Material Components, React Native Reanimated, react-native-svg
-- **Analytics** (7): Amplitude, AppsFlyer, Branch, Firebase Analytics, FullStory, Google App Measurement, Medallia
+- **Analytics** (6): Amplitude, AppsFlyer, Branch, Firebase Analytics, FullStory, Google App Measurement
 - **Networking** (4): axios, OkHttp, Retrofit, TanStack Query
+- **Crash and performance** (3): Datadog, Datadog (native), Firebase Crashlytics
 - **Firebase** (3): Firebase, Google DataTransport, Google Play services
 - **Storage** (3): DataStore, Okio, Room
-- **Architecture** (2): MobX, Redux
-- **Sign-in and auth** (2): AppAuth, Google Sign-In / Auth
-- **Crash and performance** (2): Datadog, Firebase Crashlytics
 - **Maps and location** (2): Google Location, Google Maps
 - **Messaging and push** (2): Braze, Firebase Messaging
-- **ML and AI** (2): ML Kit, ML Kit (barcode/vision)
 - **Reactive and async** (2): Kotlin Coroutines, RxJava
 - **Anti-fraud and integrity** (1): Play Integrity
+- **Architecture** (1): Redux
+- **Sign-in and auth** (1): Google Sign-In / Auth
 - **Feature flags** (1): Firebase Remote Config
-- **GraphQL** (1): Apollo GraphQL
 - **Media** (1): Media3 (ExoPlayer)
 - **Payments** (1): Braintree
 
@@ -58,13 +56,12 @@ Advertising ID, Approximate location, Biometric auth, Draw over other apps, Fing
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
-| 6.1.10 | 2026-06-19 |  | 45 |  | Yes | No | [6.1.10.json](6.1.10.json) |
+| 6.1.18 | 2026-12-04 |  | 40 | +1 / −13 | Yes | No | [6.1.18.json](6.1.18.json) |
+| 6.1.10 | 2026-06-19 |  | 52 |  | Yes | No | [6.1.10.json](6.1.10.json) |
 
-## Model-written summary
+### SDK changes between versions
 
-> Android app with React Native (Hermes) + Jetpack Compose, on-device ML barcode scanning, Braintree payments, Braze/Firebase analytics, and root detection
-
-<sub>Written by a language model from the detected signals (`inferred[]`). It is commentary, not measurement.</sub>
+- 6.1.10 → 6.1.18: added Datadog (native); removed Apollo GraphQL, AppAuth, FrameAnimation, Google Play Billing, Koin, kotlinx.serialization, MapLibre, Medallia, ML Kit, ML Kit (barcode/vision), MobX, Play Install Referrer, Yoga
 
 ---
 

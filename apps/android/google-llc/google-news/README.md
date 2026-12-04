@@ -15,7 +15,7 @@
 | Bundle / package id | `com.google.android.apps.magazines` |
 | Latest version | 5.159.0.914722252 (analysed 2026-06-19) |
 | Versions tracked | 1 |
-| SDKs in latest version | 21 |
+| SDKs in latest version | 23 |
 | Languages | C/C++ (native), Java, Kotlin |
 | UI | Coil, Glide, Jetpack Compose, Lottie, Material Components |
 | Build | Gradle (inferred) |
@@ -30,16 +30,16 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/charts/apps/android/google-llc/google-news-dark.svg"><img alt="SDKs by category" src="../../../../assets/charts/apps/android/google-llc/google-news-light.svg"></picture>
 
 - **UI and rendering** (5): Coil, Glide, Jetpack Compose, Lottie, Material Components
+- **Ads** (3): Google Ad Manager, Google Mobile Ads (AdMob), Interactive Media Ads
 - **Analytics** (3): Firebase Analytics, Google Analytics (legacy), Google App Measurement
-- **Ads** (2): Google Ad Manager, Google Mobile Ads (AdMob)
 - **Firebase** (2): Firebase, Google Play services
 - **Maps and location** (2): Google Location, Google Maps
 - **Networking** (2): Cronet, Cronet (Google)
+- **Storage** (2): DataStore, Room
 - **Sign-in and auth** (1): Google Sign-In / Auth
 - **Media** (1): Media3 (ExoPlayer)
 - **Messaging and push** (1): Firebase Messaging
 - **Reactive and async** (1): Kotlin Coroutines
-- **Storage** (1): Room
 
 <details>
 <summary>Capabilities (5)</summary>
@@ -52,7 +52,7 @@ Advertising ID, Approximate location, Foreground service, Foreground service: me
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
-| 5.159.0.914722252 | 2026-06-19 |  | 21 |  | No | No | [5.159.0.914722252.json](5.159.0.914722252.json) |
+| 5.159.0.914722252 | 2026-06-19 |  | 23 |  | No | No | [5.159.0.914722252.json](5.159.0.914722252.json) |
 
 ## Model-written summary
 

@@ -21,7 +21,7 @@
     "captured_at": "2026-06-19T04:33:08Z",
     "store_first_seen_at": null,
     "store_updated_at": null,
-    "exported_at": "2026-11-01T19:16:22Z"
+    "exported_at": "2026-12-04T21:11:22Z"
   },
   "source": {
     "kind": "static_binary_analysis",
@@ -36,7 +36,7 @@
     "stale": false
   },
   "stack": {
-    "sdk_count": 32,
+    "sdk_count": 39,
     "languages": [
       "C/C++ (native)",
       "Java",
@@ -50,6 +50,7 @@
       "Material Components"
     ],
     "build_system": [
+      "Android Gradle Plugin 8.7.3",
       "Gradle (inferred)"
     ],
     "sdks": [
@@ -67,7 +68,7 @@
       },
       {
         "name": "Firebase Analytics",
-        "version": null,
+        "version": "22.1.2",
         "category": "analytics",
         "confidence": "observed"
       },
@@ -78,8 +79,14 @@
         "confidence": "observed"
       },
       {
-        "name": "Google Mobile Ads (AdMob)",
+        "name": "Play Install Referrer",
         "version": null,
+        "category": "analytics",
+        "confidence": "observed"
+      },
+      {
+        "name": "Google Mobile Ads (AdMob)",
+        "version": "16.0.0",
         "category": "ads",
         "confidence": "observed"
       },
@@ -115,7 +122,7 @@
       },
       {
         "name": "OkHttp",
-        "version": null,
+        "version": "4.12.0",
         "category": "networking",
         "confidence": "observed"
       },
@@ -144,15 +151,27 @@
         "confidence": "observed"
       },
       {
-        "name": "Google Location",
+        "name": "PubNub",
         "version": null,
+        "category": "messaging",
+        "confidence": "observed"
+      },
+      {
+        "name": "Google Location",
+        "version": "21.0.1",
         "category": "maps",
         "confidence": "observed"
       },
       {
         "name": "Google Maps",
-        "version": null,
+        "version": "18.1.0",
         "category": "maps",
+        "confidence": "observed"
+      },
+      {
+        "name": "Brightcove",
+        "version": null,
+        "category": "media",
         "confidence": "observed"
       },
       {
@@ -192,9 +211,21 @@
         "confidence": "observed"
       },
       {
+        "name": "Okio",
+        "version": null,
+        "category": "storage",
+        "confidence": "observed"
+      },
+      {
         "name": "Room",
         "version": null,
         "category": "storage",
+        "confidence": "observed"
+      },
+      {
+        "name": "kotlinx.serialization",
+        "version": null,
+        "category": "serialization",
         "confidence": "observed"
       },
       {
@@ -205,7 +236,7 @@
       },
       {
         "name": "Google DataTransport",
-        "version": null,
+        "version": "3.1.9",
         "category": "firebase",
         "confidence": "observed"
       },
@@ -217,6 +248,12 @@
       },
       {
         "name": "Glide",
+        "version": null,
+        "category": "rendering",
+        "confidence": "observed"
+      },
+      {
+        "name": "intellij-markdown",
         "version": null,
         "category": "rendering",
         "confidence": "observed"
@@ -243,6 +280,12 @@
         "name": "Chucker",
         "version": null,
         "category": "debugging",
+        "confidence": "observed"
+      },
+      {
+        "name": "Koin",
+        "version": null,
+        "category": "architecture",
         "confidence": "observed"
       }
     ],

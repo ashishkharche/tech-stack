@@ -15,10 +15,10 @@
 | Bundle / package id | `com.mercari.global` |
 | Latest version | 1.49.0 (analysed 2026-06-19) |
 | Versions tracked | 1 |
-| SDKs in latest version | 22 |
+| SDKs in latest version | 26 |
 | Languages | C/C++ (native), Java, Kotlin |
 | UI | Coil, Jetpack Compose, Material Components |
-| Build | Gradle (inferred), R8 / ProGuard (name obfuscation detected) |
+| Build | Android Gradle Plugin 9.0.0, Gradle (inferred), R8 / ProGuard (name obfuscation detected) |
 | Minimum OS | API 32, targets API 35 |
 | Devices / ABIs | Android |
 | Capabilities | 4 |
@@ -29,18 +29,20 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/charts/apps/android/mercari-inc/mercari-japan-dark.svg"><img alt="SDKs by category" src="../../../../assets/charts/apps/android/mercari-inc/mercari-japan-light.svg"></picture>
 
-- **Analytics** (3): AppsFlyer, Firebase Analytics, Google App Measurement
-- **Crash and performance** (3): Datadog, Firebase Crashlytics, Firebase Performance
-- **Firebase** (3): Firebase, Google DataTransport, Google Play services
+- **Analytics** (4): AppsFlyer, Firebase Analytics 23.0.0, Google App Measurement, Play Install Referrer
+- **Crash and performance** (3): Datadog, Firebase Crashlytics 20.0.3, Firebase Performance
+- **Firebase** (3): Firebase, Google DataTransport 3.3.0, Google Play services
 - **UI and rendering** (3): Coil, Jetpack Compose, Material Components
-- **Networking** (2): OkHttp, Retrofit
-- **Storage** (2): DataStore, Room
-- **Anti-fraud and integrity** (1): Play Integrity
+- **Storage** (3): DataStore, Okio, Room
+- **Networking** (2): OkHttp 5.3.2, Retrofit
+- **Anti-fraud and integrity** (1): Play Integrity 1.3.0
 - **Sign-in and auth** (1): Google Sign-In / Auth
 - **Feature flags** (1): Firebase Remote Config
 - **Media** (1): Media3 (ExoPlayer)
 - **Messaging and push** (1): Firebase Messaging
+- **Payments** (1): Google Play Billing
 - **Reactive and async** (1): Kotlin Coroutines
+- **Serialization** (1): kotlinx.serialization
 
 <details>
 <summary>Capabilities (4)</summary>
@@ -53,7 +55,7 @@ Advertising ID, Camera, Foreground service, Notifications
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
-| 1.49.0 | 2026-06-19 |  | 22 |  | Yes | No | [1.49.0.json](1.49.0.json) |
+| 1.49.0 | 2026-06-19 |  | 26 |  | Yes | No | [1.49.0.json](1.49.0.json) |
 
 ## Model-written summary
 

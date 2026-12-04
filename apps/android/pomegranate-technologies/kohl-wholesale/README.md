@@ -15,10 +15,10 @@
 | Bundle / package id | `com.usepepper.kohlwholesaleapp` |
 | Latest version | 1.21.33 (analysed 2026-06-19) |
 | Versions tracked | 1 |
-| SDKs in latest version | 40 |
+| SDKs in latest version | 45 |
 | Languages | C/C++ (native), Java, Kotlin, React Native / JavaScript |
 | UI | Coil, Fresco, Glide, Jetpack Compose, Lottie, Material Components |
-| Build | Gradle (inferred) |
+| Build | Android Gradle Plugin 8.8.2, Gradle (inferred) |
 | Minimum OS | API 24, targets API 35 |
 | Devices / ABIs | Android |
 | Capabilities | 20 |
@@ -29,21 +29,22 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/charts/apps/android/pomegranate-technologies/kohl-wholesale-dark.svg"><img alt="SDKs by category" src="../../../../assets/charts/apps/android/pomegranate-technologies/kohl-wholesale-light.svg"></picture>
 
-- **UI and rendering** (10): AndroidSVG, Coil, FlashList, Fresco, Glide, Jetpack Compose, Lottie, Material Components, React Native Reanimated, react-native-svg
-- **Analytics** (4): Amplitude, Branch, Firebase Analytics, Segment
+- **UI and rendering** (12): AndroidSVG, Coil, FlashList, FrameAnimation, Fresco, Glide, Jetpack Compose, Lottie, Material Components, React Native Reanimated, react-native-svg, Yoga
+- **Analytics** (5): Amplitude, Branch, Firebase Analytics, Play Install Referrer, Segment
 - **Storage** (4): MMKV, Okio, Realm, Room
 - **Firebase** (3): Firebase, Google DataTransport, Google Play services
 - **ML and AI** (3): ML Kit, ML Kit (barcode/vision), TensorFlow Lite
-- **Networking** (3): OkHttp, Retrofit, TanStack Query
+- **Networking** (3): OkHttp 4.12.0, Retrofit, TanStack Query
+- **Architecture** (2): Koin, Redux
 - **Crash and performance** (2): Sentry, Sentry (native)
-- **Maps and location** (2): Google Location, Google Maps
+- **Maps and location** (2): Google Location 21.0.1, Google Maps 18.2.0
 - **Media** (2): ExoPlayer, Media3 (ExoPlayer)
 - **Messaging and push** (2): Firebase Messaging, Intercom
-- **Architecture** (1): Redux
 - **Sign-in and auth** (1): Google Sign-In / Auth
 - **AWS** (1): AWS SDK
 - **GraphQL** (1): Apollo GraphQL
 - **Reactive and async** (1): Kotlin Coroutines
+- **Serialization** (1): kotlinx.serialization
 
 <details>
 <summary>Capabilities (20)</summary>
@@ -56,7 +57,7 @@ Approximate location, Biometric auth, Bluetooth, Bluetooth (connect), Bluetooth 
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
-| 1.21.33 | 2026-06-19 |  | 40 |  | No | No | [1.21.33.json](1.21.33.json) |
+| 1.21.33 | 2026-06-19 |  | 45 |  | No | No | [1.21.33.json](1.21.33.json) |
 
 ---
 

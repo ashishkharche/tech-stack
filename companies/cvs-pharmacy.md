@@ -4,17 +4,17 @@
 
 The company name is the developer name on the store listing.
 
-**1** apps (0 iOS, 1 Android) · **1** versions · **23** distinct SDKs across their latest versions
+**1** apps (0 iOS, 1 Android) · **1** versions · **26** distinct SDKs across their latest versions
 
 <table>
-<tr><td align="center" valign="top" width="16%"><a href="../apps/android/cvs-pharmacy/cvs-specialty/README.md"><img src="../assets/icons/android/com.cvshealth.specialtyrx.png" width="56" height="56" alt="CVS Specialty icon"></a><br><a href="../apps/android/cvs-pharmacy/cvs-specialty/README.md"><sub><b>CVS Specialty</b></sub></a><br><sub>Android · 23 SDKs</sub></td></tr>
+<tr><td align="center" valign="top" width="16%"><a href="../apps/android/cvs-pharmacy/cvs-specialty/README.md"><img src="../assets/icons/android/com.cvshealth.specialtyrx.png" width="56" height="56" alt="CVS Specialty icon"></a><br><a href="../apps/android/cvs-pharmacy/cvs-specialty/README.md"><sub><b>CVS Specialty</b></sub></a><br><sub>Android · 26 SDKs</sub></td></tr>
 </table>
 
 ## Apps
 
 | | App | Platform | Versions | Latest | Analysed | SDKs | Tracked |
 |---|---|---|---|---|---|---|---|
-| <img src="../assets/icons/android/com.cvshealth.specialtyrx.png" width="20" height="20" alt="CVS Specialty icon"> | [CVS Specialty](../apps/android/cvs-pharmacy/cvs-specialty/README.md) | Android | 1 | 2.82 | 2026-06-19 | 23 | No |
+| <img src="../assets/icons/android/com.cvshealth.specialtyrx.png" width="20" height="20" alt="CVS Specialty icon"> | [CVS Specialty](../apps/android/cvs-pharmacy/cvs-specialty/README.md) | Android | 1 | 2.82 | 2026-06-19 | 26 | No |
 
 ## SDKs by category
 

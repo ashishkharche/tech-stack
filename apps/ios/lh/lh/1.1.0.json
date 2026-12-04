@@ -1,0 +1,345 @@
+{
+  "schema_version": "1.1",
+  "app": {
+    "name": "LH청약플러스",
+    "slug": "lh",
+    "platform": "ios",
+    "store": "app_store",
+    "store_id": "6462396737",
+    "bundle_id": "com.lh.apply",
+    "active": false,
+    "company": {
+      "name": "한국토지주택공사",
+      "slug": "lh",
+      "source": "store_listing_developer",
+      "unknown": false
+    }
+  },
+  "version": "1.1.0",
+  "public_store_build": true,
+  "dates": {
+    "captured_at": "2026-12-01T04:27:17Z",
+    "store_first_seen_at": null,
+    "store_updated_at": null,
+    "exported_at": "2026-12-04T21:11:22Z"
+  },
+  "source": {
+    "kind": "static_binary_analysis",
+    "artifact": "ipa",
+    "tool": "static-analyzer"
+  },
+  "confidence": {
+    "sdk_list_is_floor": true,
+    "binary_encrypted": true,
+    "packed": false,
+    "packers": [],
+    "stale": false
+  },
+  "stack": {
+    "sdk_count": 40,
+    "languages": [
+      "C/C++",
+      "Flutter / Dart",
+      "Objective-C",
+      "Swift"
+    ],
+    "frameworks": [
+      "Authentication Services (Sign in with Apple / passkeys)",
+      "AVFoundation (audio/video)",
+      "Combine (reactive)",
+      "Core Data",
+      "Core Location",
+      "MetricKit (diagnostics)",
+      "Network.framework",
+      "Photos",
+      "SafariServices",
+      "SwiftUI",
+      "UIKit",
+      "User Notifications"
+    ],
+    "ui_graphics": [
+      "SwiftUI",
+      "UIKit"
+    ],
+    "build_system": [
+      "Swift Package Manager (SwiftPM)"
+    ],
+    "sdks": [
+      {
+        "name": "FirebaseCrashlytics",
+        "version": "11.15.0",
+        "category": "crash_perf",
+        "confidence": "observed"
+      },
+      {
+        "name": "login",
+        "version": "0.0.1",
+        "category": "auth",
+        "confidence": "observed"
+      },
+      {
+        "name": "NidThirdPartyLogin",
+        "version": "5.0.1",
+        "category": "auth",
+        "confidence": "observed"
+      },
+      {
+        "name": "FirebaseMessaging",
+        "version": "11.15.0",
+        "category": "messaging",
+        "confidence": "observed"
+      },
+      {
+        "name": "SwiftyJSON",
+        "version": "5.0.2",
+        "category": "serialization",
+        "confidence": "observed"
+      },
+      {
+        "name": "FBLPromises",
+        "version": "2.4.1",
+        "category": "firebase",
+        "confidence": "observed"
+      },
+      {
+        "name": "Firebase",
+        "version": "11.15.0",
+        "category": "firebase",
+        "confidence": "observed"
+      },
+      {
+        "name": "FirebaseAppCheck",
+        "version": "11.15.0",
+        "category": "firebase",
+        "confidence": "observed"
+      },
+      {
+        "name": "FirebaseCore",
+        "version": "11.15.0",
+        "category": "firebase",
+        "confidence": "observed"
+      },
+      {
+        "name": "FirebaseCoreInternal",
+        "version": "11.15.0",
+        "category": "firebase",
+        "confidence": "observed"
+      },
+      {
+        "name": "FirebaseFirestore",
+        "version": "11.15.0",
+        "category": "firebase",
+        "confidence": "observed"
+      },
+      {
+        "name": "FirebaseInstallations",
+        "version": "11.15.0",
+        "category": "firebase",
+        "confidence": "observed"
+      },
+      {
+        "name": "FirebaseRemoteConfig",
+        "version": "11.15.0",
+        "category": "firebase",
+        "confidence": "observed"
+      },
+      {
+        "name": "GoogleDataTransport",
+        "version": "10.1.0",
+        "category": "firebase",
+        "confidence": "observed"
+      },
+      {
+        "name": "GoogleUtilities",
+        "version": "8.1.2",
+        "category": "firebase",
+        "confidence": "observed"
+      },
+      {
+        "name": "gRPC",
+        "version": null,
+        "category": "firebase",
+        "confidence": "observed"
+      },
+      {
+        "name": "leveldb",
+        "version": "1.22.6",
+        "category": "firebase",
+        "confidence": "observed"
+      },
+      {
+        "name": "nanopb",
+        "version": "3.30910.0",
+        "category": "firebase",
+        "confidence": "observed"
+      },
+      {
+        "name": "Promises",
+        "version": "2.4.1",
+        "category": "firebase",
+        "confidence": "observed"
+      },
+      {
+        "name": "Down",
+        "version": "0.0.1",
+        "category": "rendering",
+        "confidence": "observed"
+      },
+      {
+        "name": "Collections",
+        "version": "1.1.1",
+        "category": "apple_std",
+        "confidence": "observed"
+      },
+      {
+        "name": "InternalCollectionsUtilities",
+        "version": "1.1.1",
+        "category": "apple_std",
+        "confidence": "observed"
+      },
+      {
+        "name": "4",
+        "version": "1.0",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "absl",
+        "version": "1.20240722.0",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "badger",
+        "version": "1.3.0",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "c",
+        "version": "1.0",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "filex",
+        "version": "0.0.2",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "Flutter",
+        "version": "1.0",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "fluttertoast",
+        "version": "0.0.2",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "foundation",
+        "version": "0.0.1",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "mTransKeyFramework",
+        "version": "1.0",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "NidCore",
+        "version": "5.0.1",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "notifications",
+        "version": "0.0.1",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "path",
+        "version": "2.0.1",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "plus",
+        "version": "0.0.1",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "PSMobile",
+        "version": "1.08",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "RSKSW2",
+        "version": "2.0.27",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "RSLicenseSDK",
+        "version": "1.0.8",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "SWImageEditer",
+        "version": "1.06",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "wkwebview",
+        "version": "0.0.1",
+        "category": "other",
+        "confidence": "observed"
+      }
+    ],
+    "platform": {
+      "min_os": "13.0",
+      "min_sdk": null,
+      "target_sdk": null,
+      "build_sdk": "iphoneos26.5",
+      "xcode": "26.6",
+      "device_families": [
+        "iPhone",
+        "iPad"
+      ],
+      "abis": [],
+      "localization_count": 1
+    },
+    "capabilities": [
+      "Background App Refresh",
+      "Background Push",
+      "Push Notifications (APNs)"
+    ],
+    "privacy": {
+      "declares_tracking": false,
+      "tracking_domain_count": 0,
+      "collected_data_types": [
+        "CrashData",
+        "DeviceID",
+        "OtherDataTypes",
+        "OtherDiagnosticData"
+      ],
+      "required_reason_apis": [
+        "FileTimestamp",
+        "SystemBootTime",
+        "UserDefaults"
+      ],
+      "android_permissions": []
+    }
+  },
+  "inferred": []
+}

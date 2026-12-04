@@ -52,12 +52,12 @@ Camera, Draw over other apps, Foreground service, Microphone, Notifications, Sto
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
-| 1.1.0 | 2026-11-08 |  | 21 | +3 / −0 | No | No | [1.1.0.json](1.1.0.json) |
-| 1.0.30 | 2026-06-19 |  | 18 |  | No | No | [1.0.30.json](1.0.30.json) |
+| 1.1.0 | 2026-11-08 |  | 21 | +3 / −3 | No | No | [1.1.0.json](1.1.0.json) |
+| 1.0.30 | 2026-06-19 |  | 21 |  | No | No | [1.0.30.json](1.0.30.json) |
 
 ### SDK changes between versions
 
-- 1.0.30 → 1.1.0: added AndroidSVG, Apollo GraphQL, Coil
+- 1.0.30 → 1.1.0: added AndroidSVG, Apollo GraphQL, Coil; removed Koin, Play Install Referrer, Yoga
 
 ---
 

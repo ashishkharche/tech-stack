@@ -15,10 +15,10 @@
 | Bundle / package id | `com.microsoft.office.outlook` |
 | Latest version | 5.2606.0 (analysed 2026-06-19) |
 | Versions tracked | 1 |
-| SDKs in latest version | 36 |
+| SDKs in latest version | 40 |
 | Languages | C/C++ (native), Java, Kotlin, React Native / JavaScript |
-| UI | Coil, Jetpack Compose, Lottie, Material Components, Picasso |
-| Build | Gradle (inferred), R8 / ProGuard (name obfuscation detected) |
+| UI | Coil, Fresco, Jetpack Compose, Lottie, Material Components, Picasso |
+| Build | Android Gradle Plugin 8.10.1, Gradle (inferred), R8 / ProGuard (name obfuscation detected) |
 | Minimum OS | API 29, targets API 35 |
 | Devices / ABIs | Android |
 | Capabilities | 16 |
@@ -29,23 +29,24 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/charts/apps/android/microsoft-corporation/microsoft-outlook-dark.svg"><img alt="SDKs by category" src="../../../../assets/charts/apps/android/microsoft-corporation/microsoft-outlook-light.svg"></picture>
 
-- **UI and rendering** (7): AndroidSVG, Coil, Jetpack Compose, Lottie, Markwon, Material Components, Picasso
-- **Analytics** (3): Amplitude, Branch, Singular
+- **UI and rendering** (9): AndroidSVG, Coil, Fresco, Jetpack Compose, Lottie, Markwon, Material Components, Picasso, Yoga
+- **Analytics** (4): Amplitude, Branch, Play Install Referrer, Singular
 - **Firebase** (3): Firebase, Google DataTransport, Google Play services
 - **Storage** (3): DataStore, Okio, Room
 - **Ads** (2): Google Mobile Ads (AdMob), Meta Audience Network
 - **Sign-in and auth** (2): Credential Manager, Google Sign-In / Auth
 - **Crash and performance** (2): App Center, OpenTelemetry
-- **Maps and location** (2): Google Location, Google Maps
+- **Maps and location** (2): Google Location 19.0.0, Google Maps 19.2.0
 - **ML and AI** (2): ML Kit, ML Kit (barcode/vision)
-- **Networking** (2): OkHttp, Retrofit
-- **Anti-fraud and integrity** (1): Play Integrity
+- **Networking** (2): OkHttp 4.11.0, Retrofit
+- **Anti-fraud and integrity** (1): Play Integrity 1.1.0
 - **Architecture** (1): Redux
 - **GraphQL** (1): Apollo GraphQL
 - **Media** (1): Media3 (ExoPlayer)
 - **Messaging and push** (1): Firebase Messaging
-- **Payments** (1): Google Play Billing
+- **Payments** (1): Google Play Billing 7.1.1
 - **Reactive and async** (1): Kotlin Coroutines
+- **Serialization** (1): kotlinx.serialization
 - **Telephony** (1): libphonenumber
 
 <details>
@@ -59,7 +60,7 @@ Advertising ID, Approximate location, Biometric auth, Calendar (read), Calendar 
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
-| 5.2606.0 | 2026-06-19 |  | 36 |  | Yes | No | [5.2606.0.json](5.2606.0.json) |
+| 5.2606.0 | 2026-06-19 |  | 40 |  | Yes | No | [5.2606.0.json](5.2606.0.json) |
 
 ## Model-written summary
 

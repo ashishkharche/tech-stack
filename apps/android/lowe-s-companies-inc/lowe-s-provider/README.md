@@ -51,12 +51,12 @@ Advertising ID, Approximate location, Foreground service, Notifications, Phone /
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
-| 26.1.13 | 2026-11-21 |  | 19 | +4 / −0 | Yes | No | [26.1.13.json](26.1.13.json) |
-| 1.41.3 | 2026-06-19 |  | 15 |  | Yes | No | [1.41.3.json](1.41.3.json) |
+| 26.1.13 | 2026-11-21 |  | 19 | +4 / −1 | Yes | No | [26.1.13.json](26.1.13.json) |
+| 1.41.3 | 2026-06-19 |  | 16 |  | Yes | No | [1.41.3.json](1.41.3.json) |
 
 ### SDK changes between versions
 
-- 1.41.3 → 26.1.13: added Firebase Performance, Google Mobile Ads (AdMob), Jetpack Compose, Room
+- 1.41.3 → 26.1.13: added Firebase Performance, Google Mobile Ads (AdMob), Jetpack Compose, Room; removed Kotlin Coroutines
 
 ---
 

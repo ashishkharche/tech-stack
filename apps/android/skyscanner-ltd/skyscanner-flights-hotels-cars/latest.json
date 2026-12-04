@@ -21,7 +21,7 @@
     "captured_at": "2026-06-25T02:21:44Z",
     "store_first_seen_at": null,
     "store_updated_at": null,
-    "exported_at": "2026-11-01T19:16:22Z"
+    "exported_at": "2026-12-04T21:11:22Z"
   },
   "source": {
     "kind": "static_binary_analysis",
@@ -36,7 +36,7 @@
     "stale": false
   },
   "stack": {
-    "sdk_count": 34,
+    "sdk_count": 36,
     "languages": [
       "C/C++ (native)",
       "Java",
@@ -50,6 +50,7 @@
       "Material Components"
     ],
     "build_system": [
+      "Android Gradle Plugin 9.2.1",
       "Gradle (inferred)"
     ],
     "sdks": [
@@ -67,7 +68,7 @@
       },
       {
         "name": "Firebase Analytics",
-        "version": null,
+        "version": "23.2.0",
         "category": "analytics",
         "confidence": "observed"
       },
@@ -91,7 +92,7 @@
       },
       {
         "name": "Firebase Crashlytics",
-        "version": null,
+        "version": "20.0.6",
         "category": "crash_perf",
         "confidence": "observed"
       },
@@ -120,6 +121,12 @@
         "confidence": "observed"
       },
       {
+        "name": "Okta",
+        "version": null,
+        "category": "auth",
+        "confidence": "observed"
+      },
+      {
         "name": "Ktor",
         "version": null,
         "category": "networking",
@@ -127,7 +134,7 @@
       },
       {
         "name": "OkHttp",
-        "version": null,
+        "version": "5.3.2",
         "category": "networking",
         "confidence": "observed"
       },
@@ -151,13 +158,13 @@
       },
       {
         "name": "Google Location",
-        "version": null,
+        "version": "21.3.0",
         "category": "maps",
         "confidence": "observed"
       },
       {
         "name": "Google Maps",
-        "version": null,
+        "version": "20.0.0",
         "category": "maps",
         "confidence": "observed"
       },
@@ -204,6 +211,12 @@
         "confidence": "observed"
       },
       {
+        "name": "kotlinx.serialization",
+        "version": null,
+        "category": "serialization",
+        "confidence": "observed"
+      },
+      {
         "name": "Firebase",
         "version": null,
         "category": "firebase",
@@ -211,7 +224,7 @@
       },
       {
         "name": "Google DataTransport",
-        "version": null,
+        "version": "3.3.0",
         "category": "firebase",
         "confidence": "observed"
       },

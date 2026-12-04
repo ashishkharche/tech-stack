@@ -15,10 +15,10 @@
 | Bundle / package id | `br.com.tapps.goatevolution` |
 | Latest version | 1.3.75 (analysed 2026-06-23) |
 | Versions tracked | 1 |
-| SDKs in latest version | 35 |
+| SDKs in latest version | 42 |
 | Languages | C/C++ (native), Java, Kotlin, Unity (C# / IL2CPP) |
 | UI | Glide, Picasso |
-| Build | Gradle (inferred) |
+| Build | Android Gradle Plugin 8.6.1, Gradle (inferred) |
 | Minimum OS | API 26, targets API 35 |
 | Devices / ABIs | Android |
 | Capabilities | 5 |
@@ -29,20 +29,21 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/charts/apps/android/tapps-games/goat-evolution-dark.svg"><img alt="SDKs by category" src="../../../../assets/charts/apps/android/tapps-games/goat-evolution-light.svg"></picture>
 
-- **Ads** (9): AppLovin, Fyber, Google Mobile Ads (AdMob), ironSource, Meta Audience Network, Mintegral, Pangle, Unity Ads, Vungle
-- **Analytics** (3): Firebase Analytics, Google App Measurement, Singular
-- **Sign-in and auth** (3): Credential Manager, Firebase Auth, Google Sign-In / Auth
+- **Ads** (14): Amazon Ads, AppLovin, Chartboost, Fyber, Google Mobile Ads (AdMob) 24.9.0, InMobi, ironSource, Meta Audience Network, Mintegral, Moloco, Pangle, Smaato, Unity Ads, Vungle
+- **Analytics** (4): Firebase Analytics 22.1.0, Google App Measurement, Play Install Referrer, Singular
+- **Sign-in and auth** (3): Credential Manager, Firebase Auth 23.0.0, Google Sign-In / Auth
 - **Firebase** (3): Firebase, Google DataTransport, Google Play services
 - **Networking** (3): Cronet, Cronet (Google), OkHttp
 - **Storage** (3): DataStore, Okio, Room
-- **Anti-fraud and integrity** (2): Play Integrity, reCAPTCHA
+- **Anti-fraud and integrity** (2): Play Integrity 1.2.0, reCAPTCHA 18.4.0
 - **Reactive and async** (2): Kotlin Coroutines, RxJava
 - **UI and rendering** (2): Glide, Picasso
 - **Crash and performance** (1): Firebase Crashlytics
 - **Feature flags** (1): Firebase Remote Config
-- **Maps and location** (1): Google Location
+- **Maps and location** (1): Google Location 19.0.0
 - **Messaging and push** (1): Firebase Messaging
-- **Payments** (1): Google Play Billing
+- **Payments** (1): Google Play Billing 8.0.0
+- **Serialization** (1): kotlinx.serialization
 
 <details>
 <summary>Capabilities (5)</summary>
@@ -55,7 +56,7 @@ Advertising ID, Foreground service, Notifications, Storage (read), Storage (writ
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
-| 1.3.75 | 2026-06-23 |  | 35 |  | No | No | [1.3.75.json](1.3.75.json) |
+| 1.3.75 | 2026-06-23 |  | 42 |  | No | No | [1.3.75.json](1.3.75.json) |
 
 ## Model-written summary
 

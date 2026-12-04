@@ -21,7 +21,7 @@
     "captured_at": "2026-06-19T04:32:03Z",
     "store_first_seen_at": null,
     "store_updated_at": null,
-    "exported_at": "2026-11-01T19:16:22Z"
+    "exported_at": "2026-12-04T21:11:22Z"
   },
   "source": {
     "kind": "static_binary_analysis",
@@ -36,7 +36,7 @@
     "stale": false
   },
   "stack": {
-    "sdk_count": 23,
+    "sdk_count": 26,
     "languages": [
       "C/C++ (native)",
       "Java",
@@ -44,11 +44,13 @@
     ],
     "frameworks": [],
     "ui_graphics": [
+      "Coil",
       "Jetpack Compose",
       "Material Components",
       "Picasso"
     ],
     "build_system": [
+      "Android Gradle Plugin 8.6.0",
       "Gradle (inferred)",
       "R8 / ProGuard (name obfuscation detected)"
     ],
@@ -61,7 +63,7 @@
       },
       {
         "name": "Firebase Analytics",
-        "version": null,
+        "version": "21.2.2",
         "category": "analytics",
         "confidence": "observed"
       },
@@ -73,6 +75,12 @@
       },
       {
         "name": "Medallia",
+        "version": null,
+        "category": "analytics",
+        "confidence": "observed"
+      },
+      {
+        "name": "Quantum Metric",
         "version": null,
         "category": "analytics",
         "confidence": "observed"
@@ -103,7 +111,7 @@
       },
       {
         "name": "OkHttp",
-        "version": null,
+        "version": "4.10.0",
         "category": "networking",
         "confidence": "observed"
       },
@@ -127,7 +135,7 @@
       },
       {
         "name": "Google Maps",
-        "version": null,
+        "version": "17.0.1",
         "category": "maps",
         "confidence": "observed"
       },
@@ -150,6 +158,12 @@
         "confidence": "observed"
       },
       {
+        "name": "kotlinx.serialization",
+        "version": null,
+        "category": "serialization",
+        "confidence": "observed"
+      },
+      {
         "name": "Firebase",
         "version": null,
         "category": "firebase",
@@ -165,6 +179,12 @@
         "name": "Google Play services",
         "version": null,
         "category": "firebase",
+        "confidence": "observed"
+      },
+      {
+        "name": "Coil",
+        "version": null,
+        "category": "rendering",
         "confidence": "observed"
       },
       {

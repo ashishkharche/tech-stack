@@ -15,10 +15,10 @@
 | Bundle / package id | `com.marriott.mrt` |
 | Latest version | 10.68.0 (analysed 2026-06-28) |
 | Versions tracked | 1 |
-| SDKs in latest version | 25 |
+| SDKs in latest version | 29 |
 | Languages | C/C++ (native), Java, Kotlin |
 | UI | Glide, Jetpack Compose, Lottie, Material Components |
-| Build | Gradle (inferred) |
+| Build | Android Gradle Plugin 8.9.3, Gradle (inferred) |
 | Minimum OS | API 29, targets API 36 |
 | Devices / ABIs | Android |
 | Capabilities | 15 |
@@ -29,19 +29,20 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/charts/apps/android/marriott-international/marriott-bonvoy-dark.svg"><img alt="SDKs by category" src="../../../../assets/charts/apps/android/marriott-international/marriott-bonvoy-light.svg"></picture>
 
-- **Analytics** (4): Branch, Firebase Analytics, Google App Measurement, Mixpanel
+- **Analytics** (6): Adobe Experience Platform, Branch, Firebase Analytics, Google App Measurement, Mixpanel, Qualtrics
 - **UI and rendering** (4): Glide, Jetpack Compose, Lottie, Material Components
-- **Firebase** (3): Firebase, Google DataTransport, Google Play services
+- **Firebase** (3): Firebase, Google DataTransport 3.1.9, Google Play services
 - **Storage** (3): Okio, Room, SQLCipher
-- **Maps and location** (2): Google Location, Google Maps
-- **Networking** (2): OkHttp, Retrofit
-- **Ads** (1): Google Mobile Ads (AdMob)
+- **Crash and performance** (2): Embrace, OpenTelemetry
+- **Maps and location** (2): Google Location 21.3.0, Google Maps 19.1.0
+- **Networking** (2): OkHttp 4.12.0, Retrofit
+- **Ads** (1): Google Mobile Ads (AdMob) 24.1.0
 - **Sign-in and auth** (1): Google Sign-In / Auth
-- **Crash and performance** (1): Embrace
 - **Media** (1): Media3 (ExoPlayer)
 - **Messaging and push** (1): Firebase Messaging
 - **ML and AI** (1): ML Kit
 - **Reactive and async** (1): Kotlin Coroutines
+- **Serialization** (1): kotlinx.serialization
 
 <details>
 <summary>Capabilities (15)</summary>
@@ -54,7 +55,7 @@ Advertising ID, Approximate location, Biometric auth, Bluetooth, Bluetooth (conn
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
-| 10.68.0 | 2026-06-28 |  | 25 |  | No | No | [10.68.0.json](10.68.0.json) |
+| 10.68.0 | 2026-06-28 |  | 29 |  | No | No | [10.68.0.json](10.68.0.json) |
 
 ---
 

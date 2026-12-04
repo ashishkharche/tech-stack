@@ -15,10 +15,10 @@
 | Bundle / package id | `com.clubhouse.app` |
 | Latest version | 26.06.04 (analysed 2026-06-19) |
 | Versions tracked | 1 |
-| SDKs in latest version | 35 |
+| SDKs in latest version | 38 |
 | Languages | C/C++ (native), Java, Kotlin, React Native / JavaScript |
 | UI | Coil, Fresco, Jetpack Compose, Lottie, Material Components, Picasso |
-| Build | Gradle (inferred), R8 / ProGuard (name obfuscation detected) |
+| Build | Android Gradle Plugin 8.13.2, Gradle (inferred), R8 / ProGuard (name obfuscation detected) |
 | Minimum OS | API 26, targets API 35 |
 | Devices / ABIs | Android |
 | Capabilities | 15 |
@@ -29,21 +29,22 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/charts/apps/android/alpha-exploration-co/clubhouse-dark.svg"><img alt="SDKs by category" src="../../../../assets/charts/apps/android/alpha-exploration-co/clubhouse-light.svg"></picture>
 
-- **UI and rendering** (6): Coil, Fresco, Jetpack Compose, Lottie, Material Components, Picasso
+- **UI and rendering** (7): Coil, Fresco, Jetpack Compose, Lottie, Material Components, Picasso, Yoga
 - **Storage** (4): Okio, Realm, Room, SQLDelight
 - **Crash and performance** (3): Instabug, Sentry, Sentry (native)
-- **Firebase** (3): Firebase, Google DataTransport, Google Play services
-- **Payments** (3): Google Play Billing, RevenueCat, Stripe
-- **Anti-fraud and integrity** (2): Play Integrity, reCAPTCHA
+- **Firebase** (3): Firebase, Google DataTransport 3.1.8, Google Play services
+- **Payments** (3): Google Play Billing 8.0.0, RevenueCat, Stripe
+- **Anti-fraud and integrity** (2): Play Integrity 1.4.0, reCAPTCHA 18.8.0
 - **Sign-in and auth** (2): AppAuth, Google Sign-In / Auth
+- **Messaging and push** (2): Firebase Messaging, PubNub
 - **ML and AI** (2): ML Kit, Mobile Vision
-- **Networking** (2): OkHttp, Retrofit
+- **Networking** (2): OkHttp 4.11.0, Retrofit
 - **Ads** (1): Google Mobile Ads (AdMob)
 - **Analytics** (1): Branch
-- **Maps and location** (1): Google Location
+- **Maps and location** (1): Google Location 19.0.0
 - **Media** (1): Media3 (ExoPlayer)
-- **Messaging and push** (1): Firebase Messaging
 - **Reactive and async** (1): Kotlin Coroutines
+- **Serialization** (1): kotlinx.serialization
 - **Telephony** (1): libphonenumber
 - **Voice** (1): Agora
 
@@ -58,7 +59,7 @@ Advertising ID, Bluetooth, Bluetooth (connect), Camera, Contacts (read), Foregro
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
-| 26.06.04 | 2026-06-19 |  | 35 |  | Yes | No | [26.06.04.json](26.06.04.json) |
+| 26.06.04 | 2026-06-19 |  | 38 |  | Yes | No | [26.06.04.json](26.06.04.json) |
 
 ## Model-written summary
 

@@ -57,12 +57,12 @@ Advertising ID, Approximate location, Biometric auth, Camera, Draw over other ap
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
 | 7.86.0 | 2026-11-13 |  | 29 | +0 / −0 | Yes | No | [7.86.0.json](7.86.0.json) |
-| 7.85.0 | 2026-11-01 | 2026-10-26 | 29 | +1 / −5 | Yes | No | [7.85.0.json](7.85.0.json) |
-| 7.75.0 | 2026-06-22 |  | 33 |  | Yes | No | [7.75.0.json](7.75.0.json) |
+| 7.85.0 | 2026-11-01 | 2026-10-26 | 29 | +1 / −10 | Yes | No | [7.85.0.json](7.85.0.json) |
+| 7.75.0 | 2026-06-22 |  | 38 |  | Yes | No | [7.75.0.json](7.75.0.json) |
 
 ### SDK changes between versions
 
-- 7.75.0 → 7.85.0: added Lottie; removed Firebase Analytics, Firebase Crashlytics, Firebase Performance, Firebase Remote Config, Google App Measurement
+- 7.75.0 → 7.85.0: added Lottie; removed Firebase Analytics, Firebase Crashlytics, Firebase Performance, Firebase Remote Config, FrameAnimation, Google App Measurement, Jetpack Compose, Kotlin Coroutines, kotlinx.serialization, Yoga
 
 ---
 

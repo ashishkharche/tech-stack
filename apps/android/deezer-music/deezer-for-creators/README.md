@@ -15,10 +15,10 @@
 | Bundle / package id | `com.deezer.analytics` |
 | Latest version | 3.0.1 (analysed 2026-06-19) |
 | Versions tracked | 1 |
-| SDKs in latest version | 15 |
+| SDKs in latest version | 17 |
 | Languages | C/C++ (native), Java, Kotlin |
 | UI | Glide, Material Components |
-| Build | Gradle (inferred), R8 / ProGuard (name obfuscation detected) |
+| Build | Android Gradle Plugin 8.10.1, Gradle (inferred), R8 / ProGuard (name obfuscation detected) |
 | Minimum OS | API 23, targets API 36 |
 | Devices / ABIs | Android |
 | Capabilities | 2 |
@@ -29,13 +29,15 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/charts/apps/android/deezer-music/deezer-for-creators-dark.svg"><img alt="SDKs by category" src="../../../../assets/charts/apps/android/deezer-music/deezer-for-creators-light.svg"></picture>
 
-- **Firebase** (3): Firebase, Google DataTransport, Google Play services
-- **Analytics** (2): Firebase Analytics, Google App Measurement
+- **Firebase** (3): Firebase, Google DataTransport 3.3.0, Google Play services
+- **Analytics** (2): Firebase Analytics 22.5.0, Google App Measurement
 - **Messaging and push** (2): Braze, Firebase Messaging
-- **Networking** (2): OkHttp, Retrofit
+- **Networking** (2): OkHttp 4.12.0, Retrofit
 - **Reactive and async** (2): Kotlin Coroutines, RxJava
 - **UI and rendering** (2): Glide, Material Components
-- **Crash and performance** (1): Firebase Crashlytics
+- **Architecture** (1): Koin
+- **Crash and performance** (1): Firebase Crashlytics 19.4.4
+- **Serialization** (1): kotlinx.serialization
 - **Storage** (1): DataStore
 
 <details>
@@ -49,7 +51,7 @@ Advertising ID, Notifications
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
-| 3.0.1 | 2026-06-19 | 2025-08-04 | 15 |  | Yes | No | [3.0.1.json](3.0.1.json) |
+| 3.0.1 | 2026-06-19 | 2025-08-04 | 17 |  | Yes | No | [3.0.1.json](3.0.1.json) |
 
 ---
 

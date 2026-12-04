@@ -2,15 +2,15 @@
 <title>Affirm Quest SDKs by category</title>
 <rect x="0.5" y="0.5" width="679" height="231" rx="12" fill="#FAF8F3" stroke="#D9E1DD"/>
 <g transform="translate(20 20)">
-<text x="125.16" y="20" font-size="13" text-anchor="end" fill="#090A0B">Sign-in and auth</text>
+<text x="125.16" y="20" font-size="13" text-anchor="end" fill="#090A0B">Analytics</text>
 <rect x="137.2" y="10" width="432.8" height="14" rx="3" fill="#1EA45A"/>
 <text x="578.0" y="20" font-size="13" fill="#4D5755">3</text>
-<text x="125.16" y="42" font-size="13" text-anchor="end" fill="#090A0B">Firebase</text>
+<text x="125.16" y="42" font-size="13" text-anchor="end" fill="#090A0B">Sign-in and auth</text>
 <rect x="137.2" y="32" width="432.8" height="14" rx="3" fill="#1EA45A"/>
 <text x="578.0" y="42" font-size="13" fill="#4D5755">3</text>
-<text x="125.16" y="64" font-size="13" text-anchor="end" fill="#090A0B">Analytics</text>
-<rect x="137.2" y="54" width="288.6" height="14" rx="3" fill="#1EA45A"/>
-<text x="433.7" y="64" font-size="13" fill="#4D5755">2</text>
+<text x="125.16" y="64" font-size="13" text-anchor="end" fill="#090A0B">Firebase</text>
+<rect x="137.2" y="54" width="432.8" height="14" rx="3" fill="#1EA45A"/>
+<text x="578.0" y="64" font-size="13" fill="#4D5755">3</text>
 <text x="125.16" y="86" font-size="13" text-anchor="end" fill="#090A0B">Maps and location</text>
 <rect x="137.2" y="76" width="144.3" height="14" rx="3" fill="#1EA45A"/>
 <text x="289.4" y="86" font-size="13" fill="#4D5755">1</text>

@@ -21,7 +21,7 @@
     "captured_at": "2026-06-19T04:32:13Z",
     "store_first_seen_at": null,
     "store_updated_at": null,
-    "exported_at": "2026-11-12T00:31:40Z"
+    "exported_at": "2026-12-04T21:11:22Z"
   },
   "source": {
     "kind": "static_binary_analysis",
@@ -36,7 +36,7 @@
     "stale": false
   },
   "stack": {
-    "sdk_count": 22,
+    "sdk_count": 25,
     "languages": [
       "C/C++ (native)",
       "Java",
@@ -138,6 +138,12 @@
         "confidence": "observed"
       },
       {
+        "name": "RxJava",
+        "version": null,
+        "category": "reactive",
+        "confidence": "observed"
+      },
+      {
         "name": "Room",
         "version": null,
         "category": "storage",
@@ -162,6 +168,12 @@
         "confidence": "observed"
       },
       {
+        "name": "Litho",
+        "version": null,
+        "category": "rendering",
+        "confidence": "observed"
+      },
+      {
         "name": "Lottie",
         "version": null,
         "category": "rendering",
@@ -175,6 +187,12 @@
       },
       {
         "name": "Rive",
+        "version": null,
+        "category": "rendering",
+        "confidence": "observed"
+      },
+      {
+        "name": "Yoga",
         "version": null,
         "category": "rendering",
         "confidence": "observed"

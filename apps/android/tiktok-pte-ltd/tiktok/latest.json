@@ -21,7 +21,7 @@
     "captured_at": "2026-06-19T04:33:12Z",
     "store_first_seen_at": null,
     "store_updated_at": null,
-    "exported_at": "2026-11-12T00:31:40Z"
+    "exported_at": "2026-12-04T21:11:22Z"
   },
   "source": {
     "kind": "static_binary_analysis",
@@ -36,7 +36,7 @@
     "stale": false
   },
   "stack": {
-    "sdk_count": 31,
+    "sdk_count": 39,
     "languages": [
       "C/C++ (native)",
       "Java",
@@ -50,6 +50,7 @@
       "Material Components"
     ],
     "build_system": [
+      "Android Gradle Plugin 7.4.2",
       "Gradle (inferred)"
     ],
     "sdks": [
@@ -67,12 +68,18 @@
       },
       {
         "name": "Firebase Analytics",
-        "version": null,
+        "version": "22.0.1",
         "category": "analytics",
         "confidence": "observed"
       },
       {
         "name": "Google App Measurement",
+        "version": null,
+        "category": "analytics",
+        "confidence": "observed"
+      },
+      {
+        "name": "Play Install Referrer",
         "version": null,
         "category": "analytics",
         "confidence": "observed"
@@ -127,25 +134,31 @@
       },
       {
         "name": "OkHttp",
+        "version": "3.12.13",
+        "category": "networking",
+        "confidence": "observed"
+      },
+      {
+        "name": "Retrofit",
         "version": null,
         "category": "networking",
         "confidence": "observed"
       },
       {
         "name": "Firebase Messaging",
-        "version": null,
+        "version": "23.1.1",
         "category": "messaging",
         "confidence": "observed"
       },
       {
         "name": "Google Location",
-        "version": null,
+        "version": "19.0.0",
         "category": "maps",
         "confidence": "observed"
       },
       {
         "name": "Google Maps",
-        "version": null,
+        "version": "18.1.0",
         "category": "maps",
         "confidence": "observed"
       },
@@ -153,6 +166,18 @@
         "name": "FFmpeg",
         "version": null,
         "category": "media",
+        "confidence": "observed"
+      },
+      {
+        "name": "Google Cast",
+        "version": null,
+        "category": "media",
+        "confidence": "observed"
+      },
+      {
+        "name": "ARCore",
+        "version": null,
+        "category": "ml_ai",
         "confidence": "observed"
       },
       {
@@ -180,6 +205,12 @@
         "confidence": "observed"
       },
       {
+        "name": "kotlinx.serialization",
+        "version": null,
+        "category": "serialization",
+        "confidence": "observed"
+      },
+      {
         "name": "Firebase",
         "version": null,
         "category": "firebase",
@@ -187,7 +218,7 @@
       },
       {
         "name": "Google DataTransport",
-        "version": null,
+        "version": "3.1.8",
         "category": "firebase",
         "confidence": "observed"
       },
@@ -195,6 +226,12 @@
         "name": "Google Play services",
         "version": null,
         "category": "firebase",
+        "confidence": "observed"
+      },
+      {
+        "name": "Compose Multiplatform",
+        "version": null,
+        "category": "rendering",
         "confidence": "observed"
       },
       {
@@ -228,14 +265,26 @@
         "confidence": "observed"
       },
       {
+        "name": "Yoga",
+        "version": null,
+        "category": "rendering",
+        "confidence": "observed"
+      },
+      {
         "name": "Facebook Share",
         "version": null,
         "category": "social",
         "confidence": "observed"
       },
       {
-        "name": "Play Integrity",
+        "name": "libphonenumber",
         "version": null,
+        "category": "telephony",
+        "confidence": "observed"
+      },
+      {
+        "name": "Play Integrity",
+        "version": "1.1.0",
         "category": "anti_fraud",
         "confidence": "observed"
       }

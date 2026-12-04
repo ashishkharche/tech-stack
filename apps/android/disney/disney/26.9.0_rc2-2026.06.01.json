@@ -21,7 +21,7 @@
     "captured_at": "2026-06-19T04:32:04Z",
     "store_first_seen_at": null,
     "store_updated_at": null,
-    "exported_at": "2026-11-12T00:31:40Z"
+    "exported_at": "2026-12-04T21:11:22Z"
   },
   "source": {
     "kind": "static_binary_analysis",
@@ -36,7 +36,7 @@
     "stale": false
   },
   "stack": {
-    "sdk_count": 28,
+    "sdk_count": 30,
     "languages": [
       "C/C++ (native)",
       "Java",
@@ -51,13 +51,14 @@
       "Rive"
     ],
     "build_system": [
+      "Android Gradle Plugin 8.13.2",
       "Gradle (inferred)",
       "R8 / ProGuard (name obfuscation detected)"
     ],
     "sdks": [
       {
         "name": "Firebase Analytics",
-        "version": null,
+        "version": "21.2.1",
         "category": "analytics",
         "confidence": "observed"
       },
@@ -99,6 +100,12 @@
       },
       {
         "name": "OkHttp",
+        "version": "5.1.0",
+        "category": "networking",
+        "confidence": "observed"
+      },
+      {
+        "name": "Volley",
         "version": null,
         "category": "networking",
         "confidence": "observed"
@@ -158,6 +165,12 @@
         "confidence": "observed"
       },
       {
+        "name": "kotlinx.serialization",
+        "version": null,
+        "category": "serialization",
+        "confidence": "observed"
+      },
+      {
         "name": "Firebase",
         "version": null,
         "category": "firebase",
@@ -165,7 +178,7 @@
       },
       {
         "name": "Google DataTransport",
-        "version": null,
+        "version": "3.1.8",
         "category": "firebase",
         "confidence": "observed"
       },
@@ -213,13 +226,13 @@
       },
       {
         "name": "Play Integrity",
-        "version": null,
+        "version": "1.4.0",
         "category": "anti_fraud",
         "confidence": "observed"
       },
       {
         "name": "reCAPTCHA",
-        "version": null,
+        "version": "18.7.1",
         "category": "anti_fraud",
         "confidence": "observed"
       }

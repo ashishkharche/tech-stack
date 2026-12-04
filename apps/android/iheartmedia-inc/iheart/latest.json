@@ -21,7 +21,7 @@
     "captured_at": "2026-06-19T04:31:56Z",
     "store_first_seen_at": null,
     "store_updated_at": null,
-    "exported_at": "2026-11-12T00:31:40Z"
+    "exported_at": "2026-12-04T21:11:22Z"
   },
   "source": {
     "kind": "static_binary_analysis",
@@ -36,7 +36,7 @@
     "stale": false
   },
   "stack": {
-    "sdk_count": 41,
+    "sdk_count": 48,
     "languages": [
       "C/C++ (native)",
       "Java",
@@ -52,6 +52,7 @@
       "Picasso"
     ],
     "build_system": [
+      "Android Gradle Plugin 8.9.1",
       "Gradle (inferred)",
       "R8 / ProGuard (name obfuscation detected)"
     ],
@@ -76,12 +77,18 @@
       },
       {
         "name": "Firebase Analytics",
-        "version": null,
+        "version": "23.2.0",
         "category": "analytics",
         "confidence": "observed"
       },
       {
         "name": "Google App Measurement",
+        "version": null,
+        "category": "analytics",
+        "confidence": "observed"
+      },
+      {
+        "name": "Play Install Referrer",
         "version": null,
         "category": "analytics",
         "confidence": "observed"
@@ -94,6 +101,12 @@
       },
       {
         "name": "Google Mobile Ads (AdMob)",
+        "version": "24.7.0",
+        "category": "ads",
+        "confidence": "observed"
+      },
+      {
+        "name": "Interactive Media Ads",
         "version": null,
         "category": "ads",
         "confidence": "observed"
@@ -112,7 +125,7 @@
       },
       {
         "name": "Google Play Billing",
-        "version": null,
+        "version": "7.0.0",
         "category": "payments",
         "confidence": "observed"
       },
@@ -130,7 +143,7 @@
       },
       {
         "name": "OkHttp",
-        "version": null,
+        "version": "4.12.0",
         "category": "networking",
         "confidence": "observed"
       },
@@ -159,8 +172,14 @@
         "confidence": "observed"
       },
       {
-        "name": "Google Location",
+        "name": "PubNub",
         "version": null,
+        "category": "messaging",
+        "confidence": "observed"
+      },
+      {
+        "name": "Google Location",
+        "version": "19.0.0",
         "category": "maps",
         "confidence": "observed"
       },
@@ -222,6 +241,18 @@
         "name": "SQLDelight",
         "version": null,
         "category": "storage",
+        "confidence": "observed"
+      },
+      {
+        "name": "kotlinx.serialization",
+        "version": null,
+        "category": "serialization",
+        "confidence": "observed"
+      },
+      {
+        "name": "AWS SDK",
+        "version": null,
+        "category": "aws",
         "confidence": "observed"
       },
       {
@@ -291,9 +322,21 @@
         "confidence": "observed"
       },
       {
+        "name": "Snap Creative Kit",
+        "version": null,
+        "category": "social",
+        "confidence": "observed"
+      },
+      {
         "name": "libphonenumber",
         "version": null,
         "category": "telephony",
+        "confidence": "observed"
+      },
+      {
+        "name": "Play Integrity",
+        "version": null,
+        "category": "anti_fraud",
         "confidence": "observed"
       },
       {

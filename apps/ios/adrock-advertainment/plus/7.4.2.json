@@ -1,0 +1,336 @@
+{
+  "schema_version": "1.1",
+  "app": {
+    "name": "운전면허 PLUS - 운전면허 필기시험(2026최신판)",
+    "slug": "plus",
+    "platform": "ios",
+    "store": "app_store",
+    "store_id": "644223359",
+    "bundle_id": "adrock.drive",
+    "active": false,
+    "company": {
+      "name": "Adrock Advertainment",
+      "slug": "adrock-advertainment",
+      "source": "store_listing_developer",
+      "unknown": false
+    }
+  },
+  "version": "7.4.2",
+  "public_store_build": true,
+  "dates": {
+    "captured_at": "2026-12-01T04:31:43Z",
+    "store_first_seen_at": null,
+    "store_updated_at": null,
+    "exported_at": "2026-12-04T21:11:22Z"
+  },
+  "source": {
+    "kind": "static_binary_analysis",
+    "artifact": "ipa",
+    "tool": "static-analyzer"
+  },
+  "confidence": {
+    "sdk_list_is_floor": true,
+    "binary_encrypted": true,
+    "packed": false,
+    "packers": [],
+    "stale": false
+  },
+  "stack": {
+    "sdk_count": 36,
+    "languages": [
+      "C/C++",
+      "Metal (shaders)",
+      "Objective-C",
+      "Swift"
+    ],
+    "frameworks": [
+      "AdSupport (IDFA)",
+      "App Tracking Transparency (ATT)",
+      "Authentication Services (Sign in with Apple / passkeys)",
+      "AVFoundation (audio/video)",
+      "Combine (reactive)",
+      "Contacts",
+      "Core Data",
+      "Core Image",
+      "Core Location",
+      "Core Motion",
+      "Media Player",
+      "MessageUI (mail / SMS compose)",
+      "MetalKit",
+      "MetricKit (diagnostics)",
+      "Network.framework",
+      "Photos",
+      "PhotosUI",
+      "SafariServices",
+      "StoreKit (in-app purchase)",
+      "SwiftUI",
+      "UIKit",
+      "User Notifications"
+    ],
+    "ui_graphics": [
+      "SwiftUI",
+      "UIKit"
+    ],
+    "build_system": [
+      "Swift Package Manager (SwiftPM)"
+    ],
+    "sdks": [
+      {
+        "name": "Amplitude",
+        "version": "1.0",
+        "category": "analytics",
+        "confidence": "observed"
+      },
+      {
+        "name": "AnalyticsConnector",
+        "version": "1.3.1",
+        "category": "analytics",
+        "confidence": "observed"
+      },
+      {
+        "name": "Facebook SDK",
+        "version": null,
+        "category": "analytics",
+        "confidence": "observed"
+      },
+      {
+        "name": "Google Mobile Ads (AdMob)",
+        "version": null,
+        "category": "ads",
+        "confidence": "observed"
+      },
+      {
+        "name": "GoogleMobileAds",
+        "version": "12.12.0",
+        "category": "ads",
+        "confidence": "observed"
+      },
+      {
+        "name": "FirebaseCrashlytics",
+        "version": "11.15.0",
+        "category": "crash_perf",
+        "confidence": "observed"
+      },
+      {
+        "name": "UserMessagingPlatform",
+        "version": "3.0.0",
+        "category": "privacy_consent",
+        "confidence": "observed"
+      },
+      {
+        "name": "Alamofire",
+        "version": "5.9.1",
+        "category": "networking",
+        "confidence": "observed"
+      },
+      {
+        "name": "FirebaseMessaging",
+        "version": "11.15.0",
+        "category": "messaging",
+        "confidence": "observed"
+      },
+      {
+        "name": "FLAnimatedImage",
+        "version": "1.0.17",
+        "category": "storage",
+        "confidence": "observed"
+      },
+      {
+        "name": "SSZipArchive",
+        "version": "2.4.3",
+        "category": "storage",
+        "confidence": "observed"
+      },
+      {
+        "name": "FBLPromises",
+        "version": "2.4.0",
+        "category": "firebase",
+        "confidence": "observed"
+      },
+      {
+        "name": "Firebase",
+        "version": "11.15.0",
+        "category": "firebase",
+        "confidence": "observed"
+      },
+      {
+        "name": "FirebaseCore",
+        "version": "11.15.0",
+        "category": "firebase",
+        "confidence": "observed"
+      },
+      {
+        "name": "FirebaseCoreInternal",
+        "version": "11.15.0",
+        "category": "firebase",
+        "confidence": "observed"
+      },
+      {
+        "name": "FirebaseDynamicLinks",
+        "version": "11.15.0",
+        "category": "firebase",
+        "confidence": "observed"
+      },
+      {
+        "name": "FirebaseInstallations",
+        "version": "11.15.0",
+        "category": "firebase",
+        "confidence": "observed"
+      },
+      {
+        "name": "FirebaseRemoteConfig",
+        "version": "11.15.0",
+        "category": "firebase",
+        "confidence": "observed"
+      },
+      {
+        "name": "GoogleDataTransport",
+        "version": "10.1.0",
+        "category": "firebase",
+        "confidence": "observed"
+      },
+      {
+        "name": "GoogleUtilities",
+        "version": "8.1.0",
+        "category": "firebase",
+        "confidence": "observed"
+      },
+      {
+        "name": "nanopb",
+        "version": "3.30910.0",
+        "category": "firebase",
+        "confidence": "observed"
+      },
+      {
+        "name": "Promises",
+        "version": "2.4.0",
+        "category": "firebase",
+        "confidence": "observed"
+      },
+      {
+        "name": "SDWebImage",
+        "version": "5.21.3",
+        "category": "rendering",
+        "confidence": "observed"
+      },
+      {
+        "name": "BEMCheckBox",
+        "version": "1.4.1",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "FMDB",
+        "version": "2.7.12",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "KakaoSDKAuth",
+        "version": "2.22.4",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "KakaoSDKCommon",
+        "version": "2.22.4",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "KakaoSDKShare",
+        "version": "2.22.4",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "KakaoSDKTalk",
+        "version": "2.22.4",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "KakaoSDKTemplate",
+        "version": "2.22.4",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "KakaoSDKUser",
+        "version": "2.22.4",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "NMapsGeometry",
+        "version": "1.0.2",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "NMapsMap",
+        "version": "3.23.0",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "REBottomSheetController",
+        "version": "0.9.0",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "Toast",
+        "version": "3.1.0",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "UICollectionViewLeftAlignedLayout",
+        "version": "1.1.0",
+        "category": "other",
+        "confidence": "observed"
+      }
+    ],
+    "platform": {
+      "min_os": "15.0",
+      "min_sdk": null,
+      "target_sdk": null,
+      "build_sdk": "iphoneos27.2",
+      "xcode": "27.2",
+      "device_families": [
+        "iPhone"
+      ],
+      "abis": [],
+      "localization_count": 1
+    },
+    "capabilities": [
+      "Background App Refresh",
+      "Background Push",
+      "Push Notifications (APNs)",
+      "Sign in with Apple"
+    ],
+    "privacy": {
+      "declares_tracking": false,
+      "tracking_domain_count": 0,
+      "collected_data_types": [
+        "AdvertisingData",
+        "CoarseLocation",
+        "CrashData",
+        "DeviceID",
+        "OtherDataTypes",
+        "OtherDiagnosticData",
+        "PerformanceData",
+        "ProductInteraction"
+      ],
+      "required_reason_apis": [
+        "DiskSpace",
+        "FileTimestamp",
+        "SystemBootTime",
+        "UserDefaults"
+      ],
+      "android_permissions": []
+    }
+  },
+  "inferred": []
+}

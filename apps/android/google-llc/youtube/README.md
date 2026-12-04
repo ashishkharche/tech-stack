@@ -53,12 +53,12 @@ Advertising ID, Approximate location, Biometric auth, Camera, Contacts (read), D
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
-| 21.46.522-SECONDARY | 2026-11-17 |  | 23 | +2 / −1 | No | No | [21.46.522-SECONDARY.json](21.46.522-SECONDARY.json) |
-| 21.22.165 | 2026-06-19 |  | 22 |  | No | No | [21.22.165.json](21.22.165.json) |
+| 21.46.522-SECONDARY | 2026-11-17 |  | 23 | +2 / −4 | No | No | [21.46.522-SECONDARY.json](21.46.522-SECONDARY.json) |
+| 21.22.165 | 2026-06-19 |  | 25 |  | No | No | [21.22.165.json](21.22.165.json) |
 
 ### SDK changes between versions
 
-- 21.22.165 → 21.46.522-SECONDARY: added DataStore, Jetpack Compose; removed ML Kit
+- 21.22.165 → 21.46.522-SECONDARY: added DataStore, Jetpack Compose; removed Litho, ML Kit, RxJava, Yoga
 
 ---
 

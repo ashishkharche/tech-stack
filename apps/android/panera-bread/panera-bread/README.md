@@ -55,12 +55,12 @@ Approximate location, Background location, Bluetooth (connect), Camera, Foregrou
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
-| 7.5.0 | 2026-11-25 |  | 34 | +1 / −0 | Yes | No | [7.5.0.json](7.5.0.json) |
-| 6.6.1 | 2026-06-25 |  | 33 |  | Yes | No | [6.6.1.json](6.6.1.json) |
+| 7.5.0 | 2026-11-25 |  | 34 | +1 / −3 | Yes | No | [7.5.0.json](7.5.0.json) |
+| 6.6.1 | 2026-06-25 |  | 36 |  | Yes | No | [6.6.1.json](6.6.1.json) |
 
 ### SDK changes between versions
 
-- 6.6.1 → 7.5.0: added Lottie
+- 6.6.1 → 7.5.0: added Lottie; removed kotlinx.serialization, Play Install Referrer, Quantum Metric
 
 ---
 

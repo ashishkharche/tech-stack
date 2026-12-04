@@ -4,17 +4,17 @@
 
 The company name is the developer name on the store listing.
 
-**2** apps (0 iOS, 2 Android) · **3** versions · **25** distinct SDKs across their latest versions
+**2** apps (0 iOS, 2 Android) · **4** versions · **25** distinct SDKs across their latest versions
 
 <table>
-<tr><td align="center" valign="top" width="16%"><a href="../apps/android/whatsapp-llc/whatsapp-business/README.md"><img src="../assets/icons/android/com.whatsapp.w4b.png" width="56" height="56" alt="WhatsApp Business icon"></a><br><a href="../apps/android/whatsapp-llc/whatsapp-business/README.md"><sub><b>WhatsApp Business</b></sub></a><br><sub>Android · 25 SDKs</sub></td><td align="center" valign="top" width="16%"><a href="../apps/android/whatsapp-llc/whatsapp-messenger/README.md"><img src="../assets/icons/android/com.whatsapp.png" width="56" height="56" alt="WhatsApp Messenger icon"></a><br><a href="../apps/android/whatsapp-llc/whatsapp-messenger/README.md"><sub><b>WhatsApp Messenger</b></sub></a><br><sub>Android · 24 SDKs</sub></td></tr>
+<tr><td align="center" valign="top" width="16%"><a href="../apps/android/whatsapp-llc/whatsapp-business/README.md"><img src="../assets/icons/android/com.whatsapp.w4b.png" width="56" height="56" alt="WhatsApp Business icon"></a><br><a href="../apps/android/whatsapp-llc/whatsapp-business/README.md"><sub><b>WhatsApp Business</b></sub></a><br><sub>Android · 24 SDKs</sub></td><td align="center" valign="top" width="16%"><a href="../apps/android/whatsapp-llc/whatsapp-messenger/README.md"><img src="../assets/icons/android/com.whatsapp.png" width="56" height="56" alt="WhatsApp Messenger icon"></a><br><a href="../apps/android/whatsapp-llc/whatsapp-messenger/README.md"><sub><b>WhatsApp Messenger</b></sub></a><br><sub>Android · 24 SDKs</sub></td></tr>
 </table>
 
 ## Apps
 
 | | App | Platform | Versions | Latest | Analysed | SDKs | Tracked |
 |---|---|---|---|---|---|---|---|
-| <img src="../assets/icons/android/com.whatsapp.w4b.png" width="20" height="20" alt="WhatsApp Business icon"> | [WhatsApp Business](../apps/android/whatsapp-llc/whatsapp-business/README.md) | Android | 1 | 2.26.44.74 | 2026-11-13 | 25 | No |
+| <img src="../assets/icons/android/com.whatsapp.w4b.png" width="20" height="20" alt="WhatsApp Business icon"> | [WhatsApp Business](../apps/android/whatsapp-llc/whatsapp-business/README.md) | Android | 2 | 2.26.47.79 | 2026-12-03 | 24 | No |
 | <img src="../assets/icons/android/com.whatsapp.png" width="20" height="20" alt="WhatsApp Messenger icon"> | [WhatsApp Messenger](../apps/android/whatsapp-llc/whatsapp-messenger/README.md) | Android | 2 | 2.26.41.77 | 2026-10-23 | 24 | No |
 
 ## SDKs by category

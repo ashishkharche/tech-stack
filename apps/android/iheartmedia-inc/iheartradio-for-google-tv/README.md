@@ -15,10 +15,10 @@
 | Bundle / package id | `com.clearchannel.iheartradio.tv` |
 | Latest version | 4.12.0 (analysed 2026-06-19) |
 | Versions tracked | 1 |
-| SDKs in latest version | 17 |
+| SDKs in latest version | 19 |
 | Languages | Java, Kotlin |
 | UI | Glide |
-| Build | Gradle (inferred) |
+| Build | Android Gradle Plugin 8.13.0, Gradle (inferred) |
 | Minimum OS | API 22, targets API 34 |
 | Devices / ABIs | Android |
 | Capabilities | 3 |
@@ -29,16 +29,18 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/charts/apps/android/iheartmedia-inc/iheartradio-for-google-tv-dark.svg"><img alt="SDKs by category" src="../../../../assets/charts/apps/android/iheartmedia-inc/iheartradio-for-google-tv-light.svg"></picture>
 
-- **Firebase** (3): Firebase, Google DataTransport, Google Play services
-- **Analytics** (2): Firebase Analytics, Google App Measurement
-- **Networking** (2): OkHttp, Retrofit
+- **Firebase** (3): Firebase, Google DataTransport 3.1.8, Google Play services
+- **Analytics** (2): Firebase Analytics 21.2.0, Google App Measurement
+- **Networking** (2): OkHttp 4.10.0, Retrofit
 - **Reactive and async** (2): Kotlin Coroutines, RxJava
 - **Ads** (1): Google Mobile Ads (AdMob)
+- **Architecture** (1): Koin
 - **Sign-in and auth** (1): Google Sign-In / Auth
-- **Crash and performance** (1): Firebase Crashlytics
-- **Maps and location** (1): Google Location
+- **Crash and performance** (1): Firebase Crashlytics 18.3.2
+- **Logging and diagnostics** (1): LeakCanary
+- **Maps and location** (1): Google Location 19.0.0
 - **Media** (1): ExoPlayer
-- **Payments** (1): Google Play Billing
+- **Payments** (1): Google Play Billing 7.1.1
 - **UI and rendering** (1): Glide
 - **Storage** (1): Okio
 
@@ -53,7 +55,7 @@ Advertising ID, Foreground service, Foreground service: media playback
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
-| 4.12.0 | 2026-06-19 |  | 17 |  | No | No | [4.12.0.json](4.12.0.json) |
+| 4.12.0 | 2026-06-19 |  | 19 |  | No | No | [4.12.0.json](4.12.0.json) |
 
 ## Model-written summary
 

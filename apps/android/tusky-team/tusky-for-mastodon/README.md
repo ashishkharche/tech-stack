@@ -15,10 +15,10 @@
 | Bundle / package id | `com.keylesspalace.tusky` |
 | Latest version | 32.2 (analysed 2026-06-19) |
 | Versions tracked | 1 |
-| SDKs in latest version | 7 |
+| SDKs in latest version | 9 |
 | Languages | C/C++ (native), Java, Kotlin |
 | UI | Coil, Glide, Jetpack Compose, Material Components |
-| Build | Gradle (inferred), R8 / ProGuard (name obfuscation detected) |
+| Build | Android Gradle Plugin 8.13.2, Gradle (inferred), R8 / ProGuard (name obfuscation detected) |
 | Minimum OS | API 24, targets API 36 |
 | Devices / ABIs | Android |
 | Capabilities | 4 |
@@ -29,9 +29,10 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/charts/apps/android/tusky-team/tusky-for-mastodon-dark.svg"><img alt="SDKs by category" src="../../../../assets/charts/apps/android/tusky-team/tusky-for-mastodon-light.svg"></picture>
 
-- **UI and rendering** (4): Coil, Glide, Jetpack Compose, Material Components
+- **UI and rendering** (5): Coil, FrameAnimation, Glide, Jetpack Compose, Material Components
 - **Media** (1): Media3 (ExoPlayer)
-- **Networking** (1): OkHttp
+- **Networking** (1): OkHttp 5.3.2
+- **Reactive and async** (1): Kotlin Coroutines
 - **Storage** (1): Room
 
 <details>
@@ -45,7 +46,7 @@ Foreground service, Notifications, Storage (read), Storage (write)
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
-| 32.2 | 2026-06-19 |  | 7 |  | Yes | No | [32.2.json](32.2.json) |
+| 32.2 | 2026-06-19 |  | 9 |  | Yes | No | [32.2.json](32.2.json) |
 
 ---
 

@@ -4,17 +4,17 @@
 
 The company name is the developer name on the store listing.
 
-**2** apps (1 iOS, 1 Android) · **2** versions · **42** distinct SDKs across their latest versions
+**2** apps (1 iOS, 1 Android) · **2** versions · **43** distinct SDKs across their latest versions
 
 <table>
-<tr><td align="center" valign="top" width="16%"><a href="../apps/android/twitch-interactive-inc/twitch/README.md"><img src="../assets/icons/android/tv.twitch.android.app.png" width="56" height="56" alt="Twitch icon"></a><br><a href="../apps/android/twitch-interactive-inc/twitch/README.md"><sub><b>Twitch</b></sub></a><br><sub>Android · 4 SDKs</sub></td><td align="center" valign="top" width="16%"><a href="../apps/ios/twitch-interactive-inc/twitch/README.md"><img src="../assets/icons/ios/460177396.png" width="56" height="56" alt="Twitch icon"></a><br><a href="../apps/ios/twitch-interactive-inc/twitch/README.md"><sub><b>Twitch</b></sub></a><br><sub>iOS · 38 SDKs</sub></td></tr>
+<tr><td align="center" valign="top" width="16%"><a href="../apps/android/twitch-interactive-inc/twitch/README.md"><img src="../assets/icons/android/tv.twitch.android.app.png" width="56" height="56" alt="Twitch icon"></a><br><a href="../apps/android/twitch-interactive-inc/twitch/README.md"><sub><b>Twitch</b></sub></a><br><sub>Android · 5 SDKs</sub></td><td align="center" valign="top" width="16%"><a href="../apps/ios/twitch-interactive-inc/twitch/README.md"><img src="../assets/icons/ios/460177396.png" width="56" height="56" alt="Twitch icon"></a><br><a href="../apps/ios/twitch-interactive-inc/twitch/README.md"><sub><b>Twitch</b></sub></a><br><sub>iOS · 38 SDKs</sub></td></tr>
 </table>
 
 ## Apps
 
 | | App | Platform | Versions | Latest | Analysed | SDKs | Tracked |
 |---|---|---|---|---|---|---|---|
-| <img src="../assets/icons/android/tv.twitch.android.app.png" width="20" height="20" alt="Twitch icon"> | [Twitch: Live Streaming](../apps/android/twitch-interactive-inc/twitch/README.md) | Android | 1 | 13.0.0.2 | 2026-06-19 | 4 | No |
+| <img src="../assets/icons/android/tv.twitch.android.app.png" width="20" height="20" alt="Twitch icon"> | [Twitch: Live Streaming](../apps/android/twitch-interactive-inc/twitch/README.md) | Android | 1 | 13.0.0.2 | 2026-06-19 | 5 | No |
 | <img src="../assets/icons/ios/460177396.png" width="20" height="20" alt="Twitch icon"> | [Twitch: Live Streaming](../apps/ios/twitch-interactive-inc/twitch/README.md) | iOS | 1 | 29.7 | 2026-06-19 | 38 | No |
 
 ## SDKs by category

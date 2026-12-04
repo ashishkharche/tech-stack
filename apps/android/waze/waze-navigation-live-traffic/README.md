@@ -13,13 +13,13 @@
 | Company | [Waze](../../../../companies/waze.md) |
 | Store id | `com.waze` |
 | Bundle / package id | `com.waze` |
-| Latest version | 5.19.90.900 (analysed 2026-06-19) |
-| Versions tracked | 1 |
+| Latest version | 5.28.5.0 (analysed 2026-12-03) |
+| Versions tracked | 2 |
 | SDKs in latest version | 20 |
 | Languages | C/C++ (native), Java, Kotlin |
 | UI | Glide, Jetpack Compose, Lottie, Material Components |
 | Build | Gradle (inferred) |
-| Minimum OS | API 29, targets API 35 |
+| Minimum OS | API 29, targets API 36 |
 | Devices / ABIs | Android |
 | Capabilities | 16 |
 | Declares tracking | Yes |
@@ -53,7 +53,12 @@ Advertising ID, Approximate location, Background location, Bluetooth, Bluetooth 
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
-| 5.19.90.900 | 2026-06-19 |  | 20 |  | No | No | [5.19.90.900.json](5.19.90.900.json) |
+| 5.28.5.0 | 2026-12-03 |  | 20 | +0 / −1 | No | No | [5.28.5.0.json](5.28.5.0.json) |
+| 5.19.90.900 | 2026-06-19 |  | 21 |  | No | No | [5.19.90.900.json](5.19.90.900.json) |
+
+### SDK changes between versions
+
+- 5.19.90.900 → 5.28.5.0: removed Koin
 
 ---
 

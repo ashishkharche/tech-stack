@@ -21,7 +21,7 @@
     "captured_at": "2026-06-19T04:32:13Z",
     "store_first_seen_at": null,
     "store_updated_at": null,
-    "exported_at": "2026-11-12T00:31:40Z"
+    "exported_at": "2026-12-04T21:11:22Z"
   },
   "source": {
     "kind": "static_binary_analysis",
@@ -36,7 +36,7 @@
     "stale": false
   },
   "stack": {
-    "sdk_count": 27,
+    "sdk_count": 31,
     "languages": [
       "C/C++ (native)",
       "Java",
@@ -74,6 +74,12 @@
       },
       {
         "name": "Google Mobile Ads (AdMob)",
+        "version": null,
+        "category": "ads",
+        "confidence": "observed"
+      },
+      {
+        "name": "Interactive Media Ads",
         "version": null,
         "category": "ads",
         "confidence": "observed"
@@ -136,6 +142,12 @@
         "name": "Media3 (ExoPlayer)",
         "version": null,
         "category": "media",
+        "confidence": "observed"
+      },
+      {
+        "name": "ARCore",
+        "version": null,
+        "category": "ml_ai",
         "confidence": "observed"
       },
       {
@@ -205,6 +217,12 @@
         "confidence": "observed"
       },
       {
+        "name": "Litho",
+        "version": null,
+        "category": "rendering",
+        "confidence": "observed"
+      },
+      {
         "name": "Lottie",
         "version": null,
         "category": "rendering",
@@ -212,6 +230,12 @@
       },
       {
         "name": "Material Components",
+        "version": null,
+        "category": "rendering",
+        "confidence": "observed"
+      },
+      {
+        "name": "Yoga",
         "version": null,
         "category": "rendering",
         "confidence": "observed"

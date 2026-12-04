@@ -15,10 +15,10 @@
 | Bundle / package id | `com.thehomedepot` |
 | Latest version | 7.61.2 (analysed 2026-06-19) |
 | Versions tracked | 1 |
-| SDKs in latest version | 39 |
+| SDKs in latest version | 48 |
 | Languages | C/C++ (native), Java, Kotlin |
 | UI | Coil, Glide, Jetpack Compose, Material Components, Picasso |
-| Build | Gradle (inferred) |
+| Build | Android Gradle Plugin 8.10.0, Gradle (inferred) |
 | Minimum OS | API 28, targets API 35 |
 | Devices / ABIs | Android |
 | Capabilities | 19 |
@@ -29,21 +29,24 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/charts/apps/android/the-home-depot-inc/the-home-depot-dark.svg"><img alt="SDKs by category" src="../../../../assets/charts/apps/android/the-home-depot-inc/the-home-depot-light.svg"></picture>
 
+- **Analytics** (7): Adobe Experience Platform, AppsFlyer, Firebase Analytics 21.2.1, Google App Measurement, Play Install Referrer, Qualtrics, Quantum Metric
 - **UI and rendering** (7): AndroidSVG, Coil, Glide, Jetpack Compose, Markwon, Material Components, Picasso
-- **Analytics** (5): Adobe Experience Platform, AppsFlyer, Firebase Analytics, Google App Measurement, Qualtrics
-- **Crash and performance** (5): Embrace, Firebase Crashlytics, Firebase Performance, New Relic, OpenTelemetry
+- **Crash and performance** (5): Embrace, Firebase Crashlytics, Firebase Performance 20.3.1, New Relic, OpenTelemetry
+- **Sign-in and auth** (4): AppAuth, Facebook Login, Firebase Auth, Google Sign-In / Auth
 - **Firebase** (3): Firebase, Google DataTransport, Google Play services
-- **Networking** (3): Ktor, OkHttp, Retrofit
+- **Maps and location** (3): Google Location 21.3.0, Google Maps 18.2.0, MapLibre
+- **Networking** (3): Ktor, OkHttp 4.12.0, Retrofit
 - **Storage** (3): DataStore, Okio, Room
-- **Sign-in and auth** (2): Firebase Auth, Google Sign-In / Auth
-- **Maps and location** (2): Google Location, Google Maps
+- **Anti-fraud and integrity** (2): Play Integrity 1.3.0, reCAPTCHA
 - **Messaging and push** (2): Airship, Firebase Messaging
 - **Reactive and async** (2): Kotlin Coroutines, RxJava
 - **Ads** (1): Google Mobile Ads (AdMob)
-- **Anti-fraud and integrity** (1): Play Integrity
+- **Architecture** (1): Koin
 - **Feature flags** (1): Firebase Remote Config
 - **GraphQL** (1): Apollo GraphQL
 - **ML and AI** (1): Mobile Vision
+- **Payments** (1): Google Play Billing
+- **Serialization** (1): kotlinx.serialization
 
 <details>
 <summary>Capabilities (19)</summary>
@@ -56,7 +59,7 @@ Advertising ID, Approximate location, Biometric auth, Bluetooth, Bluetooth (conn
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
-| 7.61.2 | 2026-06-19 |  | 39 |  | No | No | [7.61.2.json](7.61.2.json) |
+| 7.61.2 | 2026-06-19 |  | 48 |  | No | No | [7.61.2.json](7.61.2.json) |
 
 ---
 

@@ -4,17 +4,17 @@
 
 The company name is the developer name on the store listing.
 
-**2** apps (1 iOS, 1 Android) · **2** versions · **68** distinct SDKs across their latest versions
+**2** apps (1 iOS, 1 Android) · **2** versions · **70** distinct SDKs across their latest versions
 
 <table>
-<tr><td align="center" valign="top" width="16%"><a href="../apps/android/audible-inc/audible/README.md"><img src="../assets/icons/android/com.audible.application.png" width="56" height="56" alt="Audible icon"></a><br><a href="../apps/android/audible-inc/audible/README.md"><sub><b>Audible</b></sub></a><br><sub>Android · 41 SDKs</sub></td><td align="center" valign="top" width="16%"><a href="../apps/ios/audible-inc/audible/README.md"><img src="../assets/icons/ios/379693831.png" width="56" height="56" alt="Audible icon"></a><br><a href="../apps/ios/audible-inc/audible/README.md"><sub><b>Audible</b></sub></a><br><sub>iOS · 29 SDKs</sub></td></tr>
+<tr><td align="center" valign="top" width="16%"><a href="../apps/android/audible-inc/audible/README.md"><img src="../assets/icons/android/com.audible.application.png" width="56" height="56" alt="Audible icon"></a><br><a href="../apps/android/audible-inc/audible/README.md"><sub><b>Audible</b></sub></a><br><sub>Android · 43 SDKs</sub></td><td align="center" valign="top" width="16%"><a href="../apps/ios/audible-inc/audible/README.md"><img src="../assets/icons/ios/379693831.png" width="56" height="56" alt="Audible icon"></a><br><a href="../apps/ios/audible-inc/audible/README.md"><sub><b>Audible</b></sub></a><br><sub>iOS · 29 SDKs</sub></td></tr>
 </table>
 
 ## Apps
 
 | | App | Platform | Versions | Latest | Analysed | SDKs | Tracked |
 |---|---|---|---|---|---|---|---|
-| <img src="../assets/icons/android/com.audible.application.png" width="20" height="20" alt="Audible icon"> | [Audible: Audiobooks & Podcasts](../apps/android/audible-inc/audible/README.md) | Android | 1 | 26.23.01 | 2026-06-23 | 41 | No |
+| <img src="../assets/icons/android/com.audible.application.png" width="20" height="20" alt="Audible icon"> | [Audible: Audiobooks & Podcasts](../apps/android/audible-inc/audible/README.md) | Android | 1 | 26.23.01 | 2026-06-23 | 43 | No |
 | <img src="../assets/icons/ios/379693831.png" width="20" height="20" alt="Audible icon"> | [Audible: Audiobooks & Podcasts](../apps/ios/audible-inc/audible/README.md) | iOS | 1 | 4.71.1 | 2026-06-23 | 29 | No |
 
 ## SDKs by category

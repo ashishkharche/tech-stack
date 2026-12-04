@@ -15,7 +15,7 @@
 | Bundle / package id | `me.lyft.android` |
 | Latest version | 2026.21.3.1780471452 (analysed 2026-06-19) |
 | Versions tracked | 1 |
-| SDKs in latest version | 30 |
+| SDKs in latest version | 32 |
 | Languages | C/C++ (native), Java, Kotlin |
 | UI | Glide, Jetpack Compose, Lottie, Material Components |
 | Build | Gradle (inferred) |
@@ -29,19 +29,19 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/charts/apps/android/lyft-inc/lyft-dark.svg"><img alt="SDKs by category" src="../../../../assets/charts/apps/android/lyft-inc/lyft-light.svg"></picture>
 
+- **Analytics** (4): Firebase Analytics 22.1.0, Google App Measurement, Play Install Referrer, Singular
 - **ML and AI** (4): ML Kit, Mobile Vision, TensorFlow, TensorFlow Lite
 - **UI and rendering** (4): Glide, Jetpack Compose, Lottie, Material Components
-- **Analytics** (3): Firebase Analytics, Google App Measurement, Singular
-- **Firebase** (3): Firebase, Google DataTransport, Google Play services
+- **Firebase** (3): Firebase, Google DataTransport 2.3.2, Google Play services
+- **Maps and location** (3): Google Location 20.0.0, Google Maps 19.2.0, MapLibre
 - **Sign-in and auth** (2): Credential Manager, Google Sign-In / Auth
 - **Crash and performance** (2): Sentry, Sentry (native)
-- **Maps and location** (2): Google Location, Google Maps
 - **Reactive and async** (2): Kotlin Coroutines, RxJava
 - **Ads** (1): Google Mobile Ads (AdMob)
-- **Anti-fraud and integrity** (1): Play Integrity
+- **Anti-fraud and integrity** (1): Play Integrity 1.3.0
 - **Media** (1): Media3 (ExoPlayer)
 - **Messaging and push** (1): Firebase Messaging
-- **Networking** (1): OkHttp
+- **Networking** (1): OkHttp 4.12.0
 - **Payments** (1): Braintree
 - **Storage** (1): Room
 - **Telephony** (1): libphonenumber
@@ -57,7 +57,7 @@ Advertising ID, Approximate location, Biometric auth, Bluetooth, Bluetooth (scan
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
-| 2026.21.3.1780471452 | 2026-06-19 |  | 30 |  | No | No | [2026.21.3.1780471452.json](2026.21.3.1780471452.json) |
+| 2026.21.3.1780471452 | 2026-06-19 |  | 32 |  | No | No | [2026.21.3.1780471452.json](2026.21.3.1780471452.json) |
 
 ---
 

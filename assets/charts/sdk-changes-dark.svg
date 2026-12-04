@@ -2,70 +2,68 @@
 <title>SDKs added and removed between versions</title>
 <rect x="0.5" y="0.5" width="859" height="427" rx="12" fill="#0C0D0E" stroke="#262A2D"/>
 <g transform="translate(20 20)">
-<rect x="157.44" y="8" width="12" height="12" rx="3" fill="#5F6A6C"/>
-<text x="175.44" y="18" font-size="13" fill="#A9B2BC">Removed</text>
-<rect x="252.04" y="8" width="12" height="12" rx="3" fill="#F1F6F3"/>
-<text x="270.03999999999996" y="18" font-size="13" fill="#A9B2BC">Added</text>
-<line x1="478.7" y1="30" x2="478.7" y2="384" stroke="#262A2D"/>
-<text x="145.44" y="47" font-size="13" text-anchor="end" fill="#F1F6F3">Lottie</text>
-<rect x="333.1" y="34" width="145.6" height="16" rx="3" fill="#5F6A6C"/>
-<text x="327.1" y="47" font-size="12" text-anchor="end" fill="#A9B2BC">4</text>
-<rect x="478.7" y="34" width="218.5" height="16" rx="3" fill="#F1F6F3"/>
-<text x="703.2" y="47" font-size="12" fill="#A9B2BC">6</text>
-<text x="145.44" y="72" font-size="13" text-anchor="end" fill="#F1F6F3">DataStore</text>
-<rect x="442.3" y="59" width="36.4" height="16" rx="3" fill="#5F6A6C"/>
-<text x="436.3" y="72" font-size="12" text-anchor="end" fill="#A9B2BC">1</text>
-<rect x="478.7" y="59" width="291.3" height="16" rx="3" fill="#F1F6F3"/>
-<text x="776.0" y="72" font-size="12" fill="#A9B2BC">8</text>
-<text x="145.44" y="97" font-size="13" text-anchor="end" fill="#F1F6F3">Coil</text>
-<rect x="405.9" y="84" width="72.8" height="16" rx="3" fill="#5F6A6C"/>
-<text x="399.9" y="97" font-size="12" text-anchor="end" fill="#A9B2BC">2</text>
-<rect x="478.7" y="84" width="145.6" height="16" rx="3" fill="#F1F6F3"/>
-<text x="630.4" y="97" font-size="12" fill="#A9B2BC">4</text>
-<text x="145.44" y="122" font-size="13" text-anchor="end" fill="#F1F6F3">Highlight.js</text>
-<rect x="405.9" y="109" width="72.8" height="16" rx="3" fill="#5F6A6C"/>
-<text x="399.9" y="122" font-size="12" text-anchor="end" fill="#A9B2BC">2</text>
-<rect x="478.7" y="109" width="145.6" height="16" rx="3" fill="#F1F6F3"/>
-<text x="630.4" y="122" font-size="12" fill="#A9B2BC">4</text>
-<text x="145.44" y="147" font-size="13" text-anchor="end" fill="#F1F6F3">AndroidSVG</text>
-<rect x="442.3" y="134" width="36.4" height="16" rx="3" fill="#5F6A6C"/>
-<text x="436.3" y="147" font-size="12" text-anchor="end" fill="#A9B2BC">1</text>
-<rect x="478.7" y="134" width="145.6" height="16" rx="3" fill="#F1F6F3"/>
-<text x="630.4" y="147" font-size="12" fill="#A9B2BC">4</text>
-<text x="145.44" y="172" font-size="13" text-anchor="end" fill="#F1F6F3">Play Integrity</text>
-<rect x="405.9" y="159" width="72.8" height="16" rx="3" fill="#5F6A6C"/>
-<text x="399.9" y="172" font-size="12" text-anchor="end" fill="#A9B2BC">2</text>
-<rect x="478.7" y="159" width="109.2" height="16" rx="3" fill="#F1F6F3"/>
-<text x="593.9" y="172" font-size="12" fill="#A9B2BC">3</text>
-<text x="145.44" y="197" font-size="13" text-anchor="end" fill="#F1F6F3">react-native-svg</text>
-<rect x="296.7" y="184" width="182.0" height="16" rx="3" fill="#5F6A6C"/>
-<text x="290.7" y="197" font-size="12" text-anchor="end" fill="#A9B2BC">5</text>
-<text x="145.44" y="222" font-size="13" text-anchor="end" fill="#F1F6F3">Sentry</text>
-<rect x="405.9" y="209" width="72.8" height="16" rx="3" fill="#5F6A6C"/>
-<text x="399.9" y="222" font-size="12" text-anchor="end" fill="#A9B2BC">2</text>
-<rect x="478.7" y="209" width="109.2" height="16" rx="3" fill="#F1F6F3"/>
-<text x="593.9" y="222" font-size="12" fill="#A9B2BC">3</text>
-<text x="145.44" y="247" font-size="13" text-anchor="end" fill="#F1F6F3">Apollo GraphQL</text>
-<rect x="369.5" y="234" width="109.2" height="16" rx="3" fill="#5F6A6C"/>
-<text x="363.5" y="247" font-size="12" text-anchor="end" fill="#A9B2BC">3</text>
-<rect x="478.7" y="234" width="36.4" height="16" rx="3" fill="#F1F6F3"/>
-<text x="521.1" y="247" font-size="12" fill="#A9B2BC">1</text>
-<text x="145.44" y="272" font-size="13" text-anchor="end" fill="#F1F6F3">Cronet</text>
-<rect x="478.7" y="259" width="145.6" height="16" rx="3" fill="#F1F6F3"/>
-<text x="630.4" y="272" font-size="12" fill="#A9B2BC">4</text>
-<text x="145.44" y="297" font-size="13" text-anchor="end" fill="#F1F6F3">Firebase Messaging</text>
-<rect x="478.7" y="284" width="145.6" height="16" rx="3" fill="#F1F6F3"/>
-<text x="630.4" y="297" font-size="12" fill="#A9B2BC">4</text>
-<text x="145.44" y="322" font-size="13" text-anchor="end" fill="#F1F6F3">Lodash</text>
-<rect x="405.9" y="309" width="72.8" height="16" rx="3" fill="#5F6A6C"/>
-<text x="399.9" y="322" font-size="12" text-anchor="end" fill="#A9B2BC">2</text>
-<rect x="478.7" y="309" width="72.8" height="16" rx="3" fill="#F1F6F3"/>
-<text x="557.5" y="322" font-size="12" fill="#A9B2BC">2</text>
-<text x="145.44" y="347" font-size="13" text-anchor="end" fill="#F1F6F3">MaterialM3CTextField</text>
-<rect x="478.7" y="334" width="145.6" height="16" rx="3" fill="#F1F6F3"/>
-<text x="630.4" y="347" font-size="12" fill="#A9B2BC">4</text>
-<text x="145.44" y="372" font-size="13" text-anchor="end" fill="#F1F6F3">Media3 (ExoPlayer)</text>
-<rect x="478.7" y="359" width="145.6" height="16" rx="3" fill="#F1F6F3"/>
-<text x="630.4" y="372" font-size="12" fill="#A9B2BC">4</text>
+<rect x="151.71999999999997" y="8" width="12" height="12" rx="3" fill="#5F6A6C"/>
+<text x="169.71999999999997" y="18" font-size="13" fill="#A9B2BC">Removed</text>
+<rect x="246.31999999999996" y="8" width="12" height="12" rx="3" fill="#F1F6F3"/>
+<text x="264.31999999999994" y="18" font-size="13" fill="#A9B2BC">Added</text>
+<line x1="475.9" y1="30" x2="475.9" y2="384" stroke="#262A2D"/>
+<text x="139.71999999999997" y="47" font-size="13" text-anchor="end" fill="#F1F6F3">kotlinx.serialization</text>
+<rect x="181.7" y="34" width="294.1" height="16" rx="3" fill="#5F6A6C"/>
+<text x="175.7" y="47" font-size="12" text-anchor="end" fill="#A9B2BC">41</text>
+<rect x="475.9" y="34" width="14.3" height="16" rx="3" fill="#F1F6F3"/>
+<text x="496.2" y="47" font-size="12" fill="#A9B2BC">2</text>
+<text x="139.71999999999997" y="72" font-size="13" text-anchor="end" fill="#F1F6F3">Play Install Referrer</text>
+<rect x="203.2" y="59" width="272.6" height="16" rx="3" fill="#5F6A6C"/>
+<text x="197.2" y="72" font-size="12" text-anchor="end" fill="#A9B2BC">38</text>
+<rect x="475.9" y="59" width="14.3" height="16" rx="3" fill="#F1F6F3"/>
+<text x="496.2" y="72" font-size="12" fill="#A9B2BC">2</text>
+<text x="139.71999999999997" y="97" font-size="13" text-anchor="end" fill="#F1F6F3">Koin</text>
+<rect x="382.6" y="84" width="93.3" height="16" rx="3" fill="#5F6A6C"/>
+<text x="376.6" y="97" font-size="12" text-anchor="end" fill="#A9B2BC">13</text>
+<text x="139.71999999999997" y="122" font-size="13" text-anchor="end" fill="#F1F6F3">Yoga</text>
+<rect x="382.6" y="109" width="93.3" height="16" rx="3" fill="#5F6A6C"/>
+<text x="376.6" y="122" font-size="12" text-anchor="end" fill="#A9B2BC">13</text>
+<text x="139.71999999999997" y="147" font-size="13" text-anchor="end" fill="#F1F6F3">DataStore</text>
+<rect x="454.3" y="134" width="21.5" height="16" rx="3" fill="#5F6A6C"/>
+<text x="448.3" y="147" font-size="12" text-anchor="end" fill="#A9B2BC">3</text>
+<rect x="475.9" y="134" width="50.2" height="16" rx="3" fill="#F1F6F3"/>
+<text x="532.1" y="147" font-size="12" fill="#A9B2BC">7</text>
+<text x="139.71999999999997" y="172" font-size="13" text-anchor="end" fill="#F1F6F3">Google Play Billing</text>
+<rect x="411.3" y="159" width="64.6" height="16" rx="3" fill="#5F6A6C"/>
+<text x="405.3" y="172" font-size="12" text-anchor="end" fill="#A9B2BC">9</text>
+<rect x="475.9" y="159" width="7.2" height="16" rx="3" fill="#F1F6F3"/>
+<text x="489.0" y="172" font-size="12" fill="#A9B2BC">1</text>
+<text x="139.71999999999997" y="197" font-size="13" text-anchor="end" fill="#F1F6F3">Lottie</text>
+<rect x="447.2" y="184" width="28.7" height="16" rx="3" fill="#5F6A6C"/>
+<text x="441.2" y="197" font-size="12" text-anchor="end" fill="#A9B2BC">4</text>
+<rect x="475.9" y="184" width="43.0" height="16" rx="3" fill="#F1F6F3"/>
+<text x="524.9" y="197" font-size="12" fill="#A9B2BC">6</text>
+<text x="139.71999999999997" y="222" font-size="13" text-anchor="end" fill="#F1F6F3">mParticle</text>
+<rect x="418.5" y="209" width="57.4" height="16" rx="3" fill="#5F6A6C"/>
+<text x="412.5" y="222" font-size="12" text-anchor="end" fill="#A9B2BC">8</text>
+<text x="139.71999999999997" y="247" font-size="13" text-anchor="end" fill="#F1F6F3">Coil</text>
+<rect x="447.2" y="234" width="28.7" height="16" rx="3" fill="#5F6A6C"/>
+<text x="441.2" y="247" font-size="12" text-anchor="end" fill="#A9B2BC">4</text>
+<rect x="475.9" y="234" width="21.5" height="16" rx="3" fill="#F1F6F3"/>
+<text x="503.4" y="247" font-size="12" fill="#A9B2BC">3</text>
+<text x="139.71999999999997" y="272" font-size="13" text-anchor="end" fill="#F1F6F3">Okio</text>
+<rect x="425.6" y="259" width="50.2" height="16" rx="3" fill="#5F6A6C"/>
+<text x="419.6" y="272" font-size="12" text-anchor="end" fill="#A9B2BC">7</text>
+<text x="139.71999999999997" y="297" font-size="13" text-anchor="end" fill="#F1F6F3">Play Integrity</text>
+<rect x="454.3" y="284" width="21.5" height="16" rx="3" fill="#5F6A6C"/>
+<text x="448.3" y="297" font-size="12" text-anchor="end" fill="#A9B2BC">3</text>
+<rect x="475.9" y="284" width="28.7" height="16" rx="3" fill="#F1F6F3"/>
+<text x="510.6" y="297" font-size="12" fill="#A9B2BC">4</text>
+<text x="139.71999999999997" y="322" font-size="13" text-anchor="end" fill="#F1F6F3">Quantum Metric</text>
+<rect x="425.6" y="309" width="50.2" height="16" rx="3" fill="#5F6A6C"/>
+<text x="419.6" y="322" font-size="12" text-anchor="end" fill="#A9B2BC">7</text>
+<text x="139.71999999999997" y="347" font-size="13" text-anchor="end" fill="#F1F6F3">AndroidSVG</text>
+<rect x="468.7" y="334" width="7.2" height="16" rx="3" fill="#5F6A6C"/>
+<text x="462.7" y="347" font-size="12" text-anchor="end" fill="#A9B2BC">1</text>
+<rect x="475.9" y="334" width="35.9" height="16" rx="3" fill="#F1F6F3"/>
+<text x="517.7" y="347" font-size="12" fill="#A9B2BC">5</text>
+<text x="139.71999999999997" y="372" font-size="13" text-anchor="end" fill="#F1F6F3">ARCore</text>
+<rect x="432.8" y="359" width="43.0" height="16" rx="3" fill="#5F6A6C"/>
+<text x="426.8" y="372" font-size="12" text-anchor="end" fill="#A9B2BC">6</text>
 </g>
 </svg>

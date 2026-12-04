@@ -15,7 +15,7 @@
 | Bundle / package id | `com.google.android.apps.youtube.music` |
 | Latest version | 9.22.53 (analysed 2026-06-19) |
 | Versions tracked | 1 |
-| SDKs in latest version | 19 |
+| SDKs in latest version | 22 |
 | Languages | C/C++ (native), Java, Kotlin |
 | UI | Glide, Lottie, Material Components |
 | Build | Gradle (inferred) |
@@ -29,17 +29,17 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/charts/apps/android/google-llc/youtube-music-dark.svg"><img alt="SDKs by category" src="../../../../assets/charts/apps/android/google-llc/youtube-music-light.svg"></picture>
 
+- **UI and rendering** (5): Glide, Litho, Lottie, Material Components, Yoga
 - **Networking** (3): Cronet, Cronet (Chromium net), Cronet (Google)
-- **UI and rendering** (3): Glide, Lottie, Material Components
 - **Analytics** (2): Firebase Analytics, Google App Measurement
 - **Firebase** (2): Firebase, Google Play services
 - **Media** (2): Google Cast, Media3 (ExoPlayer)
+- **Reactive and async** (2): Kotlin Coroutines, RxJava
 - **Sign-in and auth** (1): Google Sign-In / Auth
 - **Maps and location** (1): Google Maps
 - **Messaging and push** (1): Firebase Messaging
 - **ML and AI** (1): ML Kit
 - **Payments** (1): Google Play Billing
-- **Reactive and async** (1): Kotlin Coroutines
 - **Storage** (1): Room
 
 <details>
@@ -53,7 +53,7 @@ Advertising ID, Bluetooth, Bluetooth (connect), Bluetooth (scan), Camera, Foregr
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
-| 9.22.53 | 2026-06-19 |  | 19 |  | No | No | [9.22.53.json](9.22.53.json) |
+| 9.22.53 | 2026-06-19 |  | 22 |  | No | No | [9.22.53.json](9.22.53.json) |
 
 ## Model-written summary
 

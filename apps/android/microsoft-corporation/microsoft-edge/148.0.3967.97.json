@@ -21,7 +21,7 @@
     "captured_at": "2026-06-19T04:32:25Z",
     "store_first_seen_at": null,
     "store_updated_at": null,
-    "exported_at": "2026-11-12T00:31:40Z"
+    "exported_at": "2026-12-04T21:11:22Z"
   },
   "source": {
     "kind": "static_binary_analysis",
@@ -36,7 +36,7 @@
     "stale": false
   },
   "stack": {
-    "sdk_count": 33,
+    "sdk_count": 36,
     "languages": [
       "C/C++ (native)",
       "Java",
@@ -56,6 +56,12 @@
     "sdks": [
       {
         "name": "Adjust",
+        "version": null,
+        "category": "analytics",
+        "confidence": "observed"
+      },
+      {
+        "name": "Play Install Referrer",
         "version": null,
         "category": "analytics",
         "confidence": "observed"
@@ -116,7 +122,7 @@
       },
       {
         "name": "OkHttp",
-        "version": null,
+        "version": "5.0.0",
         "category": "networking",
         "confidence": "observed"
       },
@@ -148,6 +154,12 @@
         "name": "Media3 (ExoPlayer)",
         "version": null,
         "category": "media",
+        "confidence": "observed"
+      },
+      {
+        "name": "ARCore",
+        "version": null,
+        "category": "ml_ai",
         "confidence": "observed"
       },
       {
@@ -187,6 +199,12 @@
         "confidence": "observed"
       },
       {
+        "name": "kotlinx.serialization",
+        "version": null,
+        "category": "serialization",
+        "confidence": "observed"
+      },
+      {
         "name": "Firebase",
         "version": null,
         "category": "firebase",
@@ -194,7 +212,7 @@
       },
       {
         "name": "Google DataTransport",
-        "version": null,
+        "version": "3.1.9",
         "category": "firebase",
         "confidence": "observed"
       },

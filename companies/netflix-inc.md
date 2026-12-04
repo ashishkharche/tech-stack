@@ -4,17 +4,17 @@
 
 The company name is the developer name on the store listing.
 
-**3** apps (2 iOS, 1 Android) · **3** versions · **126** distinct SDKs across their latest versions
+**3** apps (2 iOS, 1 Android) · **3** versions · **129** distinct SDKs across their latest versions
 
 <table>
-<tr><td align="center" valign="top" width="16%"><a href="../apps/android/netflix-inc/netflix/README.md"><img src="../assets/icons/android/com.netflix.mediaclient.png" width="56" height="56" alt="Netflix icon"></a><br><a href="../apps/android/netflix-inc/netflix/README.md"><sub><b>Netflix</b></sub></a><br><sub>Android · 29 SDKs</sub></td><td align="center" valign="top" width="16%"><a href="../apps/ios/netflix-inc/netflix/README.md"><img src="../assets/icons/ios/363590051.png" width="56" height="56" alt="Netflix icon"></a><br><a href="../apps/ios/netflix-inc/netflix/README.md"><sub><b>Netflix</b></sub></a><br><sub>iOS · 74 SDKs</sub></td><td align="center" valign="top" width="16%"><a href="../apps/ios/netflix-inc/netflix-game-controller/README.md"><img src="../assets/icons/ios/6447582581.png" width="56" height="56" alt="Netflix Game Controller icon"></a><br><a href="../apps/ios/netflix-inc/netflix-game-controller/README.md"><sub><b>Netflix Game Controller</b></sub></a><br><sub>iOS · 40 SDKs</sub></td></tr>
+<tr><td align="center" valign="top" width="16%"><a href="../apps/android/netflix-inc/netflix/README.md"><img src="../assets/icons/android/com.netflix.mediaclient.png" width="56" height="56" alt="Netflix icon"></a><br><a href="../apps/android/netflix-inc/netflix/README.md"><sub><b>Netflix</b></sub></a><br><sub>Android · 32 SDKs</sub></td><td align="center" valign="top" width="16%"><a href="../apps/ios/netflix-inc/netflix/README.md"><img src="../assets/icons/ios/363590051.png" width="56" height="56" alt="Netflix icon"></a><br><a href="../apps/ios/netflix-inc/netflix/README.md"><sub><b>Netflix</b></sub></a><br><sub>iOS · 74 SDKs</sub></td><td align="center" valign="top" width="16%"><a href="../apps/ios/netflix-inc/netflix-game-controller/README.md"><img src="../assets/icons/ios/6447582581.png" width="56" height="56" alt="Netflix Game Controller icon"></a><br><a href="../apps/ios/netflix-inc/netflix-game-controller/README.md"><sub><b>Netflix Game Controller</b></sub></a><br><sub>iOS · 40 SDKs</sub></td></tr>
 </table>
 
 ## Apps
 
 | | App | Platform | Versions | Latest | Analysed | SDKs | Tracked |
 |---|---|---|---|---|---|---|---|
-| <img src="../assets/icons/android/com.netflix.mediaclient.png" width="20" height="20" alt="Netflix icon"> | [Netflix](../apps/android/netflix-inc/netflix/README.md) | Android | 1 | 9.65.0 build 9 64253 | 2026-06-19 | 29 | No |
+| <img src="../assets/icons/android/com.netflix.mediaclient.png" width="20" height="20" alt="Netflix icon"> | [Netflix](../apps/android/netflix-inc/netflix/README.md) | Android | 1 | 9.65.0 build 9 64253 | 2026-06-19 | 32 | No |
 | <img src="../assets/icons/ios/363590051.png" width="20" height="20" alt="Netflix icon"> | [Netflix](../apps/ios/netflix-inc/netflix/README.md) | iOS | 1 | 18.34.0 | 2026-06-19 | 74 | No |
 | <img src="../assets/icons/ios/6447582581.png" width="20" height="20" alt="Netflix Game Controller icon"> | [Netflix Game Controller](../apps/ios/netflix-inc/netflix-game-controller/README.md) | iOS | 1 | 3.21 | 2026-11-01 | 40 | No |
 

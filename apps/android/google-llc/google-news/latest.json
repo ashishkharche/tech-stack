@@ -21,7 +21,7 @@
     "captured_at": "2026-06-19T04:32:07Z",
     "store_first_seen_at": null,
     "store_updated_at": null,
-    "exported_at": "2026-11-12T00:31:40Z"
+    "exported_at": "2026-12-04T21:11:22Z"
   },
   "source": {
     "kind": "static_binary_analysis",
@@ -36,7 +36,7 @@
     "stale": false
   },
   "stack": {
-    "sdk_count": 21,
+    "sdk_count": 23,
     "languages": [
       "C/C++ (native)",
       "Java",
@@ -80,6 +80,12 @@
       },
       {
         "name": "Google Mobile Ads (AdMob)",
+        "version": null,
+        "category": "ads",
+        "confidence": "observed"
+      },
+      {
+        "name": "Interactive Media Ads",
         "version": null,
         "category": "ads",
         "confidence": "observed"
@@ -130,6 +136,12 @@
         "name": "Kotlin Coroutines",
         "version": null,
         "category": "reactive",
+        "confidence": "observed"
+      },
+      {
+        "name": "DataStore",
+        "version": null,
+        "category": "storage",
         "confidence": "observed"
       },
       {

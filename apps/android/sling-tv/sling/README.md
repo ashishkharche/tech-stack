@@ -15,10 +15,10 @@
 | Bundle / package id | `com.sling.airtvmini` |
 | Latest version | 9.4.29 (analysed 2026-06-19) |
 | Versions tracked | 1 |
-| SDKs in latest version | 27 |
+| SDKs in latest version | 30 |
 | Languages | C/C++ (native), Java, Kotlin, React Native / JavaScript |
 | UI | Fresco, Glide, Lottie, Material Components |
-| Build | Gradle (inferred) |
+| Build | Android Gradle Plugin 7.4.2, Gradle (inferred) |
 | Minimum OS | API 21, targets API 35 |
 | Devices / ABIs | Android |
 | Capabilities | 11 |
@@ -29,20 +29,20 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/charts/apps/android/sling-tv/sling-dark.svg"><img alt="SDKs by category" src="../../../../assets/charts/apps/android/sling-tv/sling-light.svg"></picture>
 
-- **UI and rendering** (4): Fresco, Glide, Lottie, Material Components
-- **Analytics** (3): Branch, comScore, Kochava
+- **UI and rendering** (5): Fresco, Glide, Lottie, Material Components, Yoga
+- **Analytics** (4): Branch, comScore, Kochava, Play Install Referrer
 - **Crash and performance** (3): Bugsnag, New Relic, OpenTelemetry
-- **Firebase** (3): Firebase, Google DataTransport, Google Play services
+- **Firebase** (3): Firebase, Google DataTransport 3.1.8, Google Play services
 - **Architecture** (2): CodePush, Redux
 - **Media** (2): ExoPlayer, Google Cast
-- **Networking** (2): OkHttp, Volley
+- **Messaging and push** (2): Firebase Messaging, MoEngage
+- **Networking** (2): OkHttp 5.0.0, Volley
 - **Storage** (2): Realm, Room
-- **Ads** (1): Google Mobile Ads (AdMob)
+- **Ads** (1): Google Mobile Ads (AdMob) 22.1.0
 - **Sign-in and auth** (1): Google Sign-In / Auth
 - **Feature flags** (1): LaunchDarkly
-- **Maps and location** (1): Google Location
-- **Messaging and push** (1): Firebase Messaging
-- **Payments** (1): Google Play Billing
+- **Maps and location** (1): Google Location 19.0.0
+- **Payments** (1): Google Play Billing 7.0.0
 
 <details>
 <summary>Capabilities (11)</summary>
@@ -55,7 +55,7 @@ Advertising ID, Approximate location, Draw over other apps, Foreground service, 
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
-| 9.4.29 | 2026-06-19 |  | 27 |  | No | No | [9.4.29.json](9.4.29.json) |
+| 9.4.29 | 2026-06-19 |  | 30 |  | No | No | [9.4.29.json](9.4.29.json) |
 
 ## Model-written summary
 

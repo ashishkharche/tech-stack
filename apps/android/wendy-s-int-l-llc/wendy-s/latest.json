@@ -21,7 +21,7 @@
     "captured_at": "2026-06-22T12:25:48Z",
     "store_first_seen_at": null,
     "store_updated_at": null,
-    "exported_at": "2026-11-01T19:16:22Z"
+    "exported_at": "2026-12-04T21:11:22Z"
   },
   "source": {
     "kind": "static_binary_analysis",
@@ -36,7 +36,7 @@
     "stale": false
   },
   "stack": {
-    "sdk_count": 31,
+    "sdk_count": 39,
     "languages": [
       "C/C++ (native)",
       "Flutter / Dart",
@@ -45,13 +45,21 @@
     ],
     "frameworks": [],
     "ui_graphics": [
+      "Coil",
       "Glide",
       "Material Components"
     ],
     "build_system": [
+      "Android Gradle Plugin 8.9.2",
       "Gradle (inferred)"
     ],
     "sdks": [
+      {
+        "name": "Adobe Experience Platform",
+        "version": null,
+        "category": "analytics",
+        "confidence": "observed"
+      },
       {
         "name": "Branch",
         "version": null,
@@ -66,7 +74,7 @@
       },
       {
         "name": "Firebase Analytics",
-        "version": null,
+        "version": "22.5.0",
         "category": "analytics",
         "confidence": "observed"
       },
@@ -83,6 +91,24 @@
         "confidence": "observed"
       },
       {
+        "name": "mParticle",
+        "version": null,
+        "category": "analytics",
+        "confidence": "observed"
+      },
+      {
+        "name": "Play Install Referrer",
+        "version": null,
+        "category": "analytics",
+        "confidence": "observed"
+      },
+      {
+        "name": "Quantum Metric",
+        "version": null,
+        "category": "analytics",
+        "confidence": "observed"
+      },
+      {
         "name": "Google Mobile Ads (AdMob)",
         "version": null,
         "category": "ads",
@@ -90,7 +116,7 @@
       },
       {
         "name": "Firebase Crashlytics",
-        "version": null,
+        "version": "19.4.4",
         "category": "crash_perf",
         "confidence": "observed"
       },
@@ -98,6 +124,12 @@
         "name": "Firebase Performance",
         "version": null,
         "category": "crash_perf",
+        "confidence": "observed"
+      },
+      {
+        "name": "Braintree",
+        "version": null,
+        "category": "payments",
         "confidence": "observed"
       },
       {
@@ -120,7 +152,7 @@
       },
       {
         "name": "OkHttp",
-        "version": null,
+        "version": "3.14.7",
         "category": "networking",
         "confidence": "observed"
       },
@@ -150,13 +182,13 @@
       },
       {
         "name": "Google Location",
-        "version": null,
+        "version": "21.3.0",
         "category": "maps",
         "confidence": "observed"
       },
       {
         "name": "Google Maps",
-        "version": null,
+        "version": "18.2.0",
         "category": "maps",
         "confidence": "observed"
       },
@@ -197,6 +229,12 @@
         "confidence": "observed"
       },
       {
+        "name": "kotlinx.serialization",
+        "version": null,
+        "category": "serialization",
+        "confidence": "observed"
+      },
+      {
         "name": "Firebase",
         "version": null,
         "category": "firebase",
@@ -204,7 +242,7 @@
       },
       {
         "name": "Google DataTransport",
-        "version": null,
+        "version": "3.3.0",
         "category": "firebase",
         "confidence": "observed"
       },
@@ -215,7 +253,19 @@
         "confidence": "observed"
       },
       {
+        "name": "Coil",
+        "version": null,
+        "category": "rendering",
+        "confidence": "observed"
+      },
+      {
         "name": "Glide",
+        "version": null,
+        "category": "rendering",
+        "confidence": "observed"
+      },
+      {
+        "name": "Jetpack Compose",
         "version": null,
         "category": "rendering",
         "confidence": "observed"

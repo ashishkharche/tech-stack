@@ -21,7 +21,7 @@
     "captured_at": "2026-06-19T04:32:27Z",
     "store_first_seen_at": "2026-06-09T00:09:42Z",
     "store_updated_at": null,
-    "exported_at": "2026-11-01T19:16:22Z"
+    "exported_at": "2026-12-04T21:11:22Z"
   },
   "source": {
     "kind": "static_binary_analysis",
@@ -36,7 +36,7 @@
     "stale": false
   },
   "stack": {
-    "sdk_count": 32,
+    "sdk_count": 36,
     "languages": [
       "C/C++ (native)",
       "Java",
@@ -51,12 +51,13 @@
       "Material Components"
     ],
     "build_system": [
+      "Android Gradle Plugin 8.6.1",
       "Gradle (inferred)"
     ],
     "sdks": [
       {
         "name": "Firebase Analytics",
-        "version": null,
+        "version": "22.0.2",
         "category": "analytics",
         "confidence": "observed"
       },
@@ -80,7 +81,7 @@
       },
       {
         "name": "Firebase Crashlytics",
-        "version": null,
+        "version": "19.0.3",
         "category": "crash_perf",
         "confidence": "observed"
       },
@@ -104,7 +105,7 @@
       },
       {
         "name": "OkHttp",
-        "version": null,
+        "version": "4.12.0",
         "category": "networking",
         "confidence": "observed"
       },
@@ -122,7 +123,7 @@
       },
       {
         "name": "Google Location",
-        "version": null,
+        "version": "21.3.0",
         "category": "maps",
         "confidence": "observed"
       },
@@ -163,6 +164,12 @@
         "confidence": "observed"
       },
       {
+        "name": "kotlinx.serialization",
+        "version": null,
+        "category": "serialization",
+        "confidence": "observed"
+      },
+      {
         "name": "AWS SDK",
         "version": null,
         "category": "aws",
@@ -176,7 +183,7 @@
       },
       {
         "name": "Google DataTransport",
-        "version": null,
+        "version": "3.3.0",
         "category": "firebase",
         "confidence": "observed"
       },
@@ -199,7 +206,19 @@
         "confidence": "observed"
       },
       {
+        "name": "Compose Multiplatform",
+        "version": null,
+        "category": "rendering",
+        "confidence": "observed"
+      },
+      {
         "name": "Fresco",
+        "version": null,
+        "category": "rendering",
+        "confidence": "observed"
+      },
+      {
+        "name": "intellij-markdown",
         "version": null,
         "category": "rendering",
         "confidence": "observed"
@@ -244,6 +263,12 @@
         "name": "Firebase Remote Config",
         "version": null,
         "category": "feature_flags",
+        "confidence": "observed"
+      },
+      {
+        "name": "Koin",
+        "version": null,
+        "category": "architecture",
         "confidence": "observed"
       }
     ],

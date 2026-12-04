@@ -4,17 +4,17 @@
 
 The company name is the developer name on the store listing.
 
-**1** apps (0 iOS, 1 Android) · **1** versions · **19** distinct SDKs across their latest versions
+**1** apps (0 iOS, 1 Android) · **1** versions · **21** distinct SDKs across their latest versions
 
 <table>
-<tr><td align="center" valign="top" width="16%"><a href="../apps/android/cosmic-kettle-software-ou/poshmark-bot/README.md"><img src="../assets/icons/android/io.poshwatch.mobile.png" width="56" height="56" alt="Poshmark Bot icon"></a><br><a href="../apps/android/cosmic-kettle-software-ou/poshmark-bot/README.md"><sub><b>Poshmark Bot</b></sub></a><br><sub>Android · 19 SDKs</sub></td></tr>
+<tr><td align="center" valign="top" width="16%"><a href="../apps/android/cosmic-kettle-software-ou/poshmark-bot/README.md"><img src="../assets/icons/android/io.poshwatch.mobile.png" width="56" height="56" alt="Poshmark Bot icon"></a><br><a href="../apps/android/cosmic-kettle-software-ou/poshmark-bot/README.md"><sub><b>Poshmark Bot</b></sub></a><br><sub>Android · 21 SDKs</sub></td></tr>
 </table>
 
 ## Apps
 
 | | App | Platform | Versions | Latest | Analysed | SDKs | Tracked |
 |---|---|---|---|---|---|---|---|
-| <img src="../assets/icons/android/io.poshwatch.mobile.png" width="20" height="20" alt="Poshmark Bot icon"> | [Poshmark Bot: Poshwatch](../apps/android/cosmic-kettle-software-ou/poshmark-bot/README.md) | Android | 1 | 2.7.1 | 2026-06-19 | 19 | No |
+| <img src="../assets/icons/android/io.poshwatch.mobile.png" width="20" height="20" alt="Poshmark Bot icon"> | [Poshmark Bot: Poshwatch](../apps/android/cosmic-kettle-software-ou/poshmark-bot/README.md) | Android | 1 | 2.7.1 | 2026-06-19 | 21 | No |
 
 ## SDKs by category
 

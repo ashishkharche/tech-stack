@@ -13,13 +13,13 @@
 | Company | [Tripadvisor](../../../../companies/tripadvisor.md) |
 | Store id | `com.tripadvisor.tripadvisor` |
 | Bundle / package id | `com.tripadvisor.tripadvisor` |
-| Latest version | 68.5 (analysed 2026-06-19) |
-| Versions tracked | 1 |
+| Latest version | 70.6 (analysed 2026-12-01) |
+| Versions tracked | 2 |
 | SDKs in latest version | 35 |
 | Languages | C/C++ (native), Java, Kotlin |
 | UI | Coil, Glide, Jetpack Compose, Lottie, Material Components |
 | Build | Gradle (inferred) |
-| Minimum OS | API 29, targets API 35 |
+| Minimum OS | API 29, targets API 37 |
 | Devices / ABIs | Android |
 | Capabilities | 11 |
 | Declares tracking | Yes |
@@ -42,7 +42,7 @@
 - **Sign-in and auth** (1): Google Sign-In / Auth
 - **Feature flags** (1): Firebase Remote Config
 - **GraphQL** (1): Apollo GraphQL
-- **Media** (1): ExoPlayer
+- **Media** (1): Media3 (ExoPlayer)
 - **Payments** (1): Braintree
 - **Privacy and consent** (1): OneTrust
 - **Reactive and async** (1): Kotlin Coroutines
@@ -58,7 +58,12 @@ Advertising ID, Approximate location, Biometric auth, Camera, Fingerprint auth, 
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
-| 68.5 | 2026-06-19 |  | 35 |  | No | No | [68.5.json](68.5.json) |
+| 70.6 | 2026-12-01 |  | 35 | +1 / −6 | No | No | [70.6.json](70.6.json) |
+| 68.5 | 2026-06-19 |  | 40 |  | No | No | [68.5.json](68.5.json) |
+
+### SDK changes between versions
+
+- 68.5 → 70.6: added Media3 (ExoPlayer); removed ExoPlayer, Google Play Billing, Koin, kotlinx.serialization, Okio, Play Install Referrer
 
 ---
 

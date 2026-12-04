@@ -4,17 +4,17 @@
 
 The company name is the developer name on the store listing.
 
-**1** apps (0 iOS, 1 Android) · **1** versions · **27** distinct SDKs across their latest versions
+**1** apps (0 iOS, 1 Android) · **1** versions · **30** distinct SDKs across their latest versions
 
 <table>
-<tr><td align="center" valign="top" width="16%"><a href="../apps/android/sling-tv/sling/README.md"><img src="../assets/icons/android/com.sling.airtvmini.png" width="56" height="56" alt="SLING icon"></a><br><a href="../apps/android/sling-tv/sling/README.md"><sub><b>SLING</b></sub></a><br><sub>Android · 27 SDKs</sub></td></tr>
+<tr><td align="center" valign="top" width="16%"><a href="../apps/android/sling-tv/sling/README.md"><img src="../assets/icons/android/com.sling.airtvmini.png" width="56" height="56" alt="SLING icon"></a><br><a href="../apps/android/sling-tv/sling/README.md"><sub><b>SLING</b></sub></a><br><sub>Android · 30 SDKs</sub></td></tr>
 </table>
 
 ## Apps
 
 | | App | Platform | Versions | Latest | Analysed | SDKs | Tracked |
 |---|---|---|---|---|---|---|---|
-| <img src="../assets/icons/android/com.sling.airtvmini.png" width="20" height="20" alt="SLING icon"> | [SLING: Live TV, Shows & Movies](../apps/android/sling-tv/sling/README.md) | Android | 1 | 9.4.29 | 2026-06-19 | 27 | No |
+| <img src="../assets/icons/android/com.sling.airtvmini.png" width="20" height="20" alt="SLING icon"> | [SLING: Live TV, Shows & Movies](../apps/android/sling-tv/sling/README.md) | Android | 1 | 9.4.29 | 2026-06-19 | 30 | No |
 
 ## SDKs by category
 

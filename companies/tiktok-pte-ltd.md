@@ -4,17 +4,17 @@
 
 The company name is the developer name on the store listing.
 
-**3** apps (0 iOS, 3 Android) · **4** versions · **32** distinct SDKs across their latest versions
+**3** apps (0 iOS, 3 Android) · **4** versions · **39** distinct SDKs across their latest versions
 
 <table>
-<tr><td align="center" valign="top" width="16%"><a href="../apps/android/tiktok-pte-ltd/tiktok/README.md"><img src="../assets/icons/android/com.zhiliaoapp.musically.png" width="56" height="56" alt="TikTok icon"></a><br><a href="../apps/android/tiktok-pte-ltd/tiktok/README.md"><sub><b>TikTok</b></sub></a><br><sub>Android · 31 SDKs</sub></td><td align="center" valign="top" width="16%"><a href="../apps/android/tiktok-pte-ltd/tiktok-lite/README.md"><img src="../assets/icons/android/com.tiktok.lite.go.png" width="56" height="56" alt="TikTok Lite icon"></a><br><a href="../apps/android/tiktok-pte-ltd/tiktok-lite/README.md"><sub><b>TikTok Lite</b></sub></a><br><sub>Android · 17 SDKs</sub></td><td align="center" valign="top" width="16%"><a href="../apps/android/tiktok-pte-ltd/tiktok-pro/README.md"><img src="../assets/icons/android/com.ss.android.ugc.tiktok.pro.png" width="56" height="56" alt="TikTok Pro icon"></a><br><a href="../apps/android/tiktok-pte-ltd/tiktok-pro/README.md"><sub><b>TikTok Pro</b></sub></a><br><sub>Android · 21 SDKs</sub></td></tr>
+<tr><td align="center" valign="top" width="16%"><a href="../apps/android/tiktok-pte-ltd/tiktok/README.md"><img src="../assets/icons/android/com.zhiliaoapp.musically.png" width="56" height="56" alt="TikTok icon"></a><br><a href="../apps/android/tiktok-pte-ltd/tiktok/README.md"><sub><b>TikTok</b></sub></a><br><sub>Android · 39 SDKs</sub></td><td align="center" valign="top" width="16%"><a href="../apps/android/tiktok-pte-ltd/tiktok-lite/README.md"><img src="../assets/icons/android/com.tiktok.lite.go.png" width="56" height="56" alt="TikTok Lite icon"></a><br><a href="../apps/android/tiktok-pte-ltd/tiktok-lite/README.md"><sub><b>TikTok Lite</b></sub></a><br><sub>Android · 17 SDKs</sub></td><td align="center" valign="top" width="16%"><a href="../apps/android/tiktok-pte-ltd/tiktok-pro/README.md"><img src="../assets/icons/android/com.ss.android.ugc.tiktok.pro.png" width="56" height="56" alt="TikTok Pro icon"></a><br><a href="../apps/android/tiktok-pte-ltd/tiktok-pro/README.md"><sub><b>TikTok Pro</b></sub></a><br><sub>Android · 21 SDKs</sub></td></tr>
 </table>
 
 ## Apps
 
 | | App | Platform | Versions | Latest | Analysed | SDKs | Tracked |
 |---|---|---|---|---|---|---|---|
-| <img src="../assets/icons/android/com.zhiliaoapp.musically.png" width="20" height="20" alt="TikTok icon"> | [TikTok - Videos, Shop & LIVE](../apps/android/tiktok-pte-ltd/tiktok/README.md) | Android | 1 | 45.5.1 | 2026-06-19 | 31 | No |
+| <img src="../assets/icons/android/com.zhiliaoapp.musically.png" width="20" height="20" alt="TikTok icon"> | [TikTok - Videos, Shop & LIVE](../apps/android/tiktok-pte-ltd/tiktok/README.md) | Android | 1 | 45.5.1 | 2026-06-19 | 39 | No |
 | <img src="../assets/icons/android/com.tiktok.lite.go.png" width="20" height="20" alt="TikTok Lite icon"> | [TikTok Lite - Faster TikTok](../apps/android/tiktok-pte-ltd/tiktok-lite/README.md) | Android | 1 | 47.5.52 | 2026-11-02 | 17 | No |
 | <img src="../assets/icons/android/com.ss.android.ugc.tiktok.pro.png" width="20" height="20" alt="TikTok Pro icon"> | [TikTok Pro - Events](../apps/android/tiktok-pte-ltd/tiktok-pro/README.md) | Android | 2 | 47.7.3 | 2026-11-29 | 21 | No |
 

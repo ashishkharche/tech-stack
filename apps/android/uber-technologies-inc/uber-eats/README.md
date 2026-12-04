@@ -15,7 +15,7 @@
 | Bundle / package id | `com.ubercab.eats` |
 | Latest version | 6.326.10001 (analysed 2026-06-19) |
 | Versions tracked | 1 |
-| SDKs in latest version | 36 |
+| SDKs in latest version | 38 |
 | Languages | C/C++ (native), Java, Kotlin |
 | UI | Coil, Glide, Jetpack Compose, Lottie, Material Components, Picasso |
 | Build | Gradle (inferred) |
@@ -30,21 +30,22 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/charts/apps/android/uber-technologies-inc/uber-eats-dark.svg"><img alt="SDKs by category" src="../../../../assets/charts/apps/android/uber-technologies-inc/uber-eats-light.svg"></picture>
 
 - **UI and rendering** (6): Coil, Glide, Jetpack Compose, Lottie, Material Components, Picasso
-- **Networking** (5): Cronet, Cronet (Chromium net), Cronet (Google), OkHttp, Retrofit
+- **Networking** (5): Cronet, Cronet (Chromium net), Cronet (Google), OkHttp 4.11.0, Retrofit
 - **Crash and performance** (3): Crashlytics, Firebase Performance, OpenTelemetry
 - **Firebase** (3): Firebase, Google DataTransport, Google Play services
-- **Analytics** (2): Firebase Analytics, Google App Measurement
+- **Analytics** (2): Firebase Analytics 22.3.0, Google App Measurement
 - **Sign-in and auth** (2): Credential Manager, Google Sign-In / Auth
-- **Maps and location** (2): Google Location, Google Maps
+- **Maps and location** (2): Google Location 21.2.0, Google Maps 19.2.0
 - **ML and AI** (2): TensorFlow, TensorFlow Lite
 - **Payments** (2): Adyen, Braintree
 - **Reactive and async** (2): Kotlin Coroutines, RxJava
+- **Storage** (2): DataStore, Room
 - **Ads** (1): Google Mobile Ads (AdMob)
-- **Anti-fraud and integrity** (1): Play Integrity
+- **Anti-fraud and integrity** (1): Play Integrity 1.4.0
 - **Feature flags** (1): Firebase Remote Config
 - **Media** (1): Media3 (ExoPlayer)
 - **Messaging and push** (1): Firebase Messaging
-- **Storage** (1): Room
+- **Serialization** (1): kotlinx.serialization
 - **Telephony** (1): libphonenumber
 
 <details>
@@ -58,7 +59,7 @@ Advertising ID, Approximate location, Biometric auth, Camera, Fingerprint auth, 
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
-| 6.326.10001 | 2026-06-19 |  | 36 |  | No | No | [6.326.10001.json](6.326.10001.json) |
+| 6.326.10001 | 2026-06-19 |  | 38 |  | No | No | [6.326.10001.json](6.326.10001.json) |
 
 ## Model-written summary
 

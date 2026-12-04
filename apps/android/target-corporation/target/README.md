@@ -57,12 +57,12 @@ Advertising ID, Approximate location, Biometric auth, Bluetooth, Bluetooth (conn
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
-| 2026.44.0 | 2026-11-30 |  | 39 | +4 / −2 | No | No | [2026.44.0.json](2026.44.0.json) |
-| 2026.21.0 | 2026-06-19 |  | 37 |  | No | No | [2026.21.0.json](2026.21.0.json) |
+| 2026.44.0 | 2026-11-30 |  | 39 | +4 / −6 | No | No | [2026.44.0.json](2026.44.0.json) |
+| 2026.21.0 | 2026-06-19 |  | 41 |  | No | No | [2026.21.0.json](2026.21.0.json) |
 
 ### SDK changes between versions
 
-- 2026.21.0 → 2026.44.0: added Adobe Experience Platform, AppsFlyer, Ktor, Play Integrity; removed Chucker, Glide
+- 2026.21.0 → 2026.44.0: added Adobe Experience Platform, AppsFlyer, Ktor, Play Integrity; removed ARCore, Chucker, Filament, Glide, kotlinx.serialization, Play Install Referrer
 
 ---
 

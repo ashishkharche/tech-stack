@@ -21,7 +21,7 @@
     "captured_at": "2026-06-19T04:32:17Z",
     "store_first_seen_at": null,
     "store_updated_at": null,
-    "exported_at": "2026-11-01T19:16:22Z"
+    "exported_at": "2026-12-04T21:11:22Z"
   },
   "source": {
     "kind": "static_binary_analysis",
@@ -36,7 +36,7 @@
     "stale": false
   },
   "stack": {
-    "sdk_count": 37,
+    "sdk_count": 41,
     "languages": [
       "C/C++ (native)",
       "Java",
@@ -50,6 +50,7 @@
       "Material Components"
     ],
     "build_system": [
+      "Android Gradle Plugin 8.13.2",
       "Gradle (inferred)"
     ],
     "sdks": [
@@ -73,12 +74,24 @@
       },
       {
         "name": "Firebase Analytics",
-        "version": null,
+        "version": "23.0.0",
         "category": "analytics",
         "confidence": "observed"
       },
       {
         "name": "Google App Measurement",
+        "version": null,
+        "category": "analytics",
+        "confidence": "observed"
+      },
+      {
+        "name": "mParticle",
+        "version": null,
+        "category": "analytics",
+        "confidence": "observed"
+      },
+      {
+        "name": "Play Install Referrer",
         "version": null,
         "category": "analytics",
         "confidence": "observed"
@@ -91,7 +104,7 @@
       },
       {
         "name": "Google Mobile Ads (AdMob)",
-        "version": null,
+        "version": "23.4.0",
         "category": "ads",
         "confidence": "observed"
       },
@@ -103,6 +116,12 @@
       },
       {
         "name": "Braintree",
+        "version": null,
+        "category": "payments",
+        "confidence": "observed"
+      },
+      {
+        "name": "Google Play Billing",
         "version": null,
         "category": "payments",
         "confidence": "observed"
@@ -121,7 +140,7 @@
       },
       {
         "name": "OkHttp",
-        "version": null,
+        "version": "4.12.0",
         "category": "networking",
         "confidence": "observed"
       },
@@ -151,13 +170,13 @@
       },
       {
         "name": "Google Location",
-        "version": null,
+        "version": "21.3.0",
         "category": "maps",
         "confidence": "observed"
       },
       {
         "name": "Google Maps",
-        "version": null,
+        "version": "19.2.0",
         "category": "maps",
         "confidence": "observed"
       },
@@ -210,6 +229,12 @@
         "confidence": "observed"
       },
       {
+        "name": "kotlinx.serialization",
+        "version": null,
+        "category": "serialization",
+        "confidence": "observed"
+      },
+      {
         "name": "Firebase",
         "version": null,
         "category": "firebase",
@@ -259,13 +284,13 @@
       },
       {
         "name": "Play Integrity",
-        "version": null,
+        "version": "1.4.0",
         "category": "anti_fraud",
         "confidence": "observed"
       },
       {
         "name": "reCAPTCHA",
-        "version": null,
+        "version": "18.7.1",
         "category": "anti_fraud",
         "confidence": "observed"
       },

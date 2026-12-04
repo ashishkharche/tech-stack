@@ -15,10 +15,10 @@
 | Bundle / package id | `com.reddit.frontpage` |
 | Latest version | 2026.22.0 (analysed 2026-06-19) |
 | Versions tracked | 1 |
-| SDKs in latest version | 34 |
+| SDKs in latest version | 37 |
 | Languages | C/C++ (native), Java, Kotlin |
 | UI | Glide, Jetpack Compose, Lottie, Material Components |
-| Build | Gradle (inferred) |
+| Build | Android Gradle Plugin 8.13.2, Gradle (inferred) |
 | Minimum OS | API 29, targets API 36 |
 | Devices / ABIs | Android |
 | Capabilities | 13 |
@@ -29,21 +29,22 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/charts/apps/android/reddit-inc/reddit-dark.svg"><img alt="SDKs by category" src="../../../../assets/charts/apps/android/reddit-inc/reddit-light.svg"></picture>
 
-- **Networking** (5): Cronet, Cronet (Chromium net), Cronet (Google), OkHttp, Retrofit
-- **UI and rendering** (5): AndroidSVG, Glide, Jetpack Compose, Lottie, Material Components
-- **Analytics** (4): AppsFlyer, Branch, Firebase Analytics, Google App Measurement
+- **UI and rendering** (6): AndroidSVG, Glide, Jetpack Compose, Lottie, Material Components, Yoga
+- **Analytics** (5): AppsFlyer, Branch, Firebase Analytics 23.0.0, Google App Measurement, Play Install Referrer
+- **Networking** (5): Cronet, Cronet (Chromium net), Cronet (Google), OkHttp 5.3.2, Retrofit
 - **Storage** (4): DataStore, Okio, Room, SQLDelight
-- **Sign-in and auth** (3): Credential Manager, Firebase Auth, Google Sign-In / Auth
-- **Firebase** (3): Firebase, Google DataTransport, Google Play services
-- **Anti-fraud and integrity** (2): Play Integrity, reCAPTCHA
+- **Sign-in and auth** (3): Credential Manager, Firebase Auth 24.0.1, Google Sign-In / Auth
+- **Firebase** (3): Firebase, Google DataTransport 3.3.0, Google Play services
+- **Anti-fraud and integrity** (2): Play Integrity 1.6.0, reCAPTCHA 18.8.0
 - **Ads** (1): Google Mobile Ads (AdMob)
-- **Crash and performance** (1): Firebase Crashlytics
+- **Crash and performance** (1): Firebase Crashlytics 20.0.4
 - **GraphQL** (1): Apollo GraphQL
-- **Maps and location** (1): Google Location
+- **Maps and location** (1): Google Location 21.3.0
 - **Media** (1): Media3 (ExoPlayer)
 - **Messaging and push** (1): Firebase Messaging
-- **Payments** (1): Google Play Billing
+- **Payments** (1): Google Play Billing 8.3.0
 - **Reactive and async** (1): Kotlin Coroutines
+- **Serialization** (1): kotlinx.serialization
 
 <details>
 <summary>Capabilities (13)</summary>
@@ -56,7 +57,7 @@ Advertising ID, Approximate location, Biometric auth, Camera, Fingerprint auth, 
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
-| 2026.22.0 | 2026-06-19 |  | 34 |  | No | No | [2026.22.0.json](2026.22.0.json) |
+| 2026.22.0 | 2026-06-19 |  | 37 |  | No | No | [2026.22.0.json](2026.22.0.json) |
 
 ---
 

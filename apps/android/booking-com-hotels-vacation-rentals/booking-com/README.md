@@ -15,10 +15,10 @@
 | Bundle / package id | `com.booking` |
 | Latest version | 66.6 (analysed 2026-06-23) |
 | Versions tracked | 1 |
-| SDKs in latest version | 45 |
+| SDKs in latest version | 49 |
 | Languages | C/C++ (native), Java, Kotlin |
 | UI | Coil, Glide, Jetpack Compose, Lottie, Material Components |
-| Build | Gradle (inferred) |
+| Build | Android Gradle Plugin 8.13.2, Gradle (inferred) |
 | Minimum OS | API 29, targets API 36 |
 | Devices / ABIs | Android |
 | Capabilities | 16 |
@@ -29,25 +29,26 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/charts/apps/android/booking-com-hotels-vacation-rentals/booking-com-dark.svg"><img alt="SDKs by category" src="../../../../assets/charts/apps/android/booking-com-hotels-vacation-rentals/booking-com-light.svg"></picture>
 
-- **UI and rendering** (7): AndroidSVG, Coil, Glide, Jetpack Compose, Lottie, Markwon, Material Components
-- **Crash and performance** (4): Embrace, Firebase Crashlytics, Firebase Performance, OpenTelemetry
+- **UI and rendering** (8): AndroidSVG, Coil, Compose Multiplatform, Glide, Jetpack Compose, Lottie, Markwon, Material Components
+- **Analytics** (4): AppsFlyer, Firebase Analytics 23.0.0, Google App Measurement, Play Install Referrer
+- **Crash and performance** (4): Embrace, Firebase Crashlytics 20.0.4, Firebase Performance, OpenTelemetry
+- **Payments** (4): Adyen, Braintree, Google Play Billing, Stripe
 - **Storage** (4): DataStore, Okio, Room, SQLDelight
-- **Analytics** (3): AppsFlyer, Firebase Analytics, Google App Measurement
 - **Sign-in and auth** (3): AppAuth, Credential Manager, Google Sign-In / Auth
-- **Firebase** (3): Firebase, Google DataTransport, Google Play services
-- **Payments** (3): Adyen, Braintree, Stripe
-- **Anti-fraud and integrity** (2): Fingerprint, Play Integrity
-- **Maps and location** (2): Google Location, Google Maps
+- **Firebase** (3): Firebase, Google DataTransport 3.3.0, Google Play services
+- **Anti-fraud and integrity** (2): Fingerprint, Play Integrity 1.4.0
+- **Maps and location** (2): Google Location 21.0.1, Google Maps 19.2.0
 - **Messaging and push** (2): Firebase Messaging, Zendesk
-- **Networking** (2): OkHttp, Retrofit
+- **Networking** (2): OkHttp 4.9.3, Retrofit
 - **Reactive and async** (2): Kotlin Coroutines, RxJava
-- **Ads** (1): Google Mobile Ads (AdMob)
+- **Ads** (1): Google Mobile Ads (AdMob) 24.4.0
 - **AWS** (1): AWS SDK
 - **Logging and diagnostics** (1): Flipper
 - **Feature flags** (1): Firebase Remote Config
 - **GraphQL** (1): Apollo GraphQL
 - **ML and AI** (1): ML Kit
 - **Privacy and consent** (1): OneTrust
+- **Serialization** (1): kotlinx.serialization
 - **Telephony** (1): libphonenumber
 
 <details>
@@ -61,7 +62,7 @@ Advertising ID, Approximate location, Biometric auth, Calendar (read), Calendar 
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
-| 66.6 | 2026-06-23 |  | 45 |  | No | No | [66.6.json](66.6.json) |
+| 66.6 | 2026-06-23 |  | 49 |  | No | No | [66.6.json](66.6.json) |
 
 ---
 

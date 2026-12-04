@@ -15,10 +15,10 @@
 | Bundle / package id | `com.tacobell.ordering` |
 | Latest version | 8.90.0 (analysed 2026-06-19) |
 | Versions tracked | 1 |
-| SDKs in latest version | 44 |
+| SDKs in latest version | 48 |
 | Languages | C/C++ (native), Java, Kotlin |
 | UI | Coil, Glide, Jetpack Compose, Lottie, Material Components |
-| Build | Gradle (inferred) |
+| Build | Android Gradle Plugin 8.6.0, Gradle (inferred) |
 | Minimum OS | API 28, targets API 35 |
 | Devices / ABIs | Android |
 | Capabilities | 12 |
@@ -29,22 +29,24 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/charts/apps/android/taco-bell-mobile/taco-bell-fast-food-delivery-dark.svg"><img alt="SDKs by category" src="../../../../assets/charts/apps/android/taco-bell-mobile/taco-bell-fast-food-delivery-light.svg"></picture>
 
-- **Analytics** (7): Amplitude, AppsFlyer, Facebook SDK, Firebase Analytics, FullStory, Google Analytics (legacy), Google App Measurement
+- **Analytics** (8): Amplitude, AppsFlyer, Facebook SDK, Firebase Analytics 21.5.1, FullStory, Google Analytics (legacy), Google App Measurement, Play Install Referrer
 - **UI and rendering** (7): Coil, Florent37 UI, Glide, Jetpack Compose, Lottie, Markwon, Material Components
 - **Crash and performance** (4): Embrace, Firebase Crashlytics, Firebase Performance, OpenTelemetry
 - **Sign-in and auth** (3): AppAuth, Firebase Auth, Google Sign-In / Auth
 - **Firebase** (3): Firebase, Google DataTransport, Google Play services
-- **Networking** (3): OkHttp, Retrofit, Volley
+- **Networking** (3): OkHttp 4.12.0, Retrofit, Volley
 - **Storage** (3): DataStore, Okio, Room
 - **Feature flags** (2): Firebase Remote Config, Optimizely
-- **Maps and location** (2): Google Location, Google Maps
+- **Maps and location** (2): Google Location 17.0.0, Google Maps 18.0.2
 - **Messaging and push** (2): Braze, Firebase Messaging
 - **ML and AI** (2): ML Kit, ML Kit (barcode/vision)
+- **Payments** (2): Braintree, Google Play Billing
 - **Reactive and async** (2): Kotlin Coroutines, RxJava
 - **Ads** (1): Google Mobile Ads (AdMob)
+- **Anti-fraud and integrity** (1): Play Integrity
 - **GraphQL** (1): Apollo GraphQL
 - **Media** (1): ExoPlayer
-- **Payments** (1): Braintree
+- **Serialization** (1): kotlinx.serialization
 
 <details>
 <summary>Capabilities (12)</summary>
@@ -57,7 +59,7 @@ Advertising ID, Approximate location, Background location, Bluetooth, Camera, Fi
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
-| 8.90.0 | 2026-06-19 |  | 44 |  | No | No | [8.90.0.json](8.90.0.json) |
+| 8.90.0 | 2026-06-19 |  | 48 |  | No | No | [8.90.0.json](8.90.0.json) |
 
 ---
 

@@ -21,7 +21,7 @@
     "captured_at": "2026-06-19T04:33:13Z",
     "store_first_seen_at": null,
     "store_updated_at": null,
-    "exported_at": "2026-11-01T19:16:22Z"
+    "exported_at": "2026-12-04T21:11:22Z"
   },
   "source": {
     "kind": "static_binary_analysis",
@@ -36,7 +36,7 @@
     "stale": false
   },
   "stack": {
-    "sdk_count": 19,
+    "sdk_count": 21,
     "languages": [
       "C/C++ (native)",
       "Flutter / Dart",
@@ -49,6 +49,7 @@
       "Jetpack Compose"
     ],
     "build_system": [
+      "Android Gradle Plugin 8.1.1",
       "Gradle (inferred)",
       "R8 / ProGuard (name obfuscation detected)"
     ],
@@ -67,7 +68,7 @@
       },
       {
         "name": "Google Play Billing",
-        "version": null,
+        "version": "7.1.1",
         "category": "payments",
         "confidence": "observed"
       },
@@ -85,7 +86,7 @@
       },
       {
         "name": "Firebase Auth",
-        "version": null,
+        "version": "23.2.0",
         "category": "auth",
         "confidence": "observed"
       },
@@ -97,13 +98,13 @@
       },
       {
         "name": "OkHttp",
-        "version": null,
+        "version": "4.11.0",
         "category": "networking",
         "confidence": "observed"
       },
       {
         "name": "Google Location",
-        "version": null,
+        "version": "19.0.0",
         "category": "maps",
         "confidence": "observed"
       },
@@ -114,9 +115,21 @@
         "confidence": "observed"
       },
       {
+        "name": "Kotlin Coroutines",
+        "version": null,
+        "category": "reactive",
+        "confidence": "observed"
+      },
+      {
         "name": "DataStore",
         "version": null,
         "category": "storage",
+        "confidence": "observed"
+      },
+      {
+        "name": "kotlinx.serialization",
+        "version": null,
+        "category": "serialization",
         "confidence": "observed"
       },
       {
@@ -127,7 +140,7 @@
       },
       {
         "name": "Google DataTransport",
-        "version": null,
+        "version": "3.1.8",
         "category": "firebase",
         "confidence": "observed"
       },
@@ -151,13 +164,13 @@
       },
       {
         "name": "Play Integrity",
-        "version": null,
+        "version": "1.3.0",
         "category": "anti_fraud",
         "confidence": "observed"
       },
       {
         "name": "reCAPTCHA",
-        "version": null,
+        "version": "18.6.1",
         "category": "anti_fraud",
         "confidence": "observed"
       },

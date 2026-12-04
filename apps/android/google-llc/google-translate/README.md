@@ -15,9 +15,9 @@
 | Bundle / package id | `com.google.android.apps.translate` |
 | Latest version | 10.20.41.923213375.5-release (analysed 2026-06-19) |
 | Versions tracked | 1 |
-| SDKs in latest version | 13 |
+| SDKs in latest version | 14 |
 | Languages | C/C++ (native), Java, Kotlin |
-| UI | Glide, Jetpack Compose, Lottie, Material Components |
+| UI | Coil, Glide, Jetpack Compose, Lottie, Material Components |
 | Build | Gradle (inferred) |
 | Minimum OS | API 26, targets API 36 |
 | Devices / ABIs | Android |
@@ -29,7 +29,7 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/charts/apps/android/google-llc/google-translate-dark.svg"><img alt="SDKs by category" src="../../../../assets/charts/apps/android/google-llc/google-translate-light.svg"></picture>
 
-- **UI and rendering** (4): Glide, Jetpack Compose, Lottie, Material Components
+- **UI and rendering** (5): Coil, Glide, Jetpack Compose, Lottie, Material Components
 - **Networking** (3): Cronet, Cronet (Google), Retrofit
 - **Firebase** (2): Firebase, Google Play services
 - **Storage** (2): DataStore, Room
@@ -47,7 +47,7 @@ Draw over other apps, Foreground service, Foreground service: microphone, Microp
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
-| 10.20.41.923213375.5-release | 2026-06-19 |  | 13 |  | No | No | [10.20.41.923213375.5-release.json](10.20.41.923213375.5-release.json) |
+| 10.20.41.923213375.5-release | 2026-06-19 |  | 14 |  | No | No | [10.20.41.923213375.5-release.json](10.20.41.923213375.5-release.json) |
 
 ---
 

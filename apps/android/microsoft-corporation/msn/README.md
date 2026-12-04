@@ -15,10 +15,10 @@
 | Bundle / package id | `com.microsoft.amp.apps.bingnews` |
 | Latest version | 33.3.440518006 (analysed 2026-06-19) |
 | Versions tracked | 1 |
-| SDKs in latest version | 25 |
+| SDKs in latest version | 27 |
 | Languages | C/C++ (native), Java, Kotlin |
 | UI | Coil, Glide, Jetpack Compose, Lottie, Material Components |
-| Build | Gradle (inferred) |
+| Build | Android Gradle Plugin 8.10.1, Gradle (inferred) |
 | Minimum OS | API 30, targets API 35 |
 | Devices / ABIs | Android |
 | Capabilities | 15 |
@@ -30,17 +30,18 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/charts/apps/android/microsoft-corporation/msn-dark.svg"><img alt="SDKs by category" src="../../../../assets/charts/apps/android/microsoft-corporation/msn-light.svg"></picture>
 
 - **UI and rendering** (8): AndroidSVG, Coil, Glide, Jetpack Compose, jLaTeXMath, Lottie, Markwon, Material Components
-- **Firebase** (3): Firebase, Google DataTransport, Google Play services
+- **Analytics** (3): Adjust, Firebase Analytics, Play Install Referrer
+- **Firebase** (3): Firebase, Google DataTransport 3.1.9, Google Play services
 - **Storage** (3): DataStore, Okio, Room
-- **Analytics** (2): Adjust, Firebase Analytics
 - **Sign-in and auth** (2): Credential Manager, Google Sign-In / Auth
 - **Ads** (1): Google Mobile Ads (AdMob)
-- **Anti-fraud and integrity** (1): Play Integrity
+- **Anti-fraud and integrity** (1): Play Integrity 1.5.0
 - **Crash and performance** (1): OpenTelemetry
 - **Media** (1): Media3 (ExoPlayer)
 - **Messaging and push** (1): Firebase Messaging
-- **Networking** (1): OkHttp
+- **Networking** (1): OkHttp 4.12.0
 - **Reactive and async** (1): Kotlin Coroutines
+- **Serialization** (1): kotlinx.serialization
 
 <details>
 <summary>Capabilities (15)</summary>
@@ -53,7 +54,7 @@ Advertising ID, Approximate location, Biometric auth, Camera, Draw over other ap
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
-| 33.3.440518006 | 2026-06-19 |  | 25 |  | No | No | [33.3.440518006.json](33.3.440518006.json) |
+| 33.3.440518006 | 2026-06-19 |  | 27 |  | No | No | [33.3.440518006.json](33.3.440518006.json) |
 
 ## Model-written summary
 

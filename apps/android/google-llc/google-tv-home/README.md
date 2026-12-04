@@ -15,7 +15,7 @@
 | Bundle / package id | `com.google.android.apps.tv.launcherx` |
 | Latest version | 1.0.775915464 (analysed 2026-06-19) |
 | Versions tracked | 1 |
-| SDKs in latest version | 15 |
+| SDKs in latest version | 18 |
 | Languages | C/C++ (native), Java, Kotlin |
 | UI | Glide, Lottie, Material Components |
 | Build | Gradle (inferred) |
@@ -29,11 +29,11 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/charts/apps/android/google-llc/google-tv-home-dark.svg"><img alt="SDKs by category" src="../../../../assets/charts/apps/android/google-llc/google-tv-home-light.svg"></picture>
 
+- **UI and rendering** (5): Glide, Litho, Lottie, Material Components, Yoga
 - **Firebase** (3): Firebase, Google DataTransport, Google Play services
-- **UI and rendering** (3): Glide, Lottie, Material Components
+- **Ads** (2): Google Mobile Ads (AdMob), Interactive Media Ads
 - **Networking** (2): Cronet, Cronet (Google)
 - **Storage** (2): DataStore, Room
-- **Ads** (1): Google Mobile Ads (AdMob)
 - **Sign-in and auth** (1): Google Sign-In / Auth
 - **Media** (1): Media3 (ExoPlayer)
 - **Payments** (1): Google Play Billing
@@ -50,7 +50,7 @@ Advertising ID, Draw over other apps, Foreground service, Microphone, Notificati
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
-| 1.0.775915464 | 2026-06-19 |  | 15 |  | No | No | [1.0.775915464.json](1.0.775915464.json) |
+| 1.0.775915464 | 2026-06-19 |  | 18 |  | No | No | [1.0.775915464.json](1.0.775915464.json) |
 
 ## Model-written summary
 

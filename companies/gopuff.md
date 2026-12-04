@@ -4,17 +4,17 @@
 
 The company name is the developer name on the store listing.
 
-**1** apps (0 iOS, 1 Android) · **1** versions · **46** distinct SDKs across their latest versions
+**1** apps (0 iOS, 1 Android) · **1** versions · **51** distinct SDKs across their latest versions
 
 <table>
-<tr><td align="center" valign="top" width="16%"><a href="../apps/android/gopuff/gopuff/README.md"><img src="../assets/icons/android/com.main.gopuff.png" width="56" height="56" alt="Gopuff icon"></a><br><a href="../apps/android/gopuff/gopuff/README.md"><sub><b>Gopuff</b></sub></a><br><sub>Android · 46 SDKs</sub></td></tr>
+<tr><td align="center" valign="top" width="16%"><a href="../apps/android/gopuff/gopuff/README.md"><img src="../assets/icons/android/com.main.gopuff.png" width="56" height="56" alt="Gopuff icon"></a><br><a href="../apps/android/gopuff/gopuff/README.md"><sub><b>Gopuff</b></sub></a><br><sub>Android · 51 SDKs</sub></td></tr>
 </table>
 
 ## Apps
 
 | | App | Platform | Versions | Latest | Analysed | SDKs | Tracked |
 |---|---|---|---|---|---|---|---|
-| <img src="../assets/icons/android/com.main.gopuff.png" width="20" height="20" alt="Gopuff icon"> | [Gopuff - Grocery Delivery](../apps/android/gopuff/gopuff/README.md) | Android | 1 | 12.12.0 | 2026-06-30 | 46 | No |
+| <img src="../assets/icons/android/com.main.gopuff.png" width="20" height="20" alt="Gopuff icon"> | [Gopuff - Grocery Delivery](../apps/android/gopuff/gopuff/README.md) | Android | 1 | 12.12.0 | 2026-06-30 | 51 | No |
 
 ## SDKs by category
 

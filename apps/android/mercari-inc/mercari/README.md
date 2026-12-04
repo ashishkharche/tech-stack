@@ -59,12 +59,12 @@ Advertising ID, Biometric auth, Camera, Contacts (read), Fingerprint auth, Foreg
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
 | 9.47.1 | 2026-11-22 |  | 55 | +0 / −0 | No | No | [9.47.1.json](9.47.1.json) |
-| 9.46.2 | 2026-11-04 |  | 55 | +3 / −1 | No | No | [9.46.2.json](9.46.2.json) |
-| 9.36.0 | 2026-06-19 |  | 53 |  | No | No | [9.36.0.json](9.36.0.json) |
+| 9.46.2 | 2026-11-04 |  | 55 | +3 / −5 | No | No | [9.46.2.json](9.46.2.json) |
+| 9.36.0 | 2026-06-19 |  | 57 |  | No | No | [9.36.0.json](9.36.0.json) |
 
 ### SDK changes between versions
 
-- 9.36.0 → 9.46.2: added AppsFlyer, Credential Manager, Fingerprint; removed Google Analytics (legacy)
+- 9.36.0 → 9.46.2: added AppsFlyer, Credential Manager, Fingerprint; removed FrameAnimation, Google Analytics (legacy), kotlinx.serialization, Play Install Referrer, Yoga
 
 ---
 

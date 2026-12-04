@@ -13,9 +13,9 @@
 | Company | [WhatsApp LLC](../../../../companies/whatsapp-llc.md) |
 | Store id | `com.whatsapp.w4b` |
 | Bundle / package id | `com.whatsapp.w4b` |
-| Latest version | 2.26.44.74 (analysed 2026-11-13) |
-| Versions tracked | 1 |
-| SDKs in latest version | 25 |
+| Latest version | 2.26.47.79 (analysed 2026-12-03) |
+| Versions tracked | 2 |
+| SDKs in latest version | 24 |
 | Languages | C/C++ (native), Java, Kotlin, React Native / JavaScript |
 | UI | Fresco, Jetpack Compose, Lottie, Material Components |
 | Build | Gradle (inferred) |
@@ -41,7 +41,6 @@
 - **Payments** (1): Google Play Billing
 - **Reactive and async** (1): Kotlin Coroutines
 - **Storage** (1): Room
-- **Voice** (1): WebRTC
 
 <details>
 <summary>Capabilities (26)</summary>
@@ -54,7 +53,12 @@ Advertising ID, Approximate location, Biometric auth, Bluetooth, Bluetooth (conn
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
+| 2.26.47.79 | 2026-12-03 |  | 24 | +0 / −1 | No | No | [2.26.47.79.json](2.26.47.79.json) |
 | 2.26.44.74 | 2026-11-13 |  | 25 |  | No | No | [2.26.44.74.json](2.26.44.74.json) |
+
+### SDK changes between versions
+
+- 2.26.44.74 → 2.26.47.79: removed WebRTC
 
 ---
 

@@ -4,17 +4,17 @@
 
 The company name is the developer name on the store listing.
 
-**2** apps (1 iOS, 1 Android) · **2** versions · **64** distinct SDKs across their latest versions
+**2** apps (1 iOS, 1 Android) · **2** versions · **67** distinct SDKs across their latest versions
 
 <table>
-<tr><td align="center" valign="top" width="16%"><a href="../apps/android/reddit-inc/reddit/README.md"><img src="../assets/icons/android/com.reddit.frontpage.png" width="56" height="56" alt="Reddit icon"></a><br><a href="../apps/android/reddit-inc/reddit/README.md"><sub><b>Reddit</b></sub></a><br><sub>Android · 34 SDKs</sub></td><td align="center" valign="top" width="16%"><a href="../apps/ios/reddit-inc/reddit/README.md"><img src="../assets/icons/ios/1064216828.png" width="56" height="56" alt="Reddit icon"></a><br><a href="../apps/ios/reddit-inc/reddit/README.md"><sub><b>Reddit</b></sub></a><br><sub>iOS · 33 SDKs</sub></td></tr>
+<tr><td align="center" valign="top" width="16%"><a href="../apps/android/reddit-inc/reddit/README.md"><img src="../assets/icons/android/com.reddit.frontpage.png" width="56" height="56" alt="Reddit icon"></a><br><a href="../apps/android/reddit-inc/reddit/README.md"><sub><b>Reddit</b></sub></a><br><sub>Android · 37 SDKs</sub></td><td align="center" valign="top" width="16%"><a href="../apps/ios/reddit-inc/reddit/README.md"><img src="../assets/icons/ios/1064216828.png" width="56" height="56" alt="Reddit icon"></a><br><a href="../apps/ios/reddit-inc/reddit/README.md"><sub><b>Reddit</b></sub></a><br><sub>iOS · 33 SDKs</sub></td></tr>
 </table>
 
 ## Apps
 
 | | App | Platform | Versions | Latest | Analysed | SDKs | Tracked |
 |---|---|---|---|---|---|---|---|
-| <img src="../assets/icons/android/com.reddit.frontpage.png" width="20" height="20" alt="Reddit icon"> | [Reddit](../apps/android/reddit-inc/reddit/README.md) | Android | 1 | 2026.22.0 | 2026-06-19 | 34 | No |
+| <img src="../assets/icons/android/com.reddit.frontpage.png" width="20" height="20" alt="Reddit icon"> | [Reddit](../apps/android/reddit-inc/reddit/README.md) | Android | 1 | 2026.22.0 | 2026-06-19 | 37 | No |
 | <img src="../assets/icons/ios/1064216828.png" width="20" height="20" alt="Reddit icon"> | [Reddit](../apps/ios/reddit-inc/reddit/README.md) | iOS | 1 | 2026.22.0 | 2026-06-19 | 33 | No |
 
 ## SDKs by category

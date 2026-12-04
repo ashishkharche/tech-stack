@@ -15,10 +15,10 @@
 | Bundle / package id | `com.disney.disneyplus` |
 | Latest version | 26.9.0+rc2-2026.06.01 (analysed 2026-06-19) |
 | Versions tracked | 1 |
-| SDKs in latest version | 28 |
+| SDKs in latest version | 30 |
 | Languages | C/C++ (native), Java, Kotlin |
 | UI | Glide, Jetpack Compose, Lottie, Material Components, Rive |
-| Build | Gradle (inferred), R8 / ProGuard (name obfuscation detected) |
+| Build | Android Gradle Plugin 8.13.2, Gradle (inferred), R8 / ProGuard (name obfuscation detected) |
 | Minimum OS | API 23, targets API 36 |
 | Devices / ABIs | Android |
 | Capabilities | 4 |
@@ -30,19 +30,20 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/charts/apps/android/disney/disney-dark.svg"><img alt="SDKs by category" src="../../../../assets/charts/apps/android/disney/disney-light.svg"></picture>
 
 - **UI and rendering** (5): Glide, Jetpack Compose, Lottie, Material Components, Rive
-- **Firebase** (3): Firebase, Google DataTransport, Google Play services
-- **Analytics** (2): Firebase Analytics, Google App Measurement
-- **Anti-fraud and integrity** (2): Play Integrity, reCAPTCHA
+- **Firebase** (3): Firebase, Google DataTransport 3.1.8, Google Play services
+- **Analytics** (2): Firebase Analytics 21.2.1, Google App Measurement
+- **Anti-fraud and integrity** (2): Play Integrity 1.4.0, reCAPTCHA 18.7.1
 - **Crash and performance** (2): Datadog, Datadog (native)
 - **Media** (2): Google Cast, Media3 (ExoPlayer)
 - **Messaging and push** (2): Braze, Firebase Messaging
+- **Networking** (2): OkHttp 5.1.0, Volley
 - **Reactive and async** (2): Kotlin Coroutines, RxJava
 - **Storage** (2): Okio, Room
 - **Ads** (1): Google Mobile Ads (AdMob)
 - **Sign-in and auth** (1): Google Sign-In / Auth
 - **GraphQL** (1): Apollo GraphQL
-- **Networking** (1): OkHttp
 - **Privacy and consent** (1): OneTrust
+- **Serialization** (1): kotlinx.serialization
 - **Telephony** (1): libphonenumber
 
 <details>
@@ -56,7 +57,7 @@ Advertising ID, Foreground service, Microphone, Notifications
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
-| 26.9.0+rc2-2026.06.01 | 2026-06-19 |  | 28 |  | Yes | No | [26.9.0_rc2-2026.06.01.json](26.9.0_rc2-2026.06.01.json) |
+| 26.9.0+rc2-2026.06.01 | 2026-06-19 |  | 30 |  | Yes | No | [26.9.0_rc2-2026.06.01.json](26.9.0_rc2-2026.06.01.json) |
 
 ## Model-written summary
 

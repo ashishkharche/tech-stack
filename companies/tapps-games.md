@@ -4,17 +4,17 @@
 
 The company name is the developer name on the store listing.
 
-**1** apps (0 iOS, 1 Android) · **1** versions · **35** distinct SDKs across their latest versions
+**1** apps (0 iOS, 1 Android) · **1** versions · **42** distinct SDKs across their latest versions
 
 <table>
-<tr><td align="center" valign="top" width="16%"><a href="../apps/android/tapps-games/goat-evolution/README.md"><img src="../assets/icons/android/br.com.tapps.goatevolution.png" width="56" height="56" alt="Goat Evolution icon"></a><br><a href="../apps/android/tapps-games/goat-evolution/README.md"><sub><b>Goat Evolution</b></sub></a><br><sub>Android · 35 SDKs</sub></td></tr>
+<tr><td align="center" valign="top" width="16%"><a href="../apps/android/tapps-games/goat-evolution/README.md"><img src="../assets/icons/android/br.com.tapps.goatevolution.png" width="56" height="56" alt="Goat Evolution icon"></a><br><a href="../apps/android/tapps-games/goat-evolution/README.md"><sub><b>Goat Evolution</b></sub></a><br><sub>Android · 42 SDKs</sub></td></tr>
 </table>
 
 ## Apps
 
 | | App | Platform | Versions | Latest | Analysed | SDKs | Tracked |
 |---|---|---|---|---|---|---|---|
-| <img src="../assets/icons/android/br.com.tapps.goatevolution.png" width="20" height="20" alt="Goat Evolution icon"> | [Goat Evolution: Animal Merge](../apps/android/tapps-games/goat-evolution/README.md) | Android | 1 | 1.3.75 | 2026-06-23 | 35 | No |
+| <img src="../assets/icons/android/br.com.tapps.goatevolution.png" width="20" height="20" alt="Goat Evolution icon"> | [Goat Evolution: Animal Merge](../apps/android/tapps-games/goat-evolution/README.md) | Android | 1 | 1.3.75 | 2026-06-23 | 42 | No |
 
 ## SDKs by category
 

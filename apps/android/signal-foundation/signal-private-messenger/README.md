@@ -53,8 +53,12 @@ Approximate location, Biometric auth, Bluetooth, Bluetooth (connect), Camera, Co
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
-| 8.32.3 | 2026-10-23 | 2026-10-22 | 22 | +0 / −0 | No | No | [8.32.3.json](8.32.3.json) |
-| 8.12.4 | 2026-06-19 |  | 22 |  | No | No | [8.12.4.json](8.12.4.json) |
+| 8.32.3 | 2026-10-23 | 2026-10-22 | 22 | +0 / −2 | No | No | [8.32.3.json](8.32.3.json) |
+| 8.12.4 | 2026-06-19 |  | 24 |  | No | No | [8.12.4.json](8.12.4.json) |
+
+### SDK changes between versions
+
+- 8.12.4 → 8.32.3: removed Firebase Analytics, kotlinx.serialization
 
 ---
 

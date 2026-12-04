@@ -56,12 +56,12 @@ Advertising ID, Approximate location, Biometric auth, Camera, Fingerprint auth, 
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
-| 9.12.0 | 2026-11-01 | 2026-10-17 | 34 | +4 / −1 | No | No | [9.12.0.json](9.12.0.json) |
-| 9.8.0 | 2026-06-19 |  | 31 |  | No | No | [9.8.0.json](9.8.0.json) |
+| 9.12.0 | 2026-11-01 | 2026-10-17 | 34 | +4 / −3 | No | No | [9.12.0.json](9.12.0.json) |
+| 9.8.0 | 2026-06-19 |  | 33 |  | No | No | [9.8.0.json](9.8.0.json) |
 
 ### SDK changes between versions
 
-- 9.8.0 → 9.12.0: added Cronet, Cronet (Google), Rive, Volley; removed Kochava
+- 9.8.0 → 9.12.0: added Cronet, Cronet (Google), Rive, Volley; removed Kochava, kotlinx.serialization, Play Install Referrer
 
 ---
 

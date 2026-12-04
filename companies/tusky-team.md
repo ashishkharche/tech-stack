@@ -4,17 +4,17 @@
 
 The company name is the developer name on the store listing.
 
-**1** apps (0 iOS, 1 Android) · **1** versions · **7** distinct SDKs across their latest versions
+**1** apps (0 iOS, 1 Android) · **1** versions · **9** distinct SDKs across their latest versions
 
 <table>
-<tr><td align="center" valign="top" width="16%"><a href="../apps/android/tusky-team/tusky-for-mastodon/README.md"><img src="../assets/icons/android/com.keylesspalace.tusky.png" width="56" height="56" alt="Tusky for Mastodon icon"></a><br><a href="../apps/android/tusky-team/tusky-for-mastodon/README.md"><sub><b>Tusky for Mastodon</b></sub></a><br><sub>Android · 7 SDKs</sub></td></tr>
+<tr><td align="center" valign="top" width="16%"><a href="../apps/android/tusky-team/tusky-for-mastodon/README.md"><img src="../assets/icons/android/com.keylesspalace.tusky.png" width="56" height="56" alt="Tusky for Mastodon icon"></a><br><a href="../apps/android/tusky-team/tusky-for-mastodon/README.md"><sub><b>Tusky for Mastodon</b></sub></a><br><sub>Android · 9 SDKs</sub></td></tr>
 </table>
 
 ## Apps
 
 | | App | Platform | Versions | Latest | Analysed | SDKs | Tracked |
 |---|---|---|---|---|---|---|---|
-| <img src="../assets/icons/android/com.keylesspalace.tusky.png" width="20" height="20" alt="Tusky for Mastodon icon"> | [Tusky for Mastodon](../apps/android/tusky-team/tusky-for-mastodon/README.md) | Android | 1 | 32.2 | 2026-06-19 | 7 | No |
+| <img src="../assets/icons/android/com.keylesspalace.tusky.png" width="20" height="20" alt="Tusky for Mastodon icon"> | [Tusky for Mastodon](../apps/android/tusky-team/tusky-for-mastodon/README.md) | Android | 1 | 32.2 | 2026-06-19 | 9 | No |
 
 ## SDKs by category
 

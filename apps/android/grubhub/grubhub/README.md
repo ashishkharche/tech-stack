@@ -57,13 +57,13 @@ Advertising ID, Approximate location, Biometric auth, Camera, Fingerprint auth, 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
 | 2026.45 | 2026-11-18 |  | 45 | +1 / −0 | Yes | No | [2026.45.json](2026.45.json) |
-| 2026.43.1 | 2026-11-02 |  | 44 | +2 / −2 | Yes | No | [2026.43.1.json](2026.43.1.json) |
-| 2026.23 | 2026-06-19 |  | 44 |  | Yes | No | [2026.23.json](2026.23.json) |
+| 2026.43.1 | 2026-11-02 |  | 44 | +2 / −9 | Yes | No | [2026.43.1.json](2026.43.1.json) |
+| 2026.23 | 2026-06-19 |  | 51 |  | Yes | No | [2026.23.json](2026.23.json) |
 
 ### SDK changes between versions
 
 - 2026.43.1 → 2026.45: added Media3 (ExoPlayer)
-- 2026.23 → 2026.43.1: added Cronet, Cronet (Google); removed axios, Fresco
+- 2026.23 → 2026.43.1: added Cronet, Cronet (Google); removed axios, Fresco, Google Play Billing, Koin, kotlinx.serialization, mParticle, Play Install Referrer, Play Integrity, Yoga
 
 ---
 

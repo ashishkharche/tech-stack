@@ -13,15 +13,15 @@
 | Company | [Spotify AB](../../../../companies/spotify-ab.md) |
 | Store id | `com.spotify.music` |
 | Bundle / package id | `com.spotify.music` |
-| Latest version | 9.1.52.1394 (analysed 2026-06-23) |
-| Versions tracked | 1 |
-| SDKs in latest version | 35 |
+| Latest version | 9.2.4.2659 (analysed 2026-12-02) |
+| Versions tracked | 2 |
+| SDKs in latest version | 38 |
 | Languages | C/C++ (native), Java, Kotlin |
-| UI | Coil, Jetpack Compose, Lottie, Material Components |
+| UI | Coil, Jetpack Compose, Lottie, Material Components, Rive |
 | Build | Gradle (inferred) |
-| Minimum OS | API 24, targets API 36 |
+| Minimum OS | API 24, targets API 37 |
 | Devices / ABIs | Android |
-| Capabilities | 16 |
+| Capabilities | 18 |
 | Declares tracking | Yes |
 | Tracked | No. Kept for history. |
 
@@ -29,26 +29,27 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/charts/apps/android/spotify-ab/spotify-dark.svg"><img alt="SDKs by category" src="../../../../assets/charts/apps/android/spotify-ab/spotify-light.svg"></picture>
 
-- **Analytics** (4): Branch, comScore, Facebook SDK, Firebase Analytics
-- **Networking** (4): Cronet, Cronet (Google), OkHttp, Retrofit
-- **UI and rendering** (4): Coil, Jetpack Compose, Lottie, Material Components
-- **Firebase** (3): Firebase, Google DataTransport, Google Play services
-- **ML and AI** (3): ML Kit, TensorFlow, TensorFlow Lite
+- **Analytics** (6): Branch, comScore, Facebook SDK, Firebase Analytics, Google App Measurement, Play Install Referrer
+- **Networking** (5): Cronet, Cronet (Google), OkHttp 5.5.1, Retrofit, Volley
+- **UI and rendering** (5): Coil, Jetpack Compose, Lottie, Material Components, Rive
+- **Firebase** (3): Firebase, Google DataTransport 3.3.0, Google Play services
 - **Reactive and async** (3): Kotlin Coroutines, RxJava, RxJava 3
-- **Anti-fraud and integrity** (2): Play Integrity, reCAPTCHA
+- **Anti-fraud and integrity** (2): Play Integrity 1.4.0, reCAPTCHA 18.9.3
 - **Sign-in and auth** (2): Credential Manager, Google Sign-In / Auth
-- **Crash and performance** (2): Crashlytics, Firebase Crashlytics
+- **Crash and performance** (2): Crashlytics, Firebase Crashlytics 19.3.0
 - **Media** (2): Google Cast, Media3 (ExoPlayer)
 - **Storage** (2): DataStore, Room
 - **Ads** (1): Google Mobile Ads (AdMob)
-- **Maps and location** (1): Google Maps
+- **Maps and location** (1): Google Maps 18.1.0
 - **Messaging and push** (1): Firebase Messaging
-- **Payments** (1): Google Play Billing
+- **ML and AI** (1): ML Kit
+- **Payments** (1): Google Play Billing 8.3.0
+- **Serialization** (1): kotlinx.serialization
 
 <details>
-<summary>Capabilities (16)</summary>
+<summary>Capabilities (18)</summary>
 
-Advertising ID, Approximate location, Bluetooth, Bluetooth (connect), Bluetooth (scan), Camera, Foreground service, Foreground service: media playback, Media: audio, Microphone, NFC, Notifications, Phone / carrier info, Precise location, Storage (read), Storage (write)
+Advertising ID, Approximate location, Bluetooth, Bluetooth (connect), Bluetooth (scan), Camera, Foreground service, Foreground service: media playback, Media: audio, Media: images, Media: video, Microphone, NFC, Notifications, Phone / carrier info, Precise location, Storage (read), Storage (write)
 
 </details>
 
@@ -56,7 +57,12 @@ Advertising ID, Approximate location, Bluetooth, Bluetooth (connect), Bluetooth 
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
+| 9.2.4.2659 | 2026-12-02 |  | 38 | +5 / −2 | No | No | [9.2.4.2659.json](9.2.4.2659.json) |
 | 9.1.52.1394 | 2026-06-23 |  | 35 |  | No | No | [9.1.52.1394.json](9.1.52.1394.json) |
+
+### SDK changes between versions
+
+- 9.1.52.1394 → 9.2.4.2659: added Google App Measurement, kotlinx.serialization, Play Install Referrer, Rive, Volley; removed TensorFlow, TensorFlow Lite
 
 ## Model-written summary
 

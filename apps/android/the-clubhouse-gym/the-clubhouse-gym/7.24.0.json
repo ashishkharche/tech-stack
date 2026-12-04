@@ -21,7 +21,7 @@
     "captured_at": "2026-06-23T04:44:35Z",
     "store_first_seen_at": null,
     "store_updated_at": null,
-    "exported_at": "2026-11-01T19:16:22Z"
+    "exported_at": "2026-12-04T21:11:22Z"
   },
   "source": {
     "kind": "static_binary_analysis",
@@ -36,7 +36,7 @@
     "stale": false
   },
   "stack": {
-    "sdk_count": 26,
+    "sdk_count": 29,
     "languages": [
       "C/C++ (native)",
       "Java",
@@ -67,12 +67,18 @@
       },
       {
         "name": "Firebase Analytics",
-        "version": null,
+        "version": "21.2.0",
         "category": "analytics",
         "confidence": "observed"
       },
       {
         "name": "Google App Measurement",
+        "version": null,
+        "category": "analytics",
+        "confidence": "observed"
+      },
+      {
+        "name": "Play Install Referrer",
         "version": null,
         "category": "analytics",
         "confidence": "observed"
@@ -103,7 +109,7 @@
       },
       {
         "name": "Firebase Auth",
-        "version": null,
+        "version": "21.1.0",
         "category": "auth",
         "confidence": "observed"
       },
@@ -115,25 +121,25 @@
       },
       {
         "name": "OkHttp",
-        "version": null,
+        "version": "4.9.2",
         "category": "networking",
         "confidence": "observed"
       },
       {
         "name": "Firebase Messaging",
-        "version": null,
+        "version": "23.1.0",
         "category": "messaging",
         "confidence": "observed"
       },
       {
         "name": "Google Location",
-        "version": null,
+        "version": "21.0.1",
         "category": "maps",
         "confidence": "observed"
       },
       {
         "name": "Google Maps",
-        "version": null,
+        "version": "18.2.0",
         "category": "maps",
         "confidence": "observed"
       },
@@ -163,7 +169,7 @@
       },
       {
         "name": "Google DataTransport",
-        "version": null,
+        "version": "3.1.8",
         "category": "firebase",
         "confidence": "observed"
       },
@@ -186,6 +192,12 @@
         "confidence": "observed"
       },
       {
+        "name": "Jetpack Compose",
+        "version": null,
+        "category": "rendering",
+        "confidence": "observed"
+      },
+      {
         "name": "Material Components",
         "version": null,
         "category": "rendering",
@@ -196,6 +208,12 @@
         "version": null,
         "category": "rendering",
         "confidence": "inferred"
+      },
+      {
+        "name": "Yoga",
+        "version": null,
+        "category": "rendering",
+        "confidence": "observed"
       },
       {
         "name": "Facebook Share",

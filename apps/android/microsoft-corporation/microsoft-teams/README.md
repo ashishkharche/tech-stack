@@ -57,12 +57,12 @@ Approximate location, Bluetooth, Bluetooth (connect), Bluetooth (scan), Camera, 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
 | 1416/1.0.0.2026203802 | 2026-11-23 |  | 35 | +0 / −0 | No | No | [1416_1.0.0.2026203802.json](1416_1.0.0.2026203802.json) |
-| 1416/1.0.0.2026202302 | 2026-11-04 | 2026-10-29 | 35 | +0 / −1 | No | No | [1416_1.0.0.2026202302.json](1416_1.0.0.2026202302.json) |
-| 1416/1.0.0.2026082702 | 2026-06-19 |  | 36 |  | No | No | [1416_1.0.0.2026082702.json](1416_1.0.0.2026082702.json) |
+| 1416/1.0.0.2026202302 | 2026-11-04 | 2026-10-29 | 35 | +0 / −5 | No | No | [1416_1.0.0.2026202302.json](1416_1.0.0.2026202302.json) |
+| 1416/1.0.0.2026082702 | 2026-06-19 |  | 40 |  | No | No | [1416_1.0.0.2026082702.json](1416_1.0.0.2026082702.json) |
 
 ### SDK changes between versions
 
-- 1416/1.0.0.2026082702 → 1416/1.0.0.2026202302: removed DataStore
+- 1416/1.0.0.2026082702 → 1416/1.0.0.2026202302: removed DataStore, ExoPlayer, kotlinx.serialization, Play Install Referrer, Yoga
 
 ---
 

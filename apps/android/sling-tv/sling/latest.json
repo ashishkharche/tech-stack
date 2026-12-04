@@ -21,7 +21,7 @@
     "captured_at": "2026-06-19T04:32:32Z",
     "store_first_seen_at": null,
     "store_updated_at": null,
-    "exported_at": "2026-11-12T00:31:40Z"
+    "exported_at": "2026-12-04T21:11:22Z"
   },
   "source": {
     "kind": "static_binary_analysis",
@@ -36,7 +36,7 @@
     "stale": false
   },
   "stack": {
-    "sdk_count": 27,
+    "sdk_count": 30,
     "languages": [
       "C/C++ (native)",
       "Java",
@@ -51,6 +51,7 @@
       "Material Components"
     ],
     "build_system": [
+      "Android Gradle Plugin 7.4.2",
       "Gradle (inferred)"
     ],
     "sdks": [
@@ -73,8 +74,14 @@
         "confidence": "observed"
       },
       {
-        "name": "Google Mobile Ads (AdMob)",
+        "name": "Play Install Referrer",
         "version": null,
+        "category": "analytics",
+        "confidence": "observed"
+      },
+      {
+        "name": "Google Mobile Ads (AdMob)",
+        "version": "22.1.0",
         "category": "ads",
         "confidence": "observed"
       },
@@ -98,7 +105,7 @@
       },
       {
         "name": "Google Play Billing",
-        "version": null,
+        "version": "7.0.0",
         "category": "payments",
         "confidence": "observed"
       },
@@ -110,7 +117,7 @@
       },
       {
         "name": "OkHttp",
-        "version": null,
+        "version": "5.0.0",
         "category": "networking",
         "confidence": "observed"
       },
@@ -127,8 +134,14 @@
         "confidence": "observed"
       },
       {
-        "name": "Google Location",
+        "name": "MoEngage",
         "version": null,
+        "category": "messaging",
+        "confidence": "observed"
+      },
+      {
+        "name": "Google Location",
+        "version": "19.0.0",
         "category": "maps",
         "confidence": "observed"
       },
@@ -164,7 +177,7 @@
       },
       {
         "name": "Google DataTransport",
-        "version": null,
+        "version": "3.1.8",
         "category": "firebase",
         "confidence": "observed"
       },
@@ -194,6 +207,12 @@
       },
       {
         "name": "Material Components",
+        "version": null,
+        "category": "rendering",
+        "confidence": "observed"
+      },
+      {
+        "name": "Yoga",
         "version": null,
         "category": "rendering",
         "confidence": "observed"

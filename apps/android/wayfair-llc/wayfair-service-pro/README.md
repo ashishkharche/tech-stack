@@ -13,13 +13,13 @@
 | Company | [Wayfair, LLC](../../../../companies/wayfair-llc.md) |
 | Store id | `com.wayfair.wayhome` |
 | Bundle / package id | `com.wayfair.wayhome` |
-| Latest version | 1.100.0 (analysed 2026-06-19) |
-| Versions tracked | 1 |
+| Latest version | 1.104.0 (analysed 2026-12-02) |
+| Versions tracked | 2 |
 | SDKs in latest version | 26 |
 | Languages | C/C++ (native), Java, Kotlin |
 | UI | Coil, Fresco, Jetpack Compose, Material Components |
 | Build | Gradle (inferred), R8 / ProGuard (name obfuscation detected) |
-| Minimum OS | API 24, targets API 35 |
+| Minimum OS | API 24, targets API 36 |
 | Devices / ABIs | Android |
 | Capabilities | 10 |
 | Declares tracking | Yes |
@@ -37,7 +37,7 @@
 - **Reactive and async** (2): Kotlin Coroutines, RxJava
 - **Storage** (2): DataStore, Room
 - **Sign-in and auth** (1): Google Sign-In / Auth
-- **Logging and diagnostics** (1): Stetho
+- **Logging and diagnostics** (1): Chucker
 - **Feature flags** (1): Firebase Remote Config
 - **GraphQL** (1): Apollo GraphQL
 - **Maps and location** (1): Google Maps
@@ -54,7 +54,12 @@ Advertising ID, Approximate location, Background location, Calendar (read), Cale
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
-| 1.100.0 | 2026-06-19 |  | 26 |  | Yes | No | [1.100.0.json](1.100.0.json) |
+| 1.104.0 | 2026-12-02 |  | 26 | +1 / −3 | Yes | No | [1.104.0.json](1.104.0.json) |
+| 1.100.0 | 2026-06-19 |  | 28 |  | Yes | No | [1.100.0.json](1.100.0.json) |
+
+### SDK changes between versions
+
+- 1.100.0 → 1.104.0: added Chucker; removed Okio, SQLDelight, Stetho
 
 ---
 

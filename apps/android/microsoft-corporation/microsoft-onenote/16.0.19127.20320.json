@@ -21,7 +21,7 @@
     "captured_at": "2026-06-19T04:32:25Z",
     "store_first_seen_at": null,
     "store_updated_at": null,
-    "exported_at": "2026-11-01T19:16:22Z"
+    "exported_at": "2026-12-04T21:11:22Z"
   },
   "source": {
     "kind": "static_binary_analysis",
@@ -36,7 +36,7 @@
     "stale": false
   },
   "stack": {
-    "sdk_count": 19,
+    "sdk_count": 21,
     "languages": [
       "C/C++ (native)",
       "Java",
@@ -51,9 +51,16 @@
       "Material Components"
     ],
     "build_system": [
+      "Android Gradle Plugin 8.5.1",
       "Gradle (inferred)"
     ],
     "sdks": [
+      {
+        "name": "Play Install Referrer",
+        "version": null,
+        "category": "analytics",
+        "confidence": "observed"
+      },
       {
         "name": "App Center",
         "version": null,
@@ -80,7 +87,7 @@
       },
       {
         "name": "OkHttp",
-        "version": null,
+        "version": "4.11.0",
         "category": "networking",
         "confidence": "observed"
       },
@@ -115,6 +122,12 @@
         "confidence": "observed"
       },
       {
+        "name": "kotlinx.serialization",
+        "version": null,
+        "category": "serialization",
+        "confidence": "observed"
+      },
+      {
         "name": "Firebase",
         "version": null,
         "category": "firebase",
@@ -122,7 +135,7 @@
       },
       {
         "name": "Google DataTransport",
-        "version": null,
+        "version": "2.3.3",
         "category": "firebase",
         "confidence": "observed"
       },
@@ -199,7 +212,7 @@
       "Storage (write)"
     ],
     "privacy": {
-      "declares_tracking": false,
+      "declares_tracking": true,
       "tracking_domain_count": 0,
       "collected_data_types": [],
       "required_reason_apis": [],

@@ -15,13 +15,13 @@
       "unknown": false
     }
   },
-  "version": "26.21.2",
+  "version": "26.42.3",
   "public_store_build": true,
   "dates": {
-    "captured_at": "2026-06-19T04:33:03Z",
+    "captured_at": "2026-12-02T08:54:38Z",
     "store_first_seen_at": null,
     "store_updated_at": null,
-    "exported_at": "2026-11-01T19:16:22Z"
+    "exported_at": "2026-12-04T21:11:22Z"
   },
   "source": {
     "kind": "static_binary_analysis",
@@ -36,7 +36,7 @@
     "stale": false
   },
   "stack": {
-    "sdk_count": 34,
+    "sdk_count": 37,
     "languages": [
       "C/C++ (native)",
       "Java",
@@ -79,6 +79,12 @@
       },
       {
         "name": "Firebase Crashlytics",
+        "version": null,
+        "category": "crash_perf",
+        "confidence": "observed"
+      },
+      {
+        "name": "Firebase Performance",
         "version": null,
         "category": "crash_perf",
         "confidence": "observed"
@@ -150,6 +156,12 @@
         "confidence": "observed"
       },
       {
+        "name": "Media3 (ExoPlayer)",
+        "version": null,
+        "category": "media",
+        "confidence": "observed"
+      },
+      {
         "name": "ML Kit",
         "version": null,
         "category": "ml_ai",
@@ -216,6 +228,12 @@
         "confidence": "observed"
       },
       {
+        "name": "AndroidSVG",
+        "version": null,
+        "category": "rendering",
+        "confidence": "observed"
+      },
+      {
         "name": "Glide",
         "version": null,
         "category": "rendering",
@@ -261,7 +279,7 @@
     "platform": {
       "min_os": "Android API 28",
       "min_sdk": "28",
-      "target_sdk": "35",
+      "target_sdk": "36",
       "build_sdk": null,
       "xcode": null,
       "device_families": [
@@ -282,6 +300,8 @@
       "Fingerprint auth",
       "Foreground service",
       "Foreground service: location",
+      "Microphone",
+      "NFC",
       "Notifications",
       "Phone / carrier info",
       "Precise location",
@@ -307,11 +327,15 @@
         "android.permission.FOREGROUND_SERVICE_LOCATION",
         "android.permission.HIDE_OVERLAY_WINDOWS",
         "android.permission.INTERNET",
+        "android.permission.MODIFY_AUDIO_SETTINGS",
+        "android.permission.NFC",
         "android.permission.POST_NOTIFICATIONS",
+        "android.permission.POST_PROMOTED_NOTIFICATIONS",
         "android.permission.READ_CALENDAR",
         "android.permission.READ_EXTERNAL_STORAGE",
         "android.permission.READ_PHONE_STATE",
         "android.permission.RECEIVE_BOOT_COMPLETED",
+        "android.permission.RECORD_AUDIO",
         "android.permission.USE_BIOMETRIC",
         "android.permission.USE_FINGERPRINT",
         "android.permission.VIBRATE",
@@ -327,25 +351,5 @@
       ]
     }
   },
-  "inferred": [
-    {
-      "kind": "analysis",
-      "method": "model_written_summary_of_detected_signals",
-      "note": "Written by a language model from the analysis; treat as unverified.",
-      "generated_at": "2026-06-10T18:12:38Z",
-      "headline": null,
-      "insights": [
-        {
-          "theme": "ui",
-          "title": "Jetpack Compose UI stack",
-          "detail": "Declares Jetpack Compose, Material Components, Lottie and Glide in UI category, with 22 bundled font families, for modern declarative interface and media handling."
-        },
-        {
-          "theme": "notable",
-          "title": "Dynamic loading and Play Core",
-          "detail": "Uses Play Core for in-app updates/dynamic features, DexClassLoader, reflection and ClassLoader, plus 26 services and 106 activities."
-        }
-      ]
-    }
-  ]
+  "inferred": []
 }

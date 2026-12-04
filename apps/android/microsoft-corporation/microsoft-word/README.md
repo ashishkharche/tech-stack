@@ -15,10 +15,10 @@
 | Bundle / package id | `com.microsoft.office.word` |
 | Latest version | 16.0.19822.20104 (analysed 2026-06-19) |
 | Versions tracked | 1 |
-| SDKs in latest version | 28 |
+| SDKs in latest version | 31 |
 | Languages | C/C++ (native), Java, Kotlin, React Native / JavaScript |
 | UI | Coil, Fresco, Glide, Jetpack Compose, Lottie, Material Components |
-| Build | Gradle (inferred) |
+| Build | Android Gradle Plugin 8.9.0, Gradle (inferred) |
 | Minimum OS | API 33, targets API 35 |
 | Devices / ABIs | Android |
 | Capabilities | 12 |
@@ -29,20 +29,21 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/charts/apps/android/microsoft-corporation/microsoft-word-dark.svg"><img alt="SDKs by category" src="../../../../assets/charts/apps/android/microsoft-corporation/microsoft-word-light.svg"></picture>
 
-- **UI and rendering** (8): Coil, Fresco, Glide, Jetpack Compose, Lottie, Markwon, Material Components, react-native-svg
-- **Firebase** (3): Firebase, Google DataTransport, Google Play services
-- **Analytics** (2): Amplitude, Firebase Analytics
+- **UI and rendering** (9): Coil, Fresco, Glide, Jetpack Compose, Lottie, Markwon, Material Components, react-native-svg, Yoga
+- **Analytics** (3): Amplitude, Firebase Analytics, Play Install Referrer
+- **Firebase** (3): Firebase, Google DataTransport 3.1.8, Google Play services
 - **Sign-in and auth** (2): Credential Manager, Google Sign-In / Auth
 - **Crash and performance** (2): App Center, OpenTelemetry
-- **Networking** (2): OkHttp, Retrofit
+- **Networking** (2): OkHttp 4.11.0, Retrofit
 - **Storage** (2): Okio, Room
 - **Ads** (1): Google Mobile Ads (AdMob)
 - **Architecture** (1): Redux
-- **Maps and location** (1): Google Location
+- **Maps and location** (1): Google Location 19.0.0
 - **Media** (1): Media3 (ExoPlayer)
 - **Messaging and push** (1): Firebase Messaging
-- **Payments** (1): Google Play Billing
+- **Payments** (1): Google Play Billing 8.0.0
 - **Reactive and async** (1): Kotlin Coroutines
+- **Serialization** (1): kotlinx.serialization
 
 <details>
 <summary>Capabilities (12)</summary>
@@ -55,7 +56,7 @@ Advertising ID, All-files storage access, Bluetooth, Camera, Draw over other app
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
-| 16.0.19822.20104 | 2026-06-19 |  | 28 |  | No | No | [16.0.19822.20104.json](16.0.19822.20104.json) |
+| 16.0.19822.20104 | 2026-06-19 |  | 31 |  | No | No | [16.0.19822.20104.json](16.0.19822.20104.json) |
 
 ## Model-written summary
 

@@ -21,7 +21,7 @@
     "captured_at": "2026-06-19T04:32:23Z",
     "store_first_seen_at": null,
     "store_updated_at": null,
-    "exported_at": "2026-11-01T19:16:22Z"
+    "exported_at": "2026-12-04T21:11:22Z"
   },
   "source": {
     "kind": "static_binary_analysis",
@@ -36,7 +36,7 @@
     "stale": false
   },
   "stack": {
-    "sdk_count": 53,
+    "sdk_count": 57,
     "languages": [
       "C/C++ (native)",
       "Java",
@@ -53,6 +53,7 @@
       "Material Components"
     ],
     "build_system": [
+      "Android Gradle Plugin 8.9.2",
       "Gradle (inferred)"
     ],
     "sdks": [
@@ -82,7 +83,7 @@
       },
       {
         "name": "Firebase Analytics",
-        "version": null,
+        "version": "22.0.2",
         "category": "analytics",
         "confidence": "observed"
       },
@@ -94,6 +95,12 @@
       },
       {
         "name": "Google App Measurement",
+        "version": null,
+        "category": "analytics",
+        "confidence": "observed"
+      },
+      {
+        "name": "Play Install Referrer",
         "version": null,
         "category": "analytics",
         "confidence": "observed"
@@ -154,7 +161,7 @@
       },
       {
         "name": "OkHttp",
-        "version": null,
+        "version": "4.12.0",
         "category": "networking",
         "confidence": "observed"
       },
@@ -184,13 +191,13 @@
       },
       {
         "name": "Google Location",
-        "version": null,
+        "version": "21.3.0",
         "category": "maps",
         "confidence": "observed"
       },
       {
         "name": "Google Maps",
-        "version": null,
+        "version": "18.0.2",
         "category": "maps",
         "confidence": "observed"
       },
@@ -255,6 +262,12 @@
         "confidence": "observed"
       },
       {
+        "name": "kotlinx.serialization",
+        "version": null,
+        "category": "serialization",
+        "confidence": "observed"
+      },
+      {
         "name": "Firebase",
         "version": null,
         "category": "firebase",
@@ -289,6 +302,12 @@
         "version": null,
         "category": "rendering",
         "confidence": "inferred"
+      },
+      {
+        "name": "FrameAnimation",
+        "version": null,
+        "category": "rendering",
+        "confidence": "observed"
       },
       {
         "name": "Fresco",
@@ -333,6 +352,12 @@
         "confidence": "inferred"
       },
       {
+        "name": "Yoga",
+        "version": null,
+        "category": "rendering",
+        "confidence": "observed"
+      },
+      {
         "name": "Facebook Share",
         "version": null,
         "category": "social",
@@ -340,13 +365,13 @@
       },
       {
         "name": "Play Integrity",
-        "version": null,
+        "version": "1.3.0",
         "category": "anti_fraud",
         "confidence": "observed"
       },
       {
         "name": "reCAPTCHA",
-        "version": null,
+        "version": "18.5.1",
         "category": "anti_fraud",
         "confidence": "observed"
       },

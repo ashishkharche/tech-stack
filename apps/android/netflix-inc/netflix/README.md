@@ -15,10 +15,10 @@
 | Bundle / package id | `com.netflix.mediaclient` |
 | Latest version | 9.65.0 build 9 64253 (analysed 2026-06-19) |
 | Versions tracked | 1 |
-| SDKs in latest version | 29 |
+| SDKs in latest version | 32 |
 | Languages | C/C++ (native), Java, Kotlin |
 | UI | Coil, Jetpack Compose, Lottie, Material Components |
-| Build | Gradle (inferred) |
+| Build | Android Gradle Plugin 8.13.2, Gradle (inferred) |
 | Minimum OS | API 28, targets API 36 |
 | Devices / ABIs | Android |
 | Capabilities | 9 |
@@ -29,11 +29,11 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/charts/apps/android/netflix-inc/netflix-dark.svg"><img alt="SDKs by category" src="../../../../assets/charts/apps/android/netflix-inc/netflix-light.svg"></picture>
 
-- **Networking** (4): Cronet, Cronet (Chromium net), Cronet (Google), OkHttp
-- **UI and rendering** (4): Coil, Jetpack Compose, Lottie, Material Components
+- **UI and rendering** (6): Coil, Compose Multiplatform, intellij-markdown, Jetpack Compose, Lottie, Material Components
+- **Networking** (4): Cronet, Cronet (Chromium net), Cronet (Google), OkHttp 5.3.2
 - **Storage** (4): DataStore, Okio, Room, SQLDelight
-- **Firebase** (3): Firebase, Google DataTransport, Google Play services
-- **Anti-fraud and integrity** (2): Play Integrity, reCAPTCHA
+- **Firebase** (3): Firebase, Google DataTransport 4.1.1, Google Play services
+- **Anti-fraud and integrity** (2): Play Integrity 1.4.0, reCAPTCHA 18.8.0
 - **Sign-in and auth** (2): Credential Manager, Google Sign-In / Auth
 - **Media** (2): Google Cast, Media3 (ExoPlayer)
 - **Reactive and async** (2): Kotlin Coroutines, RxJava
@@ -42,6 +42,7 @@
 - **Crash and performance** (1): Bugsnag
 - **GraphQL** (1): Apollo GraphQL
 - **Messaging and push** (1): Firebase Messaging
+- **Serialization** (1): kotlinx.serialization
 
 <details>
 <summary>Capabilities (9)</summary>
@@ -54,7 +55,7 @@ Advertising ID, Bluetooth, Camera, Foreground service, Foreground service: media
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
-| 9.65.0 build 9 64253 | 2026-06-19 |  | 29 |  | No | No | [9.65.0_build_9_64253.json](9.65.0_build_9_64253.json) |
+| 9.65.0 build 9 64253 | 2026-06-19 |  | 32 |  | No | No | [9.65.0_build_9_64253.json](9.65.0_build_9_64253.json) |
 
 ---
 

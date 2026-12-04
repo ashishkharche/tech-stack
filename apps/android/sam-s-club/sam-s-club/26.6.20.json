@@ -21,7 +21,7 @@
     "captured_at": "2026-06-19T04:32:31Z",
     "store_first_seen_at": null,
     "store_updated_at": null,
-    "exported_at": "2026-11-01T19:16:22Z"
+    "exported_at": "2026-12-04T21:11:22Z"
   },
   "source": {
     "kind": "static_binary_analysis",
@@ -36,7 +36,7 @@
     "stale": false
   },
   "stack": {
-    "sdk_count": 37,
+    "sdk_count": 43,
     "languages": [
       "C/C++ (native)",
       "Java",
@@ -44,12 +44,14 @@
     ],
     "frameworks": [],
     "ui_graphics": [
+      "Coil",
       "Glide",
       "Jetpack Compose",
       "Lottie",
       "Material Components"
     ],
     "build_system": [
+      "Android Gradle Plugin 8.8.2",
       "Gradle (inferred)"
     ],
     "sdks": [
@@ -61,12 +63,24 @@
       },
       {
         "name": "Firebase Analytics",
-        "version": null,
+        "version": "22.1.2",
         "category": "analytics",
         "confidence": "observed"
       },
       {
         "name": "Google App Measurement",
+        "version": null,
+        "category": "analytics",
+        "confidence": "observed"
+      },
+      {
+        "name": "Play Install Referrer",
+        "version": null,
+        "category": "analytics",
+        "confidence": "observed"
+      },
+      {
+        "name": "Quantum Metric",
         "version": null,
         "category": "analytics",
         "confidence": "observed"
@@ -79,7 +93,7 @@
       },
       {
         "name": "Firebase Crashlytics",
-        "version": null,
+        "version": "19.2.1",
         "category": "crash_perf",
         "confidence": "observed"
       },
@@ -91,7 +105,7 @@
       },
       {
         "name": "Firebase Auth",
-        "version": null,
+        "version": "23.1.0",
         "category": "auth",
         "confidence": "observed"
       },
@@ -139,13 +153,13 @@
       },
       {
         "name": "Google Location",
-        "version": null,
+        "version": "21.3.0",
         "category": "maps",
         "confidence": "observed"
       },
       {
         "name": "Google Maps",
-        "version": null,
+        "version": "18.2.0",
         "category": "maps",
         "confidence": "observed"
       },
@@ -153,6 +167,12 @@
         "name": "ExoPlayer",
         "version": null,
         "category": "media",
+        "confidence": "observed"
+      },
+      {
+        "name": "ARCore",
+        "version": null,
+        "category": "ml_ai",
         "confidence": "observed"
       },
       {
@@ -204,6 +224,12 @@
         "confidence": "observed"
       },
       {
+        "name": "kotlinx.serialization",
+        "version": null,
+        "category": "serialization",
+        "confidence": "observed"
+      },
+      {
         "name": "Firebase",
         "version": null,
         "category": "firebase",
@@ -211,7 +237,7 @@
       },
       {
         "name": "Google DataTransport",
-        "version": null,
+        "version": "3.3.0",
         "category": "firebase",
         "confidence": "observed"
       },
@@ -219,6 +245,18 @@
         "name": "Google Play services",
         "version": null,
         "category": "firebase",
+        "confidence": "observed"
+      },
+      {
+        "name": "Coil",
+        "version": null,
+        "category": "rendering",
+        "confidence": "observed"
+      },
+      {
+        "name": "Filament",
+        "version": null,
+        "category": "rendering",
         "confidence": "observed"
       },
       {
@@ -253,13 +291,13 @@
       },
       {
         "name": "Play Integrity",
-        "version": null,
+        "version": "1.3.0",
         "category": "anti_fraud",
         "confidence": "observed"
       },
       {
         "name": "reCAPTCHA",
-        "version": null,
+        "version": "18.5.1",
         "category": "anti_fraud",
         "confidence": "observed"
       },

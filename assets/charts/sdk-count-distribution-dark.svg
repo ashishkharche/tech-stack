@@ -7,29 +7,30 @@
 <rect x="70.53999999999999" y="8" width="12" height="12" rx="3" fill="#3DDC84"/>
 <text x="88.53999999999999" y="18" font-size="13" fill="#A9B2BC">Android</text>
 <line x1="10" y1="210.5" x2="810" y2="210.5" stroke="#262A2D"/>
-<rect x="44.1" y="146.7" width="46.0" height="63.3" rx="2" fill="#0091FF"/>
-<rect x="44.1" y="113.6" width="46.0" height="31.0" rx="2" fill="#3DDC84"/>
-<text x="67.1" y="107.6" font-size="12" text-anchor="middle" fill="#A9B2BC">105</text>
+<rect x="44.1" y="142.4" width="46.0" height="67.6" rx="2" fill="#0091FF"/>
+<rect x="44.1" y="110.8" width="46.0" height="29.6" rx="2" fill="#3DDC84"/>
+<text x="67.1" y="104.8" font-size="12" text-anchor="middle" fill="#A9B2BC">110</text>
 <text x="67.1" y="228.0" font-size="12" text-anchor="middle" fill="#F1F6F3">0–19</text>
-<rect x="158.4" y="157.7" width="46.0" height="52.3" rx="2" fill="#0091FF"/>
-<rect x="158.4" y="54.0" width="46.0" height="101.7" rx="2" fill="#3DDC84"/>
-<text x="181.4" y="48.0" font-size="12" text-anchor="middle" fill="#A9B2BC">170</text>
+<rect x="158.4" y="153.2" width="46.0" height="56.8" rx="2" fill="#0091FF"/>
+<rect x="158.4" y="54.0" width="46.0" height="97.2" rx="2" fill="#3DDC84"/>
+<text x="181.4" y="48.0" font-size="12" text-anchor="middle" fill="#A9B2BC">173</text>
 <text x="181.4" y="228.0" font-size="12" text-anchor="middle" fill="#F1F6F3">20–39</text>
-<rect x="272.7" y="170.5" width="46.0" height="39.5" rx="2" fill="#0091FF"/>
-<rect x="272.7" y="140.3" width="46.0" height="28.3" rx="2" fill="#3DDC84"/>
-<text x="295.7" y="134.3" font-size="12" text-anchor="middle" fill="#A9B2BC">76</text>
+<rect x="272.7" y="166.7" width="46.0" height="43.3" rx="2" fill="#0091FF"/>
+<rect x="272.7" y="130.6" width="46.0" height="34.1" rx="2" fill="#3DDC84"/>
+<text x="295.7" y="124.6" font-size="12" text-anchor="middle" fill="#A9B2BC">88</text>
 <text x="295.7" y="228.0" font-size="12" text-anchor="middle" fill="#F1F6F3">40–59</text>
-<rect x="387.0" y="188.9" width="46.0" height="21.1" rx="2" fill="#0091FF"/>
-<text x="410.0" y="182.9" font-size="12" text-anchor="middle" fill="#A9B2BC">23</text>
+<rect x="387.0" y="184.8" width="46.0" height="25.2" rx="2" fill="#0091FF"/>
+<rect x="387.0" y="183.8" width="46.0" height="1.5" rx="2" fill="#3DDC84"/>
+<text x="410.0" y="177.8" font-size="12" text-anchor="middle" fill="#A9B2BC">29</text>
 <text x="410.0" y="228.0" font-size="12" text-anchor="middle" fill="#F1F6F3">60–79</text>
-<rect x="501.3" y="188.9" width="46.0" height="21.1" rx="2" fill="#0091FF"/>
-<text x="524.3" y="182.9" font-size="12" text-anchor="middle" fill="#A9B2BC">23</text>
+<rect x="501.3" y="190.2" width="46.0" height="19.8" rx="2" fill="#0091FF"/>
+<text x="524.3" y="184.2" font-size="12" text-anchor="middle" fill="#A9B2BC">22</text>
 <text x="524.3" y="228.0" font-size="12" text-anchor="middle" fill="#F1F6F3">80–99</text>
-<rect x="615.6" y="199.9" width="46.0" height="10.1" rx="2" fill="#0091FF"/>
-<text x="638.6" y="193.9" font-size="12" text-anchor="middle" fill="#A9B2BC">11</text>
+<rect x="615.6" y="200.1" width="46.0" height="9.9" rx="2" fill="#0091FF"/>
+<text x="638.6" y="194.1" font-size="12" text-anchor="middle" fill="#A9B2BC">11</text>
 <text x="638.6" y="228.0" font-size="12" text-anchor="middle" fill="#F1F6F3">100–149</text>
-<rect x="729.9" y="202.7" width="46.0" height="7.3" rx="2" fill="#0091FF"/>
-<text x="752.9" y="196.7" font-size="12" text-anchor="middle" fill="#A9B2BC">8</text>
+<rect x="729.9" y="201.9" width="46.0" height="8.1" rx="2" fill="#0091FF"/>
+<text x="752.9" y="195.9" font-size="12" text-anchor="middle" fill="#A9B2BC">9</text>
 <text x="752.9" y="228.0" font-size="12" text-anchor="middle" fill="#F1F6F3">150+</text>
 </g>
 </svg>

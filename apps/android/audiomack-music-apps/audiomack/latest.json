@@ -21,7 +21,7 @@
     "captured_at": "2026-06-23T04:39:47Z",
     "store_first_seen_at": null,
     "store_updated_at": null,
-    "exported_at": "2026-11-12T00:31:40Z"
+    "exported_at": "2026-12-04T21:11:22Z"
   },
   "source": {
     "kind": "static_binary_analysis",
@@ -36,7 +36,7 @@
     "stale": false
   },
   "stack": {
-    "sdk_count": 51,
+    "sdk_count": 62,
     "languages": [
       "C/C++ (native)",
       "Java",
@@ -53,6 +53,7 @@
       "Picasso"
     ],
     "build_system": [
+      "Android Gradle Plugin 9.2.1",
       "Gradle (inferred)"
     ],
     "sdks": [
@@ -76,7 +77,7 @@
       },
       {
         "name": "Firebase Analytics",
-        "version": null,
+        "version": "23.2.0",
         "category": "analytics",
         "confidence": "observed"
       },
@@ -93,7 +94,25 @@
         "confidence": "observed"
       },
       {
+        "name": "Play Install Referrer",
+        "version": null,
+        "category": "analytics",
+        "confidence": "observed"
+      },
+      {
+        "name": "Amazon Ads",
+        "version": null,
+        "category": "ads",
+        "confidence": "observed"
+      },
+      {
         "name": "AppLovin",
+        "version": null,
+        "category": "ads",
+        "confidence": "observed"
+      },
+      {
+        "name": "Chartboost",
         "version": null,
         "category": "ads",
         "confidence": "observed"
@@ -111,7 +130,25 @@
         "confidence": "observed"
       },
       {
+        "name": "Google Ads Mobile SDK",
+        "version": null,
+        "category": "ads",
+        "confidence": "observed"
+      },
+      {
         "name": "Google Mobile Ads (AdMob)",
+        "version": null,
+        "category": "ads",
+        "confidence": "observed"
+      },
+      {
+        "name": "InMobi",
+        "version": null,
+        "category": "ads",
+        "confidence": "observed"
+      },
+      {
+        "name": "Interactive Media Ads",
         "version": null,
         "category": "ads",
         "confidence": "observed"
@@ -135,7 +172,19 @@
         "confidence": "observed"
       },
       {
+        "name": "Moloco",
+        "version": null,
+        "category": "ads",
+        "confidence": "observed"
+      },
+      {
         "name": "Pangle",
+        "version": null,
+        "category": "ads",
+        "confidence": "observed"
+      },
+      {
+        "name": "Smaato",
         "version": null,
         "category": "ads",
         "confidence": "observed"
@@ -160,13 +209,13 @@
       },
       {
         "name": "Firebase Crashlytics",
-        "version": null,
+        "version": "20.0.6",
         "category": "crash_perf",
         "confidence": "observed"
       },
       {
         "name": "Google Play Billing",
-        "version": null,
+        "version": "8.3.0",
         "category": "payments",
         "confidence": "observed"
       },
@@ -231,8 +280,14 @@
         "confidence": "observed"
       },
       {
-        "name": "Google Location",
+        "name": "MoEngage",
         "version": null,
+        "category": "messaging",
+        "confidence": "observed"
+      },
+      {
+        "name": "Google Location",
+        "version": "21.0.1",
         "category": "maps",
         "confidence": "observed"
       },
@@ -285,6 +340,12 @@
         "confidence": "observed"
       },
       {
+        "name": "kotlinx.serialization",
+        "version": null,
+        "category": "serialization",
+        "confidence": "observed"
+      },
+      {
         "name": "Firebase",
         "version": null,
         "category": "firebase",
@@ -292,7 +353,7 @@
       },
       {
         "name": "Google DataTransport",
-        "version": null,
+        "version": "3.3.0",
         "category": "firebase",
         "confidence": "observed"
       },
@@ -351,8 +412,14 @@
         "confidence": "observed"
       },
       {
-        "name": "Play Integrity",
+        "name": "Snap Creative Kit",
         "version": null,
+        "category": "social",
+        "confidence": "observed"
+      },
+      {
+        "name": "Play Integrity",
+        "version": "1.3.0",
         "category": "anti_fraud",
         "confidence": "observed"
       },

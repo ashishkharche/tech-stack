@@ -4,18 +4,18 @@
 
 The company name is the developer name on the store listing.
 
-**2** apps (0 iOS, 2 Android) · **2** versions · **45** distinct SDKs across their latest versions
+**2** apps (0 iOS, 2 Android) · **3** versions · **47** distinct SDKs across their latest versions
 
 <table>
-<tr><td align="center" valign="top" width="16%"><a href="../apps/android/wayfair-llc/wayfair/README.md"><img src="../assets/icons/android/com.wayfair.wayfair.png" width="56" height="56" alt="Wayfair icon"></a><br><a href="../apps/android/wayfair-llc/wayfair/README.md"><sub><b>Wayfair</b></sub></a><br><sub>Android · 45 SDKs</sub></td><td align="center" valign="top" width="16%"><a href="../apps/android/wayfair-llc/wayfair-service-pro/README.md"><img src="../assets/icons/android/com.wayfair.wayhome.png" width="56" height="56" alt="Wayfair Service Pro icon"></a><br><a href="../apps/android/wayfair-llc/wayfair-service-pro/README.md"><sub><b>Wayfair Service Pro</b></sub></a><br><sub>Android · 26 SDKs</sub></td></tr>
+<tr><td align="center" valign="top" width="16%"><a href="../apps/android/wayfair-llc/wayfair/README.md"><img src="../assets/icons/android/com.wayfair.wayfair.png" width="56" height="56" alt="Wayfair icon"></a><br><a href="../apps/android/wayfair-llc/wayfair/README.md"><sub><b>Wayfair</b></sub></a><br><sub>Android · 47 SDKs</sub></td><td align="center" valign="top" width="16%"><a href="../apps/android/wayfair-llc/wayfair-service-pro/README.md"><img src="../assets/icons/android/com.wayfair.wayhome.png" width="56" height="56" alt="Wayfair Service Pro icon"></a><br><a href="../apps/android/wayfair-llc/wayfair-service-pro/README.md"><sub><b>Wayfair Service Pro</b></sub></a><br><sub>Android · 26 SDKs</sub></td></tr>
 </table>
 
 ## Apps
 
 | | App | Platform | Versions | Latest | Analysed | SDKs | Tracked |
 |---|---|---|---|---|---|---|---|
-| <img src="../assets/icons/android/com.wayfair.wayfair.png" width="20" height="20" alt="Wayfair icon"> | [Wayfair - Shop All Things Home](../apps/android/wayfair-llc/wayfair/README.md) | Android | 1 | 7.21.0 | 2026-06-19 | 45 | No |
-| <img src="../assets/icons/android/com.wayfair.wayhome.png" width="20" height="20" alt="Wayfair Service Pro icon"> | [Wayfair Service Pro](../apps/android/wayfair-llc/wayfair-service-pro/README.md) | Android | 1 | 1.100.0 | 2026-06-19 | 26 | No |
+| <img src="../assets/icons/android/com.wayfair.wayfair.png" width="20" height="20" alt="Wayfair icon"> | [Wayfair - Shop All Things Home](../apps/android/wayfair-llc/wayfair/README.md) | Android | 1 | 7.21.0 | 2026-06-19 | 47 | No |
+| <img src="../assets/icons/android/com.wayfair.wayhome.png" width="20" height="20" alt="Wayfair Service Pro icon"> | [Wayfair Service Pro](../apps/android/wayfair-llc/wayfair-service-pro/README.md) | Android | 2 | 1.104.0 | 2026-12-02 | 26 | No |
 
 ## SDKs by category
 
@@ -28,6 +28,7 @@ Counted across the latest version of each app.
 | SDK | Apps |
 |---|---|
 | Apollo GraphQL | 2 of 2 |
+| Chucker | 2 of 2 |
 | Coil | 2 of 2 |
 | Crashlytics | 2 of 2 |
 | Datadog | 2 of 2 |
@@ -46,7 +47,6 @@ Counted across the latest version of each app.
 | Google Sign-In / Auth | 2 of 2 |
 | Jetpack Compose | 2 of 2 |
 | Kotlin Coroutines | 2 of 2 |
-| Ktor | 2 of 2 |
 
 ---
 

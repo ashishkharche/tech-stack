@@ -4,16 +4,17 @@
 
 The company name is the developer name on the store listing.
 
-**1** apps (1 iOS, 0 Android) · **1** versions · **78** distinct SDKs across their latest versions
+**2** apps (2 iOS, 0 Android) · **2** versions · **95** distinct SDKs across their latest versions
 
 <table>
-<tr><td align="center" valign="top" width="16%"><a href="../apps/ios/fsn-e-commerce-ventures-private-limited/nykaa-man-men-s-shopping-app/README.md"><img src="../assets/icons/ios/1423089781.png" width="56" height="56" alt="Nykaa Man-Men's Shopping App icon"></a><br><a href="../apps/ios/fsn-e-commerce-ventures-private-limited/nykaa-man-men-s-shopping-app/README.md"><sub><b>Nykaa Man-Men's Shopping App</b></sub></a><br><sub>iOS · 78 SDKs</sub></td></tr>
+<tr><td align="center" valign="top" width="16%"><a href="../apps/ios/fsn-e-commerce-ventures-private-limited/nykaa-fashion/README.md"><img src="../assets/icons/ios/1439872423.png" width="56" height="56" alt="Nykaa Fashion icon"></a><br><a href="../apps/ios/fsn-e-commerce-ventures-private-limited/nykaa-fashion/README.md"><sub><b>Nykaa Fashion</b></sub></a><br><sub>iOS · 51 SDKs</sub></td><td align="center" valign="top" width="16%"><a href="../apps/ios/fsn-e-commerce-ventures-private-limited/nykaa-man-men-s-shopping-app/README.md"><img src="../assets/icons/ios/1423089781.png" width="56" height="56" alt="Nykaa Man-Men's Shopping App icon"></a><br><a href="../apps/ios/fsn-e-commerce-ventures-private-limited/nykaa-man-men-s-shopping-app/README.md"><sub><b>Nykaa Man-Men's Shopping App</b></sub></a><br><sub>iOS · 78 SDKs</sub></td></tr>
 </table>
 
 ## Apps
 
 | | App | Platform | Versions | Latest | Analysed | SDKs | Tracked |
 |---|---|---|---|---|---|---|---|
+| <img src="../assets/icons/ios/1439872423.png" width="20" height="20" alt="Nykaa Fashion icon"> | [Nykaa Fashion - Shopping App](../apps/ios/fsn-e-commerce-ventures-private-limited/nykaa-fashion/README.md) | iOS | 1 | 4.2.2 | 2026-12-02 | 51 | No |
 | <img src="../assets/icons/ios/1423089781.png" width="20" height="20" alt="Nykaa Man-Men's Shopping App icon"> | [Nykaa Man-Men's Shopping App](../apps/ios/fsn-e-commerce-ventures-private-limited/nykaa-man-men-s-shopping-app/README.md) | iOS | 1 | 5.3.9 | 2026-11-28 | 78 | No |
 
 ## SDKs by category
@@ -21,6 +22,31 @@ The company name is the developer name on the store listing.
 Counted across the latest version of each app.
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="../assets/charts/companies/fsn-e-commerce-ventures-private-limited-dark.svg"><img alt="SDKs by category" src="../assets/charts/companies/fsn-e-commerce-ventures-private-limited-light.svg"></picture>
+
+## SDKs shared across their apps
+
+| SDK | Apps |
+|---|---|
+| Alamofire | 2 of 2 |
+| CleverTap | 2 of 2 |
+| ContentsquareModule | 2 of 2 |
+| ContentsquareModuleWrapper | 2 of 2 |
+| ContentsquareSDK | 2 of 2 |
+| COREDESIGN-IOS-SDK | 2 of 2 |
+| CSCrashReporter | 2 of 2 |
+| CSSwiftProtobuf | 2 of 2 |
+| Facebook SDK | 2 of 2 |
+| FBAEMKit | 2 of 2 |
+| FBSDKCoreKit | 2 of 2 |
+| glam-pallete-ios | 2 of 2 |
+| Heap | 2 of 2 |
+| IronwoodIcons | 2 of 2 |
+| Lottie | 2 of 2 |
+| MochaglowIcons | 2 of 2 |
+| NDN-iOS-SDK | 2 of 2 |
+| payments | 2 of 2 |
+| PayUAnalyticsKit | 2 of 2 |
+| PayUBizCoreKit | 2 of 2 |
 
 ---
 

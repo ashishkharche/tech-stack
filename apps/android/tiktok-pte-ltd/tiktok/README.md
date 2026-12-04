@@ -15,10 +15,10 @@
 | Bundle / package id | `com.zhiliaoapp.musically` |
 | Latest version | 45.5.1 (analysed 2026-06-19) |
 | Versions tracked | 1 |
-| SDKs in latest version | 31 |
+| SDKs in latest version | 39 |
 | Languages | C/C++ (native), Java, Kotlin |
 | UI | Fresco, Jetpack Compose, Lottie, Material Components |
-| Build | Gradle (inferred) |
+| Build | Android Gradle Plugin 7.4.2, Gradle (inferred) |
 | Minimum OS | API 23, targets API 36 |
 | Devices / ABIs | Android |
 | Capabilities | 23 |
@@ -29,20 +29,23 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/charts/apps/android/tiktok-pte-ltd/tiktok-dark.svg"><img alt="SDKs by category" src="../../../../assets/charts/apps/android/tiktok-pte-ltd/tiktok-light.svg"></picture>
 
-- **UI and rendering** (5): Fresco, Jetpack Compose, Lottie, Markwon, Material Components
-- **Analytics** (4): AppsFlyer, Facebook SDK, Firebase Analytics, Google App Measurement
+- **UI and rendering** (7): Compose Multiplatform, Fresco, Jetpack Compose, Lottie, Markwon, Material Components, Yoga
+- **Analytics** (5): AppsFlyer, Facebook SDK, Firebase Analytics 22.0.1, Google App Measurement, Play Install Referrer
 - **Sign-in and auth** (4): AppAuth, Credential Manager, Facebook Login, Google Sign-In / Auth
-- **Firebase** (3): Firebase, Google DataTransport, Google Play services
-- **Maps and location** (2): Google Location, Google Maps
-- **Networking** (2): Cronet, OkHttp
+- **Firebase** (3): Firebase, Google DataTransport 3.1.8, Google Play services
+- **Networking** (3): Cronet, OkHttp 3.12.13, Retrofit
+- **Maps and location** (2): Google Location 19.0.0, Google Maps 18.1.0
+- **Media** (2): FFmpeg, Google Cast
 - **Payments** (2): Google Play Billing, Stripe
 - **Reactive and async** (2): Kotlin Coroutines, RxJava
 - **Storage** (2): Okio, Room
 - **Ads** (1): Google Mobile Ads (AdMob)
-- **Anti-fraud and integrity** (1): Play Integrity
-- **Media** (1): FFmpeg
-- **Messaging and push** (1): Firebase Messaging
+- **Anti-fraud and integrity** (1): Play Integrity 1.1.0
+- **Messaging and push** (1): Firebase Messaging 23.1.1
+- **ML and AI** (1): ARCore
+- **Serialization** (1): kotlinx.serialization
 - **Social** (1): Facebook Share
+- **Telephony** (1): libphonenumber
 
 <details>
 <summary>Capabilities (23)</summary>
@@ -55,7 +58,7 @@ Advertising ID, Approximate location, Biometric auth, Bluetooth, Bluetooth (conn
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
-| 45.5.1 | 2026-06-19 |  | 31 |  | No | No | [45.5.1.json](45.5.1.json) |
+| 45.5.1 | 2026-06-19 |  | 39 |  | No | No | [45.5.1.json](45.5.1.json) |
 
 ## Model-written summary
 

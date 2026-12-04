@@ -55,12 +55,12 @@ Approximate location, Camera, Contacts (read), Contacts (write), Draw over other
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
-| 1.136.0 | 2026-10-23 | 2026-10-22 | 24 | +1 / −8 | Yes | No | [1.136.0.json](1.136.0.json) |
-| 1.123.0 | 2026-06-19 |  | 31 |  | No | No | [1.123.0.json](1.123.0.json) |
+| 1.136.0 | 2026-10-23 | 2026-10-22 | 24 | +1 / −13 | Yes | No | [1.136.0.json](1.136.0.json) |
+| 1.123.0 | 2026-06-19 |  | 36 |  | No | No | [1.123.0.json](1.123.0.json) |
 
 ### SDK changes between versions
 
-- 1.123.0 → 1.136.0: added DataStore; removed Apollo GraphQL, Branch, Firebase Analytics, Okio, React Native Reanimated, react-native-svg, Realm, Redux
+- 1.123.0 → 1.136.0: added DataStore; removed Apollo GraphQL, Branch, Firebase Analytics, FrameAnimation, Koin, kotlinx.serialization, Okio, Play Install Referrer, React Native Reanimated, react-native-svg, Realm, Redux, Yoga
 
 ---
 

@@ -4,18 +4,18 @@
 
 The company name is the developer name on the store listing.
 
-**2** apps (0 iOS, 2 Android) · **2** versions · **25** distinct SDKs across their latest versions
+**2** apps (0 iOS, 2 Android) · **2** versions · **28** distinct SDKs across their latest versions
 
 <table>
-<tr><td align="center" valign="top" width="16%"><a href="../apps/android/deezer-music/deezer-for-creators/README.md"><img src="../assets/icons/android/com.deezer.analytics.png" width="56" height="56" alt="Deezer for Creators icon"></a><br><a href="../apps/android/deezer-music/deezer-for-creators/README.md"><sub><b>Deezer for Creators</b></sub></a><br><sub>Android · 15 SDKs</sub></td><td align="center" valign="top" width="16%"><a href="../apps/android/deezer-music/deezer/README.md"><img src="../assets/icons/android/deezer.android.app.png" width="56" height="56" alt="Deezer icon"></a><br><a href="../apps/android/deezer-music/deezer/README.md"><sub><b>Deezer</b></sub></a><br><sub>Android · 22 SDKs</sub></td></tr>
+<tr><td align="center" valign="top" width="16%"><a href="../apps/android/deezer-music/deezer-for-creators/README.md"><img src="../assets/icons/android/com.deezer.analytics.png" width="56" height="56" alt="Deezer for Creators icon"></a><br><a href="../apps/android/deezer-music/deezer-for-creators/README.md"><sub><b>Deezer for Creators</b></sub></a><br><sub>Android · 17 SDKs</sub></td><td align="center" valign="top" width="16%"><a href="../apps/android/deezer-music/deezer/README.md"><img src="../assets/icons/android/deezer.android.app.png" width="56" height="56" alt="Deezer icon"></a><br><a href="../apps/android/deezer-music/deezer/README.md"><sub><b>Deezer</b></sub></a><br><sub>Android · 24 SDKs</sub></td></tr>
 </table>
 
 ## Apps
 
 | | App | Platform | Versions | Latest | Analysed | SDKs | Tracked |
 |---|---|---|---|---|---|---|---|
-| <img src="../assets/icons/android/com.deezer.analytics.png" width="20" height="20" alt="Deezer for Creators icon"> | [Deezer for Creators](../apps/android/deezer-music/deezer-for-creators/README.md) | Android | 1 | 3.0.1 | 2026-06-19 | 15 | No |
-| <img src="../assets/icons/android/deezer.android.app.png" width="20" height="20" alt="Deezer icon"> | [Deezer: Music & Podcast Player](../apps/android/deezer-music/deezer/README.md) | Android | 1 | 1.0.1.1 | 2026-06-19 | 22 | No |
+| <img src="../assets/icons/android/com.deezer.analytics.png" width="20" height="20" alt="Deezer for Creators icon"> | [Deezer for Creators](../apps/android/deezer-music/deezer-for-creators/README.md) | Android | 1 | 3.0.1 | 2026-06-19 | 17 | No |
+| <img src="../assets/icons/android/deezer.android.app.png" width="20" height="20" alt="Deezer icon"> | [Deezer: Music & Podcast Player](../apps/android/deezer-music/deezer/README.md) | Android | 1 | 1.0.1.1 | 2026-06-19 | 24 | No |
 
 ## SDKs by category
 
@@ -36,6 +36,7 @@ Counted across the latest version of each app.
 | Google DataTransport | 2 of 2 |
 | Google Play services | 2 of 2 |
 | Kotlin Coroutines | 2 of 2 |
+| kotlinx.serialization | 2 of 2 |
 | Material Components | 2 of 2 |
 | OkHttp | 2 of 2 |
 | RxJava | 2 of 2 |

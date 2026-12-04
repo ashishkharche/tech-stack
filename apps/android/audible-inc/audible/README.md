@@ -15,10 +15,10 @@
 | Bundle / package id | `com.audible.application` |
 | Latest version | 26.23.01 (analysed 2026-06-23) |
 | Versions tracked | 1 |
-| SDKs in latest version | 41 |
+| SDKs in latest version | 43 |
 | Languages | C/C++ (native), Java, Kotlin |
 | UI | Coil, Glide, Jetpack Compose, Lottie, Material Components |
-| Build | Gradle (inferred) |
+| Build | Android Gradle Plugin 9.2.1, Gradle (inferred) |
 | Minimum OS | API 28, targets API 36 |
 | Devices / ABIs | Android |
 | Capabilities | 13 |
@@ -30,12 +30,12 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/charts/apps/android/audible-inc/audible-dark.svg"><img alt="SDKs by category" src="../../../../assets/charts/apps/android/audible-inc/audible-light.svg"></picture>
 
 - **UI and rendering** (6): Coil, Glide, Jetpack Compose, Lottie, Markwon, Material Components
-- **Analytics** (4): Adobe Experience Platform, Firebase Analytics, Google Analytics (legacy), Kochava
+- **Analytics** (5): Adobe Experience Platform, Firebase Analytics, Google Analytics (legacy), Kochava, Play Install Referrer
 - **AWS** (3): AWS Amplify, AWS SDK, AWS SDK (Kotlin)
-- **Crash and performance** (3): Bugsnag, Firebase Crashlytics, Firebase Performance
-- **Firebase** (3): Firebase, Google DataTransport, Google Play services
+- **Crash and performance** (3): Bugsnag, Firebase Crashlytics 20.0.3, Firebase Performance
+- **Firebase** (3): Firebase, Google DataTransport 3.3.0, Google Play services
 - **Media** (3): ExoPlayer, Google Cast, Media3 (ExoPlayer)
-- **Networking** (3): Ktor, OkHttp, Retrofit
+- **Networking** (3): Ktor, OkHttp 5.2.1, Retrofit
 - **Reactive and async** (3): Kotlin Coroutines, RxJava, RxJava 3
 - **Storage** (3): DataStore, Okio, Room
 - **Sign-in and auth** (2): Credential Manager, Google Sign-In / Auth
@@ -43,9 +43,10 @@
 - **Ads** (1): Google Mobile Ads (AdMob)
 - **Feature flags** (1): Firebase Remote Config
 - **GraphQL** (1): Apollo GraphQL
-- **Maps and location** (1): Google Location
+- **Maps and location** (1): Google Location 21.3.0
 - **ML and AI** (1): ML Kit
-- **Payments** (1): Google Play Billing
+- **Payments** (1): Google Play Billing 8.3.0
+- **Serialization** (1): kotlinx.serialization
 
 <details>
 <summary>Capabilities (13)</summary>
@@ -58,7 +59,7 @@ Advertising ID, Background location, Bluetooth, Bluetooth (connect), Bluetooth (
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
-| 26.23.01 | 2026-06-23 |  | 41 |  | No | No | [26.23.01.json](26.23.01.json) |
+| 26.23.01 | 2026-06-23 |  | 43 |  | No | No | [26.23.01.json](26.23.01.json) |
 
 ## Model-written summary
 

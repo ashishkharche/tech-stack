@@ -15,14 +15,14 @@
 | Bundle / package id | `com.microsoft.office.onenote` |
 | Latest version | 16.0.19127.20320 (analysed 2026-06-19) |
 | Versions tracked | 1 |
-| SDKs in latest version | 19 |
+| SDKs in latest version | 21 |
 | Languages | C/C++ (native), Java, Kotlin |
 | UI | Coil, Glide, Jetpack Compose, Lottie, Material Components |
-| Build | Gradle (inferred) |
+| Build | Android Gradle Plugin 8.5.1, Gradle (inferred) |
 | Minimum OS | API 28, targets API 34 |
 | Devices / ABIs | Android |
 | Capabilities | 13 |
-| Declares tracking | No |
+| Declares tracking | Yes |
 | Tracked | No. Kept for history. |
 
 ## SDKs by category
@@ -30,14 +30,16 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/charts/apps/android/microsoft-corporation/microsoft-onenote-dark.svg"><img alt="SDKs by category" src="../../../../assets/charts/apps/android/microsoft-corporation/microsoft-onenote-light.svg"></picture>
 
 - **UI and rendering** (6): Coil, Glide, Jetpack Compose, Lottie, Markwon, Material Components
-- **Firebase** (3): Firebase, Google DataTransport, Google Play services
+- **Firebase** (3): Firebase, Google DataTransport 2.3.3, Google Play services
 - **Sign-in and auth** (2): Credential Manager, Google Sign-In / Auth
 - **Crash and performance** (2): App Center, OpenTelemetry
 - **Storage** (2): Okio, Room
+- **Analytics** (1): Play Install Referrer
 - **Media** (1): Media3 (ExoPlayer)
 - **ML and AI** (1): ML Kit
-- **Networking** (1): OkHttp
+- **Networking** (1): OkHttp 4.11.0
 - **Reactive and async** (1): Kotlin Coroutines
+- **Serialization** (1): kotlinx.serialization
 
 <details>
 <summary>Capabilities (13)</summary>
@@ -50,7 +52,7 @@ Biometric auth, Bluetooth, Camera, Draw over other apps, Fingerprint auth, Foreg
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
-| 16.0.19127.20320 | 2026-06-19 |  | 19 |  | No | No | [16.0.19127.20320.json](16.0.19127.20320.json) |
+| 16.0.19127.20320 | 2026-06-19 |  | 21 |  | No | No | [16.0.19127.20320.json](16.0.19127.20320.json) |
 
 ---
 

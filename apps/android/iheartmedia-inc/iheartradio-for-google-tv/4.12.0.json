@@ -21,7 +21,7 @@
     "captured_at": "2026-06-19T04:31:56Z",
     "store_first_seen_at": null,
     "store_updated_at": null,
-    "exported_at": "2026-11-01T19:16:22Z"
+    "exported_at": "2026-12-04T21:11:22Z"
   },
   "source": {
     "kind": "static_binary_analysis",
@@ -36,7 +36,7 @@
     "stale": false
   },
   "stack": {
-    "sdk_count": 17,
+    "sdk_count": 19,
     "languages": [
       "Java",
       "Kotlin"
@@ -46,12 +46,13 @@
       "Glide"
     ],
     "build_system": [
+      "Android Gradle Plugin 8.13.0",
       "Gradle (inferred)"
     ],
     "sdks": [
       {
         "name": "Firebase Analytics",
-        "version": null,
+        "version": "21.2.0",
         "category": "analytics",
         "confidence": "observed"
       },
@@ -69,13 +70,13 @@
       },
       {
         "name": "Firebase Crashlytics",
-        "version": null,
+        "version": "18.3.2",
         "category": "crash_perf",
         "confidence": "observed"
       },
       {
         "name": "Google Play Billing",
-        "version": null,
+        "version": "7.1.1",
         "category": "payments",
         "confidence": "observed"
       },
@@ -87,7 +88,7 @@
       },
       {
         "name": "OkHttp",
-        "version": null,
+        "version": "4.10.0",
         "category": "networking",
         "confidence": "observed"
       },
@@ -99,7 +100,7 @@
       },
       {
         "name": "Google Location",
-        "version": null,
+        "version": "19.0.0",
         "category": "maps",
         "confidence": "observed"
       },
@@ -135,7 +136,7 @@
       },
       {
         "name": "Google DataTransport",
-        "version": null,
+        "version": "3.1.8",
         "category": "firebase",
         "confidence": "observed"
       },
@@ -149,6 +150,18 @@
         "name": "Glide",
         "version": null,
         "category": "rendering",
+        "confidence": "observed"
+      },
+      {
+        "name": "LeakCanary",
+        "version": null,
+        "category": "debugging",
+        "confidence": "observed"
+      },
+      {
+        "name": "Koin",
+        "version": null,
+        "category": "architecture",
         "confidence": "observed"
       }
     ],

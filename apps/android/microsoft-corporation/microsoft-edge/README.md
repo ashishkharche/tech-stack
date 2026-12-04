@@ -55,12 +55,12 @@ Advertising ID, Approximate location, Biometric auth, Camera, Fingerprint auth, 
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
-| 157.0.4341.53 | 2026-11-22 |  | 32 | +0 / −1 | No | No | [157.0.4341.53.json](157.0.4341.53.json) |
-| 148.0.3967.97 | 2026-06-19 |  | 33 |  | No | No | [148.0.3967.97.json](148.0.3967.97.json) |
+| 157.0.4341.53 | 2026-11-22 |  | 32 | +0 / −4 | No | No | [157.0.4341.53.json](157.0.4341.53.json) |
+| 148.0.3967.97 | 2026-06-19 |  | 36 |  | No | No | [148.0.3967.97.json](148.0.3967.97.json) |
 
 ### SDK changes between versions
 
-- 148.0.3967.97 → 157.0.4341.53: removed App Center
+- 148.0.3967.97 → 157.0.4341.53: removed App Center, ARCore, kotlinx.serialization, Play Install Referrer
 
 ---
 

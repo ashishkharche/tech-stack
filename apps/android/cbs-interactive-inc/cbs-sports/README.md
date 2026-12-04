@@ -58,12 +58,12 @@ Advertising ID, Approximate location, Biometric auth, Fingerprint auth, Foregrou
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
-| 10.78 | 2026-11-02 | 2026-11-01 | 47 | +2 / −5 | No | No | [10.78.json](10.78.json) |
-| 10.72.1 | 2026-06-19 |  | 50 |  | No | No | [10.72.1.json](10.72.1.json) |
+| 10.78 | 2026-11-02 | 2026-11-01 | 47 | +2 / −13 | No | No | [10.78.json](10.78.json) |
+| 10.72.1 | 2026-06-19 |  | 58 |  | No | No | [10.72.1.json](10.72.1.json) |
 
 ### SDK changes between versions
 
-- 10.72.1 → 10.78: added Ktor, Media3 (ExoPlayer); removed Branch, ExoPlayer, Optimizely, Sentry, Sentry (native)
+- 10.72.1 → 10.78: added Ktor, Media3 (ExoPlayer); removed Amazon Ads, Branch, ExoPlayer, InMobi, Interactive Media Ads, kotlinx.serialization, Optimizely, Play Install Referrer, PubNub, Sentry, Sentry (native), Stream, Yoga
 
 ---
 

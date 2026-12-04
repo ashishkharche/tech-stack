@@ -21,7 +21,7 @@
     "captured_at": "2026-06-19T04:32:25Z",
     "store_first_seen_at": null,
     "store_updated_at": null,
-    "exported_at": "2026-11-12T00:31:40Z"
+    "exported_at": "2026-12-04T21:11:22Z"
   },
   "source": {
     "kind": "static_binary_analysis",
@@ -36,7 +36,7 @@
     "stale": false
   },
   "stack": {
-    "sdk_count": 27,
+    "sdk_count": 31,
     "languages": [
       "C/C++ (native)",
       "Java",
@@ -47,11 +47,13 @@
     "ui_graphics": [
       "Coil",
       "Fresco",
+      "Glide",
       "Jetpack Compose",
       "Lottie",
       "Material Components"
     ],
     "build_system": [
+      "Android Gradle Plugin 8.9.0",
       "Gradle (inferred)"
     ],
     "sdks": [
@@ -63,6 +65,12 @@
       },
       {
         "name": "Firebase Analytics",
+        "version": null,
+        "category": "analytics",
+        "confidence": "observed"
+      },
+      {
+        "name": "Play Install Referrer",
         "version": null,
         "category": "analytics",
         "confidence": "observed"
@@ -87,7 +95,7 @@
       },
       {
         "name": "Google Play Billing",
-        "version": null,
+        "version": "8.0.0",
         "category": "payments",
         "confidence": "observed"
       },
@@ -105,7 +113,7 @@
       },
       {
         "name": "OkHttp",
-        "version": null,
+        "version": "4.11.0",
         "category": "networking",
         "confidence": "observed"
       },
@@ -123,7 +131,7 @@
       },
       {
         "name": "Google Location",
-        "version": null,
+        "version": "19.0.0",
         "category": "maps",
         "confidence": "observed"
       },
@@ -152,6 +160,12 @@
         "confidence": "observed"
       },
       {
+        "name": "kotlinx.serialization",
+        "version": null,
+        "category": "serialization",
+        "confidence": "observed"
+      },
+      {
         "name": "Firebase",
         "version": null,
         "category": "firebase",
@@ -159,7 +173,7 @@
       },
       {
         "name": "Google DataTransport",
-        "version": null,
+        "version": "3.1.8",
         "category": "firebase",
         "confidence": "observed"
       },
@@ -177,6 +191,12 @@
       },
       {
         "name": "Fresco",
+        "version": null,
+        "category": "rendering",
+        "confidence": "observed"
+      },
+      {
+        "name": "Glide",
         "version": null,
         "category": "rendering",
         "confidence": "observed"
@@ -210,6 +230,12 @@
         "version": null,
         "category": "rendering",
         "confidence": "inferred"
+      },
+      {
+        "name": "Yoga",
+        "version": null,
+        "category": "rendering",
+        "confidence": "observed"
       },
       {
         "name": "Redux",

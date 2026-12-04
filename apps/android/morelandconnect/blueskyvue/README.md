@@ -15,10 +15,10 @@
 | Bundle / package id | `com.jmireports.bluesky` |
 | Latest version | 2.13.0 (analysed 2026-06-19) |
 | Versions tracked | 1 |
-| SDKs in latest version | 28 |
+| SDKs in latest version | 32 |
 | Languages | C/C++ (native), Java, Kotlin, React Native / JavaScript |
 | UI | Fresco, Glide, Material Components |
-| Build | Gradle (inferred) |
+| Build | Android Gradle Plugin 8.8.2, Gradle (inferred) |
 | Minimum OS | API 24, targets API 35 |
 | Devices / ABIs | Android |
 | Capabilities | 14 |
@@ -29,18 +29,18 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/charts/apps/android/morelandconnect/blueskyvue-dark.svg"><img alt="SDKs by category" src="../../../../assets/charts/apps/android/morelandconnect/blueskyvue-light.svg"></picture>
 
-- **UI and rendering** (6): FlashList, Fresco, Glide, Material Components, React Native Reanimated, react-native-svg
-- **Analytics** (3): Amplitude, Branch, Firebase Analytics
+- **UI and rendering** (8): FlashList, Fresco, Glide, Jetpack Compose, Material Components, React Native Reanimated, react-native-svg, Yoga
+- **Analytics** (4): Amplitude, Branch, Firebase Analytics, Play Install Referrer
+- **Architecture** (3): Koin, MobX, Redux
 - **Firebase** (3): Firebase, Google DataTransport, Google Play services
 - **ML and AI** (3): ML Kit, ML Kit (barcode/vision), Mobile Vision
-- **Architecture** (2): MobX, Redux
 - **Crash and performance** (2): Sentry, Sentry (native)
-- **Maps and location** (2): Google Location, Google Maps
+- **Maps and location** (2): Google Location 21.0.1, Google Maps 18.2.0
 - **Storage** (2): Okio, Room
 - **Sign-in and auth** (1): Google Sign-In / Auth
 - **Feature flags** (1): Statsig
 - **Messaging and push** (1): Firebase Messaging
-- **Networking** (1): OkHttp
+- **Networking** (1): OkHttp 4.9.2
 - **Reactive and async** (1): Kotlin Coroutines
 
 <details>
@@ -54,7 +54,7 @@ Approximate location, Biometric auth, Camera, Draw over other apps, Fingerprint 
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
-| 2.13.0 | 2026-06-19 |  | 28 |  | No | No | [2.13.0.json](2.13.0.json) |
+| 2.13.0 | 2026-06-19 |  | 32 |  | No | No | [2.13.0.json](2.13.0.json) |
 
 ---
 

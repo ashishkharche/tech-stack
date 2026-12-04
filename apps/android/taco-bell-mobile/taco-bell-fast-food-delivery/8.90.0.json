@@ -21,7 +21,7 @@
     "captured_at": "2026-06-19T04:32:36Z",
     "store_first_seen_at": null,
     "store_updated_at": null,
-    "exported_at": "2026-11-01T19:16:22Z"
+    "exported_at": "2026-12-04T21:11:22Z"
   },
   "source": {
     "kind": "static_binary_analysis",
@@ -36,7 +36,7 @@
     "stale": false
   },
   "stack": {
-    "sdk_count": 44,
+    "sdk_count": 48,
     "languages": [
       "C/C++ (native)",
       "Java",
@@ -51,6 +51,7 @@
       "Material Components"
     ],
     "build_system": [
+      "Android Gradle Plugin 8.6.0",
       "Gradle (inferred)"
     ],
     "sdks": [
@@ -74,7 +75,7 @@
       },
       {
         "name": "Firebase Analytics",
-        "version": null,
+        "version": "21.5.1",
         "category": "analytics",
         "confidence": "observed"
       },
@@ -92,6 +93,12 @@
       },
       {
         "name": "Google App Measurement",
+        "version": null,
+        "category": "analytics",
+        "confidence": "observed"
+      },
+      {
+        "name": "Play Install Referrer",
         "version": null,
         "category": "analytics",
         "confidence": "observed"
@@ -133,6 +140,12 @@
         "confidence": "observed"
       },
       {
+        "name": "Google Play Billing",
+        "version": null,
+        "category": "payments",
+        "confidence": "observed"
+      },
+      {
         "name": "AppAuth",
         "version": null,
         "category": "auth",
@@ -152,7 +165,7 @@
       },
       {
         "name": "OkHttp",
-        "version": null,
+        "version": "4.12.0",
         "category": "networking",
         "confidence": "observed"
       },
@@ -188,13 +201,13 @@
       },
       {
         "name": "Google Location",
-        "version": null,
+        "version": "17.0.0",
         "category": "maps",
         "confidence": "observed"
       },
       {
         "name": "Google Maps",
-        "version": null,
+        "version": "18.0.2",
         "category": "maps",
         "confidence": "observed"
       },
@@ -244,6 +257,12 @@
         "name": "Room",
         "version": null,
         "category": "storage",
+        "confidence": "observed"
+      },
+      {
+        "name": "kotlinx.serialization",
+        "version": null,
+        "category": "serialization",
         "confidence": "observed"
       },
       {
@@ -304,6 +323,12 @@
         "name": "Material Components",
         "version": null,
         "category": "rendering",
+        "confidence": "observed"
+      },
+      {
+        "name": "Play Integrity",
+        "version": null,
+        "category": "anti_fraud",
         "confidence": "observed"
       },
       {

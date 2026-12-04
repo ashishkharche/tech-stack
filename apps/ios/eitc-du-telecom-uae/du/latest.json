@@ -1,0 +1,1186 @@
+{
+  "schema_version": "1.1",
+  "app": {
+    "name": "du",
+    "slug": "du",
+    "platform": "ios",
+    "store": "app_store",
+    "store_id": "521545878",
+    "bundle_id": "com.DuAppPushDist.DuApp",
+    "active": false,
+    "company": {
+      "name": "EITC, du telecom UAE",
+      "slug": "eitc-du-telecom-uae",
+      "source": "store_listing_developer",
+      "unknown": false
+    }
+  },
+  "version": "9.0.3",
+  "public_store_build": true,
+  "dates": {
+    "captured_at": "2026-12-02T08:31:31Z",
+    "store_first_seen_at": null,
+    "store_updated_at": null,
+    "exported_at": "2026-12-04T21:11:22Z"
+  },
+  "source": {
+    "kind": "static_binary_analysis",
+    "artifact": "ipa",
+    "tool": "static-analyzer"
+  },
+  "confidence": {
+    "sdk_list_is_floor": true,
+    "binary_encrypted": true,
+    "packed": false,
+    "packers": [],
+    "stale": false
+  },
+  "stack": {
+    "sdk_count": 173,
+    "languages": [
+      "C/C++",
+      "Metal (shaders)",
+      "Objective-C",
+      "React Native / JavaScript",
+      "Swift"
+    ],
+    "frameworks": [
+      "AdServices (Apple Search Ads attribution)",
+      "AdSupport (IDFA)",
+      "App Tracking Transparency (ATT)",
+      "Authentication Services (Sign in with Apple / passkeys)",
+      "AVFoundation (audio/video)",
+      "AVKit",
+      "CallKit (VoIP)",
+      "Combine (reactive)",
+      "Contacts",
+      "Core Data",
+      "Core Image",
+      "Core Location",
+      "Core Motion",
+      "Core NFC",
+      "CryptoKit",
+      "DeviceCheck / App Attest",
+      "Local Authentication (Face ID / Touch ID)",
+      "MapKit",
+      "Media Player",
+      "MessageUI (mail / SMS compose)",
+      "MetalKit",
+      "MetricKit (diagnostics)",
+      "Network.framework",
+      "PassKit (Wallet / Apple Pay)",
+      "PDFKit",
+      "Photos",
+      "PhotosUI",
+      "SafariServices",
+      "SceneKit",
+      "Speech (recognition)",
+      "SpriteKit",
+      "StoreKit (in-app purchase)",
+      "Swift Charts",
+      "SwiftUI",
+      "UIKit",
+      "User Notifications",
+      "Vision"
+    ],
+    "ui_graphics": [
+      "Lottie (animations)",
+      "SwiftUI",
+      "UIKit"
+    ],
+    "build_system": [
+      "Swift Package Manager (SwiftPM)"
+    ],
+    "sdks": [
+      {
+        "name": "Adjust",
+        "version": "1.0",
+        "category": "analytics",
+        "confidence": "observed"
+      },
+      {
+        "name": "AdjustSdk",
+        "version": "5.6.2",
+        "category": "analytics",
+        "confidence": "observed"
+      },
+      {
+        "name": "FirebaseCrashlytics",
+        "version": "12.8.0",
+        "category": "crash_perf",
+        "confidence": "observed"
+      },
+      {
+        "name": "Alamofire",
+        "version": "5.4.4",
+        "category": "networking",
+        "confidence": "observed"
+      },
+      {
+        "name": "SocketRocket",
+        "version": "0.7.1",
+        "category": "networking",
+        "confidence": "observed"
+      },
+      {
+        "name": "FirebaseMessaging",
+        "version": "12.8.0",
+        "category": "messaging",
+        "confidence": "observed"
+      },
+      {
+        "name": "GMSCore",
+        "version": "26.33.0",
+        "category": "maps",
+        "confidence": "observed"
+      },
+      {
+        "name": "GoogleMaps",
+        "version": null,
+        "category": "maps",
+        "confidence": "observed"
+      },
+      {
+        "name": "performancetimeline",
+        "version": "0.79.0",
+        "category": "storage",
+        "confidence": "observed"
+      },
+      {
+        "name": "Realm",
+        "version": null,
+        "category": "storage",
+        "confidence": "observed"
+      },
+      {
+        "name": "RealmSwift",
+        "version": null,
+        "category": "storage",
+        "confidence": "observed"
+      },
+      {
+        "name": "FBLPromises",
+        "version": "2.4.1",
+        "category": "firebase",
+        "confidence": "observed"
+      },
+      {
+        "name": "Firebase",
+        "version": "12.8.0",
+        "category": "firebase",
+        "confidence": "observed"
+      },
+      {
+        "name": "FirebaseAppCheck",
+        "version": "12.8.0",
+        "category": "firebase",
+        "confidence": "observed"
+      },
+      {
+        "name": "FirebaseCore",
+        "version": "12.8.0",
+        "category": "firebase",
+        "confidence": "observed"
+      },
+      {
+        "name": "FirebaseCoreInternal",
+        "version": "12.8.0",
+        "category": "firebase",
+        "confidence": "observed"
+      },
+      {
+        "name": "FirebaseFirestore",
+        "version": "12.8.0",
+        "category": "firebase",
+        "confidence": "observed"
+      },
+      {
+        "name": "FirebaseInstallations",
+        "version": "12.8.0",
+        "category": "firebase",
+        "confidence": "observed"
+      },
+      {
+        "name": "FirebasePerformance",
+        "version": "12.8.0",
+        "category": "firebase",
+        "confidence": "observed"
+      },
+      {
+        "name": "FirebaseRemoteConfig",
+        "version": "12.8.0",
+        "category": "firebase",
+        "confidence": "observed"
+      },
+      {
+        "name": "GoogleDataTransport",
+        "version": "10.1.1",
+        "category": "firebase",
+        "confidence": "observed"
+      },
+      {
+        "name": "GoogleUtilities",
+        "version": "8.1.3",
+        "category": "firebase",
+        "confidence": "observed"
+      },
+      {
+        "name": "gRPC",
+        "version": null,
+        "category": "firebase",
+        "confidence": "observed"
+      },
+      {
+        "name": "leveldb",
+        "version": "1.22.6",
+        "category": "firebase",
+        "confidence": "observed"
+      },
+      {
+        "name": "nanopb",
+        "version": "3.30910.0",
+        "category": "firebase",
+        "confidence": "observed"
+      },
+      {
+        "name": "Promises",
+        "version": "2.4.1",
+        "category": "firebase",
+        "confidence": "observed"
+      },
+      {
+        "name": "DGCharts",
+        "version": "5.0.0",
+        "category": "rendering",
+        "confidence": "observed"
+      },
+      {
+        "name": "DifferenceKit",
+        "version": "1.1.5",
+        "category": "rendering",
+        "confidence": "observed"
+      },
+      {
+        "name": "hermes",
+        "version": "0.12.0",
+        "category": "rendering",
+        "confidence": "observed"
+      },
+      {
+        "name": "Lottie",
+        "version": "4.5.2",
+        "category": "rendering",
+        "confidence": "observed"
+      },
+      {
+        "name": "MarkdownKit",
+        "version": "1.7.0",
+        "category": "rendering",
+        "confidence": "observed"
+      },
+      {
+        "name": "pdf",
+        "version": "7.0.3",
+        "category": "rendering",
+        "confidence": "observed"
+      },
+      {
+        "name": "RCTAnimation",
+        "version": "0.79.0",
+        "category": "rendering",
+        "confidence": "observed"
+      },
+      {
+        "name": "React Native",
+        "version": null,
+        "category": "rendering",
+        "confidence": "inferred"
+      },
+      {
+        "name": "RNSVG",
+        "version": "15.12.0",
+        "category": "rendering",
+        "confidence": "observed"
+      },
+      {
+        "name": "SDWebImage",
+        "version": "0.8.5",
+        "category": "rendering",
+        "confidence": "observed"
+      },
+      {
+        "name": "TOCropViewController",
+        "version": "2.8.0",
+        "category": "rendering",
+        "confidence": "observed"
+      },
+      {
+        "name": "FRCaptchaEnterprise",
+        "version": "4.8.2",
+        "category": "anti_fraud",
+        "confidence": "observed"
+      },
+      {
+        "name": "RecaptchaEnterprise",
+        "version": "18.7.0",
+        "category": "anti_fraud",
+        "confidence": "observed"
+      },
+      {
+        "name": "RecaptchaInterop",
+        "version": "101.0.0",
+        "category": "anti_fraud",
+        "confidence": "observed"
+      },
+      {
+        "name": "logger",
+        "version": "0.79.0",
+        "category": "debugging",
+        "confidence": "observed"
+      },
+      {
+        "name": "reactperflogger",
+        "version": "0.79.0",
+        "category": "debugging",
+        "confidence": "observed"
+      },
+      {
+        "name": "absl",
+        "version": "1.20240722.0",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "biometrics",
+        "version": "3.0.1",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "blur",
+        "version": "4.4.1",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "BVLinearGradient",
+        "version": "2.8.3",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "cameraroll",
+        "version": "7.10.1",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "Codegen",
+        "version": "0.1.0",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "contacts",
+        "version": "8.0.5",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "CoreModules",
+        "version": "0.79.0",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "Cosmos",
+        "version": "23.0.0",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "CryptoSwift",
+        "version": "1.4.0",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "cxxreact",
+        "version": "0.79.0",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "debug",
+        "version": "0.79.0",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "defaultsnativemodule",
+        "version": "0.79.0",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "domnativemodule",
+        "version": "0.79.0",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "DoubleConversion",
+        "version": "1.1.6",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "DU",
+        "version": "3.1.20",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "Fabric",
+        "version": "0.79.0",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "FabricComponents",
+        "version": "0.79.0",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "FabricImage",
+        "version": "0.79.0",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "FBReactNativeSpec",
+        "version": "0.79.0",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "featureflags",
+        "version": "0.79.0",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "featureflagsnativemodule",
+        "version": "0.79.0",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "filters",
+        "version": "7.0.2",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "FittedSheets",
+        "version": "2.6.1",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "fmt",
+        "version": "11.0.2",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "folly",
+        "version": "2024.11.18",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "FRAuth",
+        "version": "4.8.2",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "FRCore",
+        "version": "4.8.2",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "FRDeviceBinding",
+        "version": "4.8.2",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "FRUI",
+        "version": "4.8.2",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "geolocation",
+        "version": "3.4.0",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "glog",
+        "version": "0.3.5",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "GooglePlaces",
+        "version": "8.3.0",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "GooglePlacesTarget",
+        "version": null,
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "graphics",
+        "version": "0.79.0",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "idlecallbacksnativemodule",
+        "version": "0.79.0",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "ImageManager",
+        "version": "0.79.0",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "inbox",
+        "version": "1.0.2",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "InputMask",
+        "version": "6.1.0",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "IQKeyboardManagerSwift",
+        "version": "6.5.6",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "JOSESwift",
+        "version": "2.4.0",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "jserrorhandler",
+        "version": "0.79.0",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "jsi",
+        "version": "0.79.0",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "jsireact",
+        "version": "0.79.0",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "JSITooling",
+        "version": "0.79.0",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "JWTDecode",
+        "version": "3.1.0",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "libwebp",
+        "version": "1.6.0",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "Mapbuffer",
+        "version": "0.79.0",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "mask",
+        "version": "3.2.0",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "microtasksnativemodule",
+        "version": "0.79.0",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "modern",
+        "version": "0.79.0",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "moderntracing",
+        "version": "0.79.0",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "NativeModulesApple",
+        "version": "0.79.0",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "netinfo",
+        "version": "11.4.1",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "OpenSSL",
+        "version": "1.1.1700",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "oscompat",
+        "version": "0.79.0",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "Parchment",
+        "version": "4.1.0",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "picker",
+        "version": "10.1.5",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "RCTAppDelegate",
+        "version": "0.79.0",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "RCTBlob",
+        "version": "0.79.0",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "RCTDeprecation",
+        "version": "0.79.0",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "RCTFabric",
+        "version": "0.79.0",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "RCTImage",
+        "version": "0.79.0",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "RCTLinking",
+        "version": "0.79.0",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "RCTNetwork",
+        "version": "0.79.0",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "RCTRuntime",
+        "version": "0.79.0",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "RCTSettings",
+        "version": "0.79.0",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "RCTText",
+        "version": "0.79.0",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "RCTTypeSafety",
+        "version": "0.79.0",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "RCTVibration",
+        "version": "0.79.0",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "React",
+        "version": "0.79.0",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "ReactAppDependencyProvider",
+        "version": "0.79.0",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "ReactCodegen",
+        "version": "0.79.0",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "ReactCommon",
+        "version": "0.79.0",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "reacthermes",
+        "version": "0.79.0",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "ReactNativeExceptionHandler",
+        "version": "2.10.10",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "ReactNativeGetLocation",
+        "version": "5.0.0",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "ReactNativeMaps",
+        "version": "1.24.5",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "rendererconsistency",
+        "version": "0.79.0",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "renderercss",
+        "version": "0.79.0",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "rendererdebug",
+        "version": "0.79.0",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "RestartNewArch",
+        "version": "1.0.85",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "RLTMXBehavioralBiometrics",
+        "version": "1.0",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "RLTMXProfiling",
+        "version": "1.0",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "RLTMXProfilingConnections",
+        "version": "1.0",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "RNCAsyncStorage",
+        "version": "2.2.0",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "RNCPicker",
+        "version": "2.11.1",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "RNDateTimePicker",
+        "version": "8.6.0",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "RNDefaultPreference",
+        "version": "1.4.4",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "RNDeviceInfo",
+        "version": "10.8.0",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "RNFastImage",
+        "version": "8.6.3",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "RNFileViewer",
+        "version": "2.1.5",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "RNFlashList",
+        "version": "1.8.3",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "RNFS",
+        "version": "2.20.0",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "RNGestureHandler",
+        "version": "2.27.1",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "RNImageCropPicker",
+        "version": "0.51.1",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "RNInAppBrowser",
+        "version": "3.7.1",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "RNKeychain",
+        "version": "10.0.0",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "RNLocalize",
+        "version": "2.2.3",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "RNPermissionsPrivacyInfo",
+        "version": "5.4.1",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "RNReanimated",
+        "version": "3.18.0",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "RNScreens",
+        "version": "4.13.1",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "RNShare",
+        "version": "12.0.3",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "RNVectorIcons",
+        "version": "10.2.0",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "RNViewShot",
+        "version": "3.0.0",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "RuntimeApple",
+        "version": "0.79.0",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "RuntimeCore",
+        "version": "0.79.0",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "RuntimeHermes",
+        "version": "0.79.0",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "runtimescheduler",
+        "version": "0.79.0",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "screen",
+        "version": "3.3.0",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "shake",
+        "version": "5.3.2",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "Shimmer",
+        "version": "1.0.4",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "slider",
+        "version": "4.5.7",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "StepSlider",
+        "version": "1.8.0",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "storage",
+        "version": "4.0.3",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "swift",
+        "version": "2.7.0",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "SwiftKeychainWrapper",
+        "version": "3.4.0",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "SwipeCellKit",
+        "version": "2.7.1",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "timer",
+        "version": "2.4.1",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "TrustKit",
+        "version": "3.0.7",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "uiimages",
+        "version": "1.0",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "UqudoSDK",
+        "version": "2.3.0",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "util",
+        "version": "0.19.11",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "values",
+        "version": "1.9.0",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "view",
+        "version": "6.8.1",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "WebEngage",
+        "version": "6.14.0",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "webengageBridge",
+        "version": "1.5.3",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "webview",
+        "version": "11.25.1",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "WELocation",
+        "version": "1.0",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "WENotificationInbox",
+        "version": "1.1.4",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "yoga",
+        "version": "0.0.0",
+        "category": "other",
+        "confidence": "observed"
+      }
+    ],
+    "platform": {
+      "min_os": "15.0",
+      "min_sdk": null,
+      "target_sdk": null,
+      "build_sdk": "iphoneos27.1",
+      "xcode": "27.1",
+      "device_families": [
+        "iPhone",
+        "iPad"
+      ],
+      "abis": [],
+      "localization_count": 2
+    },
+    "capabilities": [
+      "Apple Pay",
+      "Associated Domains (Universal Links)",
+      "AutoFill Credentials",
+      "Background App Refresh",
+      "Background Push",
+      "Custom Fonts",
+      "Push Notifications (APNs)",
+      "Sign in with Apple"
+    ],
+    "privacy": {
+      "declares_tracking": true,
+      "tracking_domain_count": 8,
+      "collected_data_types": [
+        "CoarseLocation",
+        "Contacts",
+        "CrashData",
+        "DeviceID",
+        "Name",
+        "OtherDataTypes",
+        "OtherDiagnosticData",
+        "OtherUsageData",
+        "PerformanceData",
+        "PhoneNumber",
+        "PhotosorVideos",
+        "PreciseLocation",
+        "ProductInteraction",
+        "UserID"
+      ],
+      "required_reason_apis": [
+        "DiskSpace",
+        "FileTimestamp",
+        "SystemBootTime",
+        "UserDefaults"
+      ],
+      "android_permissions": []
+    }
+  },
+  "inferred": []
+}

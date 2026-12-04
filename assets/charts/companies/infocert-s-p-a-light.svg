@@ -2,35 +2,35 @@
 <title>InfoCert S.p.A. SDKs by category</title>
 <rect x="0.5" y="0.5" width="679" height="275" rx="12" fill="#FAF8F3" stroke="#D9E1DD"/>
 <g transform="translate(20 20)">
-<text x="150.63999999999996" y="20" font-size="13" text-anchor="end" fill="#090A0B">Firebase</text>
+<text x="150.63999999999996" y="20" font-size="13" text-anchor="end" fill="#090A0B">Other</text>
 <rect x="162.6" y="10" width="407.4" height="14" rx="3" fill="#090A0B"/>
-<text x="578.0" y="20" font-size="13" fill="#4D5755">10</text>
-<text x="150.63999999999996" y="42" font-size="13" text-anchor="end" fill="#090A0B">Other</text>
-<rect x="162.6" y="32" width="407.4" height="14" rx="3" fill="#090A0B"/>
-<text x="578.0" y="42" font-size="13" fill="#4D5755">10</text>
-<text x="150.63999999999996" y="64" font-size="13" text-anchor="end" fill="#090A0B">Analytics</text>
-<rect x="162.6" y="54" width="122.2" height="14" rx="3" fill="#090A0B"/>
-<text x="292.8" y="64" font-size="13" fill="#4D5755">3</text>
-<text x="150.63999999999996" y="86" font-size="13" text-anchor="end" fill="#090A0B">Payments</text>
-<rect x="162.6" y="76" width="122.2" height="14" rx="3" fill="#090A0B"/>
-<text x="292.8" y="86" font-size="13" fill="#4D5755">3</text>
-<text x="150.63999999999996" y="108" font-size="13" text-anchor="end" fill="#090A0B">UI and rendering</text>
-<rect x="162.6" y="98" width="81.5" height="14" rx="3" fill="#090A0B"/>
-<text x="252.1" y="108" font-size="13" fill="#4D5755">2</text>
-<text x="150.63999999999996" y="130" font-size="13" text-anchor="end" fill="#090A0B">Ads</text>
-<rect x="162.6" y="120" width="40.7" height="14" rx="3" fill="#090A0B"/>
-<text x="211.4" y="130" font-size="13" fill="#4D5755">1</text>
-<text x="150.63999999999996" y="152" font-size="13" text-anchor="end" fill="#090A0B">Sign-in and auth</text>
-<rect x="162.6" y="142" width="40.7" height="14" rx="3" fill="#090A0B"/>
-<text x="211.4" y="152" font-size="13" fill="#4D5755">1</text>
+<text x="578.0" y="20" font-size="13" fill="#4D5755">31</text>
+<text x="150.63999999999996" y="42" font-size="13" text-anchor="end" fill="#090A0B">Firebase</text>
+<rect x="162.6" y="32" width="249.7" height="14" rx="3" fill="#090A0B"/>
+<text x="420.3" y="42" font-size="13" fill="#4D5755">19</text>
+<text x="150.63999999999996" y="64" font-size="13" text-anchor="end" fill="#090A0B">Storage</text>
+<rect x="162.6" y="54" width="52.6" height="14" rx="3" fill="#090A0B"/>
+<text x="223.2" y="64" font-size="13" fill="#4D5755">4</text>
+<text x="150.63999999999996" y="86" font-size="13" text-anchor="end" fill="#090A0B">Analytics</text>
+<rect x="162.6" y="76" width="39.4" height="14" rx="3" fill="#090A0B"/>
+<text x="210.1" y="86" font-size="13" fill="#4D5755">3</text>
+<text x="150.63999999999996" y="108" font-size="13" text-anchor="end" fill="#090A0B">Sign-in and auth</text>
+<rect x="162.6" y="98" width="39.4" height="14" rx="3" fill="#090A0B"/>
+<text x="210.1" y="108" font-size="13" fill="#4D5755">3</text>
+<text x="150.63999999999996" y="130" font-size="13" text-anchor="end" fill="#090A0B">Payments</text>
+<rect x="162.6" y="120" width="39.4" height="14" rx="3" fill="#090A0B"/>
+<text x="210.1" y="130" font-size="13" fill="#4D5755">3</text>
+<text x="150.63999999999996" y="152" font-size="13" text-anchor="end" fill="#090A0B">UI and rendering</text>
+<rect x="162.6" y="142" width="39.4" height="14" rx="3" fill="#090A0B"/>
+<text x="210.1" y="152" font-size="13" fill="#4D5755">3</text>
 <text x="150.63999999999996" y="174" font-size="13" text-anchor="end" fill="#090A0B">Crash and performance</text>
-<rect x="162.6" y="164" width="40.7" height="14" rx="3" fill="#090A0B"/>
-<text x="211.4" y="174" font-size="13" fill="#4D5755">1</text>
+<rect x="162.6" y="164" width="26.3" height="14" rx="3" fill="#090A0B"/>
+<text x="196.9" y="174" font-size="13" fill="#4D5755">2</text>
 <text x="150.63999999999996" y="196" font-size="13" text-anchor="end" fill="#090A0B">Messaging and push</text>
-<rect x="162.6" y="186" width="40.7" height="14" rx="3" fill="#090A0B"/>
-<text x="211.4" y="196" font-size="13" fill="#4D5755">1</text>
-<text x="150.63999999999996" y="218" font-size="13" text-anchor="end" fill="#090A0B">Storage</text>
-<rect x="162.6" y="208" width="40.7" height="14" rx="3" fill="#090A0B"/>
-<text x="211.4" y="218" font-size="13" fill="#4D5755">1</text>
+<rect x="162.6" y="186" width="26.3" height="14" rx="3" fill="#090A0B"/>
+<text x="196.9" y="196" font-size="13" fill="#4D5755">2</text>
+<text x="150.63999999999996" y="218" font-size="13" text-anchor="end" fill="#090A0B">Ads</text>
+<rect x="162.6" y="208" width="13.1" height="14" rx="3" fill="#090A0B"/>
+<text x="183.8" y="218" font-size="13" fill="#4D5755">1</text>
 </g>
 </svg>

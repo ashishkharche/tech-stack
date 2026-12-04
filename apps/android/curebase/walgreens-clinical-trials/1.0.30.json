@@ -21,7 +21,7 @@
     "captured_at": "2026-06-19T04:32:03Z",
     "store_first_seen_at": null,
     "store_updated_at": null,
-    "exported_at": "2026-11-01T19:16:22Z"
+    "exported_at": "2026-12-04T21:11:22Z"
   },
   "source": {
     "kind": "static_binary_analysis",
@@ -36,7 +36,7 @@
     "stale": false
   },
   "stack": {
-    "sdk_count": 18,
+    "sdk_count": 21,
     "languages": [
       "C/C++ (native)",
       "Java",
@@ -50,11 +50,18 @@
       "Material Components"
     ],
     "build_system": [
+      "Android Gradle Plugin 8.6.0",
       "Gradle (inferred)"
     ],
     "sdks": [
       {
         "name": "Firebase Analytics",
+        "version": null,
+        "category": "analytics",
+        "confidence": "observed"
+      },
+      {
+        "name": "Play Install Referrer",
         "version": null,
         "category": "analytics",
         "confidence": "observed"
@@ -73,7 +80,7 @@
       },
       {
         "name": "OkHttp",
-        "version": null,
+        "version": "4.11.0",
         "category": "networking",
         "confidence": "observed"
       },
@@ -156,9 +163,21 @@
         "confidence": "observed"
       },
       {
+        "name": "Yoga",
+        "version": null,
+        "category": "rendering",
+        "confidence": "observed"
+      },
+      {
         "name": "LaunchDarkly",
         "version": null,
         "category": "feature_flags",
+        "confidence": "observed"
+      },
+      {
+        "name": "Koin",
+        "version": null,
+        "category": "architecture",
         "confidence": "observed"
       }
     ],

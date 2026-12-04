@@ -15,10 +15,10 @@
 | Bundle / package id | `com.audiomack` |
 | Latest version | 8.4.0 (analysed 2026-06-23) |
 | Versions tracked | 1 |
-| SDKs in latest version | 51 |
+| SDKs in latest version | 62 |
 | Languages | C/C++ (native), Java, Kotlin, Unity (C# / IL2CPP) |
 | UI | Coil, Glide, Jetpack Compose, Lottie, Material Components, Picasso |
-| Build | Gradle (inferred) |
+| Build | Android Gradle Plugin 9.2.1, Gradle (inferred) |
 | Minimum OS | API 24, targets API 35 |
 | Devices / ABIs | Android |
 | Capabilities | 8 |
@@ -29,22 +29,23 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/charts/apps/android/audiomack-music-apps/audiomack-dark.svg"><img alt="SDKs by category" src="../../../../assets/charts/apps/android/audiomack-music-apps/audiomack-light.svg"></picture>
 
-- **Ads** (10): AppLovin, Fyber, Google Ad Manager, Google Mobile Ads (AdMob), ironSource, Meta Audience Network, Mintegral, Pangle, Unity Ads, Vungle
+- **Ads** (17): Amazon Ads, AppLovin, Chartboost, Fyber, Google Ad Manager, Google Ads Mobile SDK, Google Mobile Ads (AdMob), InMobi, Interactive Media Ads, ironSource, Meta Audience Network, Mintegral, Moloco, Pangle, Smaato, Unity Ads, Vungle
+- **Analytics** (7): AppsFlyer, comScore, Facebook SDK, Firebase Analytics 23.2.0, Google Analytics (legacy), Google App Measurement, Play Install Referrer
 - **UI and rendering** (7): AndroidSVG, Coil, Glide, Jetpack Compose, Lottie, Material Components, Picasso
-- **Analytics** (6): AppsFlyer, comScore, Facebook SDK, Firebase Analytics, Google Analytics (legacy), Google App Measurement
 - **Networking** (5): Cronet, Cronet (Google), Ktor, OkHttp, Retrofit
 - **Sign-in and auth** (3): Credential Manager, Facebook Login, Google Sign-In / Auth
-- **Firebase** (3): Firebase, Google DataTransport, Google Play services
+- **Firebase** (3): Firebase, Google DataTransport 3.3.0, Google Play services
 - **Media** (3): ExoPlayer, Google Cast, Media3 (ExoPlayer)
 - **Storage** (3): DataStore, Okio, Room
-- **Crash and performance** (2): Crashlytics, Firebase Crashlytics
-- **Payments** (2): Google Play Billing, RevenueCat
+- **Crash and performance** (2): Crashlytics, Firebase Crashlytics 20.0.6
+- **Messaging and push** (2): Firebase Messaging, MoEngage
+- **Payments** (2): Google Play Billing 8.3.0, RevenueCat
 - **Reactive and async** (2): Kotlin Coroutines, RxJava
-- **Anti-fraud and integrity** (1): Play Integrity
+- **Social** (2): Facebook Share, Snap Creative Kit
+- **Anti-fraud and integrity** (1): Play Integrity 1.3.0
 - **Feature flags** (1): Firebase Remote Config
-- **Maps and location** (1): Google Location
-- **Messaging and push** (1): Firebase Messaging
-- **Social** (1): Facebook Share
+- **Maps and location** (1): Google Location 21.0.1
+- **Serialization** (1): kotlinx.serialization
 
 <details>
 <summary>Capabilities (8)</summary>
@@ -57,7 +58,7 @@ Advertising ID, Biometric auth, Fingerprint auth, Foreground service, Foreground
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
-| 8.4.0 | 2026-06-23 |  | 51 |  | No | No | [8.4.0.json](8.4.0.json) |
+| 8.4.0 | 2026-06-23 |  | 62 |  | No | No | [8.4.0.json](8.4.0.json) |
 
 ## Model-written summary
 

@@ -15,7 +15,7 @@
 | Bundle / package id | `com.google.android.dialer` |
 | Latest version | 224.0.924927661-go (analysed 2026-06-19) |
 | Versions tracked | 1 |
-| SDKs in latest version | 15 |
+| SDKs in latest version | 16 |
 | Languages | C/C++ (native), Java, Kotlin |
 | UI | Glide, Jetpack Compose, Lottie, Material Components |
 | Build | Gradle (inferred) |
@@ -33,11 +33,11 @@
 - **Firebase** (2): Firebase, Google Play services
 - **Maps and location** (2): Google Location, Google Maps
 - **Networking** (2): Cronet, Cronet (Google)
+- **Storage** (2): DataStore, Room
 - **Sign-in and auth** (1): Google Sign-In / Auth
 - **Media** (1): Media3 (ExoPlayer)
 - **Messaging and push** (1): Firebase Messaging
 - **Reactive and async** (1): Kotlin Coroutines
-- **Storage** (1): Room
 
 <details>
 <summary>Capabilities (18)</summary>
@@ -50,7 +50,7 @@ Approximate location, Bluetooth, Bluetooth (connect), Camera, Contacts (read), C
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
-| 224.0.924927661-go | 2026-06-19 |  | 15 |  | No | No | [224.0.924927661-go.json](224.0.924927661-go.json) |
+| 224.0.924927661-go | 2026-06-19 |  | 16 |  | No | No | [224.0.924927661-go.json](224.0.924927661-go.json) |
 
 ---
 

@@ -4,10 +4,10 @@
 
 The company name is the developer name on the store listing.
 
-**2** apps (2 iOS, 0 Android) · **2** versions · **92** distinct SDKs across their latest versions
+**2** apps (2 iOS, 0 Android) · **3** versions · **92** distinct SDKs across their latest versions
 
 <table>
-<tr><td align="center" valign="top" width="16%"><a href="../apps/ios/noon-e-commerce/dubai-mall-online/README.md"><img src="../assets/icons/ios/6759314623.png" width="56" height="56" alt="Dubai Mall Online icon"></a><br><a href="../apps/ios/noon-e-commerce/dubai-mall-online/README.md"><sub><b>Dubai Mall Online</b></sub></a><br><sub>iOS · 40 SDKs</sub></td><td align="center" valign="top" width="16%"><a href="../apps/ios/noon-e-commerce/noon-shopping-food-grocery/README.md"><img src="../assets/icons/ios/1269038866.png" width="56" height="56" alt="noon Shopping, Food, Grocery icon"></a><br><a href="../apps/ios/noon-e-commerce/noon-shopping-food-grocery/README.md"><sub><b>noon Shopping, Food, Grocery</b></sub></a><br><sub>iOS · 80 SDKs</sub></td></tr>
+<tr><td align="center" valign="top" width="16%"><a href="../apps/ios/noon-e-commerce/dubai-mall-online/README.md"><img src="../assets/icons/ios/6759314623.png" width="56" height="56" alt="Dubai Mall Online icon"></a><br><a href="../apps/ios/noon-e-commerce/dubai-mall-online/README.md"><sub><b>Dubai Mall Online</b></sub></a><br><sub>iOS · 40 SDKs</sub></td><td align="center" valign="top" width="16%"><a href="../apps/ios/noon-e-commerce/noon-shopping-food-grocery/README.md"><img src="../assets/icons/ios/1269038866.png" width="56" height="56" alt="noon Shopping, Food, Grocery icon"></a><br><a href="../apps/ios/noon-e-commerce/noon-shopping-food-grocery/README.md"><sub><b>noon Shopping, Food, Grocery</b></sub></a><br><sub>iOS · 79 SDKs</sub></td></tr>
 </table>
 
 ## Apps
@@ -15,7 +15,7 @@ The company name is the developer name on the store listing.
 | | App | Platform | Versions | Latest | Analysed | SDKs | Tracked |
 |---|---|---|---|---|---|---|---|
 | <img src="../assets/icons/ios/6759314623.png" width="20" height="20" alt="Dubai Mall Online icon"> | [Dubai Mall Online](../apps/ios/noon-e-commerce/dubai-mall-online/README.md) | iOS | 1 | 1.0.4 | 2026-11-15 | 40 | No |
-| <img src="../assets/icons/ios/1269038866.png" width="20" height="20" alt="noon Shopping, Food, Grocery icon"> | [noon Shopping, Food, Grocery](../apps/ios/noon-e-commerce/noon-shopping-food-grocery/README.md) | iOS | 1 | 5.261125 | 2026-11-29 | 80 | No |
+| <img src="../assets/icons/ios/1269038866.png" width="20" height="20" alt="noon Shopping, Food, Grocery icon"> | [noon Shopping, Food, Grocery](../apps/ios/noon-e-commerce/noon-shopping-food-grocery/README.md) | iOS | 2 | 5.261130 | 2026-12-01 | 79 | No |
 
 ## SDKs by category
 

@@ -59,12 +59,12 @@ Advertising ID, Approximate location, Biometric auth, Camera, Fingerprint auth, 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
 | 26.11.2 | 2026-11-20 |  | 40 | +0 / −0 | Yes | No | [26.11.2.json](26.11.2.json) |
-| 26.10.5 | 2026-11-03 |  | 40 | +3 / −0 | Yes | No | [26.10.5.json](26.10.5.json) |
-| 8.3.56 | 2026-06-19 |  | 37 |  | No | No | [8.3.56.json](8.3.56.json) |
+| 26.10.5 | 2026-11-03 |  | 40 | +3 / −4 | Yes | No | [26.10.5.json](26.10.5.json) |
+| 8.3.56 | 2026-06-19 |  | 41 |  | No | No | [8.3.56.json](8.3.56.json) |
 
 ### SDK changes between versions
 
-- 8.3.56 → 26.10.5: added Auth0, Credential Manager, Lottie
+- 8.3.56 → 26.10.5: added Auth0, Credential Manager, Lottie; removed Google Play Billing, kotlinx.serialization, mParticle, Play Install Referrer
 
 ---
 

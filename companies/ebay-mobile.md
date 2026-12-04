@@ -4,17 +4,17 @@
 
 The company name is the developer name on the store listing.
 
-**1** apps (0 iOS, 1 Android) · **1** versions · **37** distinct SDKs across their latest versions
+**1** apps (0 iOS, 1 Android) · **1** versions · **41** distinct SDKs across their latest versions
 
 <table>
-<tr><td align="center" valign="top" width="16%"><a href="../apps/android/ebay-mobile/ebay-online-shopping-selling/README.md"><img src="../assets/icons/android/com.ebay.mobile.png" width="56" height="56" alt="eBay online shopping &amp; selling icon"></a><br><a href="../apps/android/ebay-mobile/ebay-online-shopping-selling/README.md"><sub><b>eBay online shopping &amp; selling</b></sub></a><br><sub>Android · 37 SDKs</sub></td></tr>
+<tr><td align="center" valign="top" width="16%"><a href="../apps/android/ebay-mobile/ebay-online-shopping-selling/README.md"><img src="../assets/icons/android/com.ebay.mobile.png" width="56" height="56" alt="eBay online shopping &amp; selling icon"></a><br><a href="../apps/android/ebay-mobile/ebay-online-shopping-selling/README.md"><sub><b>eBay online shopping &amp; selling</b></sub></a><br><sub>Android · 41 SDKs</sub></td></tr>
 </table>
 
 ## Apps
 
 | | App | Platform | Versions | Latest | Analysed | SDKs | Tracked |
 |---|---|---|---|---|---|---|---|
-| <img src="../assets/icons/android/com.ebay.mobile.png" width="20" height="20" alt="eBay online shopping &amp; selling icon"> | [eBay online shopping & selling](../apps/android/ebay-mobile/ebay-online-shopping-selling/README.md) | Android | 1 | 6.260.0.1 | 2026-06-19 | 37 | No |
+| <img src="../assets/icons/android/com.ebay.mobile.png" width="20" height="20" alt="eBay online shopping &amp; selling icon"> | [eBay online shopping & selling](../apps/android/ebay-mobile/ebay-online-shopping-selling/README.md) | Android | 1 | 6.260.0.1 | 2026-06-19 | 41 | No |
 
 ## SDKs by category
 

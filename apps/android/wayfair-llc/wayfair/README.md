@@ -15,10 +15,10 @@
 | Bundle / package id | `com.wayfair.wayfair` |
 | Latest version | 7.21.0 (analysed 2026-06-19) |
 | Versions tracked | 1 |
-| SDKs in latest version | 45 |
+| SDKs in latest version | 47 |
 | Languages | C/C++ (native), Java, Kotlin |
 | UI | Coil, Fresco, Glide, Jetpack Compose, Lottie, Material Components |
-| Build | Gradle (inferred) |
+| Build | Android Gradle Plugin 8.13.2, Gradle (inferred) |
 | Minimum OS | API 29, targets API 35 |
 | Devices / ABIs | Android |
 | Capabilities | 8 |
@@ -30,15 +30,15 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/charts/apps/android/wayfair-llc/wayfair-dark.svg"><img alt="SDKs by category" src="../../../../assets/charts/apps/android/wayfair-llc/wayfair-light.svg"></picture>
 
 - **UI and rendering** (6): Coil, Fresco, Glide, Jetpack Compose, Lottie, Material Components
-- **Crash and performance** (5): Crashlytics, Datadog, Datadog (native), Firebase Crashlytics, Firebase Performance
-- **Networking** (4): Ktor, OkHttp, Retrofit, Volley
+- **Crash and performance** (5): Crashlytics, Datadog, Datadog (native), Firebase Crashlytics 20.0.6, Firebase Performance
+- **Networking** (4): Ktor, OkHttp 5.3.2, Retrofit, Volley
+- **Storage** (4): DataStore, Okio, Room, SQLDelight
 - **Sign-in and auth** (3): Auth0, Credential Manager, Google Sign-In / Auth
-- **Firebase** (3): Firebase, Google DataTransport, Google Play services
-- **Storage** (3): DataStore, Room, SQLDelight
-- **Analytics** (2): Firebase Analytics, Google App Measurement
-- **Anti-fraud and integrity** (2): Play Integrity, reCAPTCHA
+- **Firebase** (3): Firebase, Google DataTransport 3.3.0, Google Play services
+- **Analytics** (2): Firebase Analytics 23.2.0, Google App Measurement
+- **Anti-fraud and integrity** (2): Play Integrity 1.4.0, reCAPTCHA 18.8.0
 - **Logging and diagnostics** (2): Chucker, Stetho
-- **Maps and location** (2): Google Location, Google Maps
+- **Maps and location** (2): Google Location 20.0.0, Google Maps 19.2.0
 - **Media** (2): ExoPlayer, Media3 (ExoPlayer)
 - **ML and AI** (2): ML Kit, ML Kit (barcode/vision)
 - **Payments** (2): Braintree, Stripe
@@ -47,6 +47,7 @@
 - **Feature flags** (1): Firebase Remote Config
 - **GraphQL** (1): Apollo GraphQL
 - **Messaging and push** (1): Firebase Messaging
+- **Serialization** (1): kotlinx.serialization
 - **Telephony** (1): libphonenumber
 
 <details>
@@ -60,7 +61,7 @@ Advertising ID, Approximate location, Biometric auth, Camera, Fingerprint auth, 
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
-| 7.21.0 | 2026-06-19 |  | 45 |  | No | No | [7.21.0.json](7.21.0.json) |
+| 7.21.0 | 2026-06-19 |  | 47 |  | No | No | [7.21.0.json](7.21.0.json) |
 
 ---
 

@@ -15,10 +15,10 @@
 | Bundle / package id | `com.ebay.mobile` |
 | Latest version | 6.260.0.1 (analysed 2026-06-19) |
 | Versions tracked | 1 |
-| SDKs in latest version | 37 |
+| SDKs in latest version | 41 |
 | Languages | C/C++ (native), Java, Kotlin |
 | UI | Jetpack Compose, Material Components, Rive |
-| Build | Gradle (inferred) |
+| Build | Android Gradle Plugin 8.13.2, Gradle (inferred) |
 | Minimum OS | API 31, targets API 36 |
 | Devices / ABIs | Android |
 | Capabilities | 14 |
@@ -29,24 +29,25 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/charts/apps/android/ebay-mobile/ebay-online-shopping-selling-dark.svg"><img alt="SDKs by category" src="../../../../assets/charts/apps/android/ebay-mobile/ebay-online-shopping-selling-light.svg"></picture>
 
-- **Networking** (5): Cronet, Cronet (Google), OkHttp, Retrofit, Volley
-- **Analytics** (4): AppsFlyer, Facebook SDK, Firebase Analytics, Google App Measurement
+- **Analytics** (5): AppsFlyer, Facebook SDK, Firebase Analytics 22.0.2, Google App Measurement, Play Install Referrer
+- **Networking** (5): Cronet, Cronet (Google), OkHttp 5.3.2, Retrofit, Volley
 - **Sign-in and auth** (3): Credential Manager, Facebook Login, Google Sign-In / Auth
-- **Firebase** (3): Firebase, Google DataTransport, Google Play services
+- **Firebase** (3): Firebase, Google DataTransport 3.3.0, Google Play services
 - **UI and rendering** (3): Jetpack Compose, Material Components, Rive
 - **Storage** (3): DataStore, Okio, Room
-- **Crash and performance** (2): Firebase Crashlytics, OpenTelemetry
+- **Crash and performance** (2): Firebase Crashlytics 19.0.3, OpenTelemetry
+- **Payments** (2): Adyen, Google Play Billing
 - **Reactive and async** (2): Kotlin Coroutines, RxJava
+- **Social** (2): Facebook Share, Snap Creative Kit
 - **Ads** (1): Google Mobile Ads (AdMob)
-- **Anti-fraud and integrity** (1): Play Integrity
+- **Anti-fraud and integrity** (1): Play Integrity 1.4.0
 - **Feature flags** (1): Firebase Remote Config
 - **GraphQL** (1): Apollo GraphQL
-- **Maps and location** (1): Google Maps
+- **Maps and location** (1): Google Maps 19.2.0
 - **Media** (1): ExoPlayer
 - **Messaging and push** (1): Firebase Messaging
 - **ML and AI** (1): ML Kit
-- **Payments** (1): Adyen
-- **Social** (1): Facebook Share
+- **Serialization** (1): kotlinx.serialization
 - **Telephony** (1): libphonenumber
 - **Voice** (1): WebRTC
 
@@ -61,7 +62,7 @@ Advertising ID, Approximate location, Biometric auth, Camera, Fingerprint auth, 
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
-| 6.260.0.1 | 2026-06-19 |  | 37 |  | No | No | [6.260.0.1.json](6.260.0.1.json) |
+| 6.260.0.1 | 2026-06-19 |  | 41 |  | No | No | [6.260.0.1.json](6.260.0.1.json) |
 
 ## Model-written summary
 

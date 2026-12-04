@@ -21,7 +21,7 @@
     "captured_at": "2026-06-25T02:18:10Z",
     "store_first_seen_at": null,
     "store_updated_at": null,
-    "exported_at": "2026-11-12T00:31:40Z"
+    "exported_at": "2026-12-04T21:11:22Z"
   },
   "source": {
     "kind": "static_binary_analysis",
@@ -36,7 +36,7 @@
     "stale": false
   },
   "stack": {
-    "sdk_count": 42,
+    "sdk_count": 48,
     "languages": [
       "C/C++ (native)",
       "Java",
@@ -51,9 +51,16 @@
       "Material Components"
     ],
     "build_system": [
+      "Android Gradle Plugin 8.13.2",
       "Gradle (inferred)"
     ],
     "sdks": [
+      {
+        "name": "Adobe Experience Platform",
+        "version": null,
+        "category": "analytics",
+        "confidence": "observed"
+      },
       {
         "name": "AppsFlyer",
         "version": null,
@@ -68,7 +75,7 @@
       },
       {
         "name": "Firebase Analytics",
-        "version": null,
+        "version": "22.2.0",
         "category": "analytics",
         "confidence": "observed"
       },
@@ -79,7 +86,19 @@
         "confidence": "observed"
       },
       {
+        "name": "Play Install Referrer",
+        "version": null,
+        "category": "analytics",
+        "confidence": "observed"
+      },
+      {
         "name": "Qualtrics",
+        "version": null,
+        "category": "analytics",
+        "confidence": "observed"
+      },
+      {
+        "name": "Quantum Metric",
         "version": null,
         "category": "analytics",
         "confidence": "observed"
@@ -110,6 +129,12 @@
       },
       {
         "name": "Braintree",
+        "version": null,
+        "category": "payments",
+        "confidence": "observed"
+      },
+      {
+        "name": "Google Play Billing",
         "version": null,
         "category": "payments",
         "confidence": "observed"
@@ -176,12 +201,18 @@
       },
       {
         "name": "Google Location",
-        "version": null,
+        "version": "21.3.0",
         "category": "maps",
         "confidence": "observed"
       },
       {
         "name": "Google Maps",
+        "version": "19.2.0",
+        "category": "maps",
+        "confidence": "observed"
+      },
+      {
+        "name": "Mapbox",
         "version": null,
         "category": "maps",
         "confidence": "observed"
@@ -232,6 +263,12 @@
         "name": "SQLDelight",
         "version": null,
         "category": "storage",
+        "confidence": "observed"
+      },
+      {
+        "name": "kotlinx.serialization",
+        "version": null,
+        "category": "serialization",
         "confidence": "observed"
       },
       {
@@ -296,7 +333,7 @@
       },
       {
         "name": "Play Integrity",
-        "version": null,
+        "version": "1.3.0",
         "category": "anti_fraud",
         "confidence": "observed"
       },

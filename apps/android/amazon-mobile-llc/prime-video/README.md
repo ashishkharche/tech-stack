@@ -15,10 +15,10 @@
 | Bundle / package id | `com.amazon.avod.thirdpartyclient` |
 | Latest version | 3.0.456.747 (analysed 2026-06-23) |
 | Versions tracked | 1 |
-| SDKs in latest version | 29 |
+| SDKs in latest version | 32 |
 | Languages | C/C++ (native), Java, Kotlin |
 | UI | Coil, Glide, Jetpack Compose, Lottie, Material Components |
-| Build | Gradle (inferred) |
+| Build | Android Gradle Plugin 8.7.0, Gradle (inferred) |
 | Minimum OS | API 28, targets API 35 |
 | Devices / ABIs | Android |
 | Capabilities | 11 |
@@ -30,21 +30,22 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/charts/apps/android/amazon-mobile-llc/prime-video-dark.svg"><img alt="SDKs by category" src="../../../../assets/charts/apps/android/amazon-mobile-llc/prime-video-light.svg"></picture>
 
 - **UI and rendering** (6): Coil, Glide, Jetpack Compose, Lottie, Markwon, Material Components
-- **Firebase** (3): Firebase, Google DataTransport, Google Play services
+- **Firebase** (3): Firebase, Google DataTransport 3.1.8, Google Play services
 - **Media** (3): ExoPlayer, Google Cast, Media3 (ExoPlayer)
 - **Storage** (3): DataStore, Okio, Room
+- **Ads** (2): Amazon Ads, Google Mobile Ads (AdMob)
+- **Analytics** (2): Firebase Analytics, Play Install Referrer
 - **Sign-in and auth** (2): Credential Manager, Google Sign-In / Auth
 - **ML and AI** (2): TensorFlow, TensorFlow Lite
-- **Ads** (1): Google Mobile Ads (AdMob)
-- **Analytics** (1): Firebase Analytics
 - **AWS** (1): AWS SDK
 - **Crash and performance** (1): Bugsnag
 - **GraphQL** (1): Apollo GraphQL
-- **Maps and location** (1): Google Location
+- **Maps and location** (1): Google Location 19.0.1
 - **Messaging and push** (1): Firebase Messaging
-- **Networking** (1): OkHttp
+- **Networking** (1): OkHttp 4.12.0
 - **Payments** (1): Google Play Billing
 - **Reactive and async** (1): Kotlin Coroutines
+- **Serialization** (1): kotlinx.serialization
 
 <details>
 <summary>Capabilities (11)</summary>
@@ -57,7 +58,7 @@ Advertising ID, Approximate location, Bluetooth, Foreground service, Foreground 
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
-| 3.0.456.747 | 2026-06-23 |  | 29 |  | No | No | [3.0.456.747.json](3.0.456.747.json) |
+| 3.0.456.747 | 2026-06-23 |  | 32 |  | No | No | [3.0.456.747.json](3.0.456.747.json) |
 
 ---
 

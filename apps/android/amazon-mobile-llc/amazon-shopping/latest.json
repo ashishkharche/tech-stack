@@ -21,7 +21,7 @@
     "captured_at": "2026-06-23T04:35:04Z",
     "store_first_seen_at": null,
     "store_updated_at": null,
-    "exported_at": "2026-11-12T00:31:40Z"
+    "exported_at": "2026-12-04T21:11:22Z"
   },
   "source": {
     "kind": "static_binary_analysis",
@@ -36,7 +36,7 @@
     "stale": false
   },
   "stack": {
-    "sdk_count": 39,
+    "sdk_count": 47,
     "languages": [
       "C/C++ (native)",
       "Cordova (web)",
@@ -55,6 +55,7 @@
       "Picasso"
     ],
     "build_system": [
+      "Android Gradle Plugin 8.13.0",
       "Gradle (inferred)"
     ],
     "sdks": [
@@ -65,6 +66,18 @@
         "confidence": "observed"
       },
       {
+        "name": "Play Install Referrer",
+        "version": null,
+        "category": "analytics",
+        "confidence": "observed"
+      },
+      {
+        "name": "Amazon Ads",
+        "version": null,
+        "category": "ads",
+        "confidence": "observed"
+      },
+      {
         "name": "Google Ad Manager",
         "version": null,
         "category": "ads",
@@ -72,6 +85,12 @@
       },
       {
         "name": "Google Mobile Ads (AdMob)",
+        "version": null,
+        "category": "ads",
+        "confidence": "observed"
+      },
+      {
+        "name": "Interactive Media Ads",
         "version": null,
         "category": "ads",
         "confidence": "observed"
@@ -101,6 +120,12 @@
         "confidence": "observed"
       },
       {
+        "name": "Cronet",
+        "version": null,
+        "category": "networking",
+        "confidence": "observed"
+      },
+      {
         "name": "Ktor",
         "version": null,
         "category": "networking",
@@ -108,7 +133,7 @@
       },
       {
         "name": "OkHttp",
-        "version": null,
+        "version": "4.9.2",
         "category": "networking",
         "confidence": "observed"
       },
@@ -132,7 +157,7 @@
       },
       {
         "name": "Google Location",
-        "version": null,
+        "version": "19.0.0",
         "category": "maps",
         "confidence": "observed"
       },
@@ -140,6 +165,12 @@
         "name": "Media3 (ExoPlayer)",
         "version": null,
         "category": "media",
+        "confidence": "observed"
+      },
+      {
+        "name": "ARCore",
+        "version": null,
+        "category": "ml_ai",
         "confidence": "observed"
       },
       {
@@ -215,6 +246,12 @@
         "confidence": "observed"
       },
       {
+        "name": "kotlinx.serialization",
+        "version": null,
+        "category": "serialization",
+        "confidence": "observed"
+      },
+      {
         "name": "AWS SDK",
         "version": null,
         "category": "aws",
@@ -228,7 +265,7 @@
       },
       {
         "name": "Google DataTransport",
-        "version": null,
+        "version": "3.1.8",
         "category": "firebase",
         "confidence": "observed"
       },
@@ -287,9 +324,21 @@
         "confidence": "observed"
       },
       {
+        "name": "Yoga",
+        "version": null,
+        "category": "rendering",
+        "confidence": "observed"
+      },
+      {
         "name": "libphonenumber",
         "version": null,
         "category": "telephony",
+        "confidence": "observed"
+      },
+      {
+        "name": "Koin",
+        "version": null,
+        "category": "architecture",
         "confidence": "observed"
       }
     ],

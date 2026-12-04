@@ -4,10 +4,10 @@
 
 The company name is the developer name on the store listing.
 
-**2** apps (1 iOS, 1 Android) · **2** versions · **56** distinct SDKs across their latest versions
+**2** apps (1 iOS, 1 Android) · **2** versions · **57** distinct SDKs across their latest versions
 
 <table>
-<tr><td align="center" valign="top" width="16%"><a href="../apps/ios/crunchyroll-llc/crunchyroll/README.md"><img src="../assets/icons/ios/329913454.png" width="56" height="56" alt="Crunchyroll icon"></a><br><a href="../apps/ios/crunchyroll-llc/crunchyroll/README.md"><sub><b>Crunchyroll</b></sub></a><br><sub>iOS · 33 SDKs</sub></td><td align="center" valign="top" width="16%"><a href="../apps/android/crunchyroll-llc/crunchyroll-manga/README.md"><img src="../assets/icons/android/com.crunchyroll.manga.png" width="56" height="56" alt="Crunchyroll Manga icon"></a><br><a href="../apps/android/crunchyroll-llc/crunchyroll-manga/README.md"><sub><b>Crunchyroll Manga</b></sub></a><br><sub>Android · 26 SDKs</sub></td></tr>
+<tr><td align="center" valign="top" width="16%"><a href="../apps/ios/crunchyroll-llc/crunchyroll/README.md"><img src="../assets/icons/ios/329913454.png" width="56" height="56" alt="Crunchyroll icon"></a><br><a href="../apps/ios/crunchyroll-llc/crunchyroll/README.md"><sub><b>Crunchyroll</b></sub></a><br><sub>iOS · 33 SDKs</sub></td><td align="center" valign="top" width="16%"><a href="../apps/android/crunchyroll-llc/crunchyroll-manga/README.md"><img src="../assets/icons/android/com.crunchyroll.manga.png" width="56" height="56" alt="Crunchyroll Manga icon"></a><br><a href="../apps/android/crunchyroll-llc/crunchyroll-manga/README.md"><sub><b>Crunchyroll Manga</b></sub></a><br><sub>Android · 27 SDKs</sub></td></tr>
 </table>
 
 ## Apps
@@ -15,7 +15,7 @@ The company name is the developer name on the store listing.
 | | App | Platform | Versions | Latest | Analysed | SDKs | Tracked |
 |---|---|---|---|---|---|---|---|
 | <img src="../assets/icons/ios/329913454.png" width="20" height="20" alt="Crunchyroll icon"> | [Crunchyroll](../apps/ios/crunchyroll-llc/crunchyroll/README.md) | iOS | 1 | 4.109.3 | 2026-06-23 | 33 | No |
-| <img src="../assets/icons/android/com.crunchyroll.manga.png" width="20" height="20" alt="Crunchyroll Manga icon"> | [Crunchyroll Manga](../apps/android/crunchyroll-llc/crunchyroll-manga/README.md) | Android | 1 | 1.1.3 | 2026-06-19 | 26 | No |
+| <img src="../assets/icons/android/com.crunchyroll.manga.png" width="20" height="20" alt="Crunchyroll Manga icon"> | [Crunchyroll Manga](../apps/android/crunchyroll-llc/crunchyroll-manga/README.md) | Android | 1 | 1.1.3 | 2026-06-19 | 27 | No |
 
 ## SDKs by category
 

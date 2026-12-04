@@ -15,7 +15,7 @@
 | Bundle / package id | `com.bsport_76__2656` |
 | Latest version | 7.24.0 (analysed 2026-06-23) |
 | Versions tracked | 1 |
-| SDKs in latest version | 26 |
+| SDKs in latest version | 29 |
 | Languages | C/C++ (native), Java, Kotlin, React Native / JavaScript |
 | UI | Fresco, Glide, Material Components |
 | Build | Gradle (inferred) |
@@ -29,17 +29,17 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/charts/apps/android/the-clubhouse-gym/the-clubhouse-gym-dark.svg"><img alt="SDKs by category" src="../../../../assets/charts/apps/android/the-clubhouse-gym/the-clubhouse-gym-light.svg"></picture>
 
-- **Analytics** (4): Branch, Facebook SDK, Firebase Analytics, Google App Measurement
-- **UI and rendering** (4): Fresco, Glide, Material Components, React Native Reanimated
-- **Sign-in and auth** (3): Facebook Login, Firebase Auth, Google Sign-In / Auth
-- **Firebase** (3): Firebase, Google DataTransport, Google Play services
+- **UI and rendering** (6): Fresco, Glide, Jetpack Compose, Material Components, React Native Reanimated, Yoga
+- **Analytics** (5): Branch, Facebook SDK, Firebase Analytics 21.2.0, Google App Measurement, Play Install Referrer
+- **Sign-in and auth** (3): Facebook Login, Firebase Auth 21.1.0, Google Sign-In / Auth
+- **Firebase** (3): Firebase, Google DataTransport 3.1.8, Google Play services
 - **Crash and performance** (2): Sentry, Sentry (native)
-- **Maps and location** (2): Google Location, Google Maps
+- **Maps and location** (2): Google Location 21.0.1, Google Maps 18.2.0
 - **Storage** (2): Okio, Room
 - **Ads** (1): Google Mobile Ads (AdMob)
 - **Architecture** (1): Redux
-- **Messaging and push** (1): Firebase Messaging
-- **Networking** (1): OkHttp
+- **Messaging and push** (1): Firebase Messaging 23.1.0
+- **Networking** (1): OkHttp 4.9.2
 - **Reactive and async** (1): Kotlin Coroutines
 - **Social** (1): Facebook Share
 
@@ -54,7 +54,7 @@ Advertising ID, Draw over other apps, Foreground service, Notifications, Phone /
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
-| 7.24.0 | 2026-06-23 |  | 26 |  | No | No | [7.24.0.json](7.24.0.json) |
+| 7.24.0 | 2026-06-23 |  | 29 |  | No | No | [7.24.0.json](7.24.0.json) |
 
 ---
 

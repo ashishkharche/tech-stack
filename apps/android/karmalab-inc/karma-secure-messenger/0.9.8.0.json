@@ -21,7 +21,7 @@
     "captured_at": "2026-06-19T04:33:14Z",
     "store_first_seen_at": null,
     "store_updated_at": null,
-    "exported_at": "2026-11-01T19:16:22Z"
+    "exported_at": "2026-12-04T21:11:22Z"
   },
   "source": {
     "kind": "static_binary_analysis",
@@ -36,7 +36,7 @@
     "stale": false
   },
   "stack": {
-    "sdk_count": 26,
+    "sdk_count": 28,
     "languages": [
       "C/C++ (native)",
       "Java",
@@ -50,13 +50,14 @@
       "Picasso"
     ],
     "build_system": [
+      "Android Gradle Plugin 8.10.1",
       "Gradle (inferred)",
       "R8 / ProGuard (name obfuscation detected)"
     ],
     "sdks": [
       {
         "name": "Firebase Analytics",
-        "version": null,
+        "version": "21.2.0",
         "category": "analytics",
         "confidence": "observed"
       },
@@ -79,8 +80,14 @@
         "confidence": "observed"
       },
       {
-        "name": "OkHttp",
+        "name": "Cronet",
         "version": null,
+        "category": "networking",
+        "confidence": "observed"
+      },
+      {
+        "name": "OkHttp",
+        "version": "4.9.1",
         "category": "networking",
         "confidence": "observed"
       },
@@ -208,6 +215,12 @@
         "name": "WebRTC",
         "version": null,
         "category": "voice",
+        "confidence": "observed"
+      },
+      {
+        "name": "Koin",
+        "version": null,
+        "category": "architecture",
         "confidence": "observed"
       }
     ],

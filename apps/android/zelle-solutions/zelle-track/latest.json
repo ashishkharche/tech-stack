@@ -21,7 +21,7 @@
     "captured_at": "2026-06-19T04:33:12Z",
     "store_first_seen_at": null,
     "store_updated_at": null,
-    "exported_at": "2026-11-01T19:16:22Z"
+    "exported_at": "2026-12-04T21:11:22Z"
   },
   "source": {
     "kind": "static_binary_analysis",
@@ -36,7 +36,7 @@
     "stale": false
   },
   "stack": {
-    "sdk_count": 14,
+    "sdk_count": 15,
     "languages": [
       "C/C++ (native)",
       "Flutter / Dart",
@@ -48,13 +48,14 @@
       "Material Components"
     ],
     "build_system": [
+      "Android Gradle Plugin 7.3.0",
       "Gradle (inferred)",
       "R8 / ProGuard (name obfuscation detected)"
     ],
     "sdks": [
       {
         "name": "Firebase Analytics",
-        "version": null,
+        "version": "22.0.0",
         "category": "analytics",
         "confidence": "observed"
       },
@@ -72,7 +73,7 @@
       },
       {
         "name": "Firebase Auth",
-        "version": null,
+        "version": "23.0.0",
         "category": "auth",
         "confidence": "observed"
       },
@@ -90,14 +91,20 @@
       },
       {
         "name": "Google Location",
-        "version": null,
+        "version": "21.2.0",
         "category": "maps",
         "confidence": "observed"
       },
       {
         "name": "Google Maps",
-        "version": null,
+        "version": "18.2.0",
         "category": "maps",
+        "confidence": "observed"
+      },
+      {
+        "name": "Kotlin Coroutines",
+        "version": null,
+        "category": "reactive",
         "confidence": "observed"
       },
       {
@@ -126,13 +133,13 @@
       },
       {
         "name": "Play Integrity",
-        "version": null,
+        "version": "1.2.0",
         "category": "anti_fraud",
         "confidence": "observed"
       },
       {
         "name": "reCAPTCHA",
-        "version": null,
+        "version": "18.4.0",
         "category": "anti_fraud",
         "confidence": "observed"
       }

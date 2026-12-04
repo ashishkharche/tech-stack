@@ -15,13 +15,13 @@
       "unknown": false
     }
   },
-  "version": "3.22.0",
+  "version": "3.23.0",
   "public_store_build": true,
   "dates": {
-    "captured_at": "2026-11-26T04:19:26Z",
+    "captured_at": "2026-12-03T20:20:45Z",
     "store_first_seen_at": null,
     "store_updated_at": null,
-    "exported_at": "2026-11-26T04:50:54Z"
+    "exported_at": "2026-12-04T21:11:22Z"
   },
   "source": {
     "kind": "static_binary_analysis",
@@ -256,7 +256,8 @@
       "build_sdk": "iphoneos27.2",
       "xcode": "27.2",
       "device_families": [
-        "iPhone"
+        "iPhone",
+        "iPad"
       ],
       "abis": [],
       "localization_count": 19

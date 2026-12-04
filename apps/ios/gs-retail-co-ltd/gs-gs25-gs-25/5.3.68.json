@@ -1,0 +1,540 @@
+{
+  "schema_version": "1.1",
+  "app": {
+    "name": "우리동네GS (GS25, GS더프레시, 와인25플러스)",
+    "slug": "gs-gs25-gs-25",
+    "platform": "ios",
+    "store": "app_store",
+    "store_id": "426644449",
+    "bundle_id": "com.gsretail.gscvs",
+    "active": false,
+    "company": {
+      "name": "GS Retail Co., Ltd.",
+      "slug": "gs-retail-co-ltd",
+      "source": "store_listing_developer",
+      "unknown": false
+    }
+  },
+  "version": "5.3.68",
+  "public_store_build": true,
+  "dates": {
+    "captured_at": "2026-12-03T20:26:23Z",
+    "store_first_seen_at": null,
+    "store_updated_at": null,
+    "exported_at": "2026-12-04T21:11:22Z"
+  },
+  "source": {
+    "kind": "static_binary_analysis",
+    "artifact": "ipa",
+    "tool": "static-analyzer"
+  },
+  "confidence": {
+    "sdk_list_is_floor": true,
+    "binary_encrypted": true,
+    "packed": false,
+    "packers": [],
+    "stale": false
+  },
+  "stack": {
+    "sdk_count": 68,
+    "languages": [
+      "C/C++",
+      "Flutter / Dart",
+      "Objective-C",
+      "Swift"
+    ],
+    "frameworks": [
+      "AdServices (Apple Search Ads attribution)",
+      "AdSupport (IDFA)",
+      "App Intents",
+      "App Tracking Transparency (ATT)",
+      "Authentication Services (Sign in with Apple / passkeys)",
+      "AVFoundation (audio/video)",
+      "AVKit",
+      "Background Tasks",
+      "Combine (reactive)",
+      "Contacts",
+      "Core Data",
+      "Core Image",
+      "Core Location",
+      "Core ML",
+      "Core Motion",
+      "CryptoKit",
+      "DeviceCheck / App Attest",
+      "Local Authentication (Face ID / Touch ID)",
+      "Media Player",
+      "MessageUI (mail / SMS compose)",
+      "MetalKit",
+      "MetricKit (diagnostics)",
+      "Network.framework",
+      "PassKit (Wallet / Apple Pay)",
+      "Photos",
+      "PhotosUI",
+      "SafariServices",
+      "SiriKit (Intents)",
+      "StoreKit (in-app purchase)",
+      "SwiftUI",
+      "UIKit",
+      "User Notifications",
+      "Vision",
+      "WidgetKit (widgets)"
+    ],
+    "ui_graphics": [
+      "SwiftUI",
+      "UIKit"
+    ],
+    "build_system": [
+      "Swift Package Manager (SwiftPM)"
+    ],
+    "sdks": [
+      {
+        "name": "Amplitude",
+        "version": "1.20.3",
+        "category": "analytics",
+        "confidence": "observed"
+      },
+      {
+        "name": "AnalyticsConnector",
+        "version": "1.3.3",
+        "category": "analytics",
+        "confidence": "observed"
+      },
+      {
+        "name": "ads",
+        "version": "5.2.0",
+        "category": "ads",
+        "confidence": "observed"
+      },
+      {
+        "name": "FBAudienceNetwork",
+        "version": "6.20.1",
+        "category": "ads",
+        "confidence": "observed"
+      },
+      {
+        "name": "Google Mobile Ads (AdMob)",
+        "version": null,
+        "category": "ads",
+        "confidence": "observed"
+      },
+      {
+        "name": "GoogleMobileAds",
+        "version": "11.10.0",
+        "category": "ads",
+        "confidence": "observed"
+      },
+      {
+        "name": "VungleAds",
+        "version": "7.5.2",
+        "category": "ads",
+        "confidence": "observed"
+      },
+      {
+        "name": "Datadog",
+        "version": "3.15.0",
+        "category": "crash_perf",
+        "confidence": "observed"
+      },
+      {
+        "name": "DatadogCore",
+        "version": "3.15.0",
+        "category": "crash_perf",
+        "confidence": "observed"
+      },
+      {
+        "name": "DatadogCrashReporting",
+        "version": "3.15.0",
+        "category": "crash_perf",
+        "confidence": "observed"
+      },
+      {
+        "name": "DatadogRUM",
+        "version": "3.15.0",
+        "category": "crash_perf",
+        "confidence": "observed"
+      },
+      {
+        "name": "FirebaseCrashlytics",
+        "version": "12.9.0",
+        "category": "crash_perf",
+        "confidence": "observed"
+      },
+      {
+        "name": "KSCrash",
+        "version": "2.5.1",
+        "category": "crash_perf",
+        "confidence": "observed"
+      },
+      {
+        "name": "login",
+        "version": "0.0.1",
+        "category": "auth",
+        "confidence": "observed"
+      },
+      {
+        "name": "NidThirdPartyLogin",
+        "version": "5.0.1",
+        "category": "auth",
+        "confidence": "observed"
+      },
+      {
+        "name": "UserMessagingPlatform",
+        "version": "3.1.0",
+        "category": "privacy_consent",
+        "confidence": "observed"
+      },
+      {
+        "name": "FirebaseMessaging",
+        "version": "12.9.0",
+        "category": "messaging",
+        "confidence": "observed"
+      },
+      {
+        "name": "KeychainAccess",
+        "version": "4.2.2",
+        "category": "storage",
+        "confidence": "observed"
+      },
+      {
+        "name": "AppCheck",
+        "version": "1.5.4",
+        "category": "firebase",
+        "confidence": "observed"
+      },
+      {
+        "name": "FBLPromises",
+        "version": "2.4.1",
+        "category": "firebase",
+        "confidence": "observed"
+      },
+      {
+        "name": "Firebase",
+        "version": "12.9.0",
+        "category": "firebase",
+        "confidence": "observed"
+      },
+      {
+        "name": "FirebaseCore",
+        "version": "12.9.0",
+        "category": "firebase",
+        "confidence": "observed"
+      },
+      {
+        "name": "FirebaseCoreInternal",
+        "version": "12.9.0",
+        "category": "firebase",
+        "confidence": "observed"
+      },
+      {
+        "name": "FirebaseInstallations",
+        "version": "12.9.0",
+        "category": "firebase",
+        "confidence": "observed"
+      },
+      {
+        "name": "FirebaseRemoteConfig",
+        "version": "12.9.0",
+        "category": "firebase",
+        "confidence": "observed"
+      },
+      {
+        "name": "GoogleDataTransport",
+        "version": "10.1.1",
+        "category": "firebase",
+        "confidence": "observed"
+      },
+      {
+        "name": "GoogleUtilities",
+        "version": "8.1.5",
+        "category": "firebase",
+        "confidence": "observed"
+      },
+      {
+        "name": "nanopb",
+        "version": "3.30910.0",
+        "category": "firebase",
+        "confidence": "observed"
+      },
+      {
+        "name": "Promises",
+        "version": "2.4.1",
+        "category": "firebase",
+        "confidence": "observed"
+      },
+      {
+        "name": "pdfx",
+        "version": "1.0.0",
+        "category": "rendering",
+        "confidence": "observed"
+      },
+      {
+        "name": "AdFitSDK",
+        "version": "3.14.5",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "AdPopcornOfferwall",
+        "version": "1.0",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "adpopcornreward",
+        "version": "1.0.4",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "AdPopcornSSP",
+        "version": "1.0",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "AdsGlobalSDK",
+        "version": "7.4.1",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "Airbridge",
+        "version": "4.9.3",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "apple",
+        "version": "0.0.1",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "application",
+        "version": "0.0.1",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "auth",
+        "version": "2.0.1",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "avfoundation",
+        "version": "0.0.1",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "c",
+        "version": "1.0",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "contacts",
+        "version": "0.0.1",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "darwin",
+        "version": "0.0.1",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "device",
+        "version": "1.0.0",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "DictionaryCoder",
+        "version": "1.2.0",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "DTTJailbreakDetection",
+        "version": "0.4.0",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "FlareLane",
+        "version": "1.11.2",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "flutter",
+        "version": "1.11.2",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "fluttertoast",
+        "version": "0.0.2",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "foundation",
+        "version": "0.0.1",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "gaimon",
+        "version": "0.0.1",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "gal",
+        "version": "1.0.0",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "id",
+        "version": "0.0.1",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "KissXML",
+        "version": "5.3.1",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "NaverAdsServices",
+        "version": "1.0",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "Navercorp",
+        "version": "1.5.2",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "NidCore",
+        "version": "5.0.1",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "notifications",
+        "version": "0.0.1",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "OrderedSet",
+        "version": "6.0.3",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "PAGAdSDK",
+        "version": "7.4.0",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "plus",
+        "version": "0.0.1",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "review",
+        "version": "2.0.0",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "scanner",
+        "version": "7.0.0",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "screenshot",
+        "version": "0.10.0",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "svprogresshud",
+        "version": "0.0.7",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "task",
+        "version": "0.0.1",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "wkwebview",
+        "version": "0.0.1",
+        "category": "other",
+        "confidence": "observed"
+      }
+    ],
+    "platform": {
+      "min_os": "15.0",
+      "min_sdk": null,
+      "target_sdk": null,
+      "build_sdk": "iphoneos26.4",
+      "xcode": "26.4.1",
+      "device_families": [
+        "iPhone"
+      ],
+      "abis": [],
+      "localization_count": 1
+    },
+    "capabilities": [
+      "App Groups",
+      "Apple Pay",
+      "Associated Domains (Universal Links)",
+      "Background Push",
+      "Push Notifications (APNs)",
+      "Sign in with Apple"
+    ],
+    "privacy": {
+      "declares_tracking": true,
+      "tracking_domain_count": 19,
+      "collected_data_types": [
+        "AdvertisingData",
+        "CoarseLocation",
+        "CrashData",
+        "DeviceID",
+        "EmailAddress",
+        "OtherDataTypes",
+        "OtherDiagnosticData",
+        "OtherUsageData",
+        "PerformanceData",
+        "PhoneNumber",
+        "ProductInteraction",
+        "UserID"
+      ],
+      "required_reason_apis": [
+        "DiskSpace",
+        "FileTimestamp",
+        "SystemBootTime",
+        "UserDefaults"
+      ],
+      "android_permissions": []
+    }
+  },
+  "inferred": []
+}

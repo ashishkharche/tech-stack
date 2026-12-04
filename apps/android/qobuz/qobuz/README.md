@@ -15,10 +15,10 @@
 | Bundle / package id | `com.qobuz.music` |
 | Latest version | 9.10.0.1 (analysed 2026-06-19) |
 | Versions tracked | 1 |
-| SDKs in latest version | 24 |
+| SDKs in latest version | 28 |
 | Languages | C/C++ (native), Java, Kotlin |
-| UI | Glide, Jetpack Compose, Lottie, Material Components |
-| Build | Gradle (inferred) |
+| UI | Coil, Glide, Jetpack Compose, Lottie, Material Components |
+| Build | Android Gradle Plugin 9.2.1, Gradle (inferred) |
 | Minimum OS | API 23, targets API 36 |
 | Devices / ABIs | Android |
 | Capabilities | 7 |
@@ -29,19 +29,21 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/charts/apps/android/qobuz/qobuz-dark.svg"><img alt="SDKs by category" src="../../../../assets/charts/apps/android/qobuz/qobuz-light.svg"></picture>
 
-- **UI and rendering** (4): Glide, Jetpack Compose, Lottie, Material Components
-- **Firebase** (3): Firebase, Google DataTransport, Google Play services
-- **Analytics** (2): Facebook SDK, Firebase Analytics
+- **UI and rendering** (5): Coil, Glide, Jetpack Compose, Lottie, Material Components
+- **Analytics** (3): Facebook SDK, Firebase Analytics, Play Install Referrer
+- **Firebase** (3): Firebase, Google DataTransport 3.3.0, Google Play services
 - **Sign-in and auth** (2): Facebook Login, Google Sign-In / Auth
-- **Crash and performance** (2): Firebase Crashlytics, Firebase Performance
+- **Crash and performance** (2): Firebase Crashlytics 20.0.6, Firebase Performance
 - **Media** (2): Google Cast, Media3 (ExoPlayer)
 - **Messaging and push** (2): Braze, Firebase Messaging
 - **Storage** (2): DataStore, Room
 - **Logging and diagnostics** (1): Chucker
 - **Feature flags** (1): Firebase Remote Config
-- **Maps and location** (1): Google Location
-- **Networking** (1): OkHttp
-- **Payments** (1): Google Play Billing
+- **Maps and location** (1): Google Location 19.0.0
+- **Networking** (1): OkHttp 5.3.2
+- **Payments** (1): Google Play Billing 7.1.1
+- **Reactive and async** (1): Kotlin Coroutines
+- **Serialization** (1): kotlinx.serialization
 
 <details>
 <summary>Capabilities (7)</summary>
@@ -54,7 +56,7 @@ Advertising ID, Bluetooth, Foreground service, Foreground service: media playbac
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
-| 9.10.0.1 | 2026-06-19 |  | 24 |  | No | No | [9.10.0.1.json](9.10.0.1.json) |
+| 9.10.0.1 | 2026-06-19 |  | 28 |  | No | No | [9.10.0.1.json](9.10.0.1.json) |
 
 ## Model-written summary
 

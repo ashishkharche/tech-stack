@@ -21,7 +21,7 @@
     "captured_at": "2026-06-22T12:27:55Z",
     "store_first_seen_at": null,
     "store_updated_at": null,
-    "exported_at": "2026-11-01T19:16:22Z"
+    "exported_at": "2026-12-04T21:11:22Z"
   },
   "source": {
     "kind": "static_binary_analysis",
@@ -36,7 +36,7 @@
     "stale": false
   },
   "stack": {
-    "sdk_count": 45,
+    "sdk_count": 49,
     "languages": [
       "C/C++ (native)",
       "Java",
@@ -51,6 +51,7 @@
       "Material Components"
     ],
     "build_system": [
+      "Android Gradle Plugin 8.7.2",
       "Gradle (inferred)"
     ],
     "sdks": [
@@ -74,7 +75,7 @@
       },
       {
         "name": "Firebase Analytics",
-        "version": null,
+        "version": "22.5.0",
         "category": "analytics",
         "confidence": "observed"
       },
@@ -86,6 +87,18 @@
       },
       {
         "name": "Google App Measurement",
+        "version": null,
+        "category": "analytics",
+        "confidence": "observed"
+      },
+      {
+        "name": "mParticle",
+        "version": null,
+        "category": "analytics",
+        "confidence": "observed"
+      },
+      {
+        "name": "Play Install Referrer",
         "version": null,
         "category": "analytics",
         "confidence": "observed"
@@ -158,7 +171,7 @@
       },
       {
         "name": "OkHttp",
-        "version": null,
+        "version": "4.12.0",
         "category": "networking",
         "confidence": "observed"
       },
@@ -188,13 +201,13 @@
       },
       {
         "name": "Google Location",
-        "version": null,
+        "version": "21.0.1",
         "category": "maps",
         "confidence": "observed"
       },
       {
         "name": "Google Maps",
-        "version": null,
+        "version": "18.2.0",
         "category": "maps",
         "confidence": "observed"
       },
@@ -238,6 +251,12 @@
         "name": "Room",
         "version": null,
         "category": "storage",
+        "confidence": "observed"
+      },
+      {
+        "name": "kotlinx.serialization",
+        "version": null,
+        "category": "serialization",
         "confidence": "observed"
       },
       {
@@ -293,6 +312,12 @@
         "version": null,
         "category": "rendering",
         "confidence": "inferred"
+      },
+      {
+        "name": "Yoga",
+        "version": null,
+        "category": "rendering",
+        "confidence": "observed"
       },
       {
         "name": "RootBeer",

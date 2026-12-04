@@ -15,10 +15,10 @@
 | Bundle / package id | `com.dunkinbrands.otgo` |
 | Latest version | 11.8.0.358 (analysed 2026-06-22) |
 | Versions tracked | 1 |
-| SDKs in latest version | 33 |
+| SDKs in latest version | 40 |
 | Languages | C/C++ (native), Java, Kotlin |
-| UI | Glide, Lottie, Material Components |
-| Build | Gradle (inferred) |
+| UI | Coil, Glide, Lottie, Material Components |
+| Build | Android Gradle Plugin 8.2.2, Gradle (inferred) |
 | Minimum OS | API 28, targets API 34 |
 | Devices / ABIs | Android |
 | Capabilities | 13 |
@@ -29,20 +29,22 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/charts/apps/android/dunkin-brands-inc/dunkin-dark.svg"><img alt="SDKs by category" src="../../../../assets/charts/apps/android/dunkin-brands-inc/dunkin-light.svg"></picture>
 
-- **Analytics** (5): Branch, Facebook SDK, Firebase Analytics, Flurry, Google App Measurement
-- **Networking** (4): Ktor, OkHttp, Retrofit, Volley
-- **UI and rendering** (4): AndroidSVG, Glide, Lottie, Material Components
+- **Analytics** (8): Branch, Facebook SDK, Firebase Analytics 21.5.0, Flurry, Google App Measurement, mParticle, Play Install Referrer, Quantum Metric
+- **UI and rendering** (6): AndroidSVG, Coil, Glide, Jetpack Compose, Lottie, Material Components
+- **Networking** (4): Ktor, OkHttp 4.10.0, Retrofit, Volley
 - **Crash and performance** (3): Firebase Crashlytics, Firebase Performance, New Relic
 - **Firebase** (3): Firebase, Google DataTransport, Google Play services
 - **Storage** (3): DataStore, Okio, Room
 - **Sign-in and auth** (2): Facebook Login, Google Sign-In / Auth
-- **Maps and location** (2): Google Location, Google Maps
+- **Maps and location** (2): Google Location 20.0.0, Google Maps 18.2.0
 - **Ads** (1): Google Mobile Ads (AdMob)
 - **AWS** (1): AWS SDK
+- **Logging and diagnostics** (1): Stetho
 - **Feature flags** (1): Firebase Remote Config
 - **Messaging and push** (1): Firebase Messaging
 - **ML and AI** (1): OpenCV
 - **Reactive and async** (1): Kotlin Coroutines
+- **Serialization** (1): kotlinx.serialization
 - **Social** (1): Facebook Share
 
 <details>
@@ -56,7 +58,7 @@ Advertising ID, Approximate location, Background location, Biometric auth, Bluet
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
-| 11.8.0.358 | 2026-06-22 |  | 33 |  | No | No | [11.8.0.358.json](11.8.0.358.json) |
+| 11.8.0.358 | 2026-06-22 |  | 40 |  | No | No | [11.8.0.358.json](11.8.0.358.json) |
 
 ---
 

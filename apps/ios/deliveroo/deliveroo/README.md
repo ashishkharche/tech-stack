@@ -13,8 +13,8 @@
 | Company | [Deliveroo](../../../../companies/deliveroo.md) |
 | Store id | `1001501844` |
 | Bundle / package id | `com.deliveroo.orderapp` |
-| Latest version | 3.349.0 (analysed 2026-11-25) |
-| Versions tracked | 3 |
+| Latest version | 3.350.0 (analysed 2026-12-02) |
+| Versions tracked | 4 |
 | SDKs in latest version | 95 |
 | Languages | C/C++, Metal (shaders), Objective-C, Swift |
 | UI | Lottie (animations), SwiftUI, UIKit |
@@ -66,6 +66,7 @@ App Groups, Apple Pay, Associated Domains (Universal Links), Background Push, Ke
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
+| 3.350.0 | 2026-12-02 |  | 95 | +0 / −0 | Yes | Yes | [3.350.0.json](3.350.0.json) |
 | 3.349.0 | 2026-11-25 |  | 95 | +5 / −8 | Yes | Yes | [3.349.0.json](3.349.0.json) |
 | 3.346.0 | 2026-11-01 | 2026-10-29 | 98 | +0 / −0 | Yes | Yes | [3.346.0.json](3.346.0.json) |
 | 3.345.0 | 2026-10-24 | 2026-10-20 | 98 |  | Yes | Yes | [3.345.0.json](3.345.0.json) |

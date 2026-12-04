@@ -21,7 +21,7 @@
     "captured_at": "2026-06-19T04:32:27Z",
     "store_first_seen_at": null,
     "store_updated_at": null,
-    "exported_at": "2026-11-12T00:31:40Z"
+    "exported_at": "2026-12-04T21:11:22Z"
   },
   "source": {
     "kind": "static_binary_analysis",
@@ -36,7 +36,7 @@
     "stale": false
   },
   "stack": {
-    "sdk_count": 36,
+    "sdk_count": 40,
     "languages": [
       "C/C++ (native)",
       "Java",
@@ -54,11 +54,18 @@
       "Picasso"
     ],
     "build_system": [
+      "Android Gradle Plugin 8.8.2",
       "Gradle (inferred)"
     ],
     "sdks": [
       {
         "name": "Firebase Analytics",
+        "version": null,
+        "category": "analytics",
+        "confidence": "observed"
+      },
+      {
+        "name": "Play Install Referrer",
         "version": null,
         "category": "analytics",
         "confidence": "observed"
@@ -77,7 +84,7 @@
       },
       {
         "name": "Google Play Billing",
-        "version": null,
+        "version": "7.1.1",
         "category": "payments",
         "confidence": "observed"
       },
@@ -95,7 +102,7 @@
       },
       {
         "name": "OkHttp",
-        "version": null,
+        "version": "4.9.2",
         "category": "networking",
         "confidence": "observed"
       },
@@ -125,14 +132,20 @@
       },
       {
         "name": "Google Location",
-        "version": null,
+        "version": "19.0.0",
         "category": "maps",
         "confidence": "observed"
       },
       {
         "name": "Google Maps",
-        "version": null,
+        "version": "17.0.0",
         "category": "maps",
+        "confidence": "observed"
+      },
+      {
+        "name": "ExoPlayer",
+        "version": null,
+        "category": "media",
         "confidence": "observed"
       },
       {
@@ -184,6 +197,12 @@
         "confidence": "observed"
       },
       {
+        "name": "kotlinx.serialization",
+        "version": null,
+        "category": "serialization",
+        "confidence": "observed"
+      },
+      {
         "name": "Firebase",
         "version": null,
         "category": "firebase",
@@ -191,7 +210,7 @@
       },
       {
         "name": "Google DataTransport",
-        "version": null,
+        "version": "3.1.9",
         "category": "firebase",
         "confidence": "observed"
       },
@@ -262,6 +281,12 @@
         "confidence": "observed"
       },
       {
+        "name": "Yoga",
+        "version": null,
+        "category": "rendering",
+        "confidence": "observed"
+      },
+      {
         "name": "libphonenumber",
         "version": null,
         "category": "telephony",
@@ -269,7 +294,7 @@
       },
       {
         "name": "Play Integrity",
-        "version": null,
+        "version": "1.2.0",
         "category": "anti_fraud",
         "confidence": "observed"
       }

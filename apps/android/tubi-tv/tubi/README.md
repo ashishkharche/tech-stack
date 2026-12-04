@@ -15,10 +15,10 @@
 | Bundle / package id | `com.tubitv` |
 | Latest version | 10.22.1 (analysed 2026-06-19) |
 | Versions tracked | 1 |
-| SDKs in latest version | 42 |
+| SDKs in latest version | 46 |
 | Languages | C/C++ (native), Java, Kotlin |
 | UI | Glide, Jetpack Compose, Lottie, Material Components |
-| Build | Gradle (inferred), R8 / ProGuard (name obfuscation detected) |
+| Build | Android Gradle Plugin 8.10.0, Gradle (inferred), R8 / ProGuard (name obfuscation detected) |
 | Minimum OS | API 29, targets API 36 |
 | Devices / ABIs | Android |
 | Capabilities | 14 |
@@ -29,21 +29,22 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/charts/apps/android/tubi-tv/tubi-dark.svg"><img alt="SDKs by category" src="../../../../assets/charts/apps/android/tubi-tv/tubi-light.svg"></picture>
 
-- **Analytics** (6): Adjust, Branch, Facebook SDK, Firebase Analytics, Google Analytics (legacy), Google App Measurement
+- **Analytics** (7): Adjust, Branch, Facebook SDK, Firebase Analytics 22.5.0, Google Analytics (legacy), Google App Measurement, Play Install Referrer
 - **Crash and performance** (4): Firebase Crashlytics, Firebase Performance, Sentry, Sentry (native)
 - **Media** (4): ExoPlayer, Google Cast, Media3 (ExoPlayer), Mux
 - **Networking** (4): Cronet, Cronet (Google), OkHttp, Retrofit
 - **UI and rendering** (4): Glide, Jetpack Compose, Lottie, Material Components
 - **Sign-in and auth** (3): Auth0, Credential Manager, Google Sign-In / Auth
 - **Firebase** (3): Firebase, Google DataTransport, Google Play services
+- **Messaging and push** (3): Braze, Firebase Messaging, PubNub
 - **Reactive and async** (3): Kotlin Coroutines, RxJava, RxJava 3
 - **Storage** (3): DataStore, Okio, Room
+- **Ads** (2): Google Mobile Ads (AdMob), Interactive Media Ads
 - **Feature flags** (2): Firebase Remote Config, Statsig
-- **Messaging and push** (2): Braze, Firebase Messaging
-- **Ads** (1): Google Mobile Ads (AdMob)
 - **Logging and diagnostics** (1): Stetho
-- **Maps and location** (1): Google Location
+- **Maps and location** (1): Google Location 21.0.1
 - **Privacy and consent** (1): OneTrust
+- **Serialization** (1): kotlinx.serialization
 
 <details>
 <summary>Capabilities (14)</summary>
@@ -56,7 +57,7 @@ Advertising ID, Approximate location, Biometric auth, Bluetooth, Camera, Fingerp
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
-| 10.22.1 | 2026-06-19 |  | 42 |  | Yes | No | [10.22.1.json](10.22.1.json) |
+| 10.22.1 | 2026-06-19 |  | 46 |  | Yes | No | [10.22.1.json](10.22.1.json) |
 
 ---
 

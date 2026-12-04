@@ -4,16 +4,17 @@
 
 The company name is the developer name on the store listing.
 
-**1** apps (1 iOS, 0 Android) · **1** versions · **7** distinct SDKs across their latest versions
+**2** apps (2 iOS, 0 Android) · **2** versions · **13** distinct SDKs across their latest versions
 
 <table>
-<tr><td align="center" valign="top" width="16%"><a href="../apps/ios/or/app/README.md"><img src="../assets/icons/ios/6444602589.png" width="56" height="56" alt="모바일 건강보험증 icon"></a><br><a href="../apps/ios/or/app/README.md"><sub><b>모바일 건강보험증</b></sub></a><br><sub>iOS · 7 SDKs</sub></td></tr>
+<tr><td align="center" valign="top" width="16%"><a href="../apps/ios/or/25/README.md"><img src="../assets/icons/ios/375279377.png" width="56" height="56" alt="건강보험25시 icon"></a><br><a href="../apps/ios/or/25/README.md"><sub><b>건강보험25시</b></sub></a><br><sub>iOS · 8 SDKs</sub></td><td align="center" valign="top" width="16%"><a href="../apps/ios/or/app/README.md"><img src="../assets/icons/ios/6444602589.png" width="56" height="56" alt="모바일 건강보험증 icon"></a><br><a href="../apps/ios/or/app/README.md"><sub><b>모바일 건강보험증</b></sub></a><br><sub>iOS · 7 SDKs</sub></td></tr>
 </table>
 
 ## Apps
 
 | | App | Platform | Versions | Latest | Analysed | SDKs | Tracked |
 |---|---|---|---|---|---|---|---|
+| <img src="../assets/icons/ios/375279377.png" width="20" height="20" alt="건강보험25시 icon"> | [건강보험25시](../apps/ios/or/25/README.md) | iOS | 1 | 8.5.4 | 2026-12-03 | 8 | No |
 | <img src="../assets/icons/ios/6444602589.png" width="20" height="20" alt="모바일 건강보험증 icon"> | [모바일 건강보험증](../apps/ios/or/app/README.md) | iOS | 1 | 3.43.0 | 2026-11-21 | 7 | No |
 
 ## SDKs by category
@@ -21,6 +22,13 @@ The company name is the developer name on the store listing.
 Counted across the latest version of each app.
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="../assets/charts/companies/or-dark.svg"><img alt="SDKs by category" src="../assets/charts/companies/or-light.svg"></picture>
+
+## SDKs shared across their apps
+
+| SDK | Apps |
+|---|---|
+| bio | 2 of 2 |
+| iScreenSAFER | 2 of 2 |
 
 ---
 

@@ -21,7 +21,7 @@
     "captured_at": "2026-06-19T04:33:16Z",
     "store_first_seen_at": null,
     "store_updated_at": null,
-    "exported_at": "2026-11-12T00:31:40Z"
+    "exported_at": "2026-12-04T21:11:22Z"
   },
   "source": {
     "kind": "static_binary_analysis",
@@ -47,6 +47,7 @@
       "Android Views (inferred)"
     ],
     "build_system": [
+      "Android Gradle Plugin 8.6.1",
       "Gradle (inferred)"
     ],
     "sdks": [
@@ -58,7 +59,7 @@
       },
       {
         "name": "Google Play Billing",
-        "version": null,
+        "version": "7.1.1",
         "category": "payments",
         "confidence": "observed"
       },
@@ -82,19 +83,19 @@
       },
       {
         "name": "Firebase Messaging",
-        "version": null,
+        "version": "22.0.0",
         "category": "messaging",
         "confidence": "observed"
       },
       {
         "name": "Google Location",
-        "version": null,
+        "version": "21.0.1",
         "category": "maps",
         "confidence": "observed"
       },
       {
         "name": "Google Maps",
-        "version": null,
+        "version": "18.1.0",
         "category": "maps",
         "confidence": "observed"
       },
@@ -136,7 +137,7 @@
       },
       {
         "name": "Google DataTransport",
-        "version": null,
+        "version": "3.1.8",
         "category": "firebase",
         "confidence": "observed"
       },
@@ -166,19 +167,19 @@
       },
       {
         "name": "Play Integrity",
-        "version": null,
+        "version": "1.4.0",
         "category": "anti_fraud",
         "confidence": "observed"
       },
       {
         "name": "reCAPTCHA",
-        "version": null,
+        "version": "18.7.1",
         "category": "anti_fraud",
         "confidence": "observed"
       },
       {
         "name": "Firebase Remote Config",
-        "version": null,
+        "version": "21.0.1",
         "category": "feature_flags",
         "confidence": "observed"
       }

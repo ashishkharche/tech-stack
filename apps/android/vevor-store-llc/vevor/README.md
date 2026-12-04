@@ -13,15 +13,15 @@
 | Company | [VEVOR STORE LLC](../../../../companies/vevor-store-llc.md) |
 | Store id | `com.vevor.store` |
 | Bundle / package id | `com.vevor.store` |
-| Latest version | v2.1.2 (analysed 2026-06-19) |
-| Versions tracked | 1 |
+| Latest version | v3.6.0 (analysed 2026-12-02) |
+| Versions tracked | 2 |
 | SDKs in latest version | 46 |
 | Languages | C/C++ (native), Flutter / Dart, Java, Kotlin |
 | UI | Coil, Glide, Jetpack Compose, Lottie, Material Components, Picasso |
 | Build | Gradle (inferred) |
-| Minimum OS | API 26, targets API 35 |
+| Minimum OS | API 26, targets API 36 |
 | Devices / ABIs | Android |
-| Capabilities | 13 |
+| Capabilities | 14 |
 | Declares tracking | Yes |
 | Tracked | No. Kept for history. |
 
@@ -50,9 +50,9 @@
 - **Social** (1): Facebook Share
 
 <details>
-<summary>Capabilities (13)</summary>
+<summary>Capabilities (14)</summary>
 
-Advertising ID, Approximate location, Calendar (read), Calendar (write), Camera, Fingerprint auth, Foreground service, Media: audio, Notifications, Phone / carrier info, Precise location, Storage (read), Storage (write)
+Advertising ID, Approximate location, Calendar (read), Calendar (write), Camera, Fingerprint auth, Foreground service, Media: audio, Microphone, Notifications, Phone / carrier info, Precise location, Storage (read), Storage (write)
 
 </details>
 
@@ -60,13 +60,12 @@ Advertising ID, Approximate location, Calendar (read), Calendar (write), Camera,
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
-| v2.1.2 | 2026-06-19 |  | 46 |  | No | No | [v2.1.2.json](v2.1.2.json) |
+| v3.6.0 | 2026-12-02 |  | 46 | +0 / −5 | No | No | [v3.6.0.json](v3.6.0.json) |
+| v2.1.2 | 2026-06-19 |  | 51 |  | No | No | [v2.1.2.json](v2.1.2.json) |
 
-## Model-written summary
+### SDK changes between versions
 
-> Flutter Android app with C++ natives (libflutter, libmpv, libbarhopper), bundled TFLite ML models, Firebase+AppsFlyer tracking, and Adyen payments
-
-<sub>Written by a language model from the detected signals (`inferred[]`). It is commentary, not measurement.</sub>
+- v2.1.2 → v3.6.0: removed Google Play Billing, kotlinx.serialization, mpv, Play Install Referrer, Snap Creative Kit
 
 ---
 

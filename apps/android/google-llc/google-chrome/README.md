@@ -15,9 +15,9 @@
 | Bundle / package id | `com.android.chrome` |
 | Latest version | 148.0.7778.217 (analysed 2026-06-23) |
 | Versions tracked | 1 |
-| SDKs in latest version | 9 |
+| SDKs in latest version | 17 |
 | Languages | C/C++ (native), Java, Kotlin |
-| UI | Android Views (inferred) |
+| UI | Android Views (inferred), Glide, Lottie, Material Components |
 | Build | Gradle (inferred) |
 | Minimum OS | API 29, targets API 36 |
 | Devices / ABIs | Android |
@@ -29,13 +29,15 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/charts/apps/android/google-llc/google-chrome-dark.svg"><img alt="SDKs by category" src="../../../../assets/charts/apps/android/google-llc/google-chrome-light.svg"></picture>
 
+- **UI and rendering** (6): Glide, Jetpack Compose, Litho, Lottie, Material Components, Yoga
 - **Firebase** (3): Firebase, Google DataTransport, Google Play services
+- **Reactive and async** (2): Kotlin Coroutines, RxJava
 - **Sign-in and auth** (1): Google Sign-In / Auth
 - **Maps and location** (1): Google Maps
+- **Media** (1): Media3 (ExoPlayer)
 - **Messaging and push** (1): Firebase Messaging
 - **ML and AI** (1): Mobile Vision
 - **Networking** (1): Cronet
-- **Reactive and async** (1): Kotlin Coroutines
 
 <details>
 <summary>Capabilities (13)</summary>
@@ -48,7 +50,7 @@ Approximate location, Camera, Foreground service, Foreground service: camera, Fo
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
-| 148.0.7778.217 | 2026-06-23 |  | 9 |  | No | No | [148.0.7778.217.json](148.0.7778.217.json) |
+| 148.0.7778.217 | 2026-06-23 |  | 17 |  | No | No | [148.0.7778.217.json](148.0.7778.217.json) |
 
 ## Model-written summary
 

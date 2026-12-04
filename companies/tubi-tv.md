@@ -4,17 +4,17 @@
 
 The company name is the developer name on the store listing.
 
-**1** apps (0 iOS, 1 Android) · **1** versions · **42** distinct SDKs across their latest versions
+**1** apps (0 iOS, 1 Android) · **1** versions · **46** distinct SDKs across their latest versions
 
 <table>
-<tr><td align="center" valign="top" width="16%"><a href="../apps/android/tubi-tv/tubi/README.md"><img src="../assets/icons/android/com.tubitv.png" width="56" height="56" alt="Tubi icon"></a><br><a href="../apps/android/tubi-tv/tubi/README.md"><sub><b>Tubi</b></sub></a><br><sub>Android · 42 SDKs</sub></td></tr>
+<tr><td align="center" valign="top" width="16%"><a href="../apps/android/tubi-tv/tubi/README.md"><img src="../assets/icons/android/com.tubitv.png" width="56" height="56" alt="Tubi icon"></a><br><a href="../apps/android/tubi-tv/tubi/README.md"><sub><b>Tubi</b></sub></a><br><sub>Android · 46 SDKs</sub></td></tr>
 </table>
 
 ## Apps
 
 | | App | Platform | Versions | Latest | Analysed | SDKs | Tracked |
 |---|---|---|---|---|---|---|---|
-| <img src="../assets/icons/android/com.tubitv.png" width="20" height="20" alt="Tubi icon"> | [Tubi: Free Movies & Live TV](../apps/android/tubi-tv/tubi/README.md) | Android | 1 | 10.22.1 | 2026-06-19 | 42 | No |
+| <img src="../assets/icons/android/com.tubitv.png" width="20" height="20" alt="Tubi icon"> | [Tubi: Free Movies & Live TV](../apps/android/tubi-tv/tubi/README.md) | Android | 1 | 10.22.1 | 2026-06-19 | 46 | No |
 
 ## SDKs by category
 

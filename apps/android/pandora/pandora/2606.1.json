@@ -21,7 +21,7 @@
     "captured_at": "2026-06-19T04:32:28Z",
     "store_first_seen_at": null,
     "store_updated_at": null,
-    "exported_at": "2026-11-01T19:16:22Z"
+    "exported_at": "2026-12-04T21:11:22Z"
   },
   "source": {
     "kind": "static_binary_analysis",
@@ -36,7 +36,7 @@
     "stale": false
   },
   "stack": {
-    "sdk_count": 34,
+    "sdk_count": 38,
     "languages": [
       "C/C++ (native)",
       "Java",
@@ -47,9 +47,11 @@
       "Coil",
       "Glide",
       "Jetpack Compose",
-      "Material Components"
+      "Material Components",
+      "Picasso"
     ],
     "build_system": [
+      "Android Gradle Plugin 8.10.1",
       "Gradle (inferred)",
       "R8 / ProGuard (name obfuscation detected)"
     ],
@@ -80,6 +82,12 @@
       },
       {
         "name": "Google App Measurement",
+        "version": null,
+        "category": "analytics",
+        "confidence": "observed"
+      },
+      {
+        "name": "Play Install Referrer",
         "version": null,
         "category": "analytics",
         "confidence": "observed"
@@ -128,7 +136,7 @@
       },
       {
         "name": "OkHttp",
-        "version": null,
+        "version": "4.12.0",
         "category": "networking",
         "confidence": "observed"
       },
@@ -211,6 +219,12 @@
         "confidence": "observed"
       },
       {
+        "name": "kotlinx.serialization",
+        "version": null,
+        "category": "serialization",
+        "confidence": "observed"
+      },
+      {
         "name": "Firebase",
         "version": null,
         "category": "firebase",
@@ -250,6 +264,18 @@
         "name": "Material Components",
         "version": null,
         "category": "rendering",
+        "confidence": "observed"
+      },
+      {
+        "name": "Picasso",
+        "version": null,
+        "category": "rendering",
+        "confidence": "observed"
+      },
+      {
+        "name": "Snap Creative Kit",
+        "version": null,
+        "category": "social",
         "confidence": "observed"
       },
       {

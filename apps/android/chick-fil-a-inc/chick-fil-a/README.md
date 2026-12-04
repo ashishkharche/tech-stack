@@ -55,8 +55,12 @@ Advertising ID, Approximate location, Background location, Biometric auth, Camer
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
-| 2026.21.0 | 2026-11-08 | 2026-10-27 | 30 | +0 / −0 | No | No | [2026.21.0.json](2026.21.0.json) |
-| 2026.11.1 | 2026-06-23 |  | 30 |  | No | No | [2026.11.1.json](2026.11.1.json) |
+| 2026.21.0 | 2026-11-08 | 2026-10-27 | 30 | +0 / −5 | No | No | [2026.21.0.json](2026.21.0.json) |
+| 2026.11.1 | 2026-06-23 |  | 35 |  | No | No | [2026.11.1.json](2026.11.1.json) |
+
+### SDK changes between versions
+
+- 2026.11.1 → 2026.21.0: removed kotlinx.serialization, MoEngage, mParticle, Okta, Play Install Referrer
 
 ---
 

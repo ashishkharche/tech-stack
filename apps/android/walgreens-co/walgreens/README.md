@@ -13,13 +13,13 @@
 | Company | [Walgreens Co](../../../../companies/walgreens-co.md) |
 | Store id | `com.usablenet.mobile.walgreen` |
 | Bundle / package id | `com.usablenet.mobile.walgreen` |
-| Latest version | 113.1 (analysed 2026-06-19) |
-| Versions tracked | 1 |
-| SDKs in latest version | 43 |
+| Latest version | 119.0 (analysed 2026-12-01) |
+| Versions tracked | 2 |
+| SDKs in latest version | 44 |
 | Languages | C/C++ (native), Cordova (web), Java, Kotlin, React Native / JavaScript |
 | UI | Coil, Fresco, Glide, Jetpack Compose, Lottie, Material Components, Picasso |
 | Build | Gradle (inferred) |
-| Minimum OS | API 29, targets API 35 |
+| Minimum OS | API 29, targets API 36 |
 | Devices / ABIs | Android |
 | Capabilities | 13 |
 | Declares tracking | Yes |
@@ -31,9 +31,9 @@
 
 - **UI and rendering** (10): AndroidSVG, Coil, Fresco, Glide, Jetpack Compose, Lottie, Material Components, Picasso, React Native Reanimated, react-native-svg
 - **Analytics** (7): Adobe Experience Platform, Amplitude, Branch, Firebase Analytics, Google Analytics (legacy), Google App Measurement, Medallia
+- **Networking** (4): axios, Ktor, OkHttp, Retrofit
 - **Storage** (4): DataStore, Okio, Room, SQLCipher
 - **Firebase** (3): Firebase, Google DataTransport, Google Play services
-- **Networking** (3): axios, OkHttp, Retrofit
 - **Reactive and async** (3): Kotlin Coroutines, RxJava, RxJava 3
 - **Sign-in and auth** (2): Auth0, Google Sign-In / Auth
 - **Crash and performance** (2): Firebase Crashlytics, Firebase Performance
@@ -56,13 +56,12 @@ Advertising ID, Approximate location, Biometric auth, Bluetooth, Camera, Fingerp
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
-| 113.1 | 2026-06-19 |  | 43 |  | No | No | [113.1.json](113.1.json) |
+| 119.0 | 2026-12-01 |  | 44 | +1 / −4 | No | No | [119.0.json](119.0.json) |
+| 113.1 | 2026-06-19 |  | 47 |  | No | No | [113.1.json](113.1.json) |
 
-## Model-written summary
+### SDK changes between versions
 
-> React Native Android app with 294 activities, bundled face-detection TFLite models, Firebase, root detection, and 43 third-party SDKs
-
-<sub>Written by a language model from the detected signals (`inferred[]`). It is commentary, not measurement.</sub>
+- 113.1 → 119.0: added Ktor; removed Koin, kotlinx.serialization, mParticle, Yoga
 
 ---
 

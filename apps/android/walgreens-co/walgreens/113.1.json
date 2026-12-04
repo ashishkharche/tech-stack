@@ -21,7 +21,7 @@
     "captured_at": "2026-06-19T04:32:56Z",
     "store_first_seen_at": null,
     "store_updated_at": null,
-    "exported_at": "2026-11-01T19:16:22Z"
+    "exported_at": "2026-12-04T21:11:22Z"
   },
   "source": {
     "kind": "static_binary_analysis",
@@ -36,7 +36,7 @@
     "stale": false
   },
   "stack": {
-    "sdk_count": 43,
+    "sdk_count": 47,
     "languages": [
       "C/C++ (native)",
       "Cordova (web)",
@@ -55,6 +55,7 @@
       "Picasso"
     ],
     "build_system": [
+      "Android Gradle Plugin 8.6.1",
       "Gradle (inferred)"
     ],
     "sdks": [
@@ -78,7 +79,7 @@
       },
       {
         "name": "Firebase Analytics",
-        "version": null,
+        "version": "21.3.0",
         "category": "analytics",
         "confidence": "observed"
       },
@@ -101,14 +102,20 @@
         "confidence": "observed"
       },
       {
-        "name": "Google Mobile Ads (AdMob)",
+        "name": "mParticle",
         "version": null,
+        "category": "analytics",
+        "confidence": "observed"
+      },
+      {
+        "name": "Google Mobile Ads (AdMob)",
+        "version": "22.2.0",
         "category": "ads",
         "confidence": "observed"
       },
       {
         "name": "Firebase Crashlytics",
-        "version": null,
+        "version": "18.6.0",
         "category": "crash_perf",
         "confidence": "observed"
       },
@@ -138,7 +145,7 @@
       },
       {
         "name": "OkHttp",
-        "version": null,
+        "version": "4.12.0",
         "category": "networking",
         "confidence": "observed"
       },
@@ -150,19 +157,19 @@
       },
       {
         "name": "Firebase Messaging",
-        "version": null,
+        "version": "23.0.0",
         "category": "messaging",
         "confidence": "observed"
       },
       {
         "name": "Google Location",
-        "version": null,
+        "version": "20.0.0",
         "category": "maps",
         "confidence": "observed"
       },
       {
         "name": "Google Maps",
-        "version": null,
+        "version": "18.0.2",
         "category": "maps",
         "confidence": "observed"
       },
@@ -221,6 +228,12 @@
         "confidence": "observed"
       },
       {
+        "name": "kotlinx.serialization",
+        "version": null,
+        "category": "serialization",
+        "confidence": "observed"
+      },
+      {
         "name": "AWS SDK",
         "version": null,
         "category": "aws",
@@ -234,7 +247,7 @@
       },
       {
         "name": "Google DataTransport",
-        "version": null,
+        "version": "3.1.9",
         "category": "firebase",
         "confidence": "observed"
       },
@@ -305,9 +318,21 @@
         "confidence": "inferred"
       },
       {
+        "name": "Yoga",
+        "version": null,
+        "category": "rendering",
+        "confidence": "observed"
+      },
+      {
         "name": "Firebase Remote Config",
         "version": null,
         "category": "feature_flags",
+        "confidence": "observed"
+      },
+      {
+        "name": "Koin",
+        "version": null,
+        "category": "architecture",
         "confidence": "observed"
       },
       {

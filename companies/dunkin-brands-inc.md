@@ -4,17 +4,17 @@
 
 The company name is the developer name on the store listing.
 
-**1** apps (0 iOS, 1 Android) · **1** versions · **33** distinct SDKs across their latest versions
+**1** apps (0 iOS, 1 Android) · **1** versions · **40** distinct SDKs across their latest versions
 
 <table>
-<tr><td align="center" valign="top" width="16%"><a href="../apps/android/dunkin-brands-inc/dunkin/README.md"><img src="../assets/icons/android/com.dunkinbrands.otgo.png" width="56" height="56" alt="Dunkin’ icon"></a><br><a href="../apps/android/dunkin-brands-inc/dunkin/README.md"><sub><b>Dunkin’</b></sub></a><br><sub>Android · 33 SDKs</sub></td></tr>
+<tr><td align="center" valign="top" width="16%"><a href="../apps/android/dunkin-brands-inc/dunkin/README.md"><img src="../assets/icons/android/com.dunkinbrands.otgo.png" width="56" height="56" alt="Dunkin’ icon"></a><br><a href="../apps/android/dunkin-brands-inc/dunkin/README.md"><sub><b>Dunkin’</b></sub></a><br><sub>Android · 40 SDKs</sub></td></tr>
 </table>
 
 ## Apps
 
 | | App | Platform | Versions | Latest | Analysed | SDKs | Tracked |
 |---|---|---|---|---|---|---|---|
-| <img src="../assets/icons/android/com.dunkinbrands.otgo.png" width="20" height="20" alt="Dunkin’ icon"> | [Dunkin’](../apps/android/dunkin-brands-inc/dunkin/README.md) | Android | 1 | 11.8.0.358 | 2026-06-22 | 33 | No |
+| <img src="../assets/icons/android/com.dunkinbrands.otgo.png" width="20" height="20" alt="Dunkin’ icon"> | [Dunkin’](../apps/android/dunkin-brands-inc/dunkin/README.md) | Android | 1 | 11.8.0.358 | 2026-06-22 | 40 | No |
 
 ## SDKs by category
 

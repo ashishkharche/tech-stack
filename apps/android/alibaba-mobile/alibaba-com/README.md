@@ -54,12 +54,12 @@ Advertising ID, Approximate location, Bluetooth, Bluetooth (connect), Camera, Dr
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
-| 26.38.0 | 2026-11-06 | 2026-11-03 | 30 | +4 / −3 | No | No | [26.38.0.json](26.38.0.json) |
-| 26.19.0 | 2026-06-19 |  | 29 |  | No | No | [26.19.0.json](26.19.0.json) |
+| 26.38.0 | 2026-11-06 | 2026-11-03 | 30 | +4 / −5 | No | No | [26.38.0.json](26.38.0.json) |
+| 26.19.0 | 2026-06-19 |  | 31 |  | No | No | [26.19.0.json](26.19.0.json) |
 
 ### SDK changes between versions
 
-- 26.19.0 → 26.38.0: added AndroidSVG, Google Play Billing, jLaTeXMath, Markwon; removed ML Kit, TensorFlow, WebRTC
+- 26.19.0 → 26.38.0: added AndroidSVG, Google Play Billing, jLaTeXMath, Markwon; removed ML Kit, Play Install Referrer, SQLCipher, TensorFlow, WebRTC
 
 ---
 

@@ -57,12 +57,12 @@ Advertising ID, Foreground service, Foreground service: media playback, Notifica
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
-| 2026.11.20-release | 2026-11-28 |  | 42 | +0 / −1 | No | No | [2026.11.20-release.json](2026.11.20-release.json) |
-| 2026.05.29-release | 2026-06-19 |  | 43 |  | No | No | [2026.05.29-release.json](2026.05.29-release.json) |
+| 2026.11.20-release | 2026-11-28 |  | 42 | +0 / −9 | No | No | [2026.11.20-release.json](2026.11.20-release.json) |
+| 2026.05.29-release | 2026-06-19 |  | 51 |  | No | No | [2026.05.29-release.json](2026.05.29-release.json) |
 
 ### SDK changes between versions
 
-- 2026.05.29-release → 2026.11.20-release: removed LeakCanary
+- 2026.05.29-release → 2026.11.20-release: removed Amazon Ads, Compose Multiplatform, intellij-markdown, Interactive Media Ads, kotlinx.serialization, LeakCanary, MoEngage, Play Install Referrer, Snap Creative Kit
 
 ---
 

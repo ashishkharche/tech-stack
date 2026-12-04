@@ -21,7 +21,7 @@
     "captured_at": "2026-06-23T04:21:27Z",
     "store_first_seen_at": null,
     "store_updated_at": null,
-    "exported_at": "2026-11-12T00:31:40Z"
+    "exported_at": "2026-12-04T21:11:22Z"
   },
   "source": {
     "kind": "static_binary_analysis",
@@ -36,7 +36,7 @@
     "stale": false
   },
   "stack": {
-    "sdk_count": 24,
+    "sdk_count": 29,
     "languages": [
       "C/C++ (native)",
       "Java",
@@ -49,6 +49,7 @@
       "Material Components"
     ],
     "build_system": [
+      "Android Gradle Plugin 9.1.0",
       "Gradle (inferred)"
     ],
     "sdks": [
@@ -71,7 +72,19 @@
         "confidence": "observed"
       },
       {
+        "name": "Play Install Referrer",
+        "version": null,
+        "category": "analytics",
+        "confidence": "observed"
+      },
+      {
         "name": "Google Mobile Ads (AdMob)",
+        "version": null,
+        "category": "ads",
+        "confidence": "observed"
+      },
+      {
+        "name": "Interactive Media Ads",
         "version": null,
         "category": "ads",
         "confidence": "observed"
@@ -84,7 +97,7 @@
       },
       {
         "name": "Google Play Billing",
-        "version": null,
+        "version": "7.0.0",
         "category": "payments",
         "confidence": "observed"
       },
@@ -108,7 +121,7 @@
       },
       {
         "name": "OkHttp",
-        "version": null,
+        "version": "5.3.2",
         "category": "networking",
         "confidence": "observed"
       },
@@ -132,7 +145,7 @@
       },
       {
         "name": "Google Location",
-        "version": null,
+        "version": "21.3.0",
         "category": "maps",
         "confidence": "observed"
       },
@@ -149,6 +162,18 @@
         "confidence": "observed"
       },
       {
+        "name": "Kotlin Coroutines",
+        "version": null,
+        "category": "reactive",
+        "confidence": "observed"
+      },
+      {
+        "name": "DataStore",
+        "version": null,
+        "category": "storage",
+        "confidence": "observed"
+      },
+      {
         "name": "Okio",
         "version": null,
         "category": "storage",
@@ -161,6 +186,12 @@
         "confidence": "observed"
       },
       {
+        "name": "kotlinx.serialization",
+        "version": null,
+        "category": "serialization",
+        "confidence": "observed"
+      },
+      {
         "name": "Firebase",
         "version": null,
         "category": "firebase",
@@ -168,7 +199,7 @@
       },
       {
         "name": "Google DataTransport",
-        "version": null,
+        "version": "3.1.9",
         "category": "firebase",
         "confidence": "observed"
       },

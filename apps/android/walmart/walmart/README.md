@@ -13,15 +13,15 @@
 | Company | [Walmart](../../../../companies/walmart.md) |
 | Store id | `com.walmart.android` |
 | Bundle / package id | `com.walmart.android` |
-| Latest version | 26.21.2 (analysed 2026-06-19) |
-| Versions tracked | 1 |
-| SDKs in latest version | 34 |
+| Latest version | 26.42.3 (analysed 2026-12-02) |
+| Versions tracked | 2 |
+| SDKs in latest version | 37 |
 | Languages | C/C++ (native), Java, Kotlin |
 | UI | Glide, Jetpack Compose, Lottie, Material Components |
 | Build | Gradle (inferred) |
-| Minimum OS | API 28, targets API 35 |
+| Minimum OS | API 28, targets API 36 |
 | Devices / ABIs | Android |
-| Capabilities | 14 |
+| Capabilities | 16 |
 | Declares tracking | Yes |
 | Tracked | No. Kept for history. |
 
@@ -29,28 +29,28 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/charts/apps/android/walmart/walmart-dark.svg"><img alt="SDKs by category" src="../../../../assets/charts/apps/android/walmart/walmart-light.svg"></picture>
 
-- **UI and rendering** (4): Glide, Jetpack Compose, Lottie, Material Components
+- **UI and rendering** (5): AndroidSVG, Glide, Jetpack Compose, Lottie, Material Components
 - **Storage** (4): DataStore, Okio, Room, SQLCipher
 - **Analytics** (3): Firebase Analytics, FullStory, Google App Measurement
 - **Firebase** (3): Firebase, Google DataTransport, Google Play services
 - **Networking** (3): Ktor, OkHttp, Retrofit
 - **Reactive and async** (3): Kotlin Coroutines, RxJava, RxJava 3
 - **Sign-in and auth** (2): Credential Manager, Google Sign-In / Auth
+- **Crash and performance** (2): Firebase Crashlytics, Firebase Performance
 - **Maps and location** (2): Google Location, Google Maps
+- **Media** (2): ExoPlayer, Media3 (ExoPlayer)
 - **Messaging and push** (2): Braze, Firebase Messaging
 - **Ads** (1): Google Mobile Ads (AdMob)
-- **Crash and performance** (1): Firebase Crashlytics
 - **Logging and diagnostics** (1): Flipper
 - **Feature flags** (1): Firebase Remote Config
 - **GraphQL** (1): Apollo GraphQL
-- **Media** (1): ExoPlayer
 - **ML and AI** (1): ML Kit
 - **Telephony** (1): libphonenumber
 
 <details>
-<summary>Capabilities (14)</summary>
+<summary>Capabilities (16)</summary>
 
-Advertising ID, Approximate location, Biometric auth, Calendar (read), Calendar (write), Camera, Fingerprint auth, Foreground service, Foreground service: location, Notifications, Phone / carrier info, Precise location, Storage (read), Storage (write)
+Advertising ID, Approximate location, Biometric auth, Calendar (read), Calendar (write), Camera, Fingerprint auth, Foreground service, Foreground service: location, Microphone, NFC, Notifications, Phone / carrier info, Precise location, Storage (read), Storage (write)
 
 </details>
 
@@ -58,7 +58,12 @@ Advertising ID, Approximate location, Biometric auth, Calendar (read), Calendar 
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
-| 26.21.2 | 2026-06-19 |  | 34 |  | No | No | [26.21.2.json](26.21.2.json) |
+| 26.42.3 | 2026-12-02 |  | 37 | +3 / −8 | No | No | [26.42.3.json](26.42.3.json) |
+| 26.21.2 | 2026-06-19 |  | 42 |  | No | No | [26.21.2.json](26.21.2.json) |
+
+### SDK changes between versions
+
+- 26.21.2 → 26.42.3: added AndroidSVG, Firebase Performance, Media3 (ExoPlayer); removed ARCore, Coil, Filament, Koin, kotlinx.serialization, Play Install Referrer, PubNub, Quantum Metric
 
 ---
 

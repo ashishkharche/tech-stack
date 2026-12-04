@@ -15,10 +15,10 @@
 | Bundle / package id | `com.pinterest` |
 | Latest version | 14.21.0 (analysed 2026-06-19) |
 | Versions tracked | 1 |
-| SDKs in latest version | 35 |
+| SDKs in latest version | 38 |
 | Languages | C/C++ (native), Java, Kotlin |
 | UI | Coil, Glide, Jetpack Compose, Lottie, Material Components |
-| Build | Gradle (inferred) |
+| Build | Android Gradle Plugin 8.13.2, Gradle (inferred) |
 | Minimum OS | API 28, targets API 36 |
 | Devices / ABIs | Android |
 | Capabilities | 12 |
@@ -30,21 +30,22 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/charts/apps/android/pinterest/pinterest-dark.svg"><img alt="SDKs by category" src="../../../../assets/charts/apps/android/pinterest/pinterest-light.svg"></picture>
 
 - **UI and rendering** (6): AndroidSVG, Coil, Glide, Jetpack Compose, Lottie, Material Components
-- **Networking** (5): Cronet, Cronet (Chromium net), Cronet (Google), OkHttp, Retrofit
-- **Analytics** (3): AppsFlyer, Firebase Analytics, Google App Measurement
-- **Firebase** (3): Firebase, Google DataTransport, Google Play services
+- **Networking** (5): Cronet, Cronet (Chromium net), Cronet (Google), OkHttp 4.12.0, Retrofit
+- **Analytics** (4): AppsFlyer, Firebase Analytics 21.2.0, Google App Measurement, Play Install Referrer
+- **Firebase** (3): Firebase, Google DataTransport 3.1.8, Google Play services
 - **Storage** (3): DataStore, Room, SQLDelight
-- **Anti-fraud and integrity** (2): Play Integrity, reCAPTCHA
+- **Ads** (2): Google Ads Mobile SDK, Google Mobile Ads (AdMob)
+- **Anti-fraud and integrity** (2): Play Integrity 1.4.0, reCAPTCHA 18.8.0
 - **Sign-in and auth** (2): Credential Manager, Google Sign-In / Auth
-- **Maps and location** (2): Google Location, Google Maps
+- **Maps and location** (2): Google Location 19.0.0, Google Maps
 - **Reactive and async** (2): Kotlin Coroutines, RxJava
-- **Ads** (1): Google Mobile Ads (AdMob)
 - **AWS** (1): AWS SDK
 - **Crash and performance** (1): Bugsnag
 - **GraphQL** (1): Apollo GraphQL
 - **Media** (1): Media3 (ExoPlayer)
 - **Messaging and push** (1): Firebase Messaging
-- **Payments** (1): Google Play Billing
+- **Payments** (1): Google Play Billing 8.3.0
+- **Serialization** (1): kotlinx.serialization
 
 <details>
 <summary>Capabilities (12)</summary>
@@ -57,7 +58,7 @@ Advertising ID, Approximate location, Camera, Contacts (read), Foreground servic
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
-| 14.21.0 | 2026-06-19 |  | 35 |  | No | No | [14.21.0.json](14.21.0.json) |
+| 14.21.0 | 2026-06-19 |  | 38 |  | No | No | [14.21.0.json](14.21.0.json) |
 
 ---
 

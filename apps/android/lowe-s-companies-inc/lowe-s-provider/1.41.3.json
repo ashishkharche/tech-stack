@@ -21,7 +21,7 @@
     "captured_at": "2026-06-19T04:32:22Z",
     "store_first_seen_at": null,
     "store_updated_at": null,
-    "exported_at": "2026-11-01T19:16:22Z"
+    "exported_at": "2026-12-04T21:11:22Z"
   },
   "source": {
     "kind": "static_binary_analysis",
@@ -36,7 +36,7 @@
     "stale": false
   },
   "stack": {
-    "sdk_count": 15,
+    "sdk_count": 16,
     "languages": [
       "C/C++ (native)",
       "Flutter / Dart",
@@ -47,13 +47,14 @@
       "Material Components"
     ],
     "build_system": [
+      "Android Gradle Plugin 8.9.0",
       "Gradle (inferred)",
       "R8 / ProGuard (name obfuscation detected)"
     ],
     "sdks": [
       {
         "name": "Firebase Analytics",
-        "version": null,
+        "version": "22.4.0",
         "category": "analytics",
         "confidence": "observed"
       },
@@ -65,7 +66,7 @@
       },
       {
         "name": "Firebase Crashlytics",
-        "version": null,
+        "version": "19.4.2",
         "category": "crash_perf",
         "confidence": "observed"
       },
@@ -95,14 +96,20 @@
       },
       {
         "name": "Google Location",
-        "version": null,
+        "version": "21.2.0",
         "category": "maps",
         "confidence": "observed"
       },
       {
         "name": "Google Maps",
-        "version": null,
+        "version": "19.2.0",
         "category": "maps",
+        "confidence": "observed"
+      },
+      {
+        "name": "Kotlin Coroutines",
+        "version": null,
+        "category": "reactive",
         "confidence": "observed"
       },
       {
@@ -119,7 +126,7 @@
       },
       {
         "name": "Google DataTransport",
-        "version": null,
+        "version": "3.3.0",
         "category": "firebase",
         "confidence": "observed"
       },

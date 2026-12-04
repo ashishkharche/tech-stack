@@ -15,10 +15,10 @@
 | Bundle / package id | `tv.pluto.android` |
 | Latest version | 5.66.0-leanback (analysed 2026-06-19) |
 | Versions tracked | 1 |
-| SDKs in latest version | 33 |
+| SDKs in latest version | 38 |
 | Languages | C/C++ (native), Java, Kotlin |
 | UI | Glide, Jetpack Compose, Lottie, Material Components |
-| Build | Gradle (inferred) |
+| Build | Android Gradle Plugin 8.9.2, Gradle (inferred) |
 | Minimum OS | API 21, targets API 35 |
 | Devices / ABIs | Android |
 | Capabilities | 3 |
@@ -29,21 +29,22 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/charts/apps/android/pluto-inc/plutotv-dark.svg"><img alt="SDKs by category" src="../../../../assets/charts/apps/android/pluto-inc/plutotv-light.svg"></picture>
 
-- **Analytics** (5): Adobe Experience Platform, comScore, Firebase Analytics, Google App Measurement, Kochava
-- **Networking** (4): Ktor, OkHttp, Retrofit, Volley
+- **Analytics** (6): Adobe Experience Platform, comScore, Firebase Analytics 22.4.0, Google App Measurement, Kochava, Play Install Referrer
+- **Networking** (4): Ktor, OkHttp 4.12.0, Retrofit, Volley
 - **UI and rendering** (4): Glide, Jetpack Compose, Lottie, Material Components
+- **Ads** (3): Google Ad Manager, Google Mobile Ads (AdMob), Interactive Media Ads
 - **Crash and performance** (3): Datadog, Firebase Crashlytics, Firebase Performance
 - **Firebase** (3): Firebase, Google DataTransport, Google Play services
 - **Storage** (3): DataStore, Okio, Room
-- **Ads** (2): Google Ad Manager, Google Mobile Ads (AdMob)
+- **Media** (2): Google Cast, Media3 (ExoPlayer)
+- **Messaging and push** (2): Braze, Firebase Messaging
 - **Reactive and async** (2): Kotlin Coroutines, RxJava
 - **Sign-in and auth** (1): Google Sign-In / Auth
 - **Logging and diagnostics** (1): LeakCanary
 - **Feature flags** (1): Firebase Remote Config
 - **GraphQL** (1): Apollo GraphQL
-- **Media** (1): Media3 (ExoPlayer)
-- **Messaging and push** (1): Braze
 - **Privacy and consent** (1): OneTrust
+- **Serialization** (1): kotlinx.serialization
 
 <details>
 <summary>Capabilities (3)</summary>
@@ -56,7 +57,7 @@ Advertising ID, Foreground service, Notifications
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
-| 5.66.0-leanback | 2026-06-19 |  | 33 |  | No | No | [5.66.0-leanback.json](5.66.0-leanback.json) |
+| 5.66.0-leanback | 2026-06-19 |  | 38 |  | No | No | [5.66.0-leanback.json](5.66.0-leanback.json) |
 
 ---
 

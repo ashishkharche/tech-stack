@@ -21,7 +21,7 @@
     "captured_at": "2026-06-19T04:33:06Z",
     "store_first_seen_at": null,
     "store_updated_at": null,
-    "exported_at": "2026-11-01T19:16:22Z"
+    "exported_at": "2026-12-04T21:11:22Z"
   },
   "source": {
     "kind": "static_binary_analysis",
@@ -36,7 +36,7 @@
     "stale": false
   },
   "stack": {
-    "sdk_count": 20,
+    "sdk_count": 21,
     "languages": [
       "C/C++ (native)",
       "Java",
@@ -61,7 +61,7 @@
       },
       {
         "name": "Firebase Crashlytics",
-        "version": null,
+        "version": "19.0.4",
         "category": "crash_perf",
         "confidence": "observed"
       },
@@ -171,6 +171,12 @@
         "name": "Firebase Remote Config",
         "version": null,
         "category": "feature_flags",
+        "confidence": "observed"
+      },
+      {
+        "name": "Koin",
+        "version": null,
+        "category": "architecture",
         "confidence": "observed"
       }
     ],

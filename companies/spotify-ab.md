@@ -4,17 +4,17 @@
 
 The company name is the developer name on the store listing.
 
-**1** apps (0 iOS, 1 Android) · **1** versions · **35** distinct SDKs across their latest versions
+**1** apps (0 iOS, 1 Android) · **2** versions · **38** distinct SDKs across their latest versions
 
 <table>
-<tr><td align="center" valign="top" width="16%"><a href="../apps/android/spotify-ab/spotify/README.md"><img src="../assets/icons/android/com.spotify.music.png" width="56" height="56" alt="Spotify icon"></a><br><a href="../apps/android/spotify-ab/spotify/README.md"><sub><b>Spotify</b></sub></a><br><sub>Android · 35 SDKs</sub></td></tr>
+<tr><td align="center" valign="top" width="16%"><a href="../apps/android/spotify-ab/spotify/README.md"><img src="../assets/icons/android/com.spotify.music.png" width="56" height="56" alt="Spotify icon"></a><br><a href="../apps/android/spotify-ab/spotify/README.md"><sub><b>Spotify</b></sub></a><br><sub>Android · 38 SDKs</sub></td></tr>
 </table>
 
 ## Apps
 
 | | App | Platform | Versions | Latest | Analysed | SDKs | Tracked |
 |---|---|---|---|---|---|---|---|
-| <img src="../assets/icons/android/com.spotify.music.png" width="20" height="20" alt="Spotify icon"> | [Spotify: Music and Podcasts](../apps/android/spotify-ab/spotify/README.md) | Android | 1 | 9.1.52.1394 | 2026-06-23 | 35 | No |
+| <img src="../assets/icons/android/com.spotify.music.png" width="20" height="20" alt="Spotify icon"> | [Spotify: Music and Podcasts](../apps/android/spotify-ab/spotify/README.md) | Android | 2 | 9.2.4.2659 | 2026-12-02 | 38 | No |
 
 ## SDKs by category
 

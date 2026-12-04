@@ -15,10 +15,10 @@
 | Bundle / package id | `com.wendys.nutritiontool` |
 | Latest version | 11.53.1 (analysed 2026-06-22) |
 | Versions tracked | 1 |
-| SDKs in latest version | 31 |
+| SDKs in latest version | 39 |
 | Languages | C/C++ (native), Flutter / Dart, Java, Kotlin |
-| UI | Glide, Material Components |
-| Build | Gradle (inferred) |
+| UI | Coil, Glide, Material Components |
+| Build | Android Gradle Plugin 8.9.2, Gradle (inferred) |
 | Minimum OS | API 28, targets API 36 |
 | Devices / ABIs | Android |
 | Capabilities | 10 |
@@ -29,20 +29,22 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/charts/apps/android/wendy-s-int-l-llc/wendy-s-dark.svg"><img alt="SDKs by category" src="../../../../assets/charts/apps/android/wendy-s-int-l-llc/wendy-s-light.svg"></picture>
 
-- **Analytics** (5): Branch, Facebook SDK, Firebase Analytics, Google App Measurement, Medallia
-- **Firebase** (3): Firebase, Google DataTransport, Google Play services
-- **Networking** (3): OkHttp, Retrofit, Volley
+- **Analytics** (9): Adobe Experience Platform, Branch, Facebook SDK, Firebase Analytics 22.5.0, Google App Measurement, Medallia, mParticle, Play Install Referrer, Quantum Metric
+- **UI and rendering** (4): Coil, Glide, Jetpack Compose, Material Components
+- **Firebase** (3): Firebase, Google DataTransport 3.3.0, Google Play services
+- **Networking** (3): OkHttp 3.14.7, Retrofit, Volley
 - **Storage** (3): DataStore, Okio, Room
 - **Sign-in and auth** (2): Facebook Login, Google Sign-In / Auth
-- **Crash and performance** (2): Firebase Crashlytics, Firebase Performance
-- **Maps and location** (2): Google Location, Google Maps
+- **Crash and performance** (2): Firebase Crashlytics 19.4.4, Firebase Performance
+- **Maps and location** (2): Google Location 21.3.0, Google Maps 18.2.0
 - **Messaging and push** (2): Braze, Firebase Messaging
 - **ML and AI** (2): ML Kit, ML Kit (barcode/vision)
-- **UI and rendering** (2): Glide, Material Components
 - **Ads** (1): Google Mobile Ads (AdMob)
 - **Feature flags** (1): Firebase Remote Config
+- **Payments** (1): Braintree
 - **Privacy and consent** (1): OneTrust
 - **Reactive and async** (1): Kotlin Coroutines
+- **Serialization** (1): kotlinx.serialization
 - **Social** (1): Facebook Share
 
 <details>
@@ -56,7 +58,7 @@ Advertising ID, Approximate location, Background location, Biometric auth, Camer
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
-| 11.53.1 | 2026-06-22 |  | 31 |  | No | No | [11.53.1.json](11.53.1.json) |
+| 11.53.1 | 2026-06-22 |  | 39 |  | No | No | [11.53.1.json](11.53.1.json) |
 
 ---
 

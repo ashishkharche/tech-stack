@@ -4,17 +4,17 @@
 
 The company name is the developer name on the store listing.
 
-**1** apps (0 iOS, 1 Android) · **1** versions · **47** distinct SDKs across their latest versions
+**1** apps (0 iOS, 1 Android) · **1** versions · **51** distinct SDKs across their latest versions
 
 <table>
-<tr><td align="center" valign="top" width="16%"><a href="../apps/android/classdojo/classdojo/README.md"><img src="../assets/icons/android/com.classdojo.android.png" width="56" height="56" alt="ClassDojo icon"></a><br><a href="../apps/android/classdojo/classdojo/README.md"><sub><b>ClassDojo</b></sub></a><br><sub>Android · 47 SDKs</sub></td></tr>
+<tr><td align="center" valign="top" width="16%"><a href="../apps/android/classdojo/classdojo/README.md"><img src="../assets/icons/android/com.classdojo.android.png" width="56" height="56" alt="ClassDojo icon"></a><br><a href="../apps/android/classdojo/classdojo/README.md"><sub><b>ClassDojo</b></sub></a><br><sub>Android · 51 SDKs</sub></td></tr>
 </table>
 
 ## Apps
 
 | | App | Platform | Versions | Latest | Analysed | SDKs | Tracked |
 |---|---|---|---|---|---|---|---|
-| <img src="../assets/icons/android/com.classdojo.android.png" width="20" height="20" alt="ClassDojo icon"> | [ClassDojo](../apps/android/classdojo/classdojo/README.md) | Android | 1 | 8.59.0 | 2026-06-19 | 47 | No |
+| <img src="../assets/icons/android/com.classdojo.android.png" width="20" height="20" alt="ClassDojo icon"> | [ClassDojo](../apps/android/classdojo/classdojo/README.md) | Android | 1 | 8.59.0 | 2026-06-19 | 51 | No |
 
 ## SDKs by category
 

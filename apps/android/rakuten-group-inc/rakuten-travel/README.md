@@ -57,12 +57,12 @@ Advertising ID, Approximate location, Biometric auth, Bluetooth, Camera, Fingerp
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
-| 5.14.19 | 2026-11-27 |  | 33 | +0 / −1 | No | No | [5.14.19.json](5.14.19.json) |
-| 5.12.10 | 2026-06-19 |  | 34 |  | No | No | [5.12.10.json](5.12.10.json) |
+| 5.14.19 | 2026-11-27 |  | 33 | +0 / −4 | No | No | [5.14.19.json](5.14.19.json) |
+| 5.12.10 | 2026-06-19 |  | 37 |  | No | No | [5.12.10.json](5.12.10.json) |
 
 ### SDK changes between versions
 
-- 5.12.10 → 5.14.19: removed OpenCV
+- 5.12.10 → 5.14.19: removed kotlinx.serialization, OpenCV, Play Install Referrer, Sentry
 
 ---
 

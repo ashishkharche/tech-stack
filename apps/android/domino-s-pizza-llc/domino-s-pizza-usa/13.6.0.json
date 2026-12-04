@@ -21,7 +21,7 @@
     "captured_at": "2026-06-19T04:32:05Z",
     "store_first_seen_at": null,
     "store_updated_at": null,
-    "exported_at": "2026-11-12T00:31:40Z"
+    "exported_at": "2026-12-04T21:11:22Z"
   },
   "source": {
     "kind": "static_binary_analysis",
@@ -36,7 +36,7 @@
     "stale": false
   },
   "stack": {
-    "sdk_count": 35,
+    "sdk_count": 38,
     "languages": [
       "C/C++ (native)",
       "Java",
@@ -50,6 +50,7 @@
       "Material Components"
     ],
     "build_system": [
+      "Android Gradle Plugin 8.13.0",
       "Gradle (inferred)"
     ],
     "sdks": [
@@ -67,12 +68,18 @@
       },
       {
         "name": "Firebase Analytics",
-        "version": null,
+        "version": "23.0.0",
         "category": "analytics",
         "confidence": "observed"
       },
       {
         "name": "Google App Measurement",
+        "version": null,
+        "category": "analytics",
+        "confidence": "observed"
+      },
+      {
+        "name": "Play Install Referrer",
         "version": null,
         "category": "analytics",
         "confidence": "observed"
@@ -85,7 +92,7 @@
       },
       {
         "name": "Firebase Crashlytics",
-        "version": null,
+        "version": "20.0.3",
         "category": "crash_perf",
         "confidence": "observed"
       },
@@ -109,7 +116,7 @@
       },
       {
         "name": "OkHttp",
-        "version": null,
+        "version": "1.66.0",
         "category": "networking",
         "confidence": "observed"
       },
@@ -139,13 +146,13 @@
       },
       {
         "name": "Google Location",
-        "version": null,
+        "version": "21.3.0",
         "category": "maps",
         "confidence": "observed"
       },
       {
         "name": "Google Maps",
-        "version": null,
+        "version": "19.2.0",
         "category": "maps",
         "confidence": "observed"
       },
@@ -180,6 +187,12 @@
         "confidence": "observed"
       },
       {
+        "name": "kotlinx.serialization",
+        "version": null,
+        "category": "serialization",
+        "confidence": "observed"
+      },
+      {
         "name": "Firebase",
         "version": null,
         "category": "firebase",
@@ -187,7 +200,7 @@
       },
       {
         "name": "Google DataTransport",
-        "version": null,
+        "version": "3.3.0",
         "category": "firebase",
         "confidence": "observed"
       },
@@ -235,13 +248,13 @@
       },
       {
         "name": "Play Integrity",
-        "version": null,
+        "version": "1.4.0",
         "category": "anti_fraud",
         "confidence": "observed"
       },
       {
         "name": "reCAPTCHA",
-        "version": null,
+        "version": "18.7.1",
         "category": "anti_fraud",
         "confidence": "observed"
       },
@@ -261,6 +274,12 @@
         "name": "Chucker",
         "version": null,
         "category": "debugging",
+        "confidence": "observed"
+      },
+      {
+        "name": "Koin",
+        "version": null,
+        "category": "architecture",
         "confidence": "observed"
       }
     ],

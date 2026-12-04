@@ -15,10 +15,10 @@
 | Bundle / package id | `com.advitaortho.chime` |
 | Latest version | 1.0.810 (analysed 2026-06-23) |
 | Versions tracked | 1 |
-| SDKs in latest version | 24 |
+| SDKs in latest version | 25 |
 | Languages | C/C++ (native), Java, Kotlin, React Native / JavaScript |
 | UI | Fresco, Glide, Lottie, Material Components |
-| Build | Gradle (inferred) |
+| Build | Android Gradle Plugin 8.2.1, Gradle (inferred) |
 | Minimum OS | API 24, targets API 35 |
 | Devices / ABIs | Android |
 | Capabilities | 11 |
@@ -29,11 +29,11 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/charts/apps/android/advita-ortho-llc/chime-dark.svg"><img alt="SDKs by category" src="../../../../assets/charts/apps/android/advita-ortho-llc/chime-light.svg"></picture>
 
-- **UI and rendering** (6): Fresco, Glide, Lottie, Material Components, React Native Reanimated, react-native-svg
+- **UI and rendering** (7): Fresco, Glide, Lottie, Material Components, React Native Reanimated, react-native-svg, Yoga
 - **Analytics** (3): Amplitude, Branch, Firebase Analytics
 - **Firebase** (3): Firebase, Google DataTransport, Google Play services
 - **ML and AI** (2): ML Kit, ML Kit (barcode/vision)
-- **Networking** (2): OkHttp, TanStack Query
+- **Networking** (2): OkHttp 4.9.2, TanStack Query
 - **Storage** (2): DataStore, Okio
 - **Architecture** (1): Redux
 - **Sign-in and auth** (1): Google Sign-In / Auth
@@ -53,7 +53,7 @@ Biometric auth, Camera, Draw over other apps, Fingerprint auth, Media: audio, Me
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
-| 1.0.810 | 2026-06-23 |  | 24 |  | No | No | [1.0.810.json](1.0.810.json) |
+| 1.0.810 | 2026-06-23 |  | 25 |  | No | No | [1.0.810.json](1.0.810.json) |
 
 ## Model-written summary
 

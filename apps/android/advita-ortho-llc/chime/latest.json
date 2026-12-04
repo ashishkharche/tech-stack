@@ -21,7 +21,7 @@
     "captured_at": "2026-06-23T04:30:36Z",
     "store_first_seen_at": "2026-06-09T00:09:42Z",
     "store_updated_at": null,
-    "exported_at": "2026-11-01T19:16:22Z"
+    "exported_at": "2026-12-04T21:11:22Z"
   },
   "source": {
     "kind": "static_binary_analysis",
@@ -36,7 +36,7 @@
     "stale": false
   },
   "stack": {
-    "sdk_count": 24,
+    "sdk_count": 25,
     "languages": [
       "C/C++ (native)",
       "Java",
@@ -51,6 +51,7 @@
       "Material Components"
     ],
     "build_system": [
+      "Android Gradle Plugin 8.2.1",
       "Gradle (inferred)"
     ],
     "sdks": [
@@ -80,7 +81,7 @@
       },
       {
         "name": "OkHttp",
-        "version": null,
+        "version": "4.9.2",
         "category": "networking",
         "confidence": "observed"
       },
@@ -185,6 +186,12 @@
         "version": null,
         "category": "rendering",
         "confidence": "inferred"
+      },
+      {
+        "name": "Yoga",
+        "version": null,
+        "category": "rendering",
+        "confidence": "observed"
       },
       {
         "name": "WebRTC",

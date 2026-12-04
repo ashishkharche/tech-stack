@@ -26,19 +26,19 @@
 <text x="158.17999999999995" y="174" font-size="13" text-anchor="end" fill="#090A0B">Reactive and async</text>
 <rect x="170.2" y="164" width="34.8" height="14" rx="3" fill="#090A0B"/>
 <text x="212.9" y="174" font-size="13" fill="#4D5755">8</text>
-<text x="158.17999999999995" y="196" font-size="13" text-anchor="end" fill="#090A0B">Ads</text>
-<rect x="170.2" y="186" width="26.1" height="14" rx="3" fill="#090A0B"/>
-<text x="204.3" y="196" font-size="13" fill="#4D5755">6</text>
-<text x="158.17999999999995" y="218" font-size="13" text-anchor="end" fill="#090A0B">Analytics</text>
+<text x="158.17999999999995" y="196" font-size="13" text-anchor="end" fill="#090A0B">Storage</text>
+<rect x="170.2" y="186" width="30.4" height="14" rx="3" fill="#090A0B"/>
+<text x="208.6" y="196" font-size="13" fill="#4D5755">7</text>
+<text x="158.17999999999995" y="218" font-size="13" text-anchor="end" fill="#090A0B">Ads</text>
 <rect x="170.2" y="208" width="26.1" height="14" rx="3" fill="#090A0B"/>
 <text x="204.3" y="218" font-size="13" fill="#4D5755">6</text>
-<text x="158.17999999999995" y="240" font-size="13" text-anchor="end" fill="#090A0B">Sign-in and auth</text>
-<rect x="170.2" y="230" width="21.7" height="14" rx="3" fill="#090A0B"/>
-<text x="199.9" y="240" font-size="13" fill="#4D5755">5</text>
-<text x="158.17999999999995" y="262" font-size="13" text-anchor="end" fill="#090A0B">ML and AI</text>
+<text x="158.17999999999995" y="240" font-size="13" text-anchor="end" fill="#090A0B">Analytics</text>
+<rect x="170.2" y="230" width="26.1" height="14" rx="3" fill="#090A0B"/>
+<text x="204.3" y="240" font-size="13" fill="#4D5755">6</text>
+<text x="158.17999999999995" y="262" font-size="13" text-anchor="end" fill="#090A0B">Sign-in and auth</text>
 <rect x="170.2" y="252" width="21.7" height="14" rx="3" fill="#090A0B"/>
 <text x="199.9" y="262" font-size="13" fill="#4D5755">5</text>
-<text x="158.17999999999995" y="284" font-size="13" text-anchor="end" fill="#090A0B">Storage</text>
+<text x="158.17999999999995" y="284" font-size="13" text-anchor="end" fill="#090A0B">ML and AI</text>
 <rect x="170.2" y="274" width="21.7" height="14" rx="3" fill="#090A0B"/>
 <text x="199.9" y="284" font-size="13" fill="#4D5755">5</text>
 <text x="158.17999999999995" y="306" font-size="13" text-anchor="end" fill="#090A0B">Anti-fraud and integrity</text>
@@ -48,19 +48,19 @@
 <rect x="170.2" y="318" width="17.4" height="14" rx="3" fill="#090A0B"/>
 <text x="195.6" y="328" font-size="13" fill="#4D5755">4</text>
 <text x="158.17999999999995" y="350" font-size="13" text-anchor="end" fill="#090A0B">Voice</text>
-<rect x="170.2" y="340" width="13.0" height="14" rx="3" fill="#090A0B"/>
-<text x="191.2" y="350" font-size="13" fill="#4D5755">3</text>
-<text x="158.17999999999995" y="372" font-size="13" text-anchor="end" fill="#090A0B">Feature flags</text>
-<rect x="170.2" y="362" width="8.7" height="14" rx="3" fill="#090A0B"/>
-<text x="186.9" y="372" font-size="13" fill="#4D5755">2</text>
-<text x="158.17999999999995" y="394" font-size="13" text-anchor="end" fill="#090A0B">Media</text>
+<rect x="170.2" y="340" width="17.4" height="14" rx="3" fill="#090A0B"/>
+<text x="195.6" y="350" font-size="13" fill="#4D5755">4</text>
+<text x="158.17999999999995" y="372" font-size="13" text-anchor="end" fill="#090A0B">Serialization</text>
+<rect x="170.2" y="362" width="13.0" height="14" rx="3" fill="#090A0B"/>
+<text x="191.2" y="372" font-size="13" fill="#4D5755">3</text>
+<text x="158.17999999999995" y="394" font-size="13" text-anchor="end" fill="#090A0B">Feature flags</text>
 <rect x="170.2" y="384" width="8.7" height="14" rx="3" fill="#090A0B"/>
 <text x="186.9" y="394" font-size="13" fill="#4D5755">2</text>
-<text x="158.17999999999995" y="416" font-size="13" text-anchor="end" fill="#090A0B">Telephony</text>
+<text x="158.17999999999995" y="416" font-size="13" text-anchor="end" fill="#090A0B">Media</text>
 <rect x="170.2" y="406" width="8.7" height="14" rx="3" fill="#090A0B"/>
 <text x="186.9" y="416" font-size="13" fill="#4D5755">2</text>
-<text x="158.17999999999995" y="438" font-size="13" text-anchor="end" fill="#090A0B">Serialization</text>
-<rect x="170.2" y="428" width="4.3" height="14" rx="3" fill="#090A0B"/>
-<text x="182.5" y="438" font-size="13" fill="#4D5755">1</text>
+<text x="158.17999999999995" y="438" font-size="13" text-anchor="end" fill="#090A0B">Telephony</text>
+<rect x="170.2" y="428" width="8.7" height="14" rx="3" fill="#090A0B"/>
+<text x="186.9" y="438" font-size="13" fill="#4D5755">2</text>
 </g>
 </svg>

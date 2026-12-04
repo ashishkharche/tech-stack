@@ -13,13 +13,13 @@
 | Company | [Spotify](../../../../companies/spotify.md) |
 | Store id | `324684580` |
 | Bundle / package id | `com.spotify.client` |
-| Latest version | 9.1.92 (analysed 2026-10-23) |
-| Versions tracked | 2 |
-| SDKs in latest version | 22 |
+| Latest version | 9.2.4 (analysed 2026-12-02) |
+| Versions tracked | 3 |
+| SDKs in latest version | 21 |
 | Languages | C/C++, Objective-C, Swift |
 | UI | Lottie (animations), SwiftUI, UIKit |
 | Build | Swift Package Manager (SwiftPM) |
-| Minimum OS | iOS 16.1 (built with Xcode 27.0, SDK iphoneos27.0) |
+| Minimum OS | iOS 16.1 (built with Xcode 27.1, SDK iphoneos27.1) |
 | Devices / ABIs | iPhone, iPad |
 | Localisations | 74 |
 | Capabilities | 18 |
@@ -30,11 +30,11 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/charts/apps/ios/spotify/spotify-dark.svg"><img alt="SDKs by category" src="../../../../assets/charts/apps/ios/spotify/spotify-light.svg"></picture>
 
-- **Firebase** (9): FBLPromises 2.4.0, FirebaseCore 10.22.0, FirebaseCoreInternal 10.22.0, FirebaseInstallations 10.22.0, GoogleDataTransport 9.4.0, GoogleUtilities 7.13.0, leveldb, nanopb 2.30910.0, Promises 2.4.0
+- **Firebase** (8): FBLPromises 2.4.1, FirebaseCore 13.0.0, FirebaseCoreInternal 13.0.0, FirebaseInstallations 13.0.0, GoogleDataTransport 10.1.1, GoogleUtilities 8.1.4, leveldb, nanopb 3.30910.0
 - **Sign-in and auth** (5): AppAuth 1.7.3, FBSDKLoginKit, GoogleSignIn 7.1.0, GTMAppAuth 4.1.1, GTMSessionFetcher 3.3.2
 - **Analytics** (2): Branch, Facebook SDK
 - **Other** (2): BMWAppKitIdentities, MetaSmartGlassesKit 1.0
-- **Crash and performance** (1): FirebaseCrashlytics 10.22.0
+- **Crash and performance** (1): FirebaseCrashlytics 13.0.0
 - **Media** (1): GoogleCast
 - **UI and rendering** (1): RiveRuntime 6.27.0
 - **Serialization** (1): Protobuf
@@ -57,11 +57,13 @@ App Groups, Associated Domains (Universal Links), Background App Refresh, Backgr
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
+| 9.2.4 | 2026-12-02 |  | 21 | +0 / −1 | Yes | Yes | [9.2.4.json](9.2.4.json) |
 | 9.1.92 | 2026-10-23 | 2026-10-19 | 22 | +1 / −2 | Yes | Yes | [9.1.92.json](9.1.92.json) |
 | 9.1.48 | 2026-06-23 |  | 23 |  | Yes | Yes | [9.1.48.json](9.1.48.json) |
 
 ### SDK changes between versions
 
+- 9.1.92 → 9.2.4: removed Promises
 - 9.1.48 → 9.1.92: added RiveRuntime; removed Lottie, SPTPersistentCache
 
 ---

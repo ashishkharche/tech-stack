@@ -58,12 +58,12 @@ Advertising ID, Approximate location, Foreground service, Microphone, Notificati
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
-| 5.116.0 | 2026-11-19 | 2026-10-31 | 37 | +1 / −0 | No | No | [5.116.0.json](5.116.0.json) |
-| 5.107.0 | 2026-06-25 |  | 36 |  | No | No | [5.107.0.json](5.107.0.json) |
+| 5.116.0 | 2026-11-19 | 2026-10-31 | 37 | +1 / −4 | No | No | [5.116.0.json](5.116.0.json) |
+| 5.107.0 | 2026-06-25 |  | 40 |  | No | No | [5.107.0.json](5.107.0.json) |
 
 ### SDK changes between versions
 
-- 5.107.0 → 5.116.0: added DataStore
+- 5.107.0 → 5.116.0: added DataStore; removed Koin, kotlinx.serialization, Play Install Referrer, PubNub
 
 ---
 

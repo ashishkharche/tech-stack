@@ -15,10 +15,10 @@
 | Bundle / package id | `io.poshwatch.mobile` |
 | Latest version | 2.7.1 (analysed 2026-06-19) |
 | Versions tracked | 1 |
-| SDKs in latest version | 19 |
+| SDKs in latest version | 21 |
 | Languages | C/C++ (native), Flutter / Dart, Java, Kotlin |
 | UI | Coil, Jetpack Compose |
-| Build | Gradle (inferred), R8 / ProGuard (name obfuscation detected) |
+| Build | Android Gradle Plugin 8.1.1, Gradle (inferred), R8 / ProGuard (name obfuscation detected) |
 | Minimum OS | API 24, targets API 36 |
 | Devices / ABIs | Android |
 | Capabilities | 2 |
@@ -29,16 +29,18 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/charts/apps/android/cosmic-kettle-software-ou/poshmark-bot-dark.svg"><img alt="SDKs by category" src="../../../../assets/charts/apps/android/cosmic-kettle-software-ou/poshmark-bot-light.svg"></picture>
 
-- **Sign-in and auth** (3): Credential Manager, Firebase Auth, Google Sign-In / Auth
-- **Firebase** (3): Firebase, Google DataTransport, Google Play services
-- **Anti-fraud and integrity** (2): Play Integrity, reCAPTCHA
+- **Sign-in and auth** (3): Credential Manager, Firebase Auth 23.2.0, Google Sign-In / Auth
+- **Firebase** (3): Firebase, Google DataTransport 3.1.8, Google Play services
+- **Anti-fraud and integrity** (2): Play Integrity 1.3.0, reCAPTCHA 18.6.1
 - **Crash and performance** (2): Sentry, Sentry (native)
-- **Payments** (2): Google Play Billing, RevenueCat
+- **Payments** (2): Google Play Billing 7.1.1, RevenueCat
 - **UI and rendering** (2): Coil, Jetpack Compose
 - **Feature flags** (1): Firebase Remote Config
-- **Maps and location** (1): Google Location
+- **Maps and location** (1): Google Location 19.0.0
 - **Media** (1): Media3 (ExoPlayer)
-- **Networking** (1): OkHttp
+- **Networking** (1): OkHttp 4.11.0
+- **Reactive and async** (1): Kotlin Coroutines
+- **Serialization** (1): kotlinx.serialization
 - **Storage** (1): DataStore
 
 <details>
@@ -52,7 +54,7 @@ Camera, Notifications
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
-| 2.7.1 | 2026-06-19 |  | 19 |  | Yes | No | [2.7.1.json](2.7.1.json) |
+| 2.7.1 | 2026-06-19 |  | 21 |  | Yes | No | [2.7.1.json](2.7.1.json) |
 
 ---
 

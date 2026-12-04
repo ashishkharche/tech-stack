@@ -15,10 +15,10 @@
 | Bundle / package id | `me.karmalab.talk` |
 | Latest version | 0.9.8.0 (analysed 2026-06-19) |
 | Versions tracked | 1 |
-| SDKs in latest version | 26 |
+| SDKs in latest version | 28 |
 | Languages | C/C++ (native), Java, Kotlin |
 | UI | Glide, Lottie, Material Components, Picasso |
-| Build | Gradle (inferred), R8 / ProGuard (name obfuscation detected) |
+| Build | Android Gradle Plugin 8.10.1, Gradle (inferred), R8 / ProGuard (name obfuscation detected) |
 | Minimum OS | API 23, targets API 35 |
 | Devices / ABIs | Android |
 | Capabilities | 15 |
@@ -29,13 +29,14 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/charts/apps/android/karmalab-inc/karma-secure-messenger-dark.svg"><img alt="SDKs by category" src="../../../../assets/charts/apps/android/karmalab-inc/karma-secure-messenger-light.svg"></picture>
 
+- **Networking** (4): Cronet, OkHttp 4.9.1, Retrofit, Volley
 - **UI and rendering** (4): Glide, Lottie, Material Components, Picasso
 - **Storage** (4): DataStore, greenDAO, Room, SQLCipher
 - **Firebase** (3): Firebase, Google DataTransport, Google Play services
-- **Networking** (3): OkHttp, Retrofit, Volley
-- **Analytics** (2): Firebase Analytics, Google App Measurement
+- **Analytics** (2): Firebase Analytics 21.2.0, Google App Measurement
 - **Media** (2): ExoPlayer, FFmpeg
 - **Reactive and async** (2): Kotlin Coroutines, RxJava
+- **Architecture** (1): Koin
 - **Sign-in and auth** (1): Google Sign-In / Auth
 - **Crash and performance** (1): Firebase Crashlytics
 - **Maps and location** (1): Google Maps
@@ -54,7 +55,7 @@ Advertising ID, Bluetooth, Camera, Contacts (read), Contacts (write), Draw over 
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
-| 0.9.8.0 | 2026-06-19 |  | 26 |  | Yes | No | [0.9.8.0.json](0.9.8.0.json) |
+| 0.9.8.0 | 2026-06-19 |  | 28 |  | Yes | No | [0.9.8.0.json](0.9.8.0.json) |
 
 ---
 

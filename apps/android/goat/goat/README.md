@@ -57,8 +57,12 @@ Advertising ID, Approximate location, Camera, Foreground service, NFC, Notificat
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
-| 2.14.2 | 2026-11-05 | 2026-10-05 | 34 | +0 / −0 | No | No | [2.14.2.json](2.14.2.json) |
-| 2.11.0 | 2026-06-19 |  | 34 |  | No | No | [2.11.0.json](2.11.0.json) |
+| 2.14.2 | 2026-11-05 | 2026-10-05 | 34 | +0 / −10 | No | No | [2.14.2.json](2.14.2.json) |
+| 2.11.0 | 2026-06-19 |  | 44 |  | No | No | [2.11.0.json](2.11.0.json) |
+
+### SDK changes between versions
+
+- 2.11.0 → 2.14.2: removed Algolia, ARCore, Compose Multiplatform, Filament, Google Play Billing, kotlinx.serialization, mParticle, Play Install Referrer, PubNub, Snap Creative Kit
 
 ---
 

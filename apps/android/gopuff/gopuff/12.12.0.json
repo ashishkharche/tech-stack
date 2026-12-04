@@ -21,7 +21,7 @@
     "captured_at": "2026-06-30T16:09:12Z",
     "store_first_seen_at": null,
     "store_updated_at": null,
-    "exported_at": "2026-11-12T00:31:40Z"
+    "exported_at": "2026-12-04T21:11:22Z"
   },
   "source": {
     "kind": "static_binary_analysis",
@@ -36,7 +36,7 @@
     "stale": false
   },
   "stack": {
-    "sdk_count": 46,
+    "sdk_count": 51,
     "languages": [
       "C/C++ (native)",
       "Java",
@@ -52,6 +52,7 @@
       "Material Components"
     ],
     "build_system": [
+      "Android Gradle Plugin 8.13.0",
       "Gradle (inferred)",
       "R8 / ProGuard (name obfuscation detected)"
     ],
@@ -82,12 +83,18 @@
       },
       {
         "name": "Firebase Analytics",
-        "version": null,
+        "version": "23.0.0",
         "category": "analytics",
         "confidence": "observed"
       },
       {
         "name": "Google App Measurement",
+        "version": null,
+        "category": "analytics",
+        "confidence": "observed"
+      },
+      {
+        "name": "Play Install Referrer",
         "version": null,
         "category": "analytics",
         "confidence": "observed"
@@ -129,6 +136,12 @@
         "confidence": "observed"
       },
       {
+        "name": "Google Play Billing",
+        "version": null,
+        "category": "payments",
+        "confidence": "observed"
+      },
+      {
         "name": "Stripe",
         "version": null,
         "category": "payments",
@@ -160,7 +173,7 @@
       },
       {
         "name": "OkHttp",
-        "version": null,
+        "version": "4.12.0",
         "category": "networking",
         "confidence": "observed"
       },
@@ -178,13 +191,13 @@
       },
       {
         "name": "Google Location",
-        "version": null,
+        "version": "21.3.0",
         "category": "maps",
         "confidence": "observed"
       },
       {
         "name": "Google Maps",
-        "version": null,
+        "version": "19.1.0",
         "category": "maps",
         "confidence": "observed"
       },
@@ -237,6 +250,12 @@
         "confidence": "observed"
       },
       {
+        "name": "kotlinx.serialization",
+        "version": null,
+        "category": "serialization",
+        "confidence": "observed"
+      },
+      {
         "name": "Firebase",
         "version": null,
         "category": "firebase",
@@ -265,6 +284,12 @@
         "version": null,
         "category": "rendering",
         "confidence": "inferred"
+      },
+      {
+        "name": "FrameAnimation",
+        "version": null,
+        "category": "rendering",
+        "confidence": "observed"
       },
       {
         "name": "Fresco",
@@ -309,6 +334,12 @@
         "confidence": "inferred"
       },
       {
+        "name": "Yoga",
+        "version": null,
+        "category": "rendering",
+        "confidence": "observed"
+      },
+      {
         "name": "Facebook Share",
         "version": null,
         "category": "social",
@@ -316,7 +347,7 @@
       },
       {
         "name": "Play Integrity",
-        "version": null,
+        "version": "1.6.0",
         "category": "anti_fraud",
         "confidence": "observed"
       },

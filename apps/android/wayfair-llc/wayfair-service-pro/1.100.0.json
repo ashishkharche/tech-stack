@@ -21,7 +21,7 @@
     "captured_at": "2026-06-19T04:33:04Z",
     "store_first_seen_at": null,
     "store_updated_at": null,
-    "exported_at": "2026-11-01T19:16:22Z"
+    "exported_at": "2026-12-04T21:11:22Z"
   },
   "source": {
     "kind": "static_binary_analysis",
@@ -36,7 +36,7 @@
     "stale": false
   },
   "stack": {
-    "sdk_count": 26,
+    "sdk_count": 28,
     "languages": [
       "C/C++ (native)",
       "Java",
@@ -50,13 +50,14 @@
       "Material Components"
     ],
     "build_system": [
+      "Android Gradle Plugin 8.1.1",
       "Gradle (inferred)",
       "R8 / ProGuard (name obfuscation detected)"
     ],
     "sdks": [
       {
         "name": "Firebase Analytics",
-        "version": null,
+        "version": "21.2.0",
         "category": "analytics",
         "confidence": "observed"
       },
@@ -80,13 +81,13 @@
       },
       {
         "name": "Firebase Crashlytics",
-        "version": null,
+        "version": "18.3.1",
         "category": "crash_perf",
         "confidence": "observed"
       },
       {
         "name": "Firebase Performance",
-        "version": null,
+        "version": "20.2.0",
         "category": "crash_perf",
         "confidence": "observed"
       },
@@ -104,7 +105,7 @@
       },
       {
         "name": "OkHttp",
-        "version": null,
+        "version": "4.11.0",
         "category": "networking",
         "confidence": "observed"
       },
@@ -128,7 +129,7 @@
       },
       {
         "name": "Google Maps",
-        "version": null,
+        "version": "18.1.0",
         "category": "maps",
         "confidence": "observed"
       },
@@ -151,7 +152,19 @@
         "confidence": "observed"
       },
       {
+        "name": "Okio",
+        "version": null,
+        "category": "storage",
+        "confidence": "observed"
+      },
+      {
         "name": "Room",
+        "version": null,
+        "category": "storage",
+        "confidence": "observed"
+      },
+      {
+        "name": "SQLDelight",
         "version": null,
         "category": "storage",
         "confidence": "observed"
@@ -164,7 +177,7 @@
       },
       {
         "name": "Google DataTransport",
-        "version": null,
+        "version": "3.1.8",
         "category": "firebase",
         "confidence": "observed"
       },

@@ -15,10 +15,10 @@
 | Bundle / package id | `deezer.android.app` |
 | Latest version | 1.0.1.1 (analysed 2026-06-19) |
 | Versions tracked | 1 |
-| SDKs in latest version | 22 |
+| SDKs in latest version | 24 |
 | Languages | C/C++ (native), Java, Kotlin |
 | UI | Coil, Glide, Jetpack Compose, Lottie, Material Components |
-| Build | Gradle (inferred), R8 / ProGuard (name obfuscation detected) |
+| Build | Android Gradle Plugin 8.13.1, Gradle (inferred), R8 / ProGuard (name obfuscation detected) |
 | Minimum OS | API 23, targets API 35 |
 | Devices / ABIs | Android |
 | Capabilities | 3 |
@@ -30,14 +30,15 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/charts/apps/android/deezer-music/deezer-dark.svg"><img alt="SDKs by category" src="../../../../assets/charts/apps/android/deezer-music/deezer-light.svg"></picture>
 
 - **UI and rendering** (6): AndroidSVG, Coil, Glide, Jetpack Compose, Lottie, Material Components
-- **Firebase** (3): Firebase, Google DataTransport, Google Play services
-- **Storage** (3): DataStore, Room, SQLDelight
-- **Analytics** (2): Firebase Analytics, Google App Measurement
+- **Storage** (4): DataStore, Okio, Room, SQLDelight
+- **Firebase** (3): Firebase, Google DataTransport 3.3.0, Google Play services
+- **Analytics** (2): Firebase Analytics 22.4.0, Google App Measurement
 - **Media** (2): FFmpeg, Media3 (ExoPlayer)
-- **Networking** (2): Ktor, OkHttp
+- **Networking** (2): Ktor, OkHttp 4.12.0
 - **Reactive and async** (2): Kotlin Coroutines, RxJava
-- **Crash and performance** (1): Firebase Crashlytics
+- **Crash and performance** (1): Firebase Crashlytics 19.4.4
 - **GraphQL** (1): Apollo GraphQL
+- **Serialization** (1): kotlinx.serialization
 
 <details>
 <summary>Capabilities (3)</summary>
@@ -50,7 +51,7 @@ Advertising ID, Foreground service, Foreground service: media playback
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
-| 1.0.1.1 | 2026-06-19 |  | 22 |  | Yes | No | [1.0.1.1.json](1.0.1.1.json) |
+| 1.0.1.1 | 2026-06-19 |  | 24 |  | Yes | No | [1.0.1.1.json](1.0.1.1.json) |
 
 ---
 

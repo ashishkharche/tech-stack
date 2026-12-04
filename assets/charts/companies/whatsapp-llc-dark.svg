@@ -39,7 +39,7 @@
 <rect x="170.2" y="252" width="80.0" height="14" rx="3" fill="#F1F6F3"/>
 <text x="258.1" y="262" font-size="13" fill="#A9B2BC">2</text>
 <text x="158.17999999999995" y="284" font-size="13" text-anchor="end" fill="#F1F6F3">Voice</text>
-<rect x="170.2" y="274" width="80.0" height="14" rx="3" fill="#F1F6F3"/>
-<text x="258.1" y="284" font-size="13" fill="#A9B2BC">2</text>
+<rect x="170.2" y="274" width="40.0" height="14" rx="3" fill="#F1F6F3"/>
+<text x="218.2" y="284" font-size="13" fill="#A9B2BC">1</text>
 </g>
 </svg>

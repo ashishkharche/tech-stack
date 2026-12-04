@@ -15,7 +15,7 @@
 | Bundle / package id | `com.ubercab` |
 | Latest version | 4.634.10003 (analysed 2026-06-19) |
 | Versions tracked | 1 |
-| SDKs in latest version | 38 |
+| SDKs in latest version | 41 |
 | Languages | C/C++ (native), Java, Kotlin |
 | UI | Coil, Glide, Jetpack Compose, Lottie, Material Components, Picasso |
 | Build | Gradle (inferred) |
@@ -30,22 +30,24 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/charts/apps/android/uber-technologies-inc/uber-dark.svg"><img alt="SDKs by category" src="../../../../assets/charts/apps/android/uber-technologies-inc/uber-light.svg"></picture>
 
 - **UI and rendering** (6): Coil, Glide, Jetpack Compose, Lottie, Material Components, Picasso
-- **Networking** (5): Cronet, Cronet (Chromium net), Cronet (Google), OkHttp, Retrofit
-- **Crash and performance** (4): Crashlytics, Firebase Crashlytics, Firebase Performance, OpenTelemetry
+- **Networking** (5): Cronet, Cronet (Chromium net), Cronet (Google), OkHttp 4.11.0, Retrofit
+- **Crash and performance** (4): Crashlytics, Firebase Crashlytics 19.2.0, Firebase Performance, OpenTelemetry
 - **Firebase** (3): Firebase, Google DataTransport, Google Play services
 - **ML and AI** (3): ML Kit (barcode/vision), TensorFlow, TensorFlow Lite
-- **Analytics** (2): Firebase Analytics, Google App Measurement
+- **Analytics** (2): Firebase Analytics 22.3.0, Google App Measurement
 - **Sign-in and auth** (2): Credential Manager, Google Sign-In / Auth
-- **Maps and location** (2): Google Location, Google Maps
+- **Maps and location** (2): Google Location 21.2.0, Google Maps 19.2.0
 - **Payments** (2): Adyen, Braintree
 - **Reactive and async** (2): Kotlin Coroutines, RxJava
+- **Storage** (2): DataStore, Room
 - **Ads** (1): Google Mobile Ads (AdMob)
-- **Anti-fraud and integrity** (1): Play Integrity
+- **Anti-fraud and integrity** (1): Play Integrity 1.4.0
 - **Feature flags** (1): Firebase Remote Config
 - **Media** (1): Media3 (ExoPlayer)
 - **Messaging and push** (1): Firebase Messaging
-- **Storage** (1): Room
+- **Serialization** (1): kotlinx.serialization
 - **Telephony** (1): libphonenumber
+- **Voice** (1): Twilio
 
 <details>
 <summary>Capabilities (18)</summary>
@@ -58,7 +60,7 @@ Advertising ID, Approximate location, Biometric auth, Bluetooth, Bluetooth (conn
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
-| 4.634.10003 | 2026-06-19 |  | 38 |  | No | No | [4.634.10003.json](4.634.10003.json) |
+| 4.634.10003 | 2026-06-19 |  | 41 |  | No | No | [4.634.10003.json](4.634.10003.json) |
 
 ---
 

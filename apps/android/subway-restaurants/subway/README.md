@@ -59,12 +59,12 @@ Advertising ID, Approximate location, Biometric auth, Camera, Draw over other ap
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
-| 103.1.1 | 2026-11-29 |  | 38 | +1 / −3 | No | No | [103.1.1.json](103.1.1.json) |
-| 101.4.4 | 2026-06-22 |  | 40 |  | No | No | [101.4.4.json](101.4.4.json) |
+| 103.1.1 | 2026-11-29 |  | 38 | +1 / −11 | No | No | [103.1.1.json](103.1.1.json) |
+| 101.4.4 | 2026-06-22 |  | 48 |  | No | No | [101.4.4.json](101.4.4.json) |
 
 ### SDK changes between versions
 
-- 101.4.4 → 103.1.1: added Play Integrity; removed Adyen, Apollo GraphQL, ML Kit (barcode/vision)
+- 101.4.4 → 103.1.1: added Play Integrity; removed Adyen, Apollo GraphQL, Coil, FrameAnimation, Google Play Billing, Koin, kotlinx.serialization, ML Kit (barcode/vision), Play Install Referrer, Quantum Metric, Yoga
 
 ---
 

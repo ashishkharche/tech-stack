@@ -59,12 +59,12 @@ Advertising ID, Approximate location, Biometric auth, Camera, Fingerprint auth, 
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
-| 26.72.5 | 2026-11-04 |  | 42 | +0 / −1 | No | No | [26.72.5.json](26.72.5.json) |
-| 26.44.2 | 2026-06-19 |  | 43 |  | No | No | [26.44.2.json](26.44.2.json) |
+| 26.72.5 | 2026-11-04 |  | 42 | +0 / −5 | No | No | [26.72.5.json](26.72.5.json) |
+| 26.44.2 | 2026-06-19 |  | 47 |  | No | No | [26.44.2.json](26.44.2.json) |
 
 ### SDK changes between versions
 
-- 26.44.2 → 26.72.5: removed Adobe Experience Platform
+- 26.44.2 → 26.72.5: removed Adobe Experience Platform, Compose Multiplatform, kotlinx.serialization, mParticle, Play Install Referrer
 
 ---
 

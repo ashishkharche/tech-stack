@@ -59,12 +59,12 @@ Advertising ID, Approximate location, Biometric auth, Calendar (write), Camera, 
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
-| 26.11.50 | 2026-11-27 |  | 41 | +4 / −0 | No | No | [26.11.50.json](26.11.50.json) |
-| 26.6.20 | 2026-06-19 |  | 37 |  | No | No | [26.6.20.json](26.6.20.json) |
+| 26.11.50 | 2026-11-27 |  | 41 | +3 / −5 | No | No | [26.11.50.json](26.11.50.json) |
+| 26.6.20 | 2026-06-19 |  | 43 |  | No | No | [26.6.20.json](26.6.20.json) |
 
 ### SDK changes between versions
 
-- 26.6.20 → 26.11.50: added AndroidSVG, Coil, Firebase Performance, Media3 (ExoPlayer)
+- 26.6.20 → 26.11.50: added AndroidSVG, Firebase Performance, Media3 (ExoPlayer); removed ARCore, Filament, kotlinx.serialization, Play Install Referrer, Quantum Metric
 
 ---
 

@@ -13,8 +13,8 @@
 | Company | [Yum Brands Inc - KFC India Division](../../../../companies/yum-brands-inc-kfc-india-division.md) |
 | Store id | `com.yum.kfc` |
 | Bundle / package id | `com.yum.kfc` |
-| Latest version | 2605.0.0 (analysed 2026-06-22) |
-| Versions tracked | 1 |
+| Latest version | 2608.0.1 (analysed 2026-12-04) |
+| Versions tracked | 2 |
 | SDKs in latest version | 45 |
 | Languages | C/C++ (native), Java, Kotlin, React Native / JavaScript |
 | UI | Fresco, Glide, Lottie, Material Components |
@@ -59,7 +59,12 @@ Advertising ID, Approximate location, Camera, Foreground service, Microphone, No
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
-| 2605.0.0 | 2026-06-22 |  | 45 |  | No | No | [2605.0.0.json](2605.0.0.json) |
+| 2608.0.1 | 2026-12-04 |  | 45 | +0 / −4 | No | No | [2608.0.1.json](2608.0.1.json) |
+| 2605.0.0 | 2026-06-22 |  | 49 |  | No | No | [2605.0.0.json](2605.0.0.json) |
+
+### SDK changes between versions
+
+- 2605.0.0 → 2608.0.1: removed kotlinx.serialization, mParticle, Play Install Referrer, Yoga
 
 ---
 

@@ -15,10 +15,10 @@
 | Bundle / package id | `com.crunchyroll.manga` |
 | Latest version | 1.1.3 (analysed 2026-06-19) |
 | Versions tracked | 1 |
-| SDKs in latest version | 26 |
+| SDKs in latest version | 27 |
 | Languages | C/C++ (native), Java, Kotlin |
 | UI | Coil, Glide, Jetpack Compose, Lottie, Material Components |
-| Build | Gradle (inferred), R8 / ProGuard (name obfuscation detected) |
+| Build | Android Gradle Plugin 8.10.0, Gradle (inferred), R8 / ProGuard (name obfuscation detected) |
 | Minimum OS | API 26, targets API 35 |
 | Devices / ABIs | Android |
 | Capabilities | 3 |
@@ -30,18 +30,19 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/charts/apps/android/crunchyroll-llc/crunchyroll-manga-dark.svg"><img alt="SDKs by category" src="../../../../assets/charts/apps/android/crunchyroll-llc/crunchyroll-manga-light.svg"></picture>
 
 - **UI and rendering** (5): Coil, Glide, Jetpack Compose, Lottie, Material Components
-- **Analytics** (3): Firebase Analytics, Google App Measurement, Segment
-- **Crash and performance** (3): Datadog, Firebase Crashlytics, Firebase Performance
-- **Firebase** (3): Firebase, Google DataTransport, Google Play services
+- **Analytics** (3): Firebase Analytics 23.0.0, Google App Measurement, Segment
+- **Crash and performance** (3): Datadog, Firebase Crashlytics 19.4.3, Firebase Performance
+- **Firebase** (3): Firebase, Google DataTransport 3.3.0, Google Play services
 - **Messaging and push** (2): Braze, Firebase Messaging
-- **Networking** (2): OkHttp, Retrofit
+- **Networking** (2): OkHttp 4.12.0, Retrofit
 - **Storage** (2): DataStore, Room
 - **Sign-in and auth** (1): Google Sign-In / Auth
 - **Feature flags** (1): Firebase Remote Config
-- **Maps and location** (1): Google Location
+- **Maps and location** (1): Google Location 19.0.0
 - **Media** (1): Media3 (ExoPlayer)
-- **Payments** (1): Google Play Billing
+- **Payments** (1): Google Play Billing 7.1.1
 - **Reactive and async** (1): Kotlin Coroutines
+- **Serialization** (1): kotlinx.serialization
 
 <details>
 <summary>Capabilities (3)</summary>
@@ -54,7 +55,7 @@ Advertising ID, Foreground service, Notifications
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
-| 1.1.3 | 2026-06-19 |  | 26 |  | Yes | No | [1.1.3.json](1.1.3.json) |
+| 1.1.3 | 2026-06-19 |  | 27 |  | Yes | No | [1.1.3.json](1.1.3.json) |
 
 ## Model-written summary
 

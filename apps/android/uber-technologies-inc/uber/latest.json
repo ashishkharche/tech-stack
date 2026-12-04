@@ -21,7 +21,7 @@
     "captured_at": "2026-06-19T04:32:55Z",
     "store_first_seen_at": null,
     "store_updated_at": null,
-    "exported_at": "2026-11-12T00:31:40Z"
+    "exported_at": "2026-12-04T21:11:22Z"
   },
   "source": {
     "kind": "static_binary_analysis",
@@ -36,7 +36,7 @@
     "stale": false
   },
   "stack": {
-    "sdk_count": 38,
+    "sdk_count": 41,
     "languages": [
       "C/C++ (native)",
       "Java",
@@ -57,7 +57,7 @@
     "sdks": [
       {
         "name": "Firebase Analytics",
-        "version": null,
+        "version": "22.3.0",
         "category": "analytics",
         "confidence": "observed"
       },
@@ -81,7 +81,7 @@
       },
       {
         "name": "Firebase Crashlytics",
-        "version": null,
+        "version": "19.2.0",
         "category": "crash_perf",
         "confidence": "observed"
       },
@@ -141,7 +141,7 @@
       },
       {
         "name": "OkHttp",
-        "version": null,
+        "version": "4.11.0",
         "category": "networking",
         "confidence": "observed"
       },
@@ -159,13 +159,13 @@
       },
       {
         "name": "Google Location",
-        "version": null,
+        "version": "21.2.0",
         "category": "maps",
         "confidence": "observed"
       },
       {
         "name": "Google Maps",
-        "version": null,
+        "version": "19.2.0",
         "category": "maps",
         "confidence": "observed"
       },
@@ -206,9 +206,21 @@
         "confidence": "observed"
       },
       {
+        "name": "DataStore",
+        "version": null,
+        "category": "storage",
+        "confidence": "observed"
+      },
+      {
         "name": "Room",
         "version": null,
         "category": "storage",
+        "confidence": "observed"
+      },
+      {
+        "name": "kotlinx.serialization",
+        "version": null,
+        "category": "serialization",
         "confidence": "observed"
       },
       {
@@ -266,6 +278,12 @@
         "confidence": "observed"
       },
       {
+        "name": "Twilio",
+        "version": null,
+        "category": "voice",
+        "confidence": "observed"
+      },
+      {
         "name": "libphonenumber",
         "version": null,
         "category": "telephony",
@@ -273,7 +291,7 @@
       },
       {
         "name": "Play Integrity",
-        "version": null,
+        "version": "1.4.0",
         "category": "anti_fraud",
         "confidence": "observed"
       },

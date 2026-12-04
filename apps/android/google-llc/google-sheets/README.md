@@ -15,7 +15,7 @@
 | Bundle / package id | `com.google.android.apps.docs.editors.sheets` |
 | Latest version | 1.26.222.02.90 (analysed 2026-06-19) |
 | Versions tracked | 1 |
-| SDKs in latest version | 22 |
+| SDKs in latest version | 23 |
 | Languages | C/C++ (native), Java, Kotlin |
 | UI | Coil, Glide, Jetpack Compose, Lottie, Material Components |
 | Build | Gradle (inferred) |
@@ -31,13 +31,14 @@
 
 - **UI and rendering** (6): AndroidSVG, Coil, Glide, Jetpack Compose, Lottie, Material Components
 - **Firebase** (3): Firebase, Google DataTransport, Google Play services
-- **Networking** (3): Cronet, Cronet (Google), OkHttp
+- **Networking** (3): Cronet, Cronet (Google), OkHttp 4.12.0
 - **Storage** (3): DataStore, Okio, Room
 - **Sign-in and auth** (2): AppAuth, Google Sign-In / Auth
 - **Reactive and async** (2): Kotlin Coroutines, RxJava
 - **Media** (1): Media3 (ExoPlayer)
 - **ML and AI** (1): TensorFlow
 - **Payments** (1): Google Play Billing
+- **Serialization** (1): kotlinx.serialization
 
 <details>
 <summary>Capabilities (5)</summary>
@@ -50,7 +51,7 @@ Contacts (read), Foreground service, Microphone, Notifications, Storage (write)
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
-| 1.26.222.02.90 | 2026-06-19 |  | 22 |  | No | No | [1.26.222.02.90.json](1.26.222.02.90.json) |
+| 1.26.222.02.90 | 2026-06-19 |  | 23 |  | No | No | [1.26.222.02.90.json](1.26.222.02.90.json) |
 
 ---
 

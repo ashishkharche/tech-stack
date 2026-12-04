@@ -55,12 +55,12 @@ Advertising ID, Approximate location, Foreground service, Notifications
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
-| 17.3.0 | 2026-11-07 | 2026-10-27 | 28 | +4 / −1 | No | No | [17.3.0.json](17.3.0.json) |
-| 16.13.0 | 2026-06-23 |  | 25 |  | No | No | [16.13.0.json](16.13.0.json) |
+| 17.3.0 | 2026-11-07 | 2026-10-27 | 28 | +4 / −5 | No | No | [17.3.0.json](17.3.0.json) |
+| 16.13.0 | 2026-06-23 |  | 29 |  | No | No | [16.13.0.json](16.13.0.json) |
 
 ### SDK changes between versions
 
-- 16.13.0 → 17.3.0: added Coil, Mux, Play Integrity, Rive; removed Kotlin Coroutines
+- 16.13.0 → 17.3.0: added Coil, Mux, Play Integrity, Rive; removed DataStore, Interactive Media Ads, Kotlin Coroutines, kotlinx.serialization, Play Install Referrer
 
 ---
 

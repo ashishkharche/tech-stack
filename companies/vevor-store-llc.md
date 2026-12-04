@@ -4,7 +4,7 @@
 
 The company name is the developer name on the store listing.
 
-**1** apps (0 iOS, 1 Android) · **1** versions · **46** distinct SDKs across their latest versions
+**1** apps (0 iOS, 1 Android) · **2** versions · **46** distinct SDKs across their latest versions
 
 <table>
 <tr><td align="center" valign="top" width="16%"><a href="../apps/android/vevor-store-llc/vevor/README.md"><img src="../assets/icons/android/com.vevor.store.png" width="56" height="56" alt="VEVOR icon"></a><br><a href="../apps/android/vevor-store-llc/vevor/README.md"><sub><b>VEVOR</b></sub></a><br><sub>Android · 46 SDKs</sub></td></tr>
@@ -14,7 +14,7 @@ The company name is the developer name on the store listing.
 
 | | App | Platform | Versions | Latest | Analysed | SDKs | Tracked |
 |---|---|---|---|---|---|---|---|
-| <img src="../assets/icons/android/com.vevor.store.png" width="20" height="20" alt="VEVOR icon"> | [VEVOR](../apps/android/vevor-store-llc/vevor/README.md) | Android | 1 | v2.1.2 | 2026-06-19 | 46 | No |
+| <img src="../assets/icons/android/com.vevor.store.png" width="20" height="20" alt="VEVOR icon"> | [VEVOR](../apps/android/vevor-store-llc/vevor/README.md) | Android | 2 | v3.6.0 | 2026-12-02 | 46 | No |
 
 ## SDKs by category
 

@@ -52,8 +52,12 @@ Approximate location, Biometric auth, Bluetooth, Bluetooth (connect), Bluetooth 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
 | 1.75.0 | 2026-11-19 |  | 18 | +0 / −0 | No | No | [1.75.0.json](1.75.0.json) |
-| 1.73.0 | 2026-11-02 | 2026-10-15 | 18 | +0 / −0 | No | No | [1.73.0.json](1.73.0.json) |
-| 1.67.0 | 2026-06-19 |  | 18 |  | No | No | [1.67.0.json](1.67.0.json) |
+| 1.73.0 | 2026-11-02 | 2026-10-15 | 18 | +0 / −4 | No | No | [1.73.0.json](1.73.0.json) |
+| 1.67.0 | 2026-06-19 |  | 22 |  | No | No | [1.67.0.json](1.67.0.json) |
+
+### SDK changes between versions
+
+- 1.67.0 → 1.73.0: removed Amplitude, Kotlin Coroutines, kotlinx.serialization, Okio
 
 ---
 

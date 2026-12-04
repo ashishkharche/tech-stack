@@ -15,10 +15,10 @@
 | Bundle / package id | `io.affirmquest.app` |
 | Latest version | 1.2.7 (analysed 2026-06-19) |
 | Versions tracked | 1 |
-| SDKs in latest version | 13 |
+| SDKs in latest version | 14 |
 | Languages | Capacitor (web), Cordova (web), Java, Kotlin |
 | UI | Android Views (inferred) |
-| Build | Gradle (inferred) |
+| Build | Android Gradle Plugin 8.7.2, Gradle (inferred) |
 | Minimum OS | API 24, targets API 35 |
 | Devices / ABIs | Android |
 | Capabilities | 2 |
@@ -29,12 +29,12 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/charts/apps/android/affirm-quest/affirm-quest-dark.svg"><img alt="SDKs by category" src="../../../../assets/charts/apps/android/affirm-quest/affirm-quest-light.svg"></picture>
 
+- **Analytics** (3): Facebook SDK, Firebase Analytics, Play Install Referrer
 - **Sign-in and auth** (3): Credential Manager, Facebook Login, Google Sign-In / Auth
 - **Firebase** (3): Firebase, Google DataTransport, Google Play services
-- **Analytics** (2): Facebook SDK, Firebase Analytics
-- **Maps and location** (1): Google Location
+- **Maps and location** (1): Google Location 19.0.0
 - **Messaging and push** (1): Firebase Messaging
-- **Payments** (1): Google Play Billing
+- **Payments** (1): Google Play Billing 7.1.1
 - **Reactive and async** (1): Kotlin Coroutines
 - **Social** (1): Facebook Share
 
@@ -49,7 +49,7 @@ Advertising ID, Notifications
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
-| 1.2.7 | 2026-06-19 |  | 13 |  | No | No | [1.2.7.json](1.2.7.json) |
+| 1.2.7 | 2026-06-19 |  | 14 |  | No | No | [1.2.7.json](1.2.7.json) |
 
 ---
 

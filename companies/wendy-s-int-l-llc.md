@@ -4,17 +4,17 @@
 
 The company name is the developer name on the store listing.
 
-**1** apps (0 iOS, 1 Android) · **1** versions · **31** distinct SDKs across their latest versions
+**1** apps (0 iOS, 1 Android) · **1** versions · **39** distinct SDKs across their latest versions
 
 <table>
-<tr><td align="center" valign="top" width="16%"><a href="../apps/android/wendy-s-int-l-llc/wendy-s/README.md"><img src="../assets/icons/android/com.wendys.nutritiontool.png" width="56" height="56" alt="Wendy’s icon"></a><br><a href="../apps/android/wendy-s-int-l-llc/wendy-s/README.md"><sub><b>Wendy’s</b></sub></a><br><sub>Android · 31 SDKs</sub></td></tr>
+<tr><td align="center" valign="top" width="16%"><a href="../apps/android/wendy-s-int-l-llc/wendy-s/README.md"><img src="../assets/icons/android/com.wendys.nutritiontool.png" width="56" height="56" alt="Wendy’s icon"></a><br><a href="../apps/android/wendy-s-int-l-llc/wendy-s/README.md"><sub><b>Wendy’s</b></sub></a><br><sub>Android · 39 SDKs</sub></td></tr>
 </table>
 
 ## Apps
 
 | | App | Platform | Versions | Latest | Analysed | SDKs | Tracked |
 |---|---|---|---|---|---|---|---|
-| <img src="../assets/icons/android/com.wendys.nutritiontool.png" width="20" height="20" alt="Wendy’s icon"> | [Wendy’s](../apps/android/wendy-s-int-l-llc/wendy-s/README.md) | Android | 1 | 11.53.1 | 2026-06-22 | 31 | No |
+| <img src="../assets/icons/android/com.wendys.nutritiontool.png" width="20" height="20" alt="Wendy’s icon"> | [Wendy’s](../apps/android/wendy-s-int-l-llc/wendy-s/README.md) | Android | 1 | 11.53.1 | 2026-06-22 | 39 | No |
 
 ## SDKs by category
 

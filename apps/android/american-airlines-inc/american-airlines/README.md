@@ -55,12 +55,12 @@ Advertising ID, Approximate location, Bluetooth, Camera, Foreground service, NFC
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
-| 2026.33 | 2026-11-05 | 2026-10-30 | 34 | +2 / −0 | Yes | No | [2026.33.json](2026.33.json) |
-| 2026.18 | 2026-06-25 |  | 32 |  | Yes | No | [2026.18.json](2026.18.json) |
+| 2026.33 | 2026-11-05 | 2026-10-30 | 34 | +2 / −3 | Yes | No | [2026.33.json](2026.33.json) |
+| 2026.18 | 2026-06-25 |  | 35 |  | Yes | No | [2026.18.json](2026.18.json) |
 
 ### SDK changes between versions
 
-- 2026.18 → 2026.33: added Sentry, Sentry (native)
+- 2026.18 → 2026.33: added Sentry, Sentry (native); removed kotlinx.serialization, MapLibre, Quantum Metric
 
 ---
 

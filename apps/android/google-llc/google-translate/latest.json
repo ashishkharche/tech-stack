@@ -21,7 +21,7 @@
     "captured_at": "2026-06-19T04:32:10Z",
     "store_first_seen_at": null,
     "store_updated_at": null,
-    "exported_at": "2026-11-12T00:31:40Z"
+    "exported_at": "2026-12-04T21:11:22Z"
   },
   "source": {
     "kind": "static_binary_analysis",
@@ -36,7 +36,7 @@
     "stale": false
   },
   "stack": {
-    "sdk_count": 13,
+    "sdk_count": 14,
     "languages": [
       "C/C++ (native)",
       "Java",
@@ -44,6 +44,7 @@
     ],
     "frameworks": [],
     "ui_graphics": [
+      "Coil",
       "Glide",
       "Jetpack Compose",
       "Lottie",
@@ -105,6 +106,12 @@
         "name": "Google Play services",
         "version": null,
         "category": "firebase",
+        "confidence": "observed"
+      },
+      {
+        "name": "Coil",
+        "version": null,
+        "category": "rendering",
         "confidence": "observed"
       },
       {

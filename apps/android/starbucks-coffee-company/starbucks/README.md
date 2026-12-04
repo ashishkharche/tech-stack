@@ -55,8 +55,12 @@ Advertising ID, Approximate location, Biometric auth, Camera, Contacts (read), F
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
-| 6.136 | 2026-11-29 |  | 28 | +0 / −0 | No | No | [6.136.json](6.136.json) |
-| 6.124 | 2026-06-19 |  | 28 |  | No | No | [6.124.json](6.124.json) |
+| 6.136 | 2026-11-29 |  | 28 | +0 / −4 | No | No | [6.136.json](6.136.json) |
+| 6.124 | 2026-06-19 |  | 32 |  | No | No | [6.124.json](6.124.json) |
+
+### SDK changes between versions
+
+- 6.124 → 6.136: removed DataStore, kotlinx.serialization, mParticle, RxJava
 
 ---
 

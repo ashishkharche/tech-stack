@@ -15,10 +15,10 @@
 | Bundle / package id | `com.cvshealth.specialtyrx` |
 | Latest version | 2.82 (analysed 2026-06-19) |
 | Versions tracked | 1 |
-| SDKs in latest version | 23 |
+| SDKs in latest version | 26 |
 | Languages | C/C++ (native), Java, Kotlin |
-| UI | Jetpack Compose, Material Components, Picasso |
-| Build | Gradle (inferred), R8 / ProGuard (name obfuscation detected) |
+| UI | Coil, Jetpack Compose, Material Components, Picasso |
+| Build | Android Gradle Plugin 8.6.0, Gradle (inferred), R8 / ProGuard (name obfuscation detected) |
 | Minimum OS | API 26, targets API 36 |
 | Devices / ABIs | Android |
 | Capabilities | 9 |
@@ -29,18 +29,19 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/charts/apps/android/cvs-pharmacy/cvs-specialty-dark.svg"><img alt="SDKs by category" src="../../../../assets/charts/apps/android/cvs-pharmacy/cvs-specialty-light.svg"></picture>
 
-- **Analytics** (4): Adobe Experience Platform, Firebase Analytics, Google App Measurement, Medallia
+- **Analytics** (5): Adobe Experience Platform, Firebase Analytics 21.2.2, Google App Measurement, Medallia, Quantum Metric
+- **UI and rendering** (4): Coil, Jetpack Compose, Material Components, Picasso
 - **Firebase** (3): Firebase, Google DataTransport, Google Play services
-- **Networking** (3): OkHttp, Retrofit, Volley
-- **UI and rendering** (3): Jetpack Compose, Material Components, Picasso
+- **Networking** (3): OkHttp 4.10.0, Retrofit, Volley
 - **Crash and performance** (2): Firebase Crashlytics, Firebase Performance
 - **Storage** (2): Okio, Room
 - **Ads** (1): Google Mobile Ads (AdMob)
 - **Sign-in and auth** (1): Google Sign-In / Auth
 - **Feature flags** (1): Firebase Remote Config
-- **Maps and location** (1): Google Maps
+- **Maps and location** (1): Google Maps 17.0.1
 - **Messaging and push** (1): Firebase Messaging
 - **Reactive and async** (1): Kotlin Coroutines
+- **Serialization** (1): kotlinx.serialization
 
 <details>
 <summary>Capabilities (9)</summary>
@@ -53,7 +54,7 @@ Advertising ID, Approximate location, Camera, Fingerprint auth, Foreground servi
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
-| 2.82 | 2026-06-19 |  | 23 |  | Yes | No | [2.82.json](2.82.json) |
+| 2.82 | 2026-06-19 |  | 26 |  | Yes | No | [2.82.json](2.82.json) |
 
 ---
 

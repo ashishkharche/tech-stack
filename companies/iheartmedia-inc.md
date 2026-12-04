@@ -4,18 +4,18 @@
 
 The company name is the developer name on the store listing.
 
-**2** apps (0 iOS, 2 Android) · **2** versions · **43** distinct SDKs across their latest versions
+**2** apps (0 iOS, 2 Android) · **2** versions · **52** distinct SDKs across their latest versions
 
 <table>
-<tr><td align="center" valign="top" width="16%"><a href="../apps/android/iheartmedia-inc/iheart/README.md"><img src="../assets/icons/android/com.clearchannel.iheartradio.controller.png" width="56" height="56" alt="iHeart icon"></a><br><a href="../apps/android/iheartmedia-inc/iheart/README.md"><sub><b>iHeart</b></sub></a><br><sub>Android · 41 SDKs</sub></td><td align="center" valign="top" width="16%"><a href="../apps/android/iheartmedia-inc/iheartradio-for-google-tv/README.md"><img src="../assets/icons/android/com.clearchannel.iheartradio.tv.png" width="56" height="56" alt="iHeartRadio for Google TV icon"></a><br><a href="../apps/android/iheartmedia-inc/iheartradio-for-google-tv/README.md"><sub><b>iHeartRadio for Google TV</b></sub></a><br><sub>Android · 17 SDKs</sub></td></tr>
+<tr><td align="center" valign="top" width="16%"><a href="../apps/android/iheartmedia-inc/iheart/README.md"><img src="../assets/icons/android/com.clearchannel.iheartradio.controller.png" width="56" height="56" alt="iHeart icon"></a><br><a href="../apps/android/iheartmedia-inc/iheart/README.md"><sub><b>iHeart</b></sub></a><br><sub>Android · 48 SDKs</sub></td><td align="center" valign="top" width="16%"><a href="../apps/android/iheartmedia-inc/iheartradio-for-google-tv/README.md"><img src="../assets/icons/android/com.clearchannel.iheartradio.tv.png" width="56" height="56" alt="iHeartRadio for Google TV icon"></a><br><a href="../apps/android/iheartmedia-inc/iheartradio-for-google-tv/README.md"><sub><b>iHeartRadio for Google TV</b></sub></a><br><sub>Android · 19 SDKs</sub></td></tr>
 </table>
 
 ## Apps
 
 | | App | Platform | Versions | Latest | Analysed | SDKs | Tracked |
 |---|---|---|---|---|---|---|---|
-| <img src="../assets/icons/android/com.clearchannel.iheartradio.controller.png" width="20" height="20" alt="iHeart icon"> | [iHeart: Music, Radio, Podcasts](../apps/android/iheartmedia-inc/iheart/README.md) | Android | 1 | 10.64.1 | 2026-06-19 | 41 | No |
-| <img src="../assets/icons/android/com.clearchannel.iheartradio.tv.png" width="20" height="20" alt="iHeartRadio for Google TV icon"> | [iHeartRadio for Google TV](../apps/android/iheartmedia-inc/iheartradio-for-google-tv/README.md) | Android | 1 | 4.12.0 | 2026-06-19 | 17 | No |
+| <img src="../assets/icons/android/com.clearchannel.iheartradio.controller.png" width="20" height="20" alt="iHeart icon"> | [iHeart: Music, Radio, Podcasts](../apps/android/iheartmedia-inc/iheart/README.md) | Android | 1 | 10.64.1 | 2026-06-19 | 48 | No |
+| <img src="../assets/icons/android/com.clearchannel.iheartradio.tv.png" width="20" height="20" alt="iHeartRadio for Google TV icon"> | [iHeartRadio for Google TV](../apps/android/iheartmedia-inc/iheartradio-for-google-tv/README.md) | Android | 1 | 4.12.0 | 2026-06-19 | 19 | No |
 
 ## SDKs by category
 

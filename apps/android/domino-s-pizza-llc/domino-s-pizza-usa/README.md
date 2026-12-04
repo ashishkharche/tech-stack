@@ -53,12 +53,12 @@ Advertising ID, Approximate location, Foreground service, Notifications, Precise
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
-| 13.12.0 | 2026-11-10 |  | 23 | +1 / −13 | No | No | [13.12.0.json](13.12.0.json) |
-| 13.6.0 | 2026-06-19 |  | 35 |  | No | No | [13.6.0.json](13.6.0.json) |
+| 13.12.0 | 2026-11-10 |  | 23 | +1 / −16 | No | No | [13.12.0.json](13.12.0.json) |
+| 13.6.0 | 2026-06-19 |  | 38 |  | No | No | [13.6.0.json](13.6.0.json) |
 
 ### SDK changes between versions
 
-- 13.6.0 → 13.12.0: added Cronet; removed AndroidSVG, Apollo GraphQL, Chucker, Coil, Facebook SDK, Google Mobile Ads (AdMob), Kotlin Coroutines, Markwon, Okio, Play Integrity, reCAPTCHA, Retrofit, Volley
+- 13.6.0 → 13.12.0: added Cronet; removed AndroidSVG, Apollo GraphQL, Chucker, Coil, Facebook SDK, Google Mobile Ads (AdMob), Koin, Kotlin Coroutines, kotlinx.serialization, Markwon, Okio, Play Install Referrer, Play Integrity, reCAPTCHA, Retrofit, Volley
 
 ---
 

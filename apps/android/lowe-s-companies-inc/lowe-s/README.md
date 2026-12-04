@@ -57,12 +57,12 @@ Advertising ID, Approximate location, Background location, Biometric auth, Camer
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
-| 26.10.7 | 2026-11-20 |  | 40 | +3 / −1 | No | No | [26.10.7.json](26.10.7.json) |
-| 25.4.4 | 2026-06-19 |  | 38 |  | No | No | [25.4.4.json](25.4.4.json) |
+| 26.10.7 | 2026-11-20 |  | 40 | +3 / −4 | No | No | [26.10.7.json](26.10.7.json) |
+| 25.4.4 | 2026-06-19 |  | 41 |  | No | No | [25.4.4.json](25.4.4.json) |
 
 ### SDK changes between versions
 
-- 25.4.4 → 26.10.7: added AndroidSVG, AppsFlyer, Ktor; removed Picasso
+- 25.4.4 → 26.10.7: added AndroidSVG, AppsFlyer, Ktor; removed ARCore, kotlinx.serialization, Picasso, Play Install Referrer
 
 ---
 

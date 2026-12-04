@@ -56,8 +56,12 @@ Advertising ID, Approximate location, Foreground service, Notifications, Precise
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
-| 6.34.0+18552420-google | 2026-11-02 | 2026-10-01 | 33 | +0 / −0 | No | No | [6.34.0_18552420-google.json](6.34.0_18552420-google.json) |
-| 6.29.0+16756762-google | 2026-06-19 |  | 33 |  | No | No | [6.29.0_16756762-google.json](6.29.0_16756762-google.json) |
+| 6.34.0+18552420-google | 2026-11-02 | 2026-10-01 | 33 | +0 / −3 | No | No | [6.34.0_18552420-google.json](6.34.0_18552420-google.json) |
+| 6.29.0+16756762-google | 2026-06-19 |  | 36 |  | No | No | [6.29.0_16756762-google.json](6.29.0_16756762-google.json) |
+
+### SDK changes between versions
+
+- 6.29.0+16756762-google → 6.34.0+18552420-google: removed Google Play Billing, kotlinx.serialization, Play Install Referrer
 
 ---
 

@@ -21,7 +21,7 @@
     "captured_at": "2026-06-28T13:50:24Z",
     "store_first_seen_at": null,
     "store_updated_at": null,
-    "exported_at": "2026-11-01T19:16:22Z"
+    "exported_at": "2026-12-04T21:11:22Z"
   },
   "source": {
     "kind": "static_binary_analysis",
@@ -36,7 +36,7 @@
     "stale": false
   },
   "stack": {
-    "sdk_count": 25,
+    "sdk_count": 29,
     "languages": [
       "C/C++ (native)",
       "Java",
@@ -50,9 +50,16 @@
       "Material Components"
     ],
     "build_system": [
+      "Android Gradle Plugin 8.9.3",
       "Gradle (inferred)"
     ],
     "sdks": [
+      {
+        "name": "Adobe Experience Platform",
+        "version": null,
+        "category": "analytics",
+        "confidence": "observed"
+      },
       {
         "name": "Branch",
         "version": null,
@@ -78,13 +85,25 @@
         "confidence": "observed"
       },
       {
-        "name": "Google Mobile Ads (AdMob)",
+        "name": "Qualtrics",
         "version": null,
+        "category": "analytics",
+        "confidence": "observed"
+      },
+      {
+        "name": "Google Mobile Ads (AdMob)",
+        "version": "24.1.0",
         "category": "ads",
         "confidence": "observed"
       },
       {
         "name": "Embrace",
+        "version": null,
+        "category": "crash_perf",
+        "confidence": "observed"
+      },
+      {
+        "name": "OpenTelemetry",
         "version": null,
         "category": "crash_perf",
         "confidence": "observed"
@@ -97,7 +116,7 @@
       },
       {
         "name": "OkHttp",
-        "version": null,
+        "version": "4.12.0",
         "category": "networking",
         "confidence": "observed"
       },
@@ -115,13 +134,13 @@
       },
       {
         "name": "Google Location",
-        "version": null,
+        "version": "21.3.0",
         "category": "maps",
         "confidence": "observed"
       },
       {
         "name": "Google Maps",
-        "version": null,
+        "version": "19.1.0",
         "category": "maps",
         "confidence": "observed"
       },
@@ -162,6 +181,12 @@
         "confidence": "observed"
       },
       {
+        "name": "kotlinx.serialization",
+        "version": null,
+        "category": "serialization",
+        "confidence": "observed"
+      },
+      {
         "name": "Firebase",
         "version": null,
         "category": "firebase",
@@ -169,7 +194,7 @@
       },
       {
         "name": "Google DataTransport",
-        "version": null,
+        "version": "3.1.9",
         "category": "firebase",
         "confidence": "observed"
       },

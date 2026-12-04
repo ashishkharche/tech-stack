@@ -53,12 +53,12 @@ Advertising ID, Bluetooth, Bluetooth (connect), Calendar (read), Calendar (write
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
-| 2026.10.19.1005695425.Release | 2026-11-02 |  | 21 | +2 / −0 | No | No | [2026.10.19.1005695425.Release.json](2026.10.19.1005695425.Release.json) |
-| 2026.05.19.925511829.Release | 2026-06-19 |  | 19 |  | No | No | [2026.05.19.925511829.Release.json](2026.05.19.925511829.Release.json) |
+| 2026.10.19.1005695425.Release | 2026-11-02 |  | 21 | +1 / −0 | No | No | [2026.10.19.1005695425.Release.json](2026.10.19.1005695425.Release.json) |
+| 2026.05.19.925511829.Release | 2026-06-19 |  | 20 |  | No | No | [2026.05.19.925511829.Release.json](2026.05.19.925511829.Release.json) |
 
 ### SDK changes between versions
 
-- 2026.05.19.925511829.Release → 2026.10.19.1005695425.Release: added DataStore, OkHttp
+- 2026.05.19.925511829.Release → 2026.10.19.1005695425.Release: added OkHttp
 
 ---
 

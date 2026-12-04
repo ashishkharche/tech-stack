@@ -29,7 +29,7 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/charts/apps/android/google-llc/google-calendar-dark.svg"><img alt="SDKs by category" src="../../../../assets/charts/apps/android/google-llc/google-calendar-light.svg"></picture>
 
-- **Networking** (4): Cronet, Cronet (Google), OkHttp, Volley
+- **Networking** (4): Cronet, Cronet (Google), OkHttp 4.12.0, Volley
 - **UI and rendering** (4): Glide, Jetpack Compose, Lottie, Material Components
 - **Sign-in and auth** (2): AppAuth, Google Sign-In / Auth
 - **Firebase** (2): Firebase, Google Play services

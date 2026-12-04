@@ -21,7 +21,7 @@
     "captured_at": "2026-06-22T12:26:51Z",
     "store_first_seen_at": null,
     "store_updated_at": null,
-    "exported_at": "2026-11-12T00:31:40Z"
+    "exported_at": "2026-12-04T21:11:22Z"
   },
   "source": {
     "kind": "static_binary_analysis",
@@ -36,7 +36,7 @@
     "stale": false
   },
   "stack": {
-    "sdk_count": 33,
+    "sdk_count": 40,
     "languages": [
       "C/C++ (native)",
       "Java",
@@ -44,11 +44,13 @@
     ],
     "frameworks": [],
     "ui_graphics": [
+      "Coil",
       "Glide",
       "Lottie",
       "Material Components"
     ],
     "build_system": [
+      "Android Gradle Plugin 8.2.2",
       "Gradle (inferred)"
     ],
     "sdks": [
@@ -66,7 +68,7 @@
       },
       {
         "name": "Firebase Analytics",
-        "version": null,
+        "version": "21.5.0",
         "category": "analytics",
         "confidence": "observed"
       },
@@ -78,6 +80,24 @@
       },
       {
         "name": "Google App Measurement",
+        "version": null,
+        "category": "analytics",
+        "confidence": "observed"
+      },
+      {
+        "name": "mParticle",
+        "version": null,
+        "category": "analytics",
+        "confidence": "observed"
+      },
+      {
+        "name": "Play Install Referrer",
+        "version": null,
+        "category": "analytics",
+        "confidence": "observed"
+      },
+      {
+        "name": "Quantum Metric",
         "version": null,
         "category": "analytics",
         "confidence": "observed"
@@ -126,7 +146,7 @@
       },
       {
         "name": "OkHttp",
-        "version": null,
+        "version": "4.10.0",
         "category": "networking",
         "confidence": "observed"
       },
@@ -150,13 +170,13 @@
       },
       {
         "name": "Google Location",
-        "version": null,
+        "version": "20.0.0",
         "category": "maps",
         "confidence": "observed"
       },
       {
         "name": "Google Maps",
-        "version": null,
+        "version": "18.2.0",
         "category": "maps",
         "confidence": "observed"
       },
@@ -191,6 +211,12 @@
         "confidence": "observed"
       },
       {
+        "name": "kotlinx.serialization",
+        "version": null,
+        "category": "serialization",
+        "confidence": "observed"
+      },
+      {
         "name": "AWS SDK",
         "version": null,
         "category": "aws",
@@ -221,7 +247,19 @@
         "confidence": "observed"
       },
       {
+        "name": "Coil",
+        "version": null,
+        "category": "rendering",
+        "confidence": "observed"
+      },
+      {
         "name": "Glide",
+        "version": null,
+        "category": "rendering",
+        "confidence": "observed"
+      },
+      {
+        "name": "Jetpack Compose",
         "version": null,
         "category": "rendering",
         "confidence": "observed"
@@ -248,6 +286,12 @@
         "name": "Firebase Remote Config",
         "version": null,
         "category": "feature_flags",
+        "confidence": "observed"
+      },
+      {
+        "name": "Stetho",
+        "version": null,
+        "category": "debugging",
         "confidence": "observed"
       }
     ],

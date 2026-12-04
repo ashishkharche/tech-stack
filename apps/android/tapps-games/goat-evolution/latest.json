@@ -21,7 +21,7 @@
     "captured_at": "2026-06-23T04:30:08Z",
     "store_first_seen_at": null,
     "store_updated_at": null,
-    "exported_at": "2026-11-12T00:31:40Z"
+    "exported_at": "2026-12-04T21:11:22Z"
   },
   "source": {
     "kind": "static_binary_analysis",
@@ -36,7 +36,7 @@
     "stale": false
   },
   "stack": {
-    "sdk_count": 35,
+    "sdk_count": 42,
     "languages": [
       "C/C++ (native)",
       "Java",
@@ -49,17 +49,24 @@
       "Picasso"
     ],
     "build_system": [
+      "Android Gradle Plugin 8.6.1",
       "Gradle (inferred)"
     ],
     "sdks": [
       {
         "name": "Firebase Analytics",
-        "version": null,
+        "version": "22.1.0",
         "category": "analytics",
         "confidence": "observed"
       },
       {
         "name": "Google App Measurement",
+        "version": null,
+        "category": "analytics",
+        "confidence": "observed"
+      },
+      {
+        "name": "Play Install Referrer",
         "version": null,
         "category": "analytics",
         "confidence": "observed"
@@ -71,7 +78,19 @@
         "confidence": "observed"
       },
       {
+        "name": "Amazon Ads",
+        "version": null,
+        "category": "ads",
+        "confidence": "observed"
+      },
+      {
         "name": "AppLovin",
+        "version": null,
+        "category": "ads",
+        "confidence": "observed"
+      },
+      {
+        "name": "Chartboost",
         "version": null,
         "category": "ads",
         "confidence": "observed"
@@ -84,6 +103,12 @@
       },
       {
         "name": "Google Mobile Ads (AdMob)",
+        "version": "24.9.0",
+        "category": "ads",
+        "confidence": "observed"
+      },
+      {
+        "name": "InMobi",
         "version": null,
         "category": "ads",
         "confidence": "observed"
@@ -107,7 +132,19 @@
         "confidence": "observed"
       },
       {
+        "name": "Moloco",
+        "version": null,
+        "category": "ads",
+        "confidence": "observed"
+      },
+      {
         "name": "Pangle",
+        "version": null,
+        "category": "ads",
+        "confidence": "observed"
+      },
+      {
+        "name": "Smaato",
         "version": null,
         "category": "ads",
         "confidence": "observed"
@@ -132,7 +169,7 @@
       },
       {
         "name": "Google Play Billing",
-        "version": null,
+        "version": "8.0.0",
         "category": "payments",
         "confidence": "observed"
       },
@@ -144,7 +181,7 @@
       },
       {
         "name": "Firebase Auth",
-        "version": null,
+        "version": "23.0.0",
         "category": "auth",
         "confidence": "observed"
       },
@@ -180,7 +217,7 @@
       },
       {
         "name": "Google Location",
-        "version": null,
+        "version": "19.0.0",
         "category": "maps",
         "confidence": "observed"
       },
@@ -215,6 +252,12 @@
         "confidence": "observed"
       },
       {
+        "name": "kotlinx.serialization",
+        "version": null,
+        "category": "serialization",
+        "confidence": "observed"
+      },
+      {
         "name": "Firebase",
         "version": null,
         "category": "firebase",
@@ -246,13 +289,13 @@
       },
       {
         "name": "Play Integrity",
-        "version": null,
+        "version": "1.2.0",
         "category": "anti_fraud",
         "confidence": "observed"
       },
       {
         "name": "reCAPTCHA",
-        "version": null,
+        "version": "18.4.0",
         "category": "anti_fraud",
         "confidence": "observed"
       },

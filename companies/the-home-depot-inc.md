@@ -4,17 +4,17 @@
 
 The company name is the developer name on the store listing.
 
-**1** apps (0 iOS, 1 Android) · **1** versions · **39** distinct SDKs across their latest versions
+**1** apps (0 iOS, 1 Android) · **1** versions · **48** distinct SDKs across their latest versions
 
 <table>
-<tr><td align="center" valign="top" width="16%"><a href="../apps/android/the-home-depot-inc/the-home-depot/README.md"><img src="../assets/icons/android/com.thehomedepot.png" width="56" height="56" alt="The Home Depot icon"></a><br><a href="../apps/android/the-home-depot-inc/the-home-depot/README.md"><sub><b>The Home Depot</b></sub></a><br><sub>Android · 39 SDKs</sub></td></tr>
+<tr><td align="center" valign="top" width="16%"><a href="../apps/android/the-home-depot-inc/the-home-depot/README.md"><img src="../assets/icons/android/com.thehomedepot.png" width="56" height="56" alt="The Home Depot icon"></a><br><a href="../apps/android/the-home-depot-inc/the-home-depot/README.md"><sub><b>The Home Depot</b></sub></a><br><sub>Android · 48 SDKs</sub></td></tr>
 </table>
 
 ## Apps
 
 | | App | Platform | Versions | Latest | Analysed | SDKs | Tracked |
 |---|---|---|---|---|---|---|---|
-| <img src="../assets/icons/android/com.thehomedepot.png" width="20" height="20" alt="The Home Depot icon"> | [The Home Depot](../apps/android/the-home-depot-inc/the-home-depot/README.md) | Android | 1 | 7.61.2 | 2026-06-19 | 39 | No |
+| <img src="../assets/icons/android/com.thehomedepot.png" width="20" height="20" alt="The Home Depot icon"> | [The Home Depot](../apps/android/the-home-depot-inc/the-home-depot/README.md) | Android | 1 | 7.61.2 | 2026-06-19 | 48 | No |
 
 ## SDKs by category
 

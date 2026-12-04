@@ -15,10 +15,10 @@
 | Bundle / package id | `com.amazon.mShop.android.shopping` |
 | Latest version | 32.11.0.100 (analysed 2026-06-23) |
 | Versions tracked | 1 |
-| SDKs in latest version | 39 |
+| SDKs in latest version | 47 |
 | Languages | C/C++ (native), Cordova (web), Java, Kotlin, React Native / JavaScript |
 | UI | Coil, Fresco, Glide, Jetpack Compose, Lottie, Material Components, Picasso |
-| Build | Gradle (inferred) |
+| Build | Android Gradle Plugin 8.13.0, Gradle (inferred) |
 | Minimum OS | API 28, targets API 36 |
 | Devices / ABIs | Android |
 | Capabilities | 20 |
@@ -29,21 +29,23 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/charts/apps/android/amazon-mobile-llc/amazon-shopping-dark.svg"><img alt="SDKs by category" src="../../../../assets/charts/apps/android/amazon-mobile-llc/amazon-shopping-light.svg"></picture>
 
-- **UI and rendering** (8): AndroidSVG, Coil, Fresco, Glide, Jetpack Compose, Lottie, Material Components, Picasso
-- **ML and AI** (5): ML Kit, ML Kit (barcode/vision), Mobile Vision, TensorFlow, TensorFlow Lite
-- **Networking** (4): Ktor, OkHttp, Retrofit, Volley
+- **UI and rendering** (9): AndroidSVG, Coil, Fresco, Glide, Jetpack Compose, Lottie, Material Components, Picasso, Yoga
+- **ML and AI** (6): ARCore, ML Kit, ML Kit (barcode/vision), Mobile Vision, TensorFlow, TensorFlow Lite
+- **Networking** (5): Cronet, Ktor, OkHttp 4.9.2, Retrofit, Volley
+- **Ads** (4): Amazon Ads, Google Ad Manager, Google Mobile Ads (AdMob), Interactive Media Ads
 - **Storage** (4): DataStore, MMKV, Okio, Room
-- **Firebase** (3): Firebase, Google DataTransport, Google Play services
+- **Firebase** (3): Firebase, Google DataTransport 3.1.8, Google Play services
 - **Reactive and async** (3): Kotlin Coroutines, RxJava, RxJava 3
-- **Ads** (2): Google Ad Manager, Google Mobile Ads (AdMob)
+- **Analytics** (2): Firebase Analytics, Play Install Referrer
 - **Sign-in and auth** (2): Credential Manager, Google Sign-In / Auth
-- **Analytics** (1): Firebase Analytics
+- **Architecture** (1): Koin
 - **AWS** (1): AWS SDK
 - **Crash and performance** (1): Bugsnag
-- **Maps and location** (1): Google Location
+- **Maps and location** (1): Google Location 19.0.0
 - **Media** (1): Media3 (ExoPlayer)
 - **Messaging and push** (1): Firebase Messaging
 - **Payments** (1): Google Play Billing
+- **Serialization** (1): kotlinx.serialization
 - **Telephony** (1): libphonenumber
 
 <details>
@@ -57,7 +59,7 @@ Advertising ID, Approximate location, Background location, Biometric auth, Bluet
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
-| 32.11.0.100 | 2026-06-23 |  | 39 |  | No | No | [32.11.0.100.json](32.11.0.100.json) |
+| 32.11.0.100 | 2026-06-23 |  | 47 |  | No | No | [32.11.0.100.json](32.11.0.100.json) |
 
 ## Model-written summary
 

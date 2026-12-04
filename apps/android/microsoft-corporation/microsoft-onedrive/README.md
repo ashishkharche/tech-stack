@@ -15,10 +15,10 @@
 | Bundle / package id | `com.microsoft.skydrive` |
 | Latest version | 7.56 (analysed 2026-06-19) |
 | Versions tracked | 1 |
-| SDKs in latest version | 28 |
+| SDKs in latest version | 31 |
 | Languages | C/C++ (native), Java, Kotlin |
 | UI | Glide, Jetpack Compose, Lottie, Material Components |
-| Build | Gradle (inferred), R8 / ProGuard (name obfuscation detected) |
+| Build | Android Gradle Plugin 8.13.2, Gradle (inferred), R8 / ProGuard (name obfuscation detected) |
 | Minimum OS | API 26, targets API 36 |
 | Devices / ABIs | Android |
 | Capabilities | 14 |
@@ -29,19 +29,21 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/charts/apps/android/microsoft-corporation/microsoft-onedrive-dark.svg"><img alt="SDKs by category" src="../../../../assets/charts/apps/android/microsoft-corporation/microsoft-onedrive-light.svg"></picture>
 
-- **UI and rendering** (4): Glide, Jetpack Compose, Lottie, Material Components
-- **Sign-in and auth** (3): Credential Manager, Firebase Auth, Google Sign-In / Auth
-- **Firebase** (3): Firebase, Google DataTransport, Google Play services
+- **UI and rendering** (5): Glide, intellij-markdown, Jetpack Compose, Lottie, Material Components
+- **Sign-in and auth** (3): Credential Manager, Firebase Auth 21.0.8, Google Sign-In / Auth
+- **Firebase** (3): Firebase, Google DataTransport 3.1.9, Google Play services
 - **ML and AI** (3): ML Kit, TensorFlow, TensorFlow Lite
 - **Ads** (2): Google Ad Manager, Google Mobile Ads (AdMob)
 - **Crash and performance** (2): App Center, OpenTelemetry
 - **Media** (2): Google Cast, Media3 (ExoPlayer)
-- **Networking** (2): OkHttp, Retrofit
+- **Networking** (2): OkHttp 4.12.0, Retrofit
 - **Reactive and async** (2): Kotlin Coroutines, RxJava
 - **Storage** (2): DataStore, Room
-- **Maps and location** (1): Google Maps
+- **Analytics** (1): Play Install Referrer
+- **Maps and location** (1): Google Maps 19.0.0
 - **Messaging and push** (1): Firebase Messaging
-- **Payments** (1): Google Play Billing
+- **Payments** (1): Google Play Billing 8.0.0
+- **Serialization** (1): kotlinx.serialization
 
 <details>
 <summary>Capabilities (14)</summary>
@@ -54,7 +56,7 @@ Biometric auth, Camera, Contacts (read), Fingerprint auth, Foreground service, F
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
-| 7.56 | 2026-06-19 |  | 28 |  | Yes | No | [7.56.json](7.56.json) |
+| 7.56 | 2026-06-19 |  | 31 |  | Yes | No | [7.56.json](7.56.json) |
 
 ---
 

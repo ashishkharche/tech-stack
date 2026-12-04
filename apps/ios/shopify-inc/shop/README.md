@@ -13,14 +13,14 @@
 | Company | [Shopify Inc.](../../../../companies/shopify-inc.md) |
 | Store id | `1223471316` |
 | Bundle / package id | `com.jadedlabs.arrive` |
-| Latest version | 3.22.0 (analysed 2026-11-26) |
-| Versions tracked | 5 |
+| Latest version | 3.23.0 (analysed 2026-12-03) |
+| Versions tracked | 6 |
 | SDKs in latest version | 28 |
 | Languages | C/C++, Metal (shaders), Objective-C, Swift |
 | UI | Lottie (animations), SwiftUI, UIKit |
 | Build | Swift Package Manager (SwiftPM) |
 | Minimum OS | iOS 18.0 (built with Xcode 27.2, SDK iphoneos27.2) |
-| Devices / ABIs | iPhone |
+| Devices / ABIs | iPhone, iPad |
 | Localisations | 19 |
 | Capabilities | 6 |
 | Declares tracking | No |
@@ -58,6 +58,7 @@ App Attest, App Groups, Associated Domains (Universal Links), Keychain Sharing, 
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
+| 3.23.0 | 2026-12-03 |  | 28 | +0 / −0 | Yes | Yes | [3.23.0.json](3.23.0.json) |
 | 3.22.0 | 2026-11-26 |  | 28 | +0 / −0 | Yes | Yes | [3.22.0.json](3.22.0.json) |
 | 3.21.0 | 2026-11-19 |  | 28 | +0 / −6 | Yes | Yes | [3.21.0.json](3.21.0.json) |
 | 3.19.0 | 2026-11-13 |  | 34 | +0 / −0 | Yes | Yes | [3.19.0.json](3.19.0.json) |

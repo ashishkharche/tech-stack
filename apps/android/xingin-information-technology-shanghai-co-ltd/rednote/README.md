@@ -13,15 +13,15 @@
 | Company | [行吟信息科技(上海)有限公司](../../../../companies/xingin-information-technology-shanghai-co-ltd.md) |
 | Store id | `com.xingin.xhs` |
 | Bundle / package id | `com.xingin.xhs` |
-| Latest version | 9.51.0 (analysed 2026-10-24) |
-| Versions tracked | 1 |
-| SDKs in latest version | 35 |
+| Latest version | 9.57.0 (analysed 2026-12-03) |
+| Versions tracked | 2 |
+| SDKs in latest version | 34 |
 | Languages | C/C++ (native), Java, Kotlin, React Native / JavaScript |
 | UI | Fresco, Jetpack Compose, Lottie, Material Components |
 | Build | Gradle (inferred) |
 | Minimum OS | API 21, targets API 36 |
 | Devices / ABIs | Android |
-| Capabilities | 22 |
+| Capabilities | 23 |
 | Declares tracking | Yes |
 | Tracked | No. Kept for history. |
 
@@ -30,8 +30,8 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/charts/apps/android/xingin-information-technology-shanghai-co-ltd/rednote-dark.svg"><img alt="SDKs by category" src="../../../../assets/charts/apps/android/xingin-information-technology-shanghai-co-ltd/rednote-light.svg"></picture>
 
 - **UI and rendering** (6): Fresco, Jetpack Compose, jLaTeXMath, Lottie, Markwon, Material Components
-- **Networking** (5): Cronet, Cronet (Chromium net), Ktor, OkHttp, Retrofit
 - **Analytics** (4): AppsFlyer, Facebook SDK, Firebase Analytics, Google App Measurement
+- **Networking** (4): Cronet, Cronet (Chromium net), OkHttp, Retrofit
 - **Sign-in and auth** (3): Credential Manager, Facebook Login, Google Sign-In / Auth
 - **Firebase** (3): Firebase, Google DataTransport, Google Play services
 - **Crash and performance** (2): Sentry, Sentry (native)
@@ -46,9 +46,9 @@
 - **Voice** (1): WebRTC
 
 <details>
-<summary>Capabilities (22)</summary>
+<summary>Capabilities (23)</summary>
 
-Advertising ID, Approximate location, Biometric auth, Bluetooth (connect), Calendar (read), Calendar (write), Camera, Contacts (read), Draw over other apps, Fingerprint auth, Foreground service, Foreground service: media playback, Foreground service: microphone, Media: audio, Media: images, Media: video, Microphone, NFC, Notifications, Precise location, Storage (read), Storage (write)
+Advertising ID, Approximate location, Biometric auth, Bluetooth (connect), Calendar (read), Calendar (write), Camera, Contacts (read), Draw over other apps, Fingerprint auth, Foreground service, Foreground service: camera, Foreground service: media playback, Foreground service: microphone, Media: audio, Media: images, Media: video, Microphone, NFC, Notifications, Precise location, Storage (read), Storage (write)
 
 </details>
 
@@ -56,7 +56,12 @@ Advertising ID, Approximate location, Biometric auth, Bluetooth (connect), Calen
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
+| 9.57.0 | 2026-12-03 |  | 34 | +0 / −1 | No | No | [9.57.0.json](9.57.0.json) |
 | 9.51.0 | 2026-10-24 | 2026-10-23 | 35 |  | No | No | [9.51.0.json](9.51.0.json) |
+
+### SDK changes between versions
+
+- 9.51.0 → 9.57.0: removed Ktor
 
 ---
 

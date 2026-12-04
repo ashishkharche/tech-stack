@@ -21,7 +21,7 @@
     "captured_at": "2026-06-19T04:33:18Z",
     "store_first_seen_at": null,
     "store_updated_at": null,
-    "exported_at": "2026-11-12T00:31:40Z"
+    "exported_at": "2026-12-04T21:11:22Z"
   },
   "source": {
     "kind": "static_binary_analysis",
@@ -36,7 +36,7 @@
     "stale": false
   },
   "stack": {
-    "sdk_count": 31,
+    "sdk_count": 36,
     "languages": [
       "C/C++ (native)",
       "Java",
@@ -51,6 +51,7 @@
       "Material Components"
     ],
     "build_system": [
+      "Android Gradle Plugin 8.11.0",
       "Gradle (inferred)"
     ],
     "sdks": [
@@ -68,6 +69,12 @@
       },
       {
         "name": "Firebase Analytics",
+        "version": null,
+        "category": "analytics",
+        "confidence": "observed"
+      },
+      {
+        "name": "Play Install Referrer",
         "version": null,
         "category": "analytics",
         "confidence": "observed"
@@ -92,7 +99,7 @@
       },
       {
         "name": "OkHttp",
-        "version": null,
+        "version": "4.12.0",
         "category": "networking",
         "confidence": "observed"
       },
@@ -116,7 +123,7 @@
       },
       {
         "name": "Google Location",
-        "version": null,
+        "version": "21.0.1",
         "category": "maps",
         "confidence": "observed"
       },
@@ -163,6 +170,12 @@
         "confidence": "observed"
       },
       {
+        "name": "kotlinx.serialization",
+        "version": null,
+        "category": "serialization",
+        "confidence": "observed"
+      },
+      {
         "name": "Firebase",
         "version": null,
         "category": "firebase",
@@ -182,6 +195,12 @@
       },
       {
         "name": "AndroidSVG",
+        "version": null,
+        "category": "rendering",
+        "confidence": "observed"
+      },
+      {
+        "name": "FrameAnimation",
         "version": null,
         "category": "rendering",
         "confidence": "observed"
@@ -223,8 +242,14 @@
         "confidence": "inferred"
       },
       {
-        "name": "Play Integrity",
+        "name": "Yoga",
         "version": null,
+        "category": "rendering",
+        "confidence": "observed"
+      },
+      {
+        "name": "Play Integrity",
+        "version": "1.4.0",
         "category": "anti_fraud",
         "confidence": "observed"
       },
@@ -233,6 +258,12 @@
         "version": null,
         "category": "feature_flags",
         "confidence": "inferred"
+      },
+      {
+        "name": "Koin",
+        "version": null,
+        "category": "architecture",
+        "confidence": "observed"
       },
       {
         "name": "Redux",

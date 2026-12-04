@@ -53,8 +53,12 @@ Approximate location, Background location, Biometric auth, Camera, Draw over oth
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
-| 6.2611.7348 | 2026-11-06 | 2026-11-05 | 25 | +0 / −0 | No | No | [6.2611.7348.json](6.2611.7348.json) |
-| 6.2605.3042 | 2026-06-23 |  | 25 |  | No | No | [6.2605.3042.json](6.2605.3042.json) |
+| 6.2611.7348 | 2026-11-06 | 2026-11-05 | 25 | +0 / −4 | No | No | [6.2611.7348.json](6.2611.7348.json) |
+| 6.2605.3042 | 2026-06-23 |  | 29 |  | No | No | [6.2605.3042.json](6.2605.3042.json) |
+
+### SDK changes between versions
+
+- 6.2605.3042 → 6.2611.7348: removed Google Analytics (legacy), Google Mobile Ads (AdMob), kotlinx.serialization, Play Install Referrer
 
 ---
 

@@ -15,10 +15,10 @@
 | Bundle / package id | `com.clearchannel.iheartradio.controller` |
 | Latest version | 10.64.1 (analysed 2026-06-19) |
 | Versions tracked | 1 |
-| SDKs in latest version | 41 |
+| SDKs in latest version | 48 |
 | Languages | C/C++ (native), Java, Kotlin |
 | UI | Coil, Glide, Jetpack Compose, Lottie, Material Components, Picasso |
-| Build | Gradle (inferred), R8 / ProGuard (name obfuscation detected) |
+| Build | Android Gradle Plugin 8.9.1, Gradle (inferred), R8 / ProGuard (name obfuscation detected) |
 | Minimum OS | API 24, targets API 36 |
 | Devices / ABIs | Android |
 | Capabilities | 15 |
@@ -30,22 +30,25 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/charts/apps/android/iheartmedia-inc/iheart-dark.svg"><img alt="SDKs by category" src="../../../../assets/charts/apps/android/iheartmedia-inc/iheart-light.svg"></picture>
 
 - **UI and rendering** (7): AndroidSVG, Coil, Glide, Jetpack Compose, Lottie, Material Components, Picasso
-- **Analytics** (5): AppsFlyer, comScore, Facebook SDK, Firebase Analytics, Google App Measurement
+- **Analytics** (6): AppsFlyer, comScore, Facebook SDK, Firebase Analytics 23.2.0, Google App Measurement, Play Install Referrer
 - **Storage** (4): DataStore, Realm, Room, SQLDelight
+- **Ads** (3): Google Ad Manager, Google Mobile Ads (AdMob) 24.7.0, Interactive Media Ads
 - **Firebase** (3): Firebase, Google DataTransport, Google Play services
-- **Ads** (2): Google Ad Manager, Google Mobile Ads (AdMob)
+- **Messaging and push** (3): Braze, Firebase Messaging, PubNub
 - **Sign-in and auth** (2): Facebook Login, Google Sign-In / Auth
 - **Crash and performance** (2): Firebase Crashlytics, Firebase Performance
 - **Media** (2): Google Cast, Media3 (ExoPlayer)
-- **Messaging and push** (2): Braze, Firebase Messaging
 - **ML and AI** (2): TensorFlow, TensorFlow Lite
-- **Networking** (2): OkHttp, Retrofit
+- **Networking** (2): OkHttp 4.12.0, Retrofit
 - **Reactive and async** (2): Kotlin Coroutines, RxJava
+- **Social** (2): Facebook Share, Snap Creative Kit
+- **Anti-fraud and integrity** (1): Play Integrity
+- **AWS** (1): AWS SDK
 - **Feature flags** (1): Firebase Remote Config
 - **GraphQL** (1): Apollo GraphQL
-- **Maps and location** (1): Google Location
-- **Payments** (1): Google Play Billing
-- **Social** (1): Facebook Share
+- **Maps and location** (1): Google Location 19.0.0
+- **Payments** (1): Google Play Billing 7.0.0
+- **Serialization** (1): kotlinx.serialization
 - **Telephony** (1): libphonenumber
 
 <details>
@@ -59,7 +62,7 @@ Advertising ID, Approximate location, Bluetooth, Bluetooth (connect), Calendar (
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
-| 10.64.1 | 2026-06-19 |  | 41 |  | Yes | No | [10.64.1.json](10.64.1.json) |
+| 10.64.1 | 2026-06-19 |  | 48 |  | Yes | No | [10.64.1.json](10.64.1.json) |
 
 ---
 

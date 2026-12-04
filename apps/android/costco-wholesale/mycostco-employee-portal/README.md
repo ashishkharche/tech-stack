@@ -15,10 +15,10 @@
 | Bundle / package id | `com.ms.costco` |
 | Latest version | 19.2.0 (analysed 2026-06-19) |
 | Versions tracked | 1 |
-| SDKs in latest version | 32 |
+| SDKs in latest version | 36 |
 | Languages | C/C++ (native), Java, Kotlin |
 | UI | Coil, Fresco, Jetpack Compose, Lottie, Material Components |
-| Build | Gradle (inferred) |
+| Build | Android Gradle Plugin 8.6.1, Gradle (inferred) |
 | Minimum OS | API 21, targets API 35 |
 | Devices / ABIs | Android |
 | Capabilities | 13 |
@@ -29,21 +29,23 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/charts/apps/android/costco-wholesale/mycostco-employee-portal-dark.svg"><img alt="SDKs by category" src="../../../../assets/charts/apps/android/costco-wholesale/mycostco-employee-portal-light.svg"></picture>
 
-- **UI and rendering** (8): AndroidSVG, Coil, Fresco, Jetpack Compose, jLaTeXMath, Lottie, Markwon, Material Components
-- **Analytics** (3): Firebase Analytics, Google Analytics (legacy), Google App Measurement
-- **Firebase** (3): Firebase, Google DataTransport, Google Play services
-- **Networking** (3): Ktor, OkHttp, Retrofit
+- **UI and rendering** (10): AndroidSVG, Coil, Compose Multiplatform, Fresco, intellij-markdown, Jetpack Compose, jLaTeXMath, Lottie, Markwon, Material Components
+- **Analytics** (3): Firebase Analytics 22.0.2, Google Analytics (legacy), Google App Measurement
+- **Firebase** (3): Firebase, Google DataTransport 3.3.0, Google Play services
+- **Networking** (3): Ktor, OkHttp 4.12.0, Retrofit
 - **Storage** (3): DataStore, Okio, Room
-- **Crash and performance** (2): Firebase Crashlytics, Firebase Performance
+- **Crash and performance** (2): Firebase Crashlytics 19.0.3, Firebase Performance
 - **Ads** (1): Google Mobile Ads (AdMob)
+- **Architecture** (1): Koin
 - **Sign-in and auth** (1): Google Sign-In / Auth
 - **AWS** (1): AWS SDK
 - **Feature flags** (1): Firebase Remote Config
-- **Maps and location** (1): Google Location
+- **Maps and location** (1): Google Location 21.3.0
 - **Media** (1): Media3 (ExoPlayer)
 - **Messaging and push** (1): Firebase Messaging
 - **ML and AI** (1): ML Kit
 - **Reactive and async** (1): Kotlin Coroutines
+- **Serialization** (1): kotlinx.serialization
 - **Telephony** (1): libphonenumber
 
 <details>
@@ -57,7 +59,7 @@ Advertising ID, Approximate location, Biometric auth, Camera, Fingerprint auth, 
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
-| 19.2.0 | 2026-06-19 |  | 32 |  | No | No | [19.2.0.json](19.2.0.json) |
+| 19.2.0 | 2026-06-19 |  | 36 |  | No | No | [19.2.0.json](19.2.0.json) |
 
 ## Model-written summary
 
