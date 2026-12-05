@@ -13,8 +13,8 @@
 | Company | [InfoCert S.p.A.](../../../../companies/infocert-s-p-a.md) |
 | Store id | `1300573997` |
 | Bundle / package id | `it.InfoCert.MyInfoCert` |
-| Latest version | 3.23.1 (analysed 2026-11-20) |
-| Versions tracked | 1 |
+| Latest version | 3.23.2 (analysed 2026-12-05) |
+| Versions tracked | 2 |
 | SDKs in latest version | 33 |
 | Languages | C/C++, Objective-C, Swift |
 | UI | Lottie (animations), SwiftUI, UIKit |
@@ -59,6 +59,7 @@ App Attest, App Groups, Associated Domains (Universal Links), Background Push, N
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
+| 3.23.2 | 2026-12-05 |  | 33 | +0 / −0 | Yes | Yes | [3.23.2.json](3.23.2.json) |
 | 3.23.1 | 2026-11-20 |  | 33 |  | Yes | Yes | [3.23.1.json](3.23.1.json) |
 
 ---

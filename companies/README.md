@@ -2,7 +2,7 @@
 
 # Companies
 
-318 companies. Each name is the developer name on the store listing.
+321 companies. Each name is the developer name on the store listing.
 
 | | Company | Apps | iOS | Android | Versions | SDKs (distinct) |
 |---|---|---|---|---|---|---|
@@ -35,7 +35,7 @@
 | <img src="../assets/icons/android/duleaf.duapp.splash.png" width="20" height="20" alt="du icon"> <img src="../assets/icons/ios/521545878.png" width="20" height="20" alt="du icon"> | [EITC, du telecom UAE](eitc-du-telecom-uae.md) | 2 | 1 | 1 | 2 | 206 |
 | <img src="../assets/icons/ios/1439872423.png" width="20" height="20" alt="Nykaa Fashion icon"> <img src="../assets/icons/ios/1423089781.png" width="20" height="20" alt="Nykaa Man-Men's Shopping App icon"> | [FSN E-COMMERCE VENTURES PRIVATE LIMITED](fsn-e-commerce-ventures-private-limited.md) | 2 | 2 | 0 | 2 | 95 |
 | <img src="../assets/icons/android/com.clearchannel.iheartradio.controller.png" width="20" height="20" alt="iHeart icon"> <img src="../assets/icons/android/com.clearchannel.iheartradio.tv.png" width="20" height="20" alt="iHeartRadio for Google TV icon"> | [iHeartMedia, Inc.](iheartmedia-inc.md) | 2 | 0 | 2 | 2 | 52 |
-| <img src="../assets/icons/ios/6755483070.png" width="20" height="20" alt="Legalmail Mobile icon"> <img src="../assets/icons/ios/1300573997.png" width="20" height="20" alt="My Infocert icon"> | [InfoCert S.p.A.](infocert-s-p-a.md) | 2 | 2 | 0 | 2 | 60 |
+| <img src="../assets/icons/ios/6755483070.png" width="20" height="20" alt="Legalmail Mobile icon"> <img src="../assets/icons/ios/1300573997.png" width="20" height="20" alt="My Infocert icon"> | [InfoCert S.p.A.](infocert-s-p-a.md) | 2 | 2 | 0 | 3 | 60 |
 | <img src="../assets/icons/android/com.joybuy.jdi.png" width="20" height="20" alt="Joybuy-Don't Just Buy! icon"> <img src="../assets/icons/ios/6740224837.png" width="20" height="20" alt="Joybuy-Don't just buy, Joybuy! icon"> | [Joybuy](joybuy.md) | 2 | 1 | 1 | 2 | 136 |
 | <img src="../assets/icons/android/com.lowes.android.png" width="20" height="20" alt="Lowe's icon"> <img src="../assets/icons/android/com.lowes.serviceproviders.png" width="20" height="20" alt="Lowe's Provider icon"> | [Lowe's Companies, Inc.](lowe-s-companies-inc.md) | 2 | 0 | 2 | 4 | 42 |
 | <img src="../assets/icons/android/com.mercari.global.png" width="20" height="20" alt="Mercari Japan icon"> <img src="../assets/icons/android/com.mercariapp.mercari.png" width="20" height="20" alt="Mercari icon"> | [Mercari, Inc](mercari-inc.md) | 2 | 0 | 2 | 4 | 60 |
@@ -45,7 +45,7 @@
 | <img src="../assets/icons/ios/6759314623.png" width="20" height="20" alt="Dubai Mall Online icon"> <img src="../assets/icons/ios/1269038866.png" width="20" height="20" alt="noon Shopping, Food, Grocery icon"> | [noon E Commerce](noon-e-commerce.md) | 2 | 2 | 0 | 3 | 92 |
 | <img src="../assets/icons/android/com.pandora.android.png" width="20" height="20" alt="Pandora icon"> <img src="../assets/icons/android/com.pandora.android.atv.png" width="20" height="20" alt="Pandora Music for TV icon"> | [Pandora](pandora.md) | 2 | 0 | 2 | 3 | 36 |
 | <img src="../assets/icons/android/com.reddit.frontpage.png" width="20" height="20" alt="Reddit icon"> <img src="../assets/icons/ios/1064216828.png" width="20" height="20" alt="Reddit icon"> | [reddit Inc.](reddit-inc.md) | 2 | 1 | 1 | 2 | 67 |
-| <img src="../assets/icons/ios/878577184.png" width="20" height="20" alt="SHEIN icon"> <img src="../assets/icons/android/com.zzkko.png" width="20" height="20" alt="SHEIN-Shopping Online icon"> | [Roadget Business PTE. LTD.](roadget-business-pte-ltd.md) | 2 | 1 | 1 | 2 | 66 |
+| <img src="../assets/icons/ios/878577184.png" width="20" height="20" alt="SHEIN icon"> <img src="../assets/icons/android/com.zzkko.png" width="20" height="20" alt="SHEIN-Shopping Online icon"> | [Roadget Business PTE. LTD.](roadget-business-pte-ltd.md) | 2 | 1 | 1 | 3 | 66 |
 | <img src="../assets/icons/ios/6752915724.png" width="20" height="20" alt="Kalo icon"> <img src="../assets/icons/ios/6813645709.png" width="20" height="20" alt="Workout Director icon"> | [Shelgaon Ltd](shelgaon-ltd.md) | 2 | 2 | 0 | 2 | 29 |
 | <img src="../assets/icons/android/com.shopify.arrive.png" width="20" height="20" alt="Shop icon"> <img src="../assets/icons/ios/1223471316.png" width="20" height="20" alt="Shop icon"> | [Shopify Inc.](shopify-inc.md) | 2 | 1 | 1 | 7 | 42 |
 | <img src="../assets/icons/ios/6670430706.png" width="20" height="20" alt="DramaWave icon"> <img src="../assets/icons/android/com.freereels.app.png" width="20" height="20" alt="FreeReels icon"> | [SKYWORK AI PTE.LTD.](skywork-ai-pte-ltd.md) | 2 | 1 | 1 | 3 | 124 |
@@ -189,6 +189,7 @@
 | <img src="../assets/icons/ios/932002377.png" width="20" height="20" alt="drawnames icon"> | [Meetrix Online](meetrix-online.md) | 1 | 1 | 0 | 1 | 37 |
 | <img src="../assets/icons/ios/416048305.png" width="20" height="20" alt="Meitu icon"> | [Meitu Technology Co., Ltd.](meitu-technology-co-ltd.md) | 1 | 1 | 0 | 1 | 137 |
 | <img src="../assets/icons/android/com.mercadolibre.png" width="20" height="20" alt="Mercado Libre icon"> | [Mercado Libre](mercado-libre.md) | 1 | 0 | 1 | 2 | 44 |
+| <img src="../assets/icons/ios/472650686.png" width="20" height="20" alt="Yandex Go icon"> | [Mikromobilnost doo](mikromobilnost-doo.md) | 1 | 1 | 0 | 1 | 110 |
 | <img src="../assets/icons/ios/627410001.png" width="20" height="20" alt="Autofirma App icon"> | [Ministerio de Asuntos Economicos y Transformacion Digital](ministerio-de-asuntos-economicos-y-transformacion-digital.md) | 1 | 1 | 0 | 1 | 0 |
 | <img src="../assets/icons/ios/6836352314.png" width="20" height="20" alt="Elecciones Generales 29N icon"> | [Ministerio del Interior](ministerio-del-interior.md) | 1 | 1 | 0 | 1 | 22 |
 | <img src="../assets/icons/ios/6469515422.png" width="20" height="20" alt="Nusuk icon"> | [Ministry of Hajj and Umrah](ministry-of-hajj-and-umrah.md) | 1 | 1 | 0 | 1 | 87 |
@@ -201,6 +202,7 @@
 | <img src="../assets/icons/ios/6587576438.png" width="20" height="20" alt="setlog icon"> | [new chat](new-chat.md) | 1 | 1 | 0 | 1 | 1 |
 | <img src="../assets/icons/ios/6742177802.png" width="20" height="20" alt="New York Road Runners icon"> | [New York Road Runners, Inc.](new-york-road-runners-inc.md) | 1 | 1 | 0 | 1 | 32 |
 | <img src="../assets/icons/ios/1636235979.png" width="20" height="20" alt="ReelShort icon"> | [NewLeaf Publishing](newleaf-publishing.md) | 1 | 1 | 0 | 1 | 84 |
+| <img src="../assets/icons/ios/1482746718.png" width="20" height="20" alt="muvi Cinemas icon"> | [Next Generation Co. Ltd.](next-generation-co-ltd.md) | 1 | 1 | 0 | 1 | 47 |
 | <img src="../assets/icons/ios/640360962.png" width="20" height="20" alt="Nextdoor icon"> | [Nextdoor](nextdoor.md) | 1 | 1 | 0 | 1 | 98 |
 | <img src="../assets/icons/ios/6737783441.png" width="20" height="20" alt="(Not Boring) Camera icon"> | [Not Boring Software LLC](not-boring-software-llc.md) | 1 | 1 | 0 | 1 | 2 |
 | <img src="../assets/icons/ios/1232780281.png" width="20" height="20" alt="Notion icon"> | [Notion Labs, Incorporated](notion-labs-incorporated.md) | 1 | 1 | 0 | 2 | 38 |
@@ -251,6 +253,7 @@
 | <img src="../assets/icons/ios/1020136055.png" width="20" height="20" alt="SBS icon"> | [SBS I&M Co., Ltd.](sbs-i-m-co-ltd.md) | 1 | 1 | 0 | 1 | 47 |
 | <img src="../assets/icons/android/com.enzo.paulo.png" width="20" height="20" alt="Seekee icon"> | [Seekee Ltd](seekee-ltd.md) | 1 | 0 | 1 | 2 | 43 |
 | <img src="../assets/icons/android/com.swm.live.png" width="20" height="20" alt="7plus icon"> | [Seven West Media](seven-west-media.md) | 1 | 0 | 1 | 1 | 31 |
+| <img src="../assets/icons/android/com.shopee.id.png" width="20" height="20" alt="Shopee Indonesia icon"> | [Shopee Indonesia](shopee-indonesia.md) | 1 | 0 | 1 | 1 | 43 |
 | <img src="../assets/icons/ios/6818197538.png" width="20" height="20" alt="foo icon"> | [shota takeda](shota-takeda.md) | 1 | 1 | 0 | 1 | 69 |
 | <img src="../assets/icons/ios/6813012717.png" width="20" height="20" alt="Who Calling Pro icon"> | [SHUBHAMKUMAR PATEL](shubhamkumar-patel.md) | 1 | 1 | 0 | 1 | 4 |
 | <img src="../assets/icons/android/org.thoughtcrime.securesms.png" width="20" height="20" alt="Signal Private Messenger icon"> | [Signal Foundation](signal-foundation.md) | 1 | 0 | 1 | 2 | 22 |

@@ -4,7 +4,7 @@
 
 The company name is the developer name on the store listing.
 
-**2** apps (1 iOS, 1 Android) · **2** versions · **66** distinct SDKs across their latest versions
+**2** apps (1 iOS, 1 Android) · **3** versions · **66** distinct SDKs across their latest versions
 
 <table>
 <tr><td align="center" valign="top" width="16%"><a href="../apps/ios/roadget-business-pte-ltd/shein/README.md"><img src="../assets/icons/ios/878577184.png" width="56" height="56" alt="SHEIN icon"></a><br><a href="../apps/ios/roadget-business-pte-ltd/shein/README.md"><sub><b>SHEIN</b></sub></a><br><sub>iOS · 41 SDKs</sub></td><td align="center" valign="top" width="16%"><a href="../apps/android/roadget-business-pte-ltd/shein-shopping-online/README.md"><img src="../assets/icons/android/com.zzkko.png" width="56" height="56" alt="SHEIN-Shopping Online icon"></a><br><a href="../apps/android/roadget-business-pte-ltd/shein-shopping-online/README.md"><sub><b>SHEIN-Shopping Online</b></sub></a><br><sub>Android · 28 SDKs</sub></td></tr>
@@ -15,7 +15,7 @@ The company name is the developer name on the store listing.
 | | App | Platform | Versions | Latest | Analysed | SDKs | Tracked |
 |---|---|---|---|---|---|---|---|
 | <img src="../assets/icons/ios/878577184.png" width="20" height="20" alt="SHEIN icon"> | [SHEIN - Shopping Online](../apps/ios/roadget-business-pte-ltd/shein/README.md) | iOS | 1 | 15.5.6 | 2026-10-24 | 41 | No |
-| <img src="../assets/icons/android/com.zzkko.png" width="20" height="20" alt="SHEIN-Shopping Online icon"> | [SHEIN-Shopping Online](../apps/android/roadget-business-pte-ltd/shein-shopping-online/README.md) | Android | 1 | 15.5.0 | 2026-10-24 | 28 | No |
+| <img src="../assets/icons/android/com.zzkko.png" width="20" height="20" alt="SHEIN-Shopping Online icon"> | [SHEIN-Shopping Online](../apps/android/roadget-business-pte-ltd/shein-shopping-online/README.md) | Android | 2 | 15.7.0 | 2026-12-05 | 28 | No |
 
 ## SDKs by category
 

@@ -13,8 +13,8 @@
 | Company | [Roadget Business PTE. LTD.](../../../../companies/roadget-business-pte-ltd.md) |
 | Store id | `com.zzkko` |
 | Bundle / package id | `com.zzkko` |
-| Latest version | 15.5.0 (analysed 2026-10-24) |
-| Versions tracked | 1 |
+| Latest version | 15.7.0 (analysed 2026-12-05) |
+| Versions tracked | 2 |
 | SDKs in latest version | 28 |
 | Languages | C/C++ (native), Java, Kotlin |
 | UI | Fresco, Lottie, Material Components |
@@ -57,6 +57,7 @@ Advertising ID, Approximate location, Biometric auth, Calendar (read), Calendar 
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
+| 15.7.0 | 2026-12-05 |  | 28 | +0 / −0 | No | No | [15.7.0.json](15.7.0.json) |
 | 15.5.0 | 2026-10-24 | 2026-10-21 | 28 |  | No | No | [15.5.0.json](15.5.0.json) |
 
 ---

@@ -4,7 +4,7 @@
 
 The company name is the developer name on the store listing.
 
-**2** apps (2 iOS, 0 Android) · **2** versions · **60** distinct SDKs across their latest versions
+**2** apps (2 iOS, 0 Android) · **3** versions · **60** distinct SDKs across their latest versions
 
 <table>
 <tr><td align="center" valign="top" width="16%"><a href="../apps/ios/infocert-s-p-a/legalmail-mobile/README.md"><img src="../assets/icons/ios/6755483070.png" width="56" height="56" alt="Legalmail Mobile icon"></a><br><a href="../apps/ios/infocert-s-p-a/legalmail-mobile/README.md"><sub><b>Legalmail Mobile</b></sub></a><br><sub>iOS · 38 SDKs</sub></td><td align="center" valign="top" width="16%"><a href="../apps/ios/infocert-s-p-a/my-infocert/README.md"><img src="../assets/icons/ios/1300573997.png" width="56" height="56" alt="My Infocert icon"></a><br><a href="../apps/ios/infocert-s-p-a/my-infocert/README.md"><sub><b>My Infocert</b></sub></a><br><sub>iOS · 33 SDKs</sub></td></tr>
@@ -15,7 +15,7 @@ The company name is the developer name on the store listing.
 | | App | Platform | Versions | Latest | Analysed | SDKs | Tracked |
 |---|---|---|---|---|---|---|---|
 | <img src="../assets/icons/ios/6755483070.png" width="20" height="20" alt="Legalmail Mobile icon"> | [Legalmail Mobile](../apps/ios/infocert-s-p-a/legalmail-mobile/README.md) | iOS | 1 | 1.3.0 | 2026-12-02 | 38 | No |
-| <img src="../assets/icons/ios/1300573997.png" width="20" height="20" alt="My Infocert icon"> | [My Infocert](../apps/ios/infocert-s-p-a/my-infocert/README.md) | iOS | 1 | 3.23.1 | 2026-11-20 | 33 | No |
+| <img src="../assets/icons/ios/1300573997.png" width="20" height="20" alt="My Infocert icon"> | [My Infocert](../apps/ios/infocert-s-p-a/my-infocert/README.md) | iOS | 2 | 3.23.2 | 2026-12-05 | 33 | No |
 
 ## SDKs by category
 
