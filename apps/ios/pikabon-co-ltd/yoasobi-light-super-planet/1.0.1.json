@@ -1,0 +1,93 @@
+{
+  "schema_version": "1.1",
+  "app": {
+    "name": "YOASOBI LIGHT \"SUPER PLANET\"",
+    "slug": "yoasobi-light-super-planet",
+    "platform": "ios",
+    "store": "app_store",
+    "store_id": "6819133786",
+    "bundle_id": "com.pikabon.yoasobi",
+    "active": false,
+    "company": {
+      "name": "PIKABON CO. LTD.",
+      "slug": "pikabon-co-ltd",
+      "source": "store_listing_developer",
+      "unknown": false
+    }
+  },
+  "version": "1.0.1",
+  "public_store_build": true,
+  "dates": {
+    "captured_at": "2026-12-05T20:29:23Z",
+    "store_first_seen_at": null,
+    "store_updated_at": null,
+    "exported_at": "2026-12-05T20:54:49Z"
+  },
+  "source": {
+    "kind": "static_binary_analysis",
+    "artifact": "ipa",
+    "tool": "static-analyzer"
+  },
+  "confidence": {
+    "sdk_list_is_floor": true,
+    "binary_encrypted": true,
+    "packed": false,
+    "packers": [],
+    "stale": false
+  },
+  "stack": {
+    "sdk_count": 2,
+    "languages": [
+      "C/C++",
+      "Objective-C",
+      "Swift"
+    ],
+    "frameworks": [
+      "AVFoundation (audio/video)",
+      "Core Bluetooth",
+      "Core Image",
+      "UIKit"
+    ],
+    "ui_graphics": [
+      "UIKit"
+    ],
+    "build_system": [
+      "Unknown / Xcode native"
+    ],
+    "sdks": [
+      {
+        "name": "AWSCore",
+        "version": "2.27.15",
+        "category": "aws",
+        "confidence": "observed"
+      },
+      {
+        "name": "AWSDynamoDB",
+        "version": "2.27.15",
+        "category": "aws",
+        "confidence": "observed"
+      }
+    ],
+    "platform": {
+      "min_os": "15.0",
+      "min_sdk": null,
+      "target_sdk": null,
+      "build_sdk": "iphoneos27.1",
+      "xcode": "27.1",
+      "device_families": [
+        "iPhone"
+      ],
+      "abis": [],
+      "localization_count": 5
+    },
+    "capabilities": [],
+    "privacy": {
+      "declares_tracking": false,
+      "tracking_domain_count": 0,
+      "collected_data_types": [],
+      "required_reason_apis": [],
+      "android_permissions": []
+    }
+  },
+  "inferred": []
+}

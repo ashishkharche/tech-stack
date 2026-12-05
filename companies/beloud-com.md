@@ -4,7 +4,7 @@
 
 The company name is the developer name on the store listing.
 
-**1** apps (0 iOS, 1 Android) · **1** versions · **28** distinct SDKs across their latest versions
+**1** apps (0 iOS, 1 Android) · **2** versions · **28** distinct SDKs across their latest versions
 
 <table>
 <tr><td align="center" valign="top" width="16%"><a href="../apps/android/beloud-com/breaking-news/README.md"><img src="../assets/icons/android/ma.safe.bn.jpg" width="56" height="56" alt="Breaking News icon"></a><br><a href="../apps/android/beloud-com/breaking-news/README.md"><sub><b>Breaking News</b></sub></a><br><sub>Android · 28 SDKs</sub></td></tr>
@@ -14,7 +14,7 @@ The company name is the developer name on the store listing.
 
 | | App | Platform | Versions | Latest | Analysed | SDKs | Tracked |
 |---|---|---|---|---|---|---|---|
-| <img src="../assets/icons/android/ma.safe.bn.jpg" width="20" height="20" alt="Breaking News icon"> | [Breaking News: Local & Alerts](../apps/android/beloud-com/breaking-news/README.md) | Android | 1 | 11.1.22 | 2026-11-05 | 28 | No |
+| <img src="../assets/icons/android/ma.safe.bn.jpg" width="20" height="20" alt="Breaking News icon"> | [Breaking News: Local & Alerts](../apps/android/beloud-com/breaking-news/README.md) | Android | 2 | 13.0.83 | 2026-12-05 | 28 | No |
 
 ## SDKs by category
 

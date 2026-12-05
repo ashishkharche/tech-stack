@@ -2,7 +2,7 @@
 
 # Companies
 
-322 companies. Each name is the developer name on the store listing.
+323 companies. Each name is the developer name on the store listing.
 
 | | Company | Apps | iOS | Android | Versions | SDKs (distinct) |
 |---|---|---|---|---|---|---|
@@ -37,6 +37,7 @@
 | <img src="../assets/icons/android/com.clearchannel.iheartradio.controller.png" width="20" height="20" alt="iHeart icon"> <img src="../assets/icons/android/com.clearchannel.iheartradio.tv.png" width="20" height="20" alt="iHeartRadio for Google TV icon"> | [iHeartMedia, Inc.](iheartmedia-inc.md) | 2 | 0 | 2 | 2 | 52 |
 | <img src="../assets/icons/ios/6755483070.png" width="20" height="20" alt="Legalmail Mobile icon"> <img src="../assets/icons/ios/1300573997.png" width="20" height="20" alt="My Infocert icon"> | [InfoCert S.p.A.](infocert-s-p-a.md) | 2 | 2 | 0 | 3 | 60 |
 | <img src="../assets/icons/android/com.joybuy.jdi.png" width="20" height="20" alt="Joybuy-Don't Just Buy! icon"> <img src="../assets/icons/ios/6740224837.png" width="20" height="20" alt="Joybuy-Don't just buy, Joybuy! icon"> | [Joybuy](joybuy.md) | 2 | 1 | 1 | 2 | 136 |
+| <img src="../assets/icons/android/de.kba.ikfz.png" width="20" height="20" alt="i-Kfz icon"> <img src="../assets/icons/ios/6742321547.png" width="20" height="20" alt="i-Kfz icon"> | [Kraftfahrt-Bundesamt](kraftfahrt-bundesamt.md) | 2 | 1 | 1 | 2 | 9 |
 | <img src="../assets/icons/android/com.lowes.android.png" width="20" height="20" alt="Lowe's icon"> <img src="../assets/icons/android/com.lowes.serviceproviders.png" width="20" height="20" alt="Lowe's Provider icon"> | [Lowe's Companies, Inc.](lowe-s-companies-inc.md) | 2 | 0 | 2 | 4 | 42 |
 | <img src="../assets/icons/android/com.mercari.global.png" width="20" height="20" alt="Mercari Japan icon"> <img src="../assets/icons/android/com.mercariapp.mercari.png" width="20" height="20" alt="Mercari icon"> | [Mercari, Inc](mercari-inc.md) | 2 | 0 | 2 | 4 | 60 |
 | <img src="../assets/icons/android/ai.mistral.chat.png" width="20" height="20" alt="Le Chat by Mistral AI icon"> <img src="../assets/icons/ios/6740410176.png" width="20" height="20" alt="Le Chat by Mistral AI icon"> | [Mistral AI](mistral-ai.md) | 2 | 1 | 1 | 2 | 54 |
@@ -57,7 +58,7 @@
 | <img src="../assets/icons/android/de.traderepublic.app.png" width="20" height="20" alt="Trade Republic icon"> <img src="../assets/icons/ios/1410703839.png" width="20" height="20" alt="Trade Republic icon"> | [Trade Republic Bank GmbH](trade-republic-bank-gmbh.md) | 2 | 1 | 1 | 2 | 104 |
 | <img src="../assets/icons/android/tv.twitch.android.app.png" width="20" height="20" alt="Twitch icon"> <img src="../assets/icons/ios/460177396.png" width="20" height="20" alt="Twitch icon"> | [Twitch Interactive, Inc.](twitch-interactive-inc.md) | 2 | 1 | 1 | 2 | 43 |
 | <img src="../assets/icons/android/com.wayfair.wayfair.png" width="20" height="20" alt="Wayfair icon"> <img src="../assets/icons/android/com.wayfair.wayhome.png" width="20" height="20" alt="Wayfair Service Pro icon"> | [Wayfair, LLC](wayfair-llc.md) | 2 | 0 | 2 | 3 | 47 |
-| <img src="../assets/icons/ios/1386412985.png" width="20" height="20" alt="WhatsApp Business icon"> <img src="../assets/icons/ios/310633997.png" width="20" height="20" alt="WhatsApp Messenger icon"> | [WhatsApp Inc.](whatsapp-inc.md) | 2 | 2 | 0 | 9 | 6 |
+| <img src="../assets/icons/ios/1386412985.png" width="20" height="20" alt="WhatsApp Business icon"> <img src="../assets/icons/ios/310633997.png" width="20" height="20" alt="WhatsApp Messenger icon"> | [WhatsApp Inc.](whatsapp-inc.md) | 2 | 2 | 0 | 10 | 7 |
 | <img src="../assets/icons/android/com.whatsapp.w4b.png" width="20" height="20" alt="WhatsApp Business icon"> <img src="../assets/icons/android/com.whatsapp.png" width="20" height="20" alt="WhatsApp Messenger icon"> | [WhatsApp LLC](whatsapp-llc.md) | 2 | 0 | 2 | 4 | 25 |
 | <img src="../assets/icons/ios/6767085653.png" width="20" height="20" alt="Grok Build icon"> <img src="../assets/icons/ios/6804636341.png" width="20" height="20" alt="Grok for Intune icon"> | [X Corp.](x-corp.md) | 2 | 2 | 0 | 2 | 51 |
 | <img src="../assets/icons/ios/375279377.png" width="20" height="20" alt="건강보험25시 icon"> <img src="../assets/icons/ios/6444602589.png" width="20" height="20" alt="모바일 건강보험증 icon"> | [국민건강보험공단](or.md) | 2 | 2 | 0 | 2 | 13 |
@@ -82,7 +83,7 @@
 | <img src="../assets/icons/ios/679805463.png" width="20" height="20" alt="AXS Tickets icon"> | [AXS](axs.md) | 1 | 1 | 0 | 1 | 23 |
 | <img src="../assets/icons/ios/382201985.png" width="20" height="20" alt="百度-AI智能搜索 icon"> | [Beijing Baidu Netcom Science & Technology Co.,Ltd](beijing-baidu-netcom-science-technology-co-ltd.md) | 1 | 1 | 0 | 1 | 188 |
 | <img src="../assets/icons/ios/432274380.png" width="20" height="20" alt="知乎 icon"> | [Beijing Zhizhetianxia Technology Co., Ltd.](beijing-zhizhetianxia-technology-co-ltd.md) | 1 | 1 | 0 | 1 | 214 |
-| <img src="../assets/icons/android/ma.safe.bn.jpg" width="20" height="20" alt="Breaking News icon"> | [Beloud.com](beloud-com.md) | 1 | 0 | 1 | 1 | 28 |
+| <img src="../assets/icons/android/ma.safe.bn.jpg" width="20" height="20" alt="Breaking News icon"> | [Beloud.com](beloud-com.md) | 1 | 0 | 1 | 2 | 28 |
 | <img src="../assets/icons/ios/1470373330.png" width="20" height="20" alt="Remini icon"> | [BENDING SPOONS OPERATIONS SPA](bending-spoons-operations-spa.md) | 1 | 1 | 0 | 5 | 87 |
 | <img src="../assets/icons/ios/1459645446.png" width="20" height="20" alt="BeReal icon"> | [BeReal](bereal.md) | 1 | 1 | 0 | 5 | 123 |
 | <img src="../assets/icons/ios/960335206.png" width="20" height="20" alt="Blinkit icon"> | [BLINK COMMERCE PRIVATE LIMITED](blink-commerce-private-limited.md) | 1 | 1 | 0 | 1 | 58 |
@@ -172,7 +173,6 @@
 | <img src="../assets/icons/ios/1484296272.png" width="20" height="20" alt="Knowunity icon"> | [Knowunity GmbH](knowunity-gmbh.md) | 1 | 1 | 0 | 2 | 60 |
 | <img src="../assets/icons/android/com.kohls.mcommerce.opal.png" width="20" height="20" alt="Kohl's icon"> | [Kohls](kohls.md) | 1 | 0 | 1 | 3 | 40 |
 | <img src="../assets/icons/ios/6472232952.png" width="20" height="20" alt="Koupon icon"> | [Koupon Inc.](koupon-inc.md) | 1 | 1 | 0 | 1 | 38 |
-| <img src="../assets/icons/ios/6742321547.png" width="20" height="20" alt="i-Kfz icon"> | [Kraftfahrt-Bundesamt](kraftfahrt-bundesamt.md) | 1 | 1 | 0 | 1 | 4 |
 | <img src="../assets/icons/ios/6768240254.png" width="20" height="20" alt="FreeDrama icon"> | [Kuku Technologies Limited](kuku-technologies-limited.md) | 1 | 1 | 0 | 1 | 81 |
 | <img src="../assets/icons/ios/1589255019.png" width="20" height="20" alt="Mon espace santé icon"> | [l'Assurance Maladie](l-assurance-maladie.md) | 1 | 1 | 0 | 1 | 50 |
 | <img src="../assets/icons/ios/1238611143.png" width="20" height="20" alt="Lidl Plus icon"> | [Lidl Digital International GmbH & Co. KG](lidl-digital-international-gmbh-co-kg.md) | 1 | 1 | 0 | 1 | 108 |
@@ -225,6 +225,7 @@
 | <img src="../assets/icons/android/com.photoroom.app.png" width="20" height="20" alt="Photoroom icon"> | [Photoroom AI Photo Editor](photoroom-ai-photo-editor.md) | 1 | 0 | 1 | 1 | 37 |
 | <img src="../assets/icons/android/com.pickle.client.png" width="20" height="20" alt="Pickle icon"> | [Pickle, Inc.](pickle-inc.md) | 1 | 0 | 1 | 2 | 28 |
 | <img src="../assets/icons/ios/587366035.png" width="20" height="20" alt="Picsart AI Photo Editor, Video icon"> | [PicsArt, Inc.](picsart-inc.md) | 1 | 1 | 0 | 1 | 47 |
+| <img src="../assets/icons/ios/6819133786.png" width="20" height="20" alt="YOASOBI LIGHT &quot;SUPER PLANET&quot; icon"> | [PIKABON CO. LTD.](pikabon-co-ltd.md) | 1 | 1 | 0 | 1 | 2 |
 | <img src="../assets/icons/android/com.pinterest.png" width="20" height="20" alt="Pinterest icon"> | [Pinterest](pinterest.md) | 1 | 0 | 1 | 1 | 38 |
 | <img src="../assets/icons/ios/429047995.png" width="20" height="20" alt="Pinterest icon"> | [Pinterest, Inc.](pinterest-inc.md) | 1 | 1 | 0 | 1 | 28 |
 | <img src="../assets/icons/android/com.yum.pizzahut.png" width="20" height="20" alt="Pizza Hut icon"> | [Pizza Hut Inc](pizza-hut-inc.md) | 1 | 0 | 1 | 2 | 40 |

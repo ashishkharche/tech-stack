@@ -13,15 +13,15 @@
 | Company | [Beloud.com](../../../../companies/beloud-com.md) |
 | Store id | `ma.safe.bn` |
 | Bundle / package id | `ma.safe.bn` |
-| Latest version | 11.1.22 (analysed 2026-11-05) |
-| Versions tracked | 1 |
+| Latest version | 13.0.83 (analysed 2026-12-05) |
+| Versions tracked | 2 |
 | SDKs in latest version | 28 |
-| Languages | Java, Kotlin |
+| Languages | C/C++ (native), Java, Kotlin |
 | UI | Glide, Material Components |
 | Build | Gradle (inferred) |
-| Minimum OS | API 23, targets API 35 |
+| Minimum OS | API 24, targets API 37 |
 | Devices / ABIs | Android |
-| Capabilities | 10 |
+| Capabilities | 9 |
 | Declares tracking | Yes |
 | Tracked | No. Kept for history. |
 
@@ -29,27 +29,27 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/charts/apps/android/beloud-com/breaking-news-dark.svg"><img alt="SDKs by category" src="../../../../assets/charts/apps/android/beloud-com/breaking-news-light.svg"></picture>
 
+- **Sign-in and auth** (4): Credential Manager, Facebook Login, Firebase Auth, Google Sign-In / Auth
 - **Analytics** (3): Facebook SDK, Firebase Analytics, Google App Measurement
-- **Sign-in and auth** (3): Facebook Login, Firebase Auth, Google Sign-In / Auth
 - **Firebase** (3): Firebase, Google DataTransport, Google Play services
-- **Storage** (3): DataStore, Okio, Room
 - **Ads** (2): Google Mobile Ads (AdMob), Meta Audience Network
 - **Anti-fraud and integrity** (2): Play Integrity, reCAPTCHA
 - **Crash and performance** (2): Firebase Crashlytics, Firebase Performance
 - **UI and rendering** (2): Glide, Material Components
+- **Storage** (2): DataStore, Room
 - **Feature flags** (1): Firebase Remote Config
 - **Maps and location** (1): Google Location
 - **Media** (1): Media3 (ExoPlayer)
 - **Messaging and push** (1): Firebase Messaging
 - **Networking** (1): OkHttp
+- **Payments** (1): Google Play Billing
 - **Reactive and async** (1): Kotlin Coroutines
 - **Social** (1): Facebook Share
-- **Telephony** (1): libphonenumber
 
 <details>
-<summary>Capabilities (10)</summary>
+<summary>Capabilities (9)</summary>
 
-Advertising ID, Approximate location, Camera, Foreground service, Media: images, Media: video, Notifications, Precise location, Storage (read), Storage (write)
+Advertising ID, Approximate location, Biometric auth, Camera, Fingerprint auth, Foreground service, Notifications, Precise location, Storage (write)
 
 </details>
 
@@ -57,7 +57,12 @@ Advertising ID, Approximate location, Camera, Foreground service, Media: images,
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
+| 13.0.83 | 2026-12-05 |  | 28 | +2 / −2 | No | No | [13.0.83.json](13.0.83.json) |
 | 11.1.22 | 2026-11-05 | 2025-07-11 | 28 |  | No | No | [11.1.22.json](11.1.22.json) |
+
+### SDK changes between versions
+
+- 11.1.22 → 13.0.83: added Credential Manager, Google Play Billing; removed libphonenumber, Okio
 
 ---
 

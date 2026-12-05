@@ -13,13 +13,13 @@
 | Company | [WhatsApp Inc.](../../../../companies/whatsapp-inc.md) |
 | Store id | `1386412985` |
 | Bundle / package id | `net.whatsapp.WhatsAppSMB` |
-| Latest version | 26.46.74 (analysed 2026-11-26) |
-| Versions tracked | 7 |
-| SDKs in latest version | 6 |
+| Latest version | 26.47.74 (analysed 2026-12-05) |
+| Versions tracked | 8 |
+| SDKs in latest version | 7 |
 | Languages | C/C++, Metal (shaders), Objective-C, Swift |
 | UI | SwiftUI, UIKit |
 | Build | Unknown / Xcode native |
-| Minimum OS | iOS 15.1 (built with Xcode 27.0, SDK iphoneos27.0) |
+| Minimum OS | iOS 15.5 (built with Xcode 27.1, SDK iphoneos27.1) |
 | Devices / ABIs | iPhone |
 | Localisations | 45 |
 | Capabilities | 15 |
@@ -30,7 +30,7 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/charts/apps/ios/whatsapp-inc/whatsapp-business-dark.svg"><img alt="SDKs by category" src="../../../../assets/charts/apps/ios/whatsapp-inc/whatsapp-business-light.svg"></picture>
 
-- **Other** (2): CommonLibrary 2.1, PsiphonTunnel 1.0
+- **Other** (3): CommonLibrary 2.1, PsiphonTunnel 1.0, WAExecuTorch 1.0
 - **Apple frameworks** (1): OrderedCollections
 - **Firebase** (1): Promises
 - **UI and rendering** (1): Lottie
@@ -54,6 +54,7 @@ App Groups, Associated Domains (Universal Links), Background App Refresh, Backgr
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
+| 26.47.74 | 2026-12-05 |  | 7 | +1 / −0 | Yes | Yes | [26.47.74.json](26.47.74.json) |
 | 26.46.74 | 2026-11-26 |  | 6 | +0 / −0 | Yes | Yes | [26.46.74.json](26.46.74.json) |
 | 26.46.72 | 2026-11-23 |  | 6 | +0 / −0 | Yes | Yes | [26.46.72.json](26.46.72.json) |
 | 26.45.77 | 2026-11-20 |  | 6 | +0 / −0 | Yes | Yes | [26.45.77.json](26.45.77.json) |
@@ -61,6 +62,10 @@ App Groups, Associated Domains (Universal Links), Background App Refresh, Backgr
 | 26.43.77 | 2026-11-07 |  | 6 | +0 / −0 | Yes | Yes | [26.43.77.json](26.43.77.json) |
 | 26.42.77 | 2026-11-02 | 2026-10-30 | 6 | +0 / −0 | Yes | Yes | [26.42.77.json](26.42.77.json) |
 | 26.41.75 | 2026-10-24 | 2026-10-22 | 6 |  | Yes | Yes | [26.41.75.json](26.41.75.json) |
+
+### SDK changes between versions
+
+- 26.46.74 → 26.47.74: added WAExecuTorch
 
 ---
 

@@ -15,13 +15,13 @@
       "unknown": false
     }
   },
-  "version": "26.46.74",
+  "version": "26.47.74",
   "public_store_build": true,
   "dates": {
-    "captured_at": "2026-11-26T20:20:19Z",
+    "captured_at": "2026-12-05T20:20:24Z",
     "store_first_seen_at": null,
     "store_updated_at": null,
-    "exported_at": "2026-11-26T20:51:12Z"
+    "exported_at": "2026-12-05T20:54:49Z"
   },
   "source": {
     "kind": "static_binary_analysis",
@@ -36,7 +36,7 @@
     "stale": false
   },
   "stack": {
-    "sdk_count": 6,
+    "sdk_count": 7,
     "languages": [
       "C/C++",
       "Metal (shaders)",
@@ -134,14 +134,20 @@
         "version": "1.0",
         "category": "other",
         "confidence": "observed"
+      },
+      {
+        "name": "WAExecuTorch",
+        "version": "1.0",
+        "category": "other",
+        "confidence": "observed"
       }
     ],
     "platform": {
-      "min_os": "15.1",
+      "min_os": "15.5",
       "min_sdk": null,
       "target_sdk": null,
-      "build_sdk": "iphoneos27.0",
-      "xcode": "27.0",
+      "build_sdk": "iphoneos27.1",
+      "xcode": "27.1",
       "device_families": [
         "iPhone"
       ],
