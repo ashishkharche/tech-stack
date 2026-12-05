@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 364" width="680" height="364" role="img" aria-label="Lidl Digital International GmbH &amp; Co. KG SDKs by category" font-family="Geist, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+<title>Lidl Digital International GmbH &amp; Co. KG SDKs by category</title>
+<rect x="0.5" y="0.5" width="679" height="363" rx="12" fill="#0C0D0E" stroke="#262A2D"/>
+<g transform="translate(20 20)">
+<text x="151.15999999999997" y="20" font-size="13" text-anchor="end" fill="#F1F6F3">Other</text>
+<rect x="163.2" y="10" width="406.8" height="14" rx="3" fill="#F1F6F3"/>
+<text x="578.0" y="20" font-size="13" fill="#A9B2BC">69</text>
+<text x="151.15999999999997" y="42" font-size="13" text-anchor="end" fill="#F1F6F3">Firebase</text>
+<rect x="163.2" y="32" width="59.0" height="14" rx="3" fill="#F1F6F3"/>
+<text x="230.1" y="42" font-size="13" fill="#A9B2BC">10</text>
+<text x="151.15999999999997" y="64" font-size="13" text-anchor="end" fill="#F1F6F3">Analytics</text>
+<rect x="163.2" y="54" width="41.3" height="14" rx="3" fill="#F1F6F3"/>
+<text x="212.4" y="64" font-size="13" fill="#A9B2BC">7</text>
+<text x="151.15999999999997" y="86" font-size="13" text-anchor="end" fill="#F1F6F3">React native</text>
+<rect x="163.2" y="76" width="29.5" height="14" rx="3" fill="#F1F6F3"/>
+<text x="200.6" y="86" font-size="13" fill="#A9B2BC">5</text>
+<text x="151.15999999999997" y="108" font-size="13" text-anchor="end" fill="#F1F6F3">Networking</text>
+<rect x="163.2" y="98" width="23.6" height="14" rx="3" fill="#F1F6F3"/>
+<text x="194.7" y="108" font-size="13" fill="#A9B2BC">4</text>
+<text x="151.15999999999997" y="130" font-size="13" text-anchor="end" fill="#F1F6F3">Sign-in and auth</text>
+<rect x="163.2" y="120" width="11.8" height="14" rx="3" fill="#F1F6F3"/>
+<text x="183.0" y="130" font-size="13" fill="#A9B2BC">2</text>
+<text x="151.15999999999997" y="152" font-size="13" text-anchor="end" fill="#F1F6F3">Privacy and consent</text>
+<rect x="163.2" y="142" width="11.8" height="14" rx="3" fill="#F1F6F3"/>
+<text x="183.0" y="152" font-size="13" fill="#A9B2BC">2</text>
+<text x="151.15999999999997" y="174" font-size="13" text-anchor="end" fill="#F1F6F3">UI and rendering</text>
+<rect x="163.2" y="164" width="11.8" height="14" rx="3" fill="#F1F6F3"/>
+<text x="183.0" y="174" font-size="13" fill="#A9B2BC">2</text>
+<text x="151.15999999999997" y="196" font-size="13" text-anchor="end" fill="#F1F6F3">Storage</text>
+<rect x="163.2" y="186" width="11.8" height="14" rx="3" fill="#F1F6F3"/>
+<text x="183.0" y="196" font-size="13" fill="#A9B2BC">2</text>
+<text x="151.15999999999997" y="218" font-size="13" text-anchor="end" fill="#F1F6F3">Ads</text>
+<rect x="163.2" y="208" width="5.9" height="14" rx="3" fill="#F1F6F3"/>
+<text x="177.1" y="218" font-size="13" fill="#A9B2BC">1</text>
+<text x="151.15999999999997" y="240" font-size="13" text-anchor="end" fill="#F1F6F3">Crash and performance</text>
+<rect x="163.2" y="230" width="5.9" height="14" rx="3" fill="#F1F6F3"/>
+<text x="177.1" y="240" font-size="13" fill="#A9B2BC">1</text>
+<text x="151.15999999999997" y="262" font-size="13" text-anchor="end" fill="#F1F6F3">Logging and diagnostics</text>
+<rect x="163.2" y="252" width="5.9" height="14" rx="3" fill="#F1F6F3"/>
+<text x="177.1" y="262" font-size="13" fill="#A9B2BC">1</text>
+<text x="151.15999999999997" y="284" font-size="13" text-anchor="end" fill="#F1F6F3">Expo</text>
+<rect x="163.2" y="274" width="5.9" height="14" rx="3" fill="#F1F6F3"/>
+<text x="177.1" y="284" font-size="13" fill="#A9B2BC">1</text>
+<text x="151.15999999999997" y="306" font-size="13" text-anchor="end" fill="#F1F6F3">Serialization</text>
+<rect x="163.2" y="296" width="5.9" height="14" rx="3" fill="#F1F6F3"/>
+<text x="177.1" y="306" font-size="13" fill="#A9B2BC">1</text>
+</g>
+</svg>

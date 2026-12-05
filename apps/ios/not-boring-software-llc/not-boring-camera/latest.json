@@ -1,0 +1,118 @@
+{
+  "schema_version": "1.1",
+  "app": {
+    "name": "(Not Boring) Camera",
+    "slug": "not-boring-camera",
+    "platform": "ios",
+    "store": "app_store",
+    "store_id": "6737783441",
+    "bundle_id": "com.andyworks.camera",
+    "active": false,
+    "company": {
+      "name": "Not Boring Software LLC",
+      "slug": "not-boring-software-llc",
+      "source": "store_listing_developer",
+      "unknown": false
+    }
+  },
+  "version": "1.64",
+  "public_store_build": true,
+  "dates": {
+    "captured_at": "2026-12-05T04:27:01Z",
+    "store_first_seen_at": null,
+    "store_updated_at": null,
+    "exported_at": "2026-12-05T05:00:19Z"
+  },
+  "source": {
+    "kind": "static_binary_analysis",
+    "artifact": "ipa",
+    "tool": "static-analyzer"
+  },
+  "confidence": {
+    "sdk_list_is_floor": true,
+    "binary_encrypted": true,
+    "packed": false,
+    "packers": [],
+    "stale": false
+  },
+  "stack": {
+    "sdk_count": 2,
+    "languages": [
+      "C/C++",
+      "Metal (shaders)",
+      "Objective-C",
+      "Swift"
+    ],
+    "frameworks": [
+      "AdServices (Apple Search Ads attribution)",
+      "App Intents",
+      "AVFoundation (audio/video)",
+      "AVKit",
+      "Combine (reactive)",
+      "Core Image",
+      "Core Location",
+      "Core Motion",
+      "CryptoKit",
+      "MessageUI (mail / SMS compose)",
+      "MetalKit",
+      "Photos",
+      "SafariServices",
+      "SceneKit",
+      "SiriKit (Intents)",
+      "StoreKit (in-app purchase)",
+      "SwiftUI",
+      "UIKit",
+      "WidgetKit (widgets)"
+    ],
+    "ui_graphics": [
+      "SwiftUI",
+      "UIKit"
+    ],
+    "build_system": [
+      "Swift Package Manager (SwiftPM)"
+    ],
+    "sdks": [
+      {
+        "name": "RevenueCat",
+        "version": null,
+        "category": "payments",
+        "confidence": "observed"
+      },
+      {
+        "name": "SimpleCore",
+        "version": null,
+        "category": "other",
+        "confidence": "observed"
+      }
+    ],
+    "platform": {
+      "min_os": "18.2",
+      "min_sdk": null,
+      "target_sdk": null,
+      "build_sdk": "iphoneos27.2",
+      "xcode": "27.2",
+      "device_families": [
+        "iPhone",
+        "iPad"
+      ],
+      "abis": [],
+      "localization_count": 9
+    },
+    "capabilities": [
+      "App Groups",
+      "Associated Domains (Universal Links)"
+    ],
+    "privacy": {
+      "declares_tracking": false,
+      "tracking_domain_count": 0,
+      "collected_data_types": [
+        "PurchaseHistory"
+      ],
+      "required_reason_apis": [
+        "UserDefaults"
+      ],
+      "android_permissions": []
+    }
+  },
+  "inferred": []
+}

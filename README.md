@@ -9,7 +9,7 @@
 <!-- ts:begin intro -->
 <p align="center">The SDKs, languages and frameworks in public App Store and Google Play builds, read from the binaries. One JSON file per app version.</p>
 
-<p align="center">442 apps · 648 versions · 316 companies · 5,835 SDKs</p>
+<p align="center">444 apps · 650 versions · 318 companies · 5,895 SDKs</p>
 
 <p align="center"><a href="#how-apps-are-built">Findings</a> · <a href="#explore-the-apps">Browse the apps</a> · <a href="docs/data-notes.md">About the data</a></p>
 
@@ -19,7 +19,7 @@
 <!-- ts:begin story -->
 ## How apps are built
 
-SwiftUI is in 248 of 256 iOS apps, and Jetpack Compose is in 146 of 186 Android apps. 115 apps also use a cross-platform runtime.
+SwiftUI is in 250 of 258 iOS apps, and Jetpack Compose is in 146 of 186 Android apps. 116 apps also use a cross-platform runtime.
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/charts/languages-dark.svg"><img alt="Languages and runtimes" src="assets/charts/languages-light.svg"></picture>
 
@@ -27,7 +27,7 @@ SwiftUI is in 248 of 256 iOS apps, and Jetpack Compose is in 146 of 186 Android 
 
 ## What most apps ship
 
-Firebase is in 298 of 442 apps. 79% of apps ship at least one analytics SDK.
+Firebase is in 299 of 444 apps. 79% of apps ship at least one analytics SDK.
 
 **Most used SDKs**
 
@@ -107,7 +107,7 @@ The most common minimum is iOS 15 and Android API 29. The most common Android ta
 
 ## Who makes the apps
 
-Google and Google LLC share the most apps, with 21 each. 261 of 316 companies have one app each.
+Google and Google LLC share the most apps, with 21 each. 263 of 318 companies have one app each.
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/charts/top-companies-dark.svg"><img alt="Companies with the most apps" src="assets/charts/top-companies-light.svg"></picture>
 
@@ -129,17 +129,18 @@ Google and Google LLC share the most apps, with 21 each. 261 of 316 companies ha
 ### Recently analysed
 
 <table>
-<tr><td align="center" valign="top" width="16%"><a href="apps/android/pizza-hut-inc/pizza-hut/README.md"><img src="assets/icons/android/com.yum.pizzahut.png" width="56" height="56" alt="Pizza Hut icon"></a><br><a href="apps/android/pizza-hut-inc/pizza-hut/README.md"><sub><b>Pizza Hut</b></sub></a><br><sub>Android · 2026-12-04</sub></td><td align="center" valign="top" width="16%"><a href="apps/ios/fnac/fnac-spectacles/README.md"><img src="assets/icons/ios/1643523286.png" width="56" height="56" alt="FNAC SPECTACLES icon"></a><br><a href="apps/ios/fnac/fnac-spectacles/README.md"><sub><b>FNAC SPECTACLES</b></sub></a><br><sub>iOS · 2026-12-04</sub></td><td align="center" valign="top" width="16%"><a href="apps/android/yum-brands-inc-kfc-india-division/kfc-india-online-ordering-app/README.md"><img src="assets/icons/android/com.yum.kfc.png" width="56" height="56" alt="KFC India online ordering app icon"></a><br><a href="apps/android/yum-brands-inc-kfc-india-division/kfc-india-online-ordering-app/README.md"><sub><b>KFC India online ordering app</b></sub></a><br><sub>Android · 2026-12-04</sub></td><td align="center" valign="top" width="16%"><a href="apps/ios/infomentor-p-o-d-b-ab/infomentor/README.md"><img src="assets/icons/ios/6762150545.png" width="56" height="56" alt="InfoMentor icon"></a><br><a href="apps/ios/infomentor-p-o-d-b-ab/infomentor/README.md"><sub><b>InfoMentor</b></sub></a><br><sub>iOS · 2026-12-04</sub></td><td align="center" valign="top" width="16%"><a href="apps/ios/fire-apps-ltd/frenzy/README.md"><img src="assets/icons/ios/6753807741.png" width="56" height="56" alt="frenzy icon"></a><br><a href="apps/ios/fire-apps-ltd/frenzy/README.md"><sub><b>frenzy</b></sub></a><br><sub>iOS · 2026-12-04</sub></td><td align="center" valign="top" width="16%"><a href="apps/ios/distribuidora-liverpool-s-a-de-c-v/liverpool/README.md"><img src="assets/icons/ios/1148204349.png" width="56" height="56" alt="Liverpool icon"></a><br><a href="apps/ios/distribuidora-liverpool-s-a-de-c-v/liverpool/README.md"><sub><b>Liverpool</b></sub></a><br><sub>iOS · 2026-12-04</sub></td></tr>
-<tr><td align="center" valign="top" width="16%"><a href="apps/android/etisalat-uae/etisalat-uae/README.md"><img src="assets/icons/android/com.Etisalat.ETIDA.png" width="56" height="56" alt="etisalat UAE icon"></a><br><a href="apps/android/etisalat-uae/etisalat-uae/README.md"><sub><b>etisalat UAE</b></sub></a><br><sub>Android · 2026-12-04</sub></td><td align="center" valign="top" width="16%"><a href="apps/android/yelp-inc/yelp/README.md"><img src="assets/icons/android/com.yelp.android.png" width="56" height="56" alt="Yelp icon"></a><br><a href="apps/android/yelp-inc/yelp/README.md"><sub><b>Yelp</b></sub></a><br><sub>Android · 2026-12-04</sub></td><td align="center" valign="top" width="16%"><a href="apps/ios/nusantara-sejahtera-raya-pt/m-tix/README.md"><img src="assets/icons/ios/784387995.png" width="56" height="56" alt="m.tix icon"></a><br><a href="apps/ios/nusantara-sejahtera-raya-pt/m-tix/README.md"><sub><b>m.tix</b></sub></a><br><sub>iOS · 2026-12-04</sub></td><td align="center" valign="top" width="16%"><a href="apps/ios/pt-nes/tix-id/README.md"><img src="assets/icons/ios/1362497752.png" width="56" height="56" alt="TIX ID icon"></a><br><a href="apps/ios/pt-nes/tix-id/README.md"><sub><b>TIX ID</b></sub></a><br><sub>iOS · 2026-12-04</sub></td><td align="center" valign="top" width="16%"><a href="apps/ios/superlogical/rex/README.md"><img src="assets/icons/ios/6813649254.png" width="56" height="56" alt="Rex by Superlogical icon"></a><br><a href="apps/ios/superlogical/rex/README.md"><sub><b>Rex by Superlogical</b></sub></a><br><sub>iOS · 2026-12-03</sub></td><td align="center" valign="top" width="16%"><a href="apps/android/xingin-information-technology-shanghai-co-ltd/rednote/README.md"><img src="assets/icons/android/com.xingin.xhs.png" width="56" height="56" alt="rednote icon"></a><br><a href="apps/android/xingin-information-technology-shanghai-co-ltd/rednote/README.md"><sub><b>rednote</b></sub></a><br><sub>Android · 2026-12-03</sub></td></tr>
+<tr><td align="center" valign="top" width="16%"><a href="apps/ios/lidl-digital-international-gmbh-co-kg/lidl-plus/README.md"><img src="assets/icons/ios/1238611143.png" width="56" height="56" alt="Lidl Plus icon"></a><br><a href="apps/ios/lidl-digital-international-gmbh-co-kg/lidl-plus/README.md"><sub><b>Lidl Plus</b></sub></a><br><sub>iOS · 2026-12-05</sub></td><td align="center" valign="top" width="16%"><a href="apps/ios/not-boring-software-llc/not-boring-camera/README.md"><img src="assets/icons/ios/6737783441.png" width="56" height="56" alt="(Not Boring) Camera icon"></a><br><a href="apps/ios/not-boring-software-llc/not-boring-camera/README.md"><sub><b>(Not Boring) Camera</b></sub></a><br><sub>iOS · 2026-12-05</sub></td><td align="center" valign="top" width="16%"><a href="apps/android/pizza-hut-inc/pizza-hut/README.md"><img src="assets/icons/android/com.yum.pizzahut.png" width="56" height="56" alt="Pizza Hut icon"></a><br><a href="apps/android/pizza-hut-inc/pizza-hut/README.md"><sub><b>Pizza Hut</b></sub></a><br><sub>Android · 2026-12-04</sub></td><td align="center" valign="top" width="16%"><a href="apps/ios/fnac/fnac-spectacles/README.md"><img src="assets/icons/ios/1643523286.png" width="56" height="56" alt="FNAC SPECTACLES icon"></a><br><a href="apps/ios/fnac/fnac-spectacles/README.md"><sub><b>FNAC SPECTACLES</b></sub></a><br><sub>iOS · 2026-12-04</sub></td><td align="center" valign="top" width="16%"><a href="apps/android/yum-brands-inc-kfc-india-division/kfc-india-online-ordering-app/README.md"><img src="assets/icons/android/com.yum.kfc.png" width="56" height="56" alt="KFC India online ordering app icon"></a><br><a href="apps/android/yum-brands-inc-kfc-india-division/kfc-india-online-ordering-app/README.md"><sub><b>KFC India online ordering app</b></sub></a><br><sub>Android · 2026-12-04</sub></td><td align="center" valign="top" width="16%"><a href="apps/ios/infomentor-p-o-d-b-ab/infomentor/README.md"><img src="assets/icons/ios/6762150545.png" width="56" height="56" alt="InfoMentor icon"></a><br><a href="apps/ios/infomentor-p-o-d-b-ab/infomentor/README.md"><sub><b>InfoMentor</b></sub></a><br><sub>iOS · 2026-12-04</sub></td></tr>
+<tr><td align="center" valign="top" width="16%"><a href="apps/ios/fire-apps-ltd/frenzy/README.md"><img src="assets/icons/ios/6753807741.png" width="56" height="56" alt="frenzy icon"></a><br><a href="apps/ios/fire-apps-ltd/frenzy/README.md"><sub><b>frenzy</b></sub></a><br><sub>iOS · 2026-12-04</sub></td><td align="center" valign="top" width="16%"><a href="apps/ios/distribuidora-liverpool-s-a-de-c-v/liverpool/README.md"><img src="assets/icons/ios/1148204349.png" width="56" height="56" alt="Liverpool icon"></a><br><a href="apps/ios/distribuidora-liverpool-s-a-de-c-v/liverpool/README.md"><sub><b>Liverpool</b></sub></a><br><sub>iOS · 2026-12-04</sub></td><td align="center" valign="top" width="16%"><a href="apps/android/etisalat-uae/etisalat-uae/README.md"><img src="assets/icons/android/com.Etisalat.ETIDA.png" width="56" height="56" alt="etisalat UAE icon"></a><br><a href="apps/android/etisalat-uae/etisalat-uae/README.md"><sub><b>etisalat UAE</b></sub></a><br><sub>Android · 2026-12-04</sub></td><td align="center" valign="top" width="16%"><a href="apps/android/yelp-inc/yelp/README.md"><img src="assets/icons/android/com.yelp.android.png" width="56" height="56" alt="Yelp icon"></a><br><a href="apps/android/yelp-inc/yelp/README.md"><sub><b>Yelp</b></sub></a><br><sub>Android · 2026-12-04</sub></td><td align="center" valign="top" width="16%"><a href="apps/ios/nusantara-sejahtera-raya-pt/m-tix/README.md"><img src="assets/icons/ios/784387995.png" width="56" height="56" alt="m.tix icon"></a><br><a href="apps/ios/nusantara-sejahtera-raya-pt/m-tix/README.md"><sub><b>m.tix</b></sub></a><br><sub>iOS · 2026-12-04</sub></td><td align="center" valign="top" width="16%"><a href="apps/ios/pt-nes/tix-id/README.md"><img src="assets/icons/ios/1362497752.png" width="56" height="56" alt="TIX ID icon"></a><br><a href="apps/ios/pt-nes/tix-id/README.md"><sub><b>TIX ID</b></sub></a><br><sub>iOS · 2026-12-04</sub></td></tr>
 </table>
 
 ### All apps
 
 <details>
-<summary>iOS (256 apps)</summary>
+<summary>iOS (258 apps)</summary>
 
 | | App | Company | Latest | SDKs |
 |---|---|---|---|---|
+| <img src="assets/icons/ios/6737783441.png" width="20" height="20" alt="(Not Boring) Camera icon"> | [(Not Boring) Camera](apps/ios/not-boring-software-llc/not-boring-camera/README.md) | [Not Boring Software LLC](companies/not-boring-software-llc.md) | 1.64 | 2 |
 | <img src="assets/icons/ios/1644664646.png" width="20" height="20" alt="A101 icon"> | [A101: Tek Uygulama](apps/ios/yeni-magazacilik-anonim-sirketi/a101/README.md) | [YENİ MAĞAZACILIK ANONİM ŞİRKETİ](companies/yeni-magazacilik-anonim-sirketi.md) | 3.0.6 | 51 |
 | <img src="assets/icons/ios/401626263.png" width="20" height="20" alt="Airbnb icon"> | [Airbnb](apps/ios/airbnb-inc/airbnb/README.md) | [Airbnb, Inc.](companies/airbnb-inc.md) | 26.43.1 | 23 |
 | <img src="assets/icons/ios/436672029.png" width="20" height="20" alt="AliExpress icon"> | [AliExpress - Shopping App](apps/ios/alibaba/aliexpress/README.md) | [Alibaba](companies/alibaba.md) | 8.180.0 | 61 |
@@ -262,6 +263,7 @@ Google and Google LLC share the most apps, with 21 each. 261 of 316 companies ha
 | <img src="assets/icons/ios/1436732536.png" width="20" height="20" alt="Lensa AI icon"> | [Lensa AI: Photo Editor](apps/ios/prisma-labs-inc/lensa-ai/README.md) | [Prisma labs, inc.](companies/prisma-labs-inc.md) | 9.1.0 | 73 |
 | <img src="assets/icons/ios/6466177782.png" width="20" height="20" alt="LFDY icon"> | [LFDY](apps/ios/live-fast-die-young/lfdy/README.md) | [Live Fast Die Young](companies/live-fast-die-young.md) | 1.0.60 | 60 |
 | <img src="assets/icons/ios/6462396737.png" width="20" height="20" alt="LH청약플러스 icon"> | [LH청약플러스](apps/ios/lh/lh/README.md) | [한국토지주택공사](companies/lh.md) | 1.1.0 | 40 |
+| <img src="assets/icons/ios/1238611143.png" width="20" height="20" alt="Lidl Plus icon"> | [Lidl Plus](apps/ios/lidl-digital-international-gmbh-co-kg/lidl-plus/README.md) | [Lidl Digital International GmbH & Co. KG](companies/lidl-digital-international-gmbh-co-kg.md) | 17.14.19 | 108 |
 | <img src="assets/icons/ios/1450835575.png" width="20" height="20" alt="LIFE Pharmacy icon"> | [LIFE Pharmacy](apps/ios/life-home-health-care/life-pharmacy/README.md) | [LIFE HOME HEALTH CARE](companies/life-home-health-care.md) | 2.9.2 | 84 |
 | <img src="assets/icons/ios/384830320.png" width="20" height="20" alt="Life360 icon"> | [Life360: Family Safety & GPS](apps/ios/life360/life360/README.md) | [Life360](companies/life360.md) | 26.41.0 | 137 |
 | <img src="assets/icons/ios/288429040.png" width="20" height="20" alt="LinkedIn icon"> | [LinkedIn: Community & Network](apps/ios/linkedin-corporation/linkedin/README.md) | [LinkedIn Corporation](companies/linkedin-corporation.md) | 2026.0601.2241 | 18 |

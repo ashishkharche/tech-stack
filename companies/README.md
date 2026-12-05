@@ -2,7 +2,7 @@
 
 # Companies
 
-316 companies. Each name is the developer name on the store listing.
+318 companies. Each name is the developer name on the store listing.
 
 | | Company | Apps | iOS | Android | Versions | SDKs (distinct) |
 |---|---|---|---|---|---|---|
@@ -174,6 +174,7 @@
 | <img src="../assets/icons/ios/6742321547.png" width="20" height="20" alt="i-Kfz icon"> | [Kraftfahrt-Bundesamt](kraftfahrt-bundesamt.md) | 1 | 1 | 0 | 1 | 4 |
 | <img src="../assets/icons/ios/6768240254.png" width="20" height="20" alt="FreeDrama icon"> | [Kuku Technologies Limited](kuku-technologies-limited.md) | 1 | 1 | 0 | 1 | 81 |
 | <img src="../assets/icons/ios/1589255019.png" width="20" height="20" alt="Mon espace santé icon"> | [l'Assurance Maladie](l-assurance-maladie.md) | 1 | 1 | 0 | 1 | 50 |
+| <img src="../assets/icons/ios/1238611143.png" width="20" height="20" alt="Lidl Plus icon"> | [Lidl Digital International GmbH & Co. KG](lidl-digital-international-gmbh-co-kg.md) | 1 | 1 | 0 | 1 | 108 |
 | <img src="../assets/icons/ios/1450835575.png" width="20" height="20" alt="LIFE Pharmacy icon"> | [LIFE HOME HEALTH CARE](life-home-health-care.md) | 1 | 1 | 0 | 1 | 84 |
 | <img src="../assets/icons/ios/384830320.png" width="20" height="20" alt="Life360 icon"> | [Life360](life360.md) | 1 | 1 | 0 | 1 | 137 |
 | <img src="../assets/icons/ios/288429040.png" width="20" height="20" alt="LinkedIn icon"> | [LinkedIn Corporation](linkedin-corporation.md) | 1 | 1 | 0 | 1 | 18 |
@@ -201,6 +202,7 @@
 | <img src="../assets/icons/ios/6742177802.png" width="20" height="20" alt="New York Road Runners icon"> | [New York Road Runners, Inc.](new-york-road-runners-inc.md) | 1 | 1 | 0 | 1 | 32 |
 | <img src="../assets/icons/ios/1636235979.png" width="20" height="20" alt="ReelShort icon"> | [NewLeaf Publishing](newleaf-publishing.md) | 1 | 1 | 0 | 1 | 84 |
 | <img src="../assets/icons/ios/640360962.png" width="20" height="20" alt="Nextdoor icon"> | [Nextdoor](nextdoor.md) | 1 | 1 | 0 | 1 | 98 |
+| <img src="../assets/icons/ios/6737783441.png" width="20" height="20" alt="(Not Boring) Camera icon"> | [Not Boring Software LLC](not-boring-software-llc.md) | 1 | 1 | 0 | 1 | 2 |
 | <img src="../assets/icons/ios/1232780281.png" width="20" height="20" alt="Notion icon"> | [Notion Labs, Incorporated](notion-labs-incorporated.md) | 1 | 1 | 0 | 2 | 38 |
 | <img src="../assets/icons/ios/784387995.png" width="20" height="20" alt="m.tix icon"> | [Nusantara Sejahtera Raya, PT](nusantara-sejahtera-raya-pt.md) | 1 | 1 | 0 | 1 | 26 |
 | <img src="../assets/icons/android/com.trusted.pdfeditor.pdfreader.png" width="20" height="20" alt="PDF ProX icon"> | [Office Suite Pro](office-suite-pro.md) | 1 | 0 | 1 | 1 | 34 |
