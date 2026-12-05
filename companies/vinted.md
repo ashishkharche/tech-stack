@@ -4,17 +4,17 @@
 
 The company name is the developer name on the store listing.
 
-**1** apps (0 iOS, 1 Android) · **1** versions · **49** distinct SDKs across their latest versions
+**1** apps (0 iOS, 1 Android) · **2** versions · **48** distinct SDKs across their latest versions
 
 <table>
-<tr><td align="center" valign="top" width="16%"><a href="../apps/android/vinted/vinted/README.md"><img src="../assets/icons/android/fr.vinted.png" width="56" height="56" alt="Vinted icon"></a><br><a href="../apps/android/vinted/vinted/README.md"><sub><b>Vinted</b></sub></a><br><sub>Android · 49 SDKs</sub></td></tr>
+<tr><td align="center" valign="top" width="16%"><a href="../apps/android/vinted/vinted/README.md"><img src="../assets/icons/android/fr.vinted.png" width="56" height="56" alt="Vinted icon"></a><br><a href="../apps/android/vinted/vinted/README.md"><sub><b>Vinted</b></sub></a><br><sub>Android · 48 SDKs</sub></td></tr>
 </table>
 
 ## Apps
 
 | | App | Platform | Versions | Latest | Analysed | SDKs | Tracked |
 |---|---|---|---|---|---|---|---|
-| <img src="../assets/icons/android/fr.vinted.png" width="20" height="20" alt="Vinted icon"> | [Vinted: Shop & sell pre-loved](../apps/android/vinted/vinted/README.md) | Android | 1 | 26.43.0 | 2026-11-10 | 49 | No |
+| <img src="../assets/icons/android/fr.vinted.png" width="20" height="20" alt="Vinted icon"> | [Vinted: Shop & sell pre-loved](../apps/android/vinted/vinted/README.md) | Android | 2 | 26.47.0 | 2026-12-05 | 48 | No |
 
 ## SDKs by category
 

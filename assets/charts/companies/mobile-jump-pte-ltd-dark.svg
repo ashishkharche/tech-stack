@@ -4,39 +4,39 @@
 <g transform="translate(20 20)">
 <text x="151.15999999999997" y="20" font-size="13" text-anchor="end" fill="#F1F6F3">Other</text>
 <rect x="163.2" y="10" width="406.8" height="14" rx="3" fill="#F1F6F3"/>
-<text x="578.0" y="20" font-size="13" fill="#A9B2BC">34</text>
+<text x="578.0" y="20" font-size="13" fill="#A9B2BC">36</text>
 <text x="151.15999999999997" y="42" font-size="13" text-anchor="end" fill="#F1F6F3">Firebase</text>
-<rect x="163.2" y="32" width="155.6" height="14" rx="3" fill="#F1F6F3"/>
-<text x="326.7" y="42" font-size="13" fill="#A9B2BC">13</text>
+<rect x="163.2" y="32" width="146.9" height="14" rx="3" fill="#F1F6F3"/>
+<text x="318.1" y="42" font-size="13" fill="#A9B2BC">13</text>
 <text x="151.15999999999997" y="64" font-size="13" text-anchor="end" fill="#F1F6F3">Ads</text>
-<rect x="163.2" y="54" width="95.7" height="14" rx="3" fill="#F1F6F3"/>
-<text x="266.9" y="64" font-size="13" fill="#A9B2BC">8</text>
+<rect x="163.2" y="54" width="90.4" height="14" rx="3" fill="#F1F6F3"/>
+<text x="261.6" y="64" font-size="13" fill="#A9B2BC">8</text>
 <text x="151.15999999999997" y="86" font-size="13" text-anchor="end" fill="#F1F6F3">Analytics</text>
-<rect x="163.2" y="76" width="83.8" height="14" rx="3" fill="#F1F6F3"/>
-<text x="254.9" y="86" font-size="13" fill="#A9B2BC">7</text>
+<rect x="163.2" y="76" width="79.1" height="14" rx="3" fill="#F1F6F3"/>
+<text x="250.3" y="86" font-size="13" fill="#A9B2BC">7</text>
 <text x="151.15999999999997" y="108" font-size="13" text-anchor="end" fill="#F1F6F3">Sign-in and auth</text>
-<rect x="163.2" y="98" width="47.9" height="14" rx="3" fill="#F1F6F3"/>
-<text x="219.0" y="108" font-size="13" fill="#A9B2BC">4</text>
+<rect x="163.2" y="98" width="45.2" height="14" rx="3" fill="#F1F6F3"/>
+<text x="216.4" y="108" font-size="13" fill="#A9B2BC">4</text>
 <text x="151.15999999999997" y="130" font-size="13" text-anchor="end" fill="#F1F6F3">Storage</text>
-<rect x="163.2" y="120" width="35.9" height="14" rx="3" fill="#F1F6F3"/>
-<text x="207.1" y="130" font-size="13" fill="#A9B2BC">3</text>
+<rect x="163.2" y="120" width="33.9" height="14" rx="3" fill="#F1F6F3"/>
+<text x="205.1" y="130" font-size="13" fill="#A9B2BC">3</text>
 <text x="151.15999999999997" y="152" font-size="13" text-anchor="end" fill="#F1F6F3">Logging and diagnostics</text>
-<rect x="163.2" y="142" width="23.9" height="14" rx="3" fill="#F1F6F3"/>
-<text x="195.1" y="152" font-size="13" fill="#A9B2BC">2</text>
+<rect x="163.2" y="142" width="22.6" height="14" rx="3" fill="#F1F6F3"/>
+<text x="193.8" y="152" font-size="13" fill="#A9B2BC">2</text>
 <text x="151.15999999999997" y="174" font-size="13" text-anchor="end" fill="#F1F6F3">Messaging and push</text>
-<rect x="163.2" y="164" width="23.9" height="14" rx="3" fill="#F1F6F3"/>
-<text x="195.1" y="174" font-size="13" fill="#A9B2BC">2</text>
+<rect x="163.2" y="164" width="22.6" height="14" rx="3" fill="#F1F6F3"/>
+<text x="193.8" y="174" font-size="13" fill="#A9B2BC">2</text>
 <text x="151.15999999999997" y="196" font-size="13" text-anchor="end" fill="#F1F6F3">Crash and performance</text>
-<rect x="163.2" y="186" width="12.0" height="14" rx="3" fill="#F1F6F3"/>
-<text x="183.1" y="196" font-size="13" fill="#A9B2BC">1</text>
+<rect x="163.2" y="186" width="11.3" height="14" rx="3" fill="#F1F6F3"/>
+<text x="182.5" y="196" font-size="13" fill="#A9B2BC">1</text>
 <text x="151.15999999999997" y="218" font-size="13" text-anchor="end" fill="#F1F6F3">Privacy and consent</text>
-<rect x="163.2" y="208" width="12.0" height="14" rx="3" fill="#F1F6F3"/>
-<text x="183.1" y="218" font-size="13" fill="#A9B2BC">1</text>
+<rect x="163.2" y="208" width="11.3" height="14" rx="3" fill="#F1F6F3"/>
+<text x="182.5" y="218" font-size="13" fill="#A9B2BC">1</text>
 <text x="151.15999999999997" y="240" font-size="13" text-anchor="end" fill="#F1F6F3">UI and rendering</text>
-<rect x="163.2" y="230" width="12.0" height="14" rx="3" fill="#F1F6F3"/>
-<text x="183.1" y="240" font-size="13" fill="#A9B2BC">1</text>
+<rect x="163.2" y="230" width="11.3" height="14" rx="3" fill="#F1F6F3"/>
+<text x="182.5" y="240" font-size="13" fill="#A9B2BC">1</text>
 <text x="151.15999999999997" y="262" font-size="13" text-anchor="end" fill="#F1F6F3">Serialization</text>
-<rect x="163.2" y="252" width="12.0" height="14" rx="3" fill="#F1F6F3"/>
-<text x="183.1" y="262" font-size="13" fill="#A9B2BC">1</text>
+<rect x="163.2" y="252" width="11.3" height="14" rx="3" fill="#F1F6F3"/>
+<text x="182.5" y="262" font-size="13" fill="#A9B2BC">1</text>
 </g>
 </svg>

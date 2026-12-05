@@ -15,13 +15,13 @@
       "unknown": false
     }
   },
-  "version": "2.63.0",
+  "version": "2.64.0",
   "public_store_build": true,
   "dates": {
-    "captured_at": "2026-11-30T10:07:00Z",
+    "captured_at": "2026-12-05T16:34:25Z",
     "store_first_seen_at": null,
     "store_updated_at": null,
-    "exported_at": "2026-11-30T16:59:51Z"
+    "exported_at": "2026-12-05T17:03:54Z"
   },
   "source": {
     "kind": "static_binary_analysis",
@@ -36,7 +36,7 @@
     "stale": false
   },
   "stack": {
-    "sdk_count": 77,
+    "sdk_count": 79,
     "languages": [
       "C/C++",
       "Objective-C",
@@ -149,7 +149,7 @@
       },
       {
         "name": "GoogleMobileAds",
-        "version": "13.6.0",
+        "version": "13.11.0",
         "category": "ads",
         "confidence": "observed"
       },
@@ -167,7 +167,7 @@
       },
       {
         "name": "VungleAds",
-        "version": "7.7.4",
+        "version": "7.7.8",
         "category": "ads",
         "confidence": "observed"
       },
@@ -376,6 +376,18 @@
         "confidence": "observed"
       },
       {
+        "name": "Appodeal",
+        "version": null,
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "BidMachine",
+        "version": "3.8.2",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
         "name": "BigoADSRes",
         "version": "6.1.0",
         "category": "other",
@@ -437,13 +449,13 @@
       },
       {
         "name": "IronSourceAdQualityPrivacyInfo",
-        "version": "9.8.0",
+        "version": "9.12.1",
         "category": "other",
         "confidence": "observed"
       },
       {
         "name": "IronSourcePrivacyInfo",
-        "version": "9.4.1",
+        "version": "9.8.0",
         "category": "other",
         "confidence": "observed"
       },
@@ -533,7 +545,7 @@
       },
       {
         "name": "UnityCoherenceLib",
-        "version": "0.1.0",
+        "version": "0.2.0",
         "category": "other",
         "confidence": "observed"
       },

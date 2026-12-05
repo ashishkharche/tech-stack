@@ -9,7 +9,7 @@
 <!-- ts:begin intro -->
 <p align="center">The SDKs, languages and frameworks in public App Store and Google Play builds, read from the binaries. One JSON file per app version.</p>
 
-<p align="center">447 apps · 655 versions · 321 companies · 5,968 SDKs</p>
+<p align="center">448 apps · 658 versions · 322 companies · 5,980 SDKs</p>
 
 <p align="center"><a href="#how-apps-are-built">Findings</a> · <a href="#explore-the-apps">Browse the apps</a> · <a href="docs/data-notes.md">About the data</a></p>
 
@@ -19,7 +19,7 @@
 <!-- ts:begin story -->
 ## How apps are built
 
-SwiftUI is in 252 of 260 iOS apps, and Jetpack Compose is in 146 of 187 Android apps. 118 apps also use a cross-platform runtime.
+SwiftUI is in 253 of 261 iOS apps, and Jetpack Compose is in 146 of 187 Android apps. 119 apps also use a cross-platform runtime.
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/charts/languages-dark.svg"><img alt="Languages and runtimes" src="assets/charts/languages-light.svg"></picture>
 
@@ -27,7 +27,7 @@ SwiftUI is in 252 of 260 iOS apps, and Jetpack Compose is in 146 of 187 Android 
 
 ## What most apps ship
 
-Firebase is in 302 of 447 apps. 79% of apps ship at least one analytics SDK.
+Firebase is in 303 of 448 apps. 79% of apps ship at least one analytics SDK.
 
 **Most used SDKs**
 
@@ -75,7 +75,7 @@ The median app ships 38 SDKs on iOS and 31 on Android. Whatnot (iOS) has the mos
 
 ## How apps change between versions
 
-113 of 208 updates changed the SDK list. Together they added 272 SDKs and removed 530.
+115 of 210 updates changed the SDK list. Together they added 274 SDKs and removed 531.
 
 **SDKs added and removed between versions**
 
@@ -107,7 +107,7 @@ The most common minimum is iOS 15 and Android API 29. The most common Android ta
 
 ## Who makes the apps
 
-Google and Google LLC share the most apps, with 21 each. 266 of 321 companies have one app each.
+Google and Google LLC share the most apps, with 21 each. 267 of 322 companies have one app each.
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/charts/top-companies-dark.svg"><img alt="Companies with the most apps" src="assets/charts/top-companies-light.svg"></picture>
 
@@ -129,19 +129,20 @@ Google and Google LLC share the most apps, with 21 each. 266 of 321 companies ha
 ### Recently analysed
 
 <table>
-<tr><td align="center" valign="top" width="16%"><a href="apps/android/shopee-indonesia/shopee-indonesia/README.md"><img src="assets/icons/android/com.shopee.id.png" width="56" height="56" alt="Shopee Indonesia icon"></a><br><a href="apps/android/shopee-indonesia/shopee-indonesia/README.md"><sub><b>Shopee Indonesia</b></sub></a><br><sub>Android · 2026-12-05</sub></td><td align="center" valign="top" width="16%"><a href="apps/android/roadget-business-pte-ltd/shein-shopping-online/README.md"><img src="assets/icons/android/com.zzkko.png" width="56" height="56" alt="SHEIN-Shopping Online icon"></a><br><a href="apps/android/roadget-business-pte-ltd/shein-shopping-online/README.md"><sub><b>SHEIN-Shopping Online</b></sub></a><br><sub>Android · 2026-12-05</sub></td><td align="center" valign="top" width="16%"><a href="apps/ios/mikromobilnost-doo/yandex-go/README.md"><img src="assets/icons/ios/472650686.png" width="56" height="56" alt="Yandex Go icon"></a><br><a href="apps/ios/mikromobilnost-doo/yandex-go/README.md"><sub><b>Yandex Go</b></sub></a><br><sub>iOS · 2026-12-05</sub></td><td align="center" valign="top" width="16%"><a href="apps/ios/next-generation-co-ltd/muvi-cinemas/README.md"><img src="assets/icons/ios/1482746718.png" width="56" height="56" alt="muvi Cinemas icon"></a><br><a href="apps/ios/next-generation-co-ltd/muvi-cinemas/README.md"><sub><b>muvi Cinemas</b></sub></a><br><sub>iOS · 2026-12-05</sub></td><td align="center" valign="top" width="16%"><a href="apps/ios/infocert-s-p-a/my-infocert/README.md"><img src="assets/icons/ios/1300573997.png" width="56" height="56" alt="My Infocert icon"></a><br><a href="apps/ios/infocert-s-p-a/my-infocert/README.md"><sub><b>My Infocert</b></sub></a><br><sub>iOS · 2026-12-05</sub></td><td align="center" valign="top" width="16%"><a href="apps/ios/lidl-digital-international-gmbh-co-kg/lidl-plus/README.md"><img src="assets/icons/ios/1238611143.png" width="56" height="56" alt="Lidl Plus icon"></a><br><a href="apps/ios/lidl-digital-international-gmbh-co-kg/lidl-plus/README.md"><sub><b>Lidl Plus</b></sub></a><br><sub>iOS · 2026-12-05</sub></td></tr>
-<tr><td align="center" valign="top" width="16%"><a href="apps/ios/not-boring-software-llc/not-boring-camera/README.md"><img src="assets/icons/ios/6737783441.png" width="56" height="56" alt="(Not Boring) Camera icon"></a><br><a href="apps/ios/not-boring-software-llc/not-boring-camera/README.md"><sub><b>(Not Boring) Camera</b></sub></a><br><sub>iOS · 2026-12-05</sub></td><td align="center" valign="top" width="16%"><a href="apps/android/pizza-hut-inc/pizza-hut/README.md"><img src="assets/icons/android/com.yum.pizzahut.png" width="56" height="56" alt="Pizza Hut icon"></a><br><a href="apps/android/pizza-hut-inc/pizza-hut/README.md"><sub><b>Pizza Hut</b></sub></a><br><sub>Android · 2026-12-04</sub></td><td align="center" valign="top" width="16%"><a href="apps/ios/fnac/fnac-spectacles/README.md"><img src="assets/icons/ios/1643523286.png" width="56" height="56" alt="FNAC SPECTACLES icon"></a><br><a href="apps/ios/fnac/fnac-spectacles/README.md"><sub><b>FNAC SPECTACLES</b></sub></a><br><sub>iOS · 2026-12-04</sub></td><td align="center" valign="top" width="16%"><a href="apps/android/yum-brands-inc-kfc-india-division/kfc-india-online-ordering-app/README.md"><img src="assets/icons/android/com.yum.kfc.png" width="56" height="56" alt="KFC India online ordering app icon"></a><br><a href="apps/android/yum-brands-inc-kfc-india-division/kfc-india-online-ordering-app/README.md"><sub><b>KFC India online ordering app</b></sub></a><br><sub>Android · 2026-12-04</sub></td><td align="center" valign="top" width="16%"><a href="apps/ios/infomentor-p-o-d-b-ab/infomentor/README.md"><img src="assets/icons/ios/6762150545.png" width="56" height="56" alt="InfoMentor icon"></a><br><a href="apps/ios/infomentor-p-o-d-b-ab/infomentor/README.md"><sub><b>InfoMentor</b></sub></a><br><sub>iOS · 2026-12-04</sub></td><td align="center" valign="top" width="16%"><a href="apps/ios/fire-apps-ltd/frenzy/README.md"><img src="assets/icons/ios/6753807741.png" width="56" height="56" alt="frenzy icon"></a><br><a href="apps/ios/fire-apps-ltd/frenzy/README.md"><sub><b>frenzy</b></sub></a><br><sub>iOS · 2026-12-04</sub></td></tr>
+<tr><td align="center" valign="top" width="16%"><a href="apps/android/vinted/vinted/README.md"><img src="assets/icons/android/fr.vinted.png" width="56" height="56" alt="Vinted icon"></a><br><a href="apps/android/vinted/vinted/README.md"><sub><b>Vinted</b></sub></a><br><sub>Android · 2026-12-05</sub></td><td align="center" valign="top" width="16%"><a href="apps/ios/ethara/abu-dhabi-gp/README.md"><img src="assets/icons/ios/6502826391.png" width="56" height="56" alt="Abu Dhabi GP icon"></a><br><a href="apps/ios/ethara/abu-dhabi-gp/README.md"><sub><b>Abu Dhabi GP</b></sub></a><br><sub>iOS · 2026-12-05</sub></td><td align="center" valign="top" width="16%"><a href="apps/ios/mobile-jump-pte-ltd/vpn/README.md"><img src="assets/icons/ios/1370293473.png" width="56" height="56" alt="VPN icon"></a><br><a href="apps/ios/mobile-jump-pte-ltd/vpn/README.md"><sub><b>VPN</b></sub></a><br><sub>iOS · 2026-12-05</sub></td><td align="center" valign="top" width="16%"><a href="apps/android/shopee-indonesia/shopee-indonesia/README.md"><img src="assets/icons/android/com.shopee.id.png" width="56" height="56" alt="Shopee Indonesia icon"></a><br><a href="apps/android/shopee-indonesia/shopee-indonesia/README.md"><sub><b>Shopee Indonesia</b></sub></a><br><sub>Android · 2026-12-05</sub></td><td align="center" valign="top" width="16%"><a href="apps/android/roadget-business-pte-ltd/shein-shopping-online/README.md"><img src="assets/icons/android/com.zzkko.png" width="56" height="56" alt="SHEIN-Shopping Online icon"></a><br><a href="apps/android/roadget-business-pte-ltd/shein-shopping-online/README.md"><sub><b>SHEIN-Shopping Online</b></sub></a><br><sub>Android · 2026-12-05</sub></td><td align="center" valign="top" width="16%"><a href="apps/ios/mikromobilnost-doo/yandex-go/README.md"><img src="assets/icons/ios/472650686.png" width="56" height="56" alt="Yandex Go icon"></a><br><a href="apps/ios/mikromobilnost-doo/yandex-go/README.md"><sub><b>Yandex Go</b></sub></a><br><sub>iOS · 2026-12-05</sub></td></tr>
+<tr><td align="center" valign="top" width="16%"><a href="apps/ios/next-generation-co-ltd/muvi-cinemas/README.md"><img src="assets/icons/ios/1482746718.png" width="56" height="56" alt="muvi Cinemas icon"></a><br><a href="apps/ios/next-generation-co-ltd/muvi-cinemas/README.md"><sub><b>muvi Cinemas</b></sub></a><br><sub>iOS · 2026-12-05</sub></td><td align="center" valign="top" width="16%"><a href="apps/ios/infocert-s-p-a/my-infocert/README.md"><img src="assets/icons/ios/1300573997.png" width="56" height="56" alt="My Infocert icon"></a><br><a href="apps/ios/infocert-s-p-a/my-infocert/README.md"><sub><b>My Infocert</b></sub></a><br><sub>iOS · 2026-12-05</sub></td><td align="center" valign="top" width="16%"><a href="apps/ios/lidl-digital-international-gmbh-co-kg/lidl-plus/README.md"><img src="assets/icons/ios/1238611143.png" width="56" height="56" alt="Lidl Plus icon"></a><br><a href="apps/ios/lidl-digital-international-gmbh-co-kg/lidl-plus/README.md"><sub><b>Lidl Plus</b></sub></a><br><sub>iOS · 2026-12-05</sub></td><td align="center" valign="top" width="16%"><a href="apps/ios/not-boring-software-llc/not-boring-camera/README.md"><img src="assets/icons/ios/6737783441.png" width="56" height="56" alt="(Not Boring) Camera icon"></a><br><a href="apps/ios/not-boring-software-llc/not-boring-camera/README.md"><sub><b>(Not Boring) Camera</b></sub></a><br><sub>iOS · 2026-12-05</sub></td><td align="center" valign="top" width="16%"><a href="apps/android/pizza-hut-inc/pizza-hut/README.md"><img src="assets/icons/android/com.yum.pizzahut.png" width="56" height="56" alt="Pizza Hut icon"></a><br><a href="apps/android/pizza-hut-inc/pizza-hut/README.md"><sub><b>Pizza Hut</b></sub></a><br><sub>Android · 2026-12-04</sub></td><td align="center" valign="top" width="16%"><a href="apps/ios/fnac/fnac-spectacles/README.md"><img src="assets/icons/ios/1643523286.png" width="56" height="56" alt="FNAC SPECTACLES icon"></a><br><a href="apps/ios/fnac/fnac-spectacles/README.md"><sub><b>FNAC SPECTACLES</b></sub></a><br><sub>iOS · 2026-12-04</sub></td></tr>
 </table>
 
 ### All apps
 
 <details>
-<summary>iOS (260 apps)</summary>
+<summary>iOS (261 apps)</summary>
 
 | | App | Company | Latest | SDKs |
 |---|---|---|---|---|
 | <img src="assets/icons/ios/6737783441.png" width="20" height="20" alt="(Not Boring) Camera icon"> | [(Not Boring) Camera](apps/ios/not-boring-software-llc/not-boring-camera/README.md) | [Not Boring Software LLC](companies/not-boring-software-llc.md) | 1.64 | 2 |
 | <img src="assets/icons/ios/1644664646.png" width="20" height="20" alt="A101 icon"> | [A101: Tek Uygulama](apps/ios/yeni-magazacilik-anonim-sirketi/a101/README.md) | [YENİ MAĞAZACILIK ANONİM ŞİRKETİ](companies/yeni-magazacilik-anonim-sirketi.md) | 3.0.6 | 51 |
+| <img src="assets/icons/ios/6502826391.png" width="20" height="20" alt="Abu Dhabi GP icon"> | [Abu Dhabi GP](apps/ios/ethara/abu-dhabi-gp/README.md) | [Ethara](companies/ethara.md) | 2.0.35 | 45 |
 | <img src="assets/icons/ios/401626263.png" width="20" height="20" alt="Airbnb icon"> | [Airbnb](apps/ios/airbnb-inc/airbnb/README.md) | [Airbnb, Inc.](companies/airbnb-inc.md) | 26.43.1 | 23 |
 | <img src="assets/icons/ios/436672029.png" width="20" height="20" alt="AliExpress icon"> | [AliExpress - Shopping App](apps/ios/alibaba/aliexpress/README.md) | [Alibaba](companies/alibaba.md) | 8.180.0 | 61 |
 | <img src="assets/icons/ios/510855668.png" width="20" height="20" alt="Amazon Music icon"> | [Amazon Music: Songs & Podcasts](apps/ios/amzn-mobile-llc/amazon-music/README.md) | [AMZN Mobile LLC](companies/amzn-mobile-llc.md) | 26.17.0 | 72 |
@@ -371,7 +372,7 @@ Google and Google LLC share the most apps, with 21 each. 266 of 321 companies ha
 | <img src="assets/icons/ios/1058959277.png" width="20" height="20" alt="Uber Eats icon"> | [Uber Eats: Food & Groceries](apps/ios/uber-technologies-inc/uber-eats/README.md) | [Uber Technologies, Inc.](companies/uber-technologies-inc.md) | 6.350.10001 | 63 |
 | <img src="assets/icons/ios/632064380.png" width="20" height="20" alt="Vinted icon"> | [Vinted: Pre-loved marketplace](apps/ios/vinted-limited/vinted/README.md) | [Vinted Limited](companies/vinted-limited.md) | 26.41.1 | 82 |
 | <img src="assets/icons/ios/1343581380.png" width="20" height="20" alt="VN icon"> | [VN: Photo & Video Editor](apps/ios/ubiquiti-labs-llc/vn/README.md) | [Ubiquiti Labs, LLC](companies/ubiquiti-labs-llc.md) | 2.26.1 | 108 |
-| <img src="assets/icons/ios/1370293473.png" width="20" height="20" alt="VPN icon"> | [VPN - Super Unlimited Proxy ™](apps/ios/mobile-jump-pte-ltd/vpn/README.md) | [Mobile Jump Pte Ltd](companies/mobile-jump-pte-ltd.md) | 2.63.0 | 77 |
+| <img src="assets/icons/ios/1370293473.png" width="20" height="20" alt="VPN icon"> | [VPN - Super Unlimited Proxy ™](apps/ios/mobile-jump-pte-ltd/vpn/README.md) | [Mobile Jump Pte Ltd](companies/mobile-jump-pte-ltd.md) | 2.64.0 | 79 |
 | <img src="assets/icons/ios/6749303003.png" width="20" height="20" alt="WayShot icon"> | [WayShot:Aesthetic Photo Editor](apps/ios/romangic-lab-llc/wayshot-aesthetic-photo-editor/README.md) | [Romangic Lab LLC](companies/romangic-lab-llc.md) | 2.14.0 | 59 |
 | <img src="assets/icons/ios/323229106.png" width="20" height="20" alt="Waze Navigation &amp; Live Traffic icon"> | [Waze Navigation & Live Traffic](apps/ios/waze-inc/waze-navigation-live-traffic/README.md) | [Waze Inc.](companies/waze-inc.md) | 5.26.0 | 4 |
 | <img src="assets/icons/ios/414478124.png" width="20" height="20" alt="WeChat icon"> | [WeChat](apps/ios/wechat/wechat/README.md) | [WeChat](companies/wechat.md) | 8.0.74 | 17 |
@@ -580,7 +581,7 @@ Google and Google LLC share the most apps, with 21 each. 266 of 321 companies ha
 | <img src="assets/icons/android/com.ubercab.png" width="20" height="20" alt="Uber icon"> | [Uber - Request a ride](apps/android/uber-technologies-inc/uber/README.md) | [Uber Technologies, Inc.](companies/uber-technologies-inc.md) | 4.634.10003 | 41 |
 | <img src="assets/icons/android/com.ubercab.eats.png" width="20" height="20" alt="Uber Eats icon"> | [Uber Eats: Food and Grocery](apps/android/uber-technologies-inc/uber-eats/README.md) | [Uber Technologies, Inc.](companies/uber-technologies-inc.md) | 6.326.10001 | 38 |
 | <img src="assets/icons/android/com.vevor.store.png" width="20" height="20" alt="VEVOR icon"> | [VEVOR](apps/android/vevor-store-llc/vevor/README.md) | [VEVOR STORE LLC](companies/vevor-store-llc.md) | v3.6.0 | 46 |
-| <img src="assets/icons/android/fr.vinted.png" width="20" height="20" alt="Vinted icon"> | [Vinted: Shop & sell pre-loved](apps/android/vinted/vinted/README.md) | [Vinted](companies/vinted.md) | 26.43.0 | 49 |
+| <img src="assets/icons/android/fr.vinted.png" width="20" height="20" alt="Vinted icon"> | [Vinted: Shop & sell pre-loved](apps/android/vinted/vinted/README.md) | [Vinted](companies/vinted.md) | 26.47.0 | 48 |
 | <img src="assets/icons/android/com.usablenet.mobile.walgreen.png" width="20" height="20" alt="Walgreens icon"> | [Walgreens](apps/android/walgreens-co/walgreens/README.md) | [Walgreens Co](companies/walgreens-co.md) | 119.0 | 44 |
 | <img src="assets/icons/android/com.curebase.walgreens.png" width="20" height="20" alt="Walgreens Clinical Trials icon"> | [Walgreens Clinical Trials](apps/android/curebase/walgreens-clinical-trials/README.md) | [Curebase](companies/curebase.md) | 1.1.0 | 21 |
 | <img src="assets/icons/android/com.walmart.android.png" width="20" height="20" alt="Walmart icon"> | [Walmart: Shopping & Savings](apps/android/walmart/walmart/README.md) | [Walmart](companies/walmart.md) | 26.42.3 | 37 |

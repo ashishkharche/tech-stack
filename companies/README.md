@@ -2,7 +2,7 @@
 
 # Companies
 
-321 companies. Each name is the developer name on the store listing.
+322 companies. Each name is the developer name on the store listing.
 
 | | Company | Apps | iOS | Android | Versions | SDKs (distinct) |
 |---|---|---|---|---|---|---|
@@ -123,6 +123,7 @@
 | <img src="../assets/icons/ios/866147547.png" width="20" height="20" alt="etisalat UAE icon"> | [Emirates Telecommunications Corporation](emirates-telecommunications-corporation.md) | 1 | 1 | 0 | 1 | 61 |
 | <img src="../assets/icons/ios/382952264.png" width="20" height="20" alt="MyChart icon"> | [Epic](epic.md) | 1 | 1 | 0 | 1 | 0 |
 | <img src="../assets/icons/ios/6759792530.png" width="20" height="20" alt="iAmor Family Location Tracker icon"> | [Esame Marketing Limited](esame-marketing-limited.md) | 1 | 1 | 0 | 1 | 72 |
+| <img src="../assets/icons/ios/6502826391.png" width="20" height="20" alt="Abu Dhabi GP icon"> | [Ethara](ethara.md) | 1 | 1 | 0 | 1 | 44 |
 | <img src="../assets/icons/android/com.Etisalat.ETIDA.png" width="20" height="20" alt="etisalat UAE icon"> | [etisalat UAE](etisalat-uae.md) | 1 | 0 | 1 | 1 | 42 |
 | <img src="../assets/icons/ios/6449721772.png" width="20" height="20" alt="Certificado digital FNMT icon"> | [FABRICA NACIONAL DE MONEDA Y TIMBRE](fabrica-nacional-de-moneda-y-timbre.md) | 1 | 1 | 0 | 1 | 15 |
 | <img src="../assets/icons/ios/497702817.png" width="20" height="20" alt="Fever icon"> | [Fever Labs, Inc.](fever-labs-inc.md) | 1 | 1 | 0 | 1 | 90 |
@@ -193,7 +194,7 @@
 | <img src="../assets/icons/ios/627410001.png" width="20" height="20" alt="Autofirma App icon"> | [Ministerio de Asuntos Economicos y Transformacion Digital](ministerio-de-asuntos-economicos-y-transformacion-digital.md) | 1 | 1 | 0 | 1 | 0 |
 | <img src="../assets/icons/ios/6836352314.png" width="20" height="20" alt="Elecciones Generales 29N icon"> | [Ministerio del Interior](ministerio-del-interior.md) | 1 | 1 | 0 | 1 | 22 |
 | <img src="../assets/icons/ios/6469515422.png" width="20" height="20" alt="Nusuk icon"> | [Ministry of Hajj and Umrah](ministry-of-hajj-and-umrah.md) | 1 | 1 | 0 | 1 | 87 |
-| <img src="../assets/icons/ios/1370293473.png" width="20" height="20" alt="VPN icon"> | [Mobile Jump Pte Ltd](mobile-jump-pte-ltd.md) | 1 | 1 | 0 | 1 | 77 |
+| <img src="../assets/icons/ios/1370293473.png" width="20" height="20" alt="VPN icon"> | [Mobile Jump Pte Ltd](mobile-jump-pte-ltd.md) | 1 | 1 | 0 | 2 | 79 |
 | <img src="../assets/icons/ios/6754709202.png" width="20" height="20" alt="Q | كيو icon"> | [MOHAMMED BIN HALABI](mohammed-bin-halabi.md) | 1 | 1 | 0 | 1 | 36 |
 | <img src="../assets/icons/android/com.jmireports.bluesky.png" width="20" height="20" alt="BlueSkyVUE icon"> | [MorelandConnect](morelandconnect.md) | 1 | 0 | 1 | 1 | 32 |
 | <img src="../assets/icons/ios/1570860098.png" width="20" height="20" alt="myMTN NG icon"> | [MTN Nigeria](mtn-nigeria.md) | 1 | 1 | 0 | 1 | 41 |
@@ -300,7 +301,7 @@
 | <img src="../assets/icons/android/com.eet.settings.launcher.png" width="20" height="20" alt="Settings Home icon"> | [Utility Apps Home](utility-apps-home.md) | 1 | 0 | 1 | 1 | 43 |
 | <img src="../assets/icons/android/com.vevor.store.png" width="20" height="20" alt="VEVOR icon"> | [VEVOR STORE LLC](vevor-store-llc.md) | 1 | 0 | 1 | 2 | 46 |
 | <img src="../assets/icons/ios/382617920.png" width="20" height="20" alt="Rakuten Viber Messenger icon"> | [Viber Media SARL.](viber-media-sarl.md) | 1 | 1 | 0 | 1 | 26 |
-| <img src="../assets/icons/android/fr.vinted.png" width="20" height="20" alt="Vinted icon"> | [Vinted](vinted.md) | 1 | 0 | 1 | 1 | 49 |
+| <img src="../assets/icons/android/fr.vinted.png" width="20" height="20" alt="Vinted icon"> | [Vinted](vinted.md) | 1 | 0 | 1 | 2 | 48 |
 | <img src="../assets/icons/ios/632064380.png" width="20" height="20" alt="Vinted icon"> | [Vinted Limited](vinted-limited.md) | 1 | 1 | 0 | 1 | 82 |
 | <img src="../assets/icons/ios/6465872138.png" width="20" height="20" alt="쿠우쿠우 멤버십 icon"> | [Waldlust Co., Ltd.](waldlust-co-ltd.md) | 1 | 1 | 0 | 1 | 5 |
 | <img src="../assets/icons/android/com.usablenet.mobile.walgreen.png" width="20" height="20" alt="Walgreens icon"> | [Walgreens Co](walgreens-co.md) | 1 | 0 | 1 | 2 | 44 |

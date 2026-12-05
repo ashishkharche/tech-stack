@@ -13,13 +13,13 @@
 | Company | [Vinted](../../../../companies/vinted.md) |
 | Store id | `fr.vinted` |
 | Bundle / package id | `fr.vinted` |
-| Latest version | 26.43.0 (analysed 2026-11-10) |
-| Versions tracked | 1 |
-| SDKs in latest version | 49 |
+| Latest version | 26.47.0 (analysed 2026-12-05) |
+| Versions tracked | 2 |
+| SDKs in latest version | 48 |
 | Languages | C/C++ (native), Java, Kotlin, Unity (C# / IL2CPP) |
 | UI | Coil, Glide, Jetpack Compose, Lottie, Material Components, Picasso |
 | Build | Gradle (inferred) |
-| Minimum OS | API 29, targets API 36 |
+| Minimum OS | API 28, targets API 36 |
 | Devices / ABIs | Android |
 | Capabilities | 11 |
 | Declares tracking | Yes |
@@ -35,13 +35,13 @@
 - **Analytics** (4): Adjust, Facebook SDK, Firebase Analytics, Google App Measurement
 - **Crash and performance** (3): Crashlytics, Firebase Crashlytics, OpenTelemetry
 - **Firebase** (3): Firebase, Google DataTransport, Google Play services
-- **Anti-fraud and integrity** (2): Fingerprint, Play Integrity
 - **Sign-in and auth** (2): Facebook Login, Google Sign-In / Auth
 - **Feature flags** (2): Firebase Remote Config, LaunchDarkly
 - **Maps and location** (2): Google Location, Google Maps
 - **Messaging and push** (2): Braze, Firebase Messaging
 - **Reactive and async** (2): Kotlin Coroutines, RxJava
 - **Storage** (2): DataStore, Room
+- **Anti-fraud and integrity** (1): Play Integrity
 - **Media** (1): Media3 (ExoPlayer)
 - **Payments** (1): Adyen
 - **Privacy and consent** (1): OneTrust
@@ -57,7 +57,12 @@ Advertising ID, Approximate location, Biometric auth, Camera, Fingerprint auth, 
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
+| 26.47.0 | 2026-12-05 |  | 48 | +0 / −1 | No | No | [26.47.0.json](26.47.0.json) |
 | 26.43.0 | 2026-11-10 |  | 49 |  | No | No | [26.43.0.json](26.43.0.json) |
+
+### SDK changes between versions
+
+- 26.43.0 → 26.47.0: removed Fingerprint
 
 ---
 
