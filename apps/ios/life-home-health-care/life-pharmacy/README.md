@@ -13,8 +13,8 @@
 | Company | [LIFE HOME HEALTH CARE](../../../../companies/life-home-health-care.md) |
 | Store id | `1450835575` |
 | Bundle / package id | `ae.rhinosme.lifepharmacy` |
-| Latest version | 2.9.2 (analysed 2026-11-19) |
-| Versions tracked | 1 |
+| Latest version | 2.9.3 (analysed 2026-12-06) |
+| Versions tracked | 2 |
 | SDKs in latest version | 84 |
 | Languages | C/C++, Kotlin Multiplatform, Metal (shaders), Objective-C, Swift |
 | UI | Lottie (animations), SwiftUI, UIKit |
@@ -61,6 +61,7 @@ App Groups, Apple Pay, Associated Domains (Universal Links), Background Push, Ke
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
+| 2.9.3 | 2026-12-06 |  | 84 | +0 / −0 | Yes | Yes | [2.9.3.json](2.9.3.json) |
 | 2.9.2 | 2026-11-19 |  | 84 |  | Yes | Yes | [2.9.2.json](2.9.2.json) |
 
 ---

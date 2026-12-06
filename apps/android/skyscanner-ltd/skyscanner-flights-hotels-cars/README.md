@@ -13,13 +13,13 @@
 | Company | [Skyscanner Ltd](../../../../companies/skyscanner-ltd.md) |
 | Store id | `net.skyscanner.android.main` |
 | Bundle / package id | `net.skyscanner.android.main` |
-| Latest version | 7.197 (analysed 2026-06-25) |
-| Versions tracked | 1 |
-| SDKs in latest version | 36 |
+| Latest version | 7.220 (analysed 2026-12-06) |
+| Versions tracked | 2 |
+| SDKs in latest version | 35 |
 | Languages | C/C++ (native), Java, Kotlin |
-| UI | Glide, Jetpack Compose, Lottie, Material Components |
-| Build | Android Gradle Plugin 9.2.1, Gradle (inferred) |
-| Minimum OS | API 29, targets API 35 |
+| UI | Coil, Glide, Jetpack Compose, Lottie, Material Components |
+| Build | Gradle (inferred) |
+| Minimum OS | API 29, targets API 37 |
 | Devices / ABIs | Android |
 | Capabilities | 6 |
 | Declares tracking | Yes |
@@ -29,20 +29,20 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/charts/apps/android/skyscanner-ltd/skyscanner-flights-hotels-cars-dark.svg"><img alt="SDKs by category" src="../../../../assets/charts/apps/android/skyscanner-ltd/skyscanner-flights-hotels-cars-light.svg"></picture>
 
-- **Analytics** (5): Branch, Facebook SDK, Firebase Analytics 23.2.0, Google App Measurement, Qualtrics
-- **UI and rendering** (5): AndroidSVG, Glide, Jetpack Compose, Lottie, Material Components
-- **Sign-in and auth** (4): AppAuth, Auth0, Google Sign-In / Auth, Okta
+- **UI and rendering** (6): AndroidSVG, Coil, Glide, Jetpack Compose, Lottie, Material Components
+- **Analytics** (5): Branch, Facebook SDK, Firebase Analytics, Google App Measurement, Qualtrics
 - **Storage** (4): DataStore, Okio, Room, SQLCipher
-- **Firebase** (3): Firebase, Google DataTransport 3.3.0, Google Play services
-- **Networking** (3): Ktor, OkHttp 5.3.2, Retrofit
-- **Crash and performance** (2): Firebase Crashlytics 20.0.6, New Relic
-- **Maps and location** (2): Google Location 21.3.0, Google Maps 20.0.0
+- **Sign-in and auth** (3): AppAuth, Auth0, Google Sign-In / Auth
+- **Firebase** (3): Firebase, Google DataTransport, Google Play services
+- **Networking** (3): Ktor, OkHttp, Retrofit
+- **Crash and performance** (2): Firebase Crashlytics, New Relic
+- **Maps and location** (2): Google Location, Google Maps
 - **Messaging and push** (2): Braze, Firebase Messaging
-- **Reactive and async** (2): Kotlin Coroutines, RxJava
 - **Ads** (1): Google Mobile Ads (AdMob)
 - **Feature flags** (1): Firebase Remote Config
+- **Media** (1): Media3 (ExoPlayer)
 - **ML and AI** (1): ML Kit
-- **Serialization** (1): kotlinx.serialization
+- **Reactive and async** (1): Kotlin Coroutines
 
 <details>
 <summary>Capabilities (6)</summary>
@@ -55,7 +55,12 @@ Advertising ID, Approximate location, Biometric auth, Fingerprint auth, Foregrou
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
+| 7.220 | 2026-12-06 |  | 35 | +2 / −3 | No | No | [7.220.json](7.220.json) |
 | 7.197 | 2026-06-25 |  | 36 |  | No | No | [7.197.json](7.197.json) |
+
+### SDK changes between versions
+
+- 7.197 → 7.220: added Coil, Media3 (ExoPlayer); removed kotlinx.serialization, Okta, RxJava
 
 ---
 

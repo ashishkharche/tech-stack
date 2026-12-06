@@ -2,7 +2,7 @@
 
 # Companies
 
-324 companies. Each name is the developer name on the store listing.
+326 companies. Each name is the developer name on the store listing.
 
 | | Company | Apps | iOS | Android | Versions | SDKs (distinct) |
 |---|---|---|---|---|---|---|
@@ -88,6 +88,7 @@
 | <img src="../assets/icons/ios/1459645446.png" width="20" height="20" alt="BeReal icon"> | [BeReal](bereal.md) | 1 | 1 | 0 | 5 | 123 |
 | <img src="../assets/icons/ios/960335206.png" width="20" height="20" alt="Blinkit icon"> | [BLINK COMMERCE PRIVATE LIMITED](blink-commerce-private-limited.md) | 1 | 1 | 0 | 1 | 58 |
 | <img src="../assets/icons/ios/904894760.png" width="20" height="20" alt="bol icon"> | [bol.com](bol-com.md) | 1 | 1 | 0 | 1 | 69 |
+| <img src="../assets/icons/ios/675033630.png" width="20" height="20" alt="Bolt icon"> | [BOLT TECHNOLOGY OU](bolt-technology-ou.md) | 1 | 1 | 0 | 1 | 51 |
 | <img src="../assets/icons/android/com.booking.png" width="20" height="20" alt="Booking.com icon"> | [Booking.com Hotels & Vacation Rentals](booking-com-hotels-vacation-rentals.md) | 1 | 0 | 1 | 1 | 49 |
 | <img src="../assets/icons/ios/1463201795.png" width="20" height="20" alt="Bubilet icon"> | [BUBILET BILET BASIM VE DAGITIM ANONIM SIRKETI](bubilet-bilet-basim-ve-dagitim-anonim-sirketi.md) | 1 | 1 | 0 | 1 | 29 |
 | <img src="../assets/icons/android/com.emn8.mobilem8.nativeapp.bk.png" width="20" height="20" alt="BURGER KING® App icon"> | [Burger King, Inc.](burger-king-inc.md) | 1 | 0 | 1 | 3 | 29 |
@@ -125,6 +126,7 @@
 | <img src="../assets/icons/ios/866147547.png" width="20" height="20" alt="etisalat UAE icon"> | [Emirates Telecommunications Corporation](emirates-telecommunications-corporation.md) | 1 | 1 | 0 | 1 | 61 |
 | <img src="../assets/icons/ios/382952264.png" width="20" height="20" alt="MyChart icon"> | [Epic](epic.md) | 1 | 1 | 0 | 1 | 0 |
 | <img src="../assets/icons/ios/6759792530.png" width="20" height="20" alt="iAmor Family Location Tracker icon"> | [Esame Marketing Limited](esame-marketing-limited.md) | 1 | 1 | 0 | 1 | 72 |
+| <img src="../assets/icons/ios/1563181003.png" width="20" height="20" alt="Espressolab icon"> | [ESLAB KAHVE GIDA SANAYI VE TICARET ANONIM SIRKETI](eslab-kahve-gida-sanayi-ve-ticaret-anonim-sirketi.md) | 1 | 1 | 0 | 1 | 39 |
 | <img src="../assets/icons/ios/6502826391.png" width="20" height="20" alt="Abu Dhabi GP icon"> | [Ethara](ethara.md) | 1 | 1 | 0 | 1 | 44 |
 | <img src="../assets/icons/android/com.Etisalat.ETIDA.png" width="20" height="20" alt="etisalat UAE icon"> | [etisalat UAE](etisalat-uae.md) | 1 | 0 | 1 | 1 | 42 |
 | <img src="../assets/icons/ios/6449721772.png" width="20" height="20" alt="Certificado digital FNMT icon"> | [FABRICA NACIONAL DE MONEDA Y TIMBRE](fabrica-nacional-de-moneda-y-timbre.md) | 1 | 1 | 0 | 1 | 15 |
@@ -177,7 +179,7 @@
 | <img src="../assets/icons/ios/6768240254.png" width="20" height="20" alt="FreeDrama icon"> | [Kuku Technologies Limited](kuku-technologies-limited.md) | 1 | 1 | 0 | 1 | 81 |
 | <img src="../assets/icons/ios/1589255019.png" width="20" height="20" alt="Mon espace santé icon"> | [l'Assurance Maladie](l-assurance-maladie.md) | 1 | 1 | 0 | 1 | 50 |
 | <img src="../assets/icons/ios/1238611143.png" width="20" height="20" alt="Lidl Plus icon"> | [Lidl Digital International GmbH & Co. KG](lidl-digital-international-gmbh-co-kg.md) | 1 | 1 | 0 | 1 | 108 |
-| <img src="../assets/icons/ios/1450835575.png" width="20" height="20" alt="LIFE Pharmacy icon"> | [LIFE HOME HEALTH CARE](life-home-health-care.md) | 1 | 1 | 0 | 1 | 84 |
+| <img src="../assets/icons/ios/1450835575.png" width="20" height="20" alt="LIFE Pharmacy icon"> | [LIFE HOME HEALTH CARE](life-home-health-care.md) | 1 | 1 | 0 | 2 | 84 |
 | <img src="../assets/icons/ios/384830320.png" width="20" height="20" alt="Life360 icon"> | [Life360](life360.md) | 1 | 1 | 0 | 1 | 137 |
 | <img src="../assets/icons/ios/288429040.png" width="20" height="20" alt="LinkedIn icon"> | [LinkedIn Corporation](linkedin-corporation.md) | 1 | 1 | 0 | 1 | 18 |
 | <img src="../assets/icons/ios/6466177782.png" width="20" height="20" alt="LFDY icon"> | [Live Fast Die Young](live-fast-die-young.md) | 1 | 1 | 0 | 1 | 60 |
@@ -264,7 +266,7 @@
 | <img src="../assets/icons/ios/6751497996.png" width="20" height="20" alt="YouPlay icon"> | [Simon Zvara](simon-zvara.md) | 1 | 1 | 0 | 1 | 38 |
 | <img src="../assets/icons/ios/350962117.png" width="20" height="20" alt="微博 icon"> | [SINA Corporation](sina-corporation.md) | 1 | 1 | 0 | 1 | 51 |
 | <img src="../assets/icons/ios/392796698.png" width="20" height="20" alt="GroupMe icon"> | [Skype Communications S.a.r.l](skype-communications-s-a-r-l.md) | 1 | 1 | 0 | 1 | 76 |
-| <img src="../assets/icons/android/net.skyscanner.android.main.png" width="20" height="20" alt="Skyscanner Flights Hotels Cars icon"> | [Skyscanner Ltd](skyscanner-ltd.md) | 1 | 0 | 1 | 1 | 36 |
+| <img src="../assets/icons/android/net.skyscanner.android.main.png" width="20" height="20" alt="Skyscanner Flights Hotels Cars icon"> | [Skyscanner Ltd](skyscanner-ltd.md) | 1 | 0 | 1 | 2 | 35 |
 | <img src="../assets/icons/android/com.sling.airtvmini.png" width="20" height="20" alt="SLING icon"> | [Sling TV](sling-tv.md) | 1 | 0 | 1 | 1 | 30 |
 | <img src="../assets/icons/ios/6757288408.png" width="20" height="20" alt="Treblo icon"> | [Sonauto, inc.](sonauto-inc.md) | 1 | 1 | 0 | 1 | 43 |
 | <img src="../assets/icons/ios/587794258.png" width="20" height="20" alt="Sony LIV icon"> | [SONY PICTURES NETWORKS INDIA PVT LTD](sony-pictures-networks-india-pvt-ltd.md) | 1 | 1 | 0 | 1 | 53 |

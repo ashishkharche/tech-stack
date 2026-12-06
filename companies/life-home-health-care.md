@@ -4,7 +4,7 @@
 
 The company name is the developer name on the store listing.
 
-**1** apps (1 iOS, 0 Android) · **1** versions · **84** distinct SDKs across their latest versions
+**1** apps (1 iOS, 0 Android) · **2** versions · **84** distinct SDKs across their latest versions
 
 <table>
 <tr><td align="center" valign="top" width="16%"><a href="../apps/ios/life-home-health-care/life-pharmacy/README.md"><img src="../assets/icons/ios/1450835575.png" width="56" height="56" alt="LIFE Pharmacy icon"></a><br><a href="../apps/ios/life-home-health-care/life-pharmacy/README.md"><sub><b>LIFE Pharmacy</b></sub></a><br><sub>iOS · 84 SDKs</sub></td></tr>
@@ -14,7 +14,7 @@ The company name is the developer name on the store listing.
 
 | | App | Platform | Versions | Latest | Analysed | SDKs | Tracked |
 |---|---|---|---|---|---|---|---|
-| <img src="../assets/icons/ios/1450835575.png" width="20" height="20" alt="LIFE Pharmacy icon"> | [LIFE Pharmacy](../apps/ios/life-home-health-care/life-pharmacy/README.md) | iOS | 1 | 2.9.2 | 2026-11-19 | 84 | No |
+| <img src="../assets/icons/ios/1450835575.png" width="20" height="20" alt="LIFE Pharmacy icon"> | [LIFE Pharmacy](../apps/ios/life-home-health-care/life-pharmacy/README.md) | iOS | 2 | 2.9.3 | 2026-12-06 | 84 | No |
 
 ## SDKs by category
 
