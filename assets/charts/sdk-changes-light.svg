@@ -13,8 +13,8 @@
 <rect x="475.9" y="34" width="14.3" height="16" rx="3" fill="#090A0B"/>
 <text x="496.2" y="47" font-size="12" fill="#4D5755">2</text>
 <text x="139.71999999999997" y="72" font-size="13" text-anchor="end" fill="#090A0B">Play Install Referrer</text>
-<rect x="203.2" y="59" width="272.6" height="16" rx="3" fill="#5F6A6C"/>
-<text x="197.2" y="72" font-size="12" text-anchor="end" fill="#4D5755">38</text>
+<rect x="196.1" y="59" width="279.8" height="16" rx="3" fill="#5F6A6C"/>
+<text x="190.1" y="72" font-size="12" text-anchor="end" fill="#4D5755">39</text>
 <rect x="475.9" y="59" width="14.3" height="16" rx="3" fill="#090A0B"/>
 <text x="496.2" y="72" font-size="12" fill="#4D5755">2</text>
 <text x="139.71999999999997" y="97" font-size="13" text-anchor="end" fill="#090A0B">Koin</text>
@@ -23,16 +23,16 @@
 <text x="139.71999999999997" y="122" font-size="13" text-anchor="end" fill="#090A0B">Yoga</text>
 <rect x="382.6" y="109" width="93.3" height="16" rx="3" fill="#5F6A6C"/>
 <text x="376.6" y="122" font-size="12" text-anchor="end" fill="#4D5755">13</text>
-<text x="139.71999999999997" y="147" font-size="13" text-anchor="end" fill="#090A0B">Google Play Billing</text>
-<rect x="411.3" y="134" width="64.6" height="16" rx="3" fill="#5F6A6C"/>
-<text x="405.3" y="147" font-size="12" text-anchor="end" fill="#4D5755">9</text>
-<rect x="475.9" y="134" width="14.3" height="16" rx="3" fill="#090A0B"/>
-<text x="496.2" y="147" font-size="12" fill="#4D5755">2</text>
-<text x="139.71999999999997" y="172" font-size="13" text-anchor="end" fill="#090A0B">DataStore</text>
-<rect x="454.3" y="159" width="21.5" height="16" rx="3" fill="#5F6A6C"/>
-<text x="448.3" y="172" font-size="12" text-anchor="end" fill="#4D5755">3</text>
-<rect x="475.9" y="159" width="50.2" height="16" rx="3" fill="#090A0B"/>
-<text x="532.1" y="172" font-size="12" fill="#4D5755">7</text>
+<text x="139.71999999999997" y="147" font-size="13" text-anchor="end" fill="#090A0B">DataStore</text>
+<rect x="454.3" y="134" width="21.5" height="16" rx="3" fill="#5F6A6C"/>
+<text x="448.3" y="147" font-size="12" text-anchor="end" fill="#4D5755">3</text>
+<rect x="475.9" y="134" width="57.4" height="16" rx="3" fill="#090A0B"/>
+<text x="539.3" y="147" font-size="12" fill="#4D5755">8</text>
+<text x="139.71999999999997" y="172" font-size="13" text-anchor="end" fill="#090A0B">Google Play Billing</text>
+<rect x="411.3" y="159" width="64.6" height="16" rx="3" fill="#5F6A6C"/>
+<text x="405.3" y="172" font-size="12" text-anchor="end" fill="#4D5755">9</text>
+<rect x="475.9" y="159" width="14.3" height="16" rx="3" fill="#090A0B"/>
+<text x="496.2" y="172" font-size="12" fill="#4D5755">2</text>
 <text x="139.71999999999997" y="197" font-size="13" text-anchor="end" fill="#090A0B">Lottie</text>
 <rect x="447.2" y="184" width="28.7" height="16" rx="3" fill="#5F6A6C"/>
 <text x="441.2" y="197" font-size="12" text-anchor="end" fill="#4D5755">4</text>

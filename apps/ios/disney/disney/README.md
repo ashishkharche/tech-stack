@@ -13,13 +13,13 @@
 | Company | [Disney](../../../../companies/disney.md) |
 | Store id | `1446075923` |
 | Bundle / package id | `com.disney.disneyplus` |
-| Latest version | 5.22.1 (analysed 2026-11-20) |
-| Versions tracked | 4 |
+| Latest version | 5.23.0 (analysed 2026-12-06) |
+| Versions tracked | 5 |
 | SDKs in latest version | 56 |
 | Languages | C/C++, Objective-C, Swift |
 | UI | Lottie (animations), SwiftUI, UIKit |
 | Build | Swift Package Manager (SwiftPM) |
-| Minimum OS | iOS 16.5 (built with Xcode 27.0, SDK iphoneos27.0) |
+| Minimum OS | iOS 16.5 (built with Xcode 27.1, SDK iphoneos27.1) |
 | Devices / ABIs | iPhone, iPad |
 | Localisations | 41 |
 | Capabilities | 7 |
@@ -36,10 +36,10 @@
 - **Apple frameworks** (3): DequeModule 1.0, InternalCollectionsUtilities 1.0, OrderedCollections 1.0
 - **Reactive and async** (3): RxCocoa 1.0, RxRelay 1.0, RxSwift 1.0
 - **Anti-fraud and integrity** (2): RecaptchaEnterprise 1.0, RecaptchaInterop 1.0
-- **UI and rendering** (2): Lottie 1.0, RiveRuntime 6.27.0
+- **UI and rendering** (2): Lottie 1.0, RiveRuntime 6.28.0
 - **Media** (1): GoogleCast 4.8.3
 - **Messaging and push** (1): BrazeUI 11.4.0
-- **Privacy and consent** (1): OTPublishersHeadlessSDK 202601.2.5
+- **Privacy and consent** (1): OTPublishersHeadlessSDK 202604.2.0
 
 <details>
 <summary>Frameworks (27)</summary>
@@ -59,6 +59,7 @@ App Groups, Associated Domains (Universal Links), Background App Refresh, Backgr
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
+| 5.23.0 | 2026-12-06 |  | 56 | +0 / −0 | Yes | Yes | [5.23.0.json](5.23.0.json) |
 | 5.22.1 | 2026-11-20 |  | 56 | +1 / −0 | Yes | Yes | [5.22.1.json](5.22.1.json) |
 | 5.21.0 | 2026-11-15 |  | 55 | +2 / −0 | Yes | Yes | [5.21.0.json](5.21.0.json) |
 | 5.20.5 | 2026-11-02 | 2026-11-01 | 53 | +5 / −2 | Yes | Yes | [5.20.5.json](5.20.5.json) |

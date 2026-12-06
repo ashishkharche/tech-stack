@@ -7,52 +7,52 @@
 <rect x="245.53999999999994" y="8" width="12" height="12" rx="3" fill="#3DDC84"/>
 <text x="263.53999999999996" y="18" font-size="13" fill="#A9B2BC">Android</text>
 <text x="172.99999999999994" y="48" font-size="13" text-anchor="end" fill="#F1F6F3">Firebase</text>
-<rect x="185.0" y="34" width="229.4" height="18" rx="3" fill="#0091FF"/>
-<rect x="416.4" y="34" width="333.6" height="18" rx="3" fill="#3DDC84"/>
-<text x="758.0" y="48" font-size="13" fill="#A9B2BC">303</text>
+<rect x="185.0" y="34" width="228.6" height="18" rx="3" fill="#0091FF"/>
+<rect x="415.6" y="34" width="334.4" height="18" rx="3" fill="#3DDC84"/>
+<text x="758.0" y="48" font-size="13" fill="#A9B2BC">304</text>
 <text x="172.99999999999994" y="76" font-size="13" text-anchor="end" fill="#F1F6F3">Lottie</text>
-<rect x="185.0" y="62" width="251.7" height="18" rx="3" fill="#0091FF"/>
-<rect x="438.7" y="62" width="225.5" height="18" rx="3" fill="#3DDC84"/>
-<text x="672.2" y="76" font-size="13" fill="#A9B2BC">257</text>
+<rect x="185.0" y="62" width="250.9" height="18" rx="3" fill="#0091FF"/>
+<rect x="437.9" y="62" width="226.6" height="18" rx="3" fill="#3DDC84"/>
+<text x="672.5" y="76" font-size="13" fill="#A9B2BC">258</text>
 <text x="172.99999999999994" y="104" font-size="13" text-anchor="end" fill="#F1F6F3">Google Play services</text>
-<rect x="185.0" y="90" width="339.4" height="18" rx="3" fill="#3DDC84"/>
-<text x="532.4" y="104" font-size="13" fill="#A9B2BC">182</text>
+<rect x="185.0" y="90" width="340.1" height="18" rx="3" fill="#3DDC84"/>
+<text x="533.1" y="104" font-size="13" fill="#A9B2BC">183</text>
 <text x="172.99999999999994" y="132" font-size="13" text-anchor="end" fill="#F1F6F3">Google Sign-In / Auth</text>
-<rect x="185.0" y="118" width="335.6" height="18" rx="3" fill="#3DDC84"/>
-<text x="528.6" y="132" font-size="13" fill="#A9B2BC">180</text>
+<rect x="185.0" y="118" width="336.4" height="18" rx="3" fill="#3DDC84"/>
+<text x="529.4" y="132" font-size="13" fill="#A9B2BC">181</text>
 <text x="172.99999999999994" y="160" font-size="13" text-anchor="end" fill="#F1F6F3">Material Components</text>
-<rect x="185.0" y="146" width="317.0" height="18" rx="3" fill="#3DDC84"/>
-<text x="510.0" y="160" font-size="13" fill="#A9B2BC">170</text>
+<rect x="185.0" y="146" width="317.8" height="18" rx="3" fill="#3DDC84"/>
+<text x="510.8" y="160" font-size="13" fill="#A9B2BC">171</text>
 <text x="172.99999999999994" y="188" font-size="13" text-anchor="end" fill="#F1F6F3">Room</text>
-<rect x="185.0" y="174" width="313.3" height="18" rx="3" fill="#3DDC84"/>
-<text x="506.3" y="188" font-size="13" fill="#A9B2BC">168</text>
+<rect x="185.0" y="174" width="314.1" height="18" rx="3" fill="#3DDC84"/>
+<text x="507.1" y="188" font-size="13" fill="#A9B2BC">169</text>
 <text x="172.99999999999994" y="216" font-size="13" text-anchor="end" fill="#F1F6F3">Firebase Messaging</text>
-<rect x="185.0" y="202" width="311.4" height="18" rx="3" fill="#3DDC84"/>
-<text x="504.4" y="216" font-size="13" fill="#A9B2BC">167</text>
+<rect x="185.0" y="202" width="312.2" height="18" rx="3" fill="#3DDC84"/>
+<text x="505.2" y="216" font-size="13" fill="#A9B2BC">168</text>
 <text x="172.99999999999994" y="244" font-size="13" text-anchor="end" fill="#F1F6F3">Google Mobile Ads (AdMob)</text>
-<rect x="185.0" y="230" width="98.8" height="18" rx="3" fill="#0091FF"/>
-<rect x="285.8" y="230" width="210.6" height="18" rx="3" fill="#3DDC84"/>
-<text x="504.4" y="244" font-size="13" fill="#A9B2BC">167</text>
+<rect x="185.0" y="230" width="98.5" height="18" rx="3" fill="#0091FF"/>
+<rect x="285.5" y="230" width="211.7" height="18" rx="3" fill="#3DDC84"/>
+<text x="505.2" y="244" font-size="13" fill="#A9B2BC">168</text>
 <text x="172.99999999999994" y="272" font-size="13" text-anchor="end" fill="#F1F6F3">Google DataTransport</text>
-<rect x="185.0" y="258" width="303.9" height="18" rx="3" fill="#3DDC84"/>
-<text x="496.9" y="272" font-size="13" fill="#A9B2BC">163</text>
+<rect x="185.0" y="258" width="304.8" height="18" rx="3" fill="#3DDC84"/>
+<text x="497.8" y="272" font-size="13" fill="#A9B2BC">164</text>
 <text x="172.99999999999994" y="300" font-size="13" text-anchor="end" fill="#F1F6F3">Kotlin Coroutines</text>
-<rect x="185.0" y="286" width="303.9" height="18" rx="3" fill="#3DDC84"/>
-<text x="496.9" y="300" font-size="13" fill="#A9B2BC">163</text>
+<rect x="185.0" y="286" width="304.8" height="18" rx="3" fill="#3DDC84"/>
+<text x="497.8" y="300" font-size="13" fill="#A9B2BC">164</text>
 <text x="172.99999999999994" y="328" font-size="13" text-anchor="end" fill="#F1F6F3">OkHttp</text>
-<rect x="185.0" y="314" width="300.2" height="18" rx="3" fill="#3DDC84"/>
-<text x="493.2" y="328" font-size="13" fill="#A9B2BC">161</text>
+<rect x="185.0" y="314" width="301.1" height="18" rx="3" fill="#3DDC84"/>
+<text x="494.1" y="328" font-size="13" fill="#A9B2BC">162</text>
 <text x="172.99999999999994" y="356" font-size="13" text-anchor="end" fill="#F1F6F3">FBLPromises</text>
-<rect x="185.0" y="342" width="298.3" height="18" rx="3" fill="#0091FF"/>
-<text x="491.3" y="356" font-size="13" fill="#A9B2BC">160</text>
+<rect x="185.0" y="342" width="297.4" height="18" rx="3" fill="#0091FF"/>
+<text x="490.4" y="356" font-size="13" fill="#A9B2BC">160</text>
 <text x="172.99999999999994" y="384" font-size="13" text-anchor="end" fill="#F1F6F3">GoogleUtilities</text>
-<rect x="185.0" y="370" width="298.3" height="18" rx="3" fill="#0091FF"/>
-<text x="491.3" y="384" font-size="13" fill="#A9B2BC">160</text>
+<rect x="185.0" y="370" width="297.4" height="18" rx="3" fill="#0091FF"/>
+<text x="490.4" y="384" font-size="13" fill="#A9B2BC">160</text>
 <text x="172.99999999999994" y="412" font-size="13" text-anchor="end" fill="#F1F6F3">FirebaseCore</text>
-<rect x="185.0" y="398" width="290.9" height="18" rx="3" fill="#0091FF"/>
-<text x="483.9" y="412" font-size="13" fill="#A9B2BC">156</text>
+<rect x="185.0" y="398" width="289.9" height="18" rx="3" fill="#0091FF"/>
+<text x="482.9" y="412" font-size="13" fill="#A9B2BC">156</text>
 <text x="172.99999999999994" y="440" font-size="13" text-anchor="end" fill="#F1F6F3">FirebaseInstallations</text>
-<rect x="185.0" y="426" width="290.9" height="18" rx="3" fill="#0091FF"/>
-<text x="483.9" y="440" font-size="13" fill="#A9B2BC">156</text>
+<rect x="185.0" y="426" width="289.9" height="18" rx="3" fill="#0091FF"/>
+<text x="482.9" y="440" font-size="13" fill="#A9B2BC">156</text>
 </g>
 </svg>

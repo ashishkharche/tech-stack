@@ -13,13 +13,13 @@
 | Company | [Lyft, Inc.](../../../../companies/lyft-inc.md) |
 | Store id | `me.lyft.android` |
 | Bundle / package id | `me.lyft.android` |
-| Latest version | 2026.21.3.1780471452 (analysed 2026-06-19) |
-| Versions tracked | 1 |
-| SDKs in latest version | 32 |
+| Latest version | 2026.46.3.1795591425 (analysed 2026-12-06) |
+| Versions tracked | 2 |
+| SDKs in latest version | 31 |
 | Languages | C/C++ (native), Java, Kotlin |
 | UI | Glide, Jetpack Compose, Lottie, Material Components |
 | Build | Gradle (inferred) |
-| Minimum OS | API 29, targets API 36 |
+| Minimum OS | API 29, targets API 37 |
 | Devices / ABIs | Android |
 | Capabilities | 21 |
 | Declares tracking | Yes |
@@ -29,21 +29,21 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/charts/apps/android/lyft-inc/lyft-dark.svg"><img alt="SDKs by category" src="../../../../assets/charts/apps/android/lyft-inc/lyft-light.svg"></picture>
 
-- **Analytics** (4): Firebase Analytics 22.1.0, Google App Measurement, Play Install Referrer, Singular
 - **ML and AI** (4): ML Kit, Mobile Vision, TensorFlow, TensorFlow Lite
 - **UI and rendering** (4): Glide, Jetpack Compose, Lottie, Material Components
-- **Firebase** (3): Firebase, Google DataTransport 2.3.2, Google Play services
-- **Maps and location** (3): Google Location 20.0.0, Google Maps 19.2.0, MapLibre
+- **Analytics** (3): Firebase Analytics, Google App Measurement, Singular
+- **Firebase** (3): Firebase, Google DataTransport, Google Play services
 - **Sign-in and auth** (2): Credential Manager, Google Sign-In / Auth
 - **Crash and performance** (2): Sentry, Sentry (native)
+- **Maps and location** (2): Google Location, Google Maps
 - **Reactive and async** (2): Kotlin Coroutines, RxJava
+- **Storage** (2): DataStore, Room
 - **Ads** (1): Google Mobile Ads (AdMob)
-- **Anti-fraud and integrity** (1): Play Integrity 1.3.0
+- **Anti-fraud and integrity** (1): Play Integrity
 - **Media** (1): Media3 (ExoPlayer)
 - **Messaging and push** (1): Firebase Messaging
-- **Networking** (1): OkHttp 4.12.0
+- **Networking** (1): OkHttp
 - **Payments** (1): Braintree
-- **Storage** (1): Room
 - **Telephony** (1): libphonenumber
 
 <details>
@@ -57,7 +57,12 @@ Advertising ID, Approximate location, Biometric auth, Bluetooth, Bluetooth (scan
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
+| 2026.46.3.1795591425 | 2026-12-06 |  | 31 | +1 / −2 | No | No | [2026.46.3.1795591425.json](2026.46.3.1795591425.json) |
 | 2026.21.3.1780471452 | 2026-06-19 |  | 32 |  | No | No | [2026.21.3.1780471452.json](2026.21.3.1780471452.json) |
+
+### SDK changes between versions
+
+- 2026.21.3.1780471452 → 2026.46.3.1795591425: added DataStore; removed MapLibre, Play Install Referrer
 
 ---
 

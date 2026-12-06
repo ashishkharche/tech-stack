@@ -15,13 +15,13 @@
       "unknown": false
     }
   },
-  "version": "5.22.1",
+  "version": "5.23.0",
   "public_store_build": true,
   "dates": {
-    "captured_at": "2026-11-20T20:21:17Z",
+    "captured_at": "2026-12-06T04:23:10Z",
     "store_first_seen_at": null,
     "store_updated_at": null,
-    "exported_at": "2026-11-20T20:58:23Z"
+    "exported_at": "2026-12-06T04:55:28Z"
   },
   "source": {
     "kind": "static_binary_analysis",
@@ -136,7 +136,7 @@
       },
       {
         "name": "OTPublishersHeadlessSDK",
-        "version": "202601.2.5",
+        "version": "202604.2.0",
         "category": "privacy_consent",
         "confidence": "observed"
       },
@@ -178,7 +178,7 @@
       },
       {
         "name": "RiveRuntime",
-        "version": "6.27.0",
+        "version": "6.28.0",
         "category": "rendering",
         "confidence": "observed"
       },
@@ -421,8 +421,8 @@
       "min_os": "16.5",
       "min_sdk": null,
       "target_sdk": null,
-      "build_sdk": "iphoneos27.0",
-      "xcode": "27.0",
+      "build_sdk": "iphoneos27.1",
+      "xcode": "27.1",
       "device_families": [
         "iPhone",
         "iPad"

@@ -15,13 +15,13 @@
       "unknown": false
     }
   },
-  "version": "2026.21.3.1780471452",
+  "version": "2026.46.3.1795591425",
   "public_store_build": true,
   "dates": {
-    "captured_at": "2026-06-19T04:33:15Z",
+    "captured_at": "2026-12-06T04:38:26Z",
     "store_first_seen_at": null,
     "store_updated_at": null,
-    "exported_at": "2026-12-04T21:11:22Z"
+    "exported_at": "2026-12-06T04:55:28Z"
   },
   "source": {
     "kind": "static_binary_analysis",
@@ -36,7 +36,7 @@
     "stale": false
   },
   "stack": {
-    "sdk_count": 32,
+    "sdk_count": 31,
     "languages": [
       "C/C++ (native)",
       "Java",
@@ -55,18 +55,12 @@
     "sdks": [
       {
         "name": "Firebase Analytics",
-        "version": "22.1.0",
-        "category": "analytics",
-        "confidence": "observed"
-      },
-      {
-        "name": "Google App Measurement",
         "version": null,
         "category": "analytics",
         "confidence": "observed"
       },
       {
-        "name": "Play Install Referrer",
+        "name": "Google App Measurement",
         "version": null,
         "category": "analytics",
         "confidence": "observed"
@@ -115,7 +109,7 @@
       },
       {
         "name": "OkHttp",
-        "version": "4.12.0",
+        "version": null,
         "category": "networking",
         "confidence": "observed"
       },
@@ -127,18 +121,12 @@
       },
       {
         "name": "Google Location",
-        "version": "20.0.0",
+        "version": null,
         "category": "maps",
         "confidence": "observed"
       },
       {
         "name": "Google Maps",
-        "version": "19.2.0",
-        "category": "maps",
-        "confidence": "observed"
-      },
-      {
-        "name": "MapLibre",
         "version": null,
         "category": "maps",
         "confidence": "observed"
@@ -186,6 +174,12 @@
         "confidence": "observed"
       },
       {
+        "name": "DataStore",
+        "version": null,
+        "category": "storage",
+        "confidence": "observed"
+      },
+      {
         "name": "Room",
         "version": null,
         "category": "storage",
@@ -199,7 +193,7 @@
       },
       {
         "name": "Google DataTransport",
-        "version": "2.3.2",
+        "version": null,
         "category": "firebase",
         "confidence": "observed"
       },
@@ -241,7 +235,7 @@
       },
       {
         "name": "Play Integrity",
-        "version": "1.3.0",
+        "version": null,
         "category": "anti_fraud",
         "confidence": "observed"
       }
@@ -249,14 +243,14 @@
     "platform": {
       "min_os": "Android API 29",
       "min_sdk": "29",
-      "target_sdk": "36",
+      "target_sdk": "37",
       "build_sdk": null,
       "xcode": null,
       "device_families": [
         "Android"
       ],
       "abis": [
-        "arm64-v8a"
+        "armeabi-v7a"
       ],
       "localization_count": null
     },
@@ -285,7 +279,7 @@
     ],
     "privacy": {
       "declares_tracking": true,
-      "tracking_domain_count": 5,
+      "tracking_domain_count": 7,
       "collected_data_types": [],
       "required_reason_apis": [],
       "android_permissions": [
@@ -333,25 +327,5 @@
       ]
     }
   },
-  "inferred": [
-    {
-      "kind": "analysis",
-      "method": "model_written_summary_of_detected_signals",
-      "note": "Written by a language model from the analysis; treat as unverified.",
-      "generated_at": "2026-06-11T13:34:52Z",
-      "headline": null,
-      "insights": [
-        {
-          "theme": "ui",
-          "title": "Jetpack Compose declarative UI",
-          "detail": "Uses Jetpack Compose with Material Components, Lottie animations, and Glide image loading."
-        },
-        {
-          "theme": "architecture",
-          "title": "Complex background component set",
-          "detail": "Declares 22 services, 15 receivers, and 7 activities with extensive foreground service permissions for location and microphone."
-        }
-      ]
-    }
-  ]
+  "inferred": []
 }
