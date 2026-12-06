@@ -4,16 +4,17 @@
 
 The company name is the developer name on the store listing.
 
-**1** apps (0 iOS, 1 Android) · **3** versions · **18** distinct SDKs across their latest versions
+**2** apps (1 iOS, 1 Android) · **4** versions · **73** distinct SDKs across their latest versions
 
 <table>
-<tr><td align="center" valign="top" width="16%"><a href="../apps/android/inter-ikea-systems-b-v/ikea-home-smart/README.md"><img src="../assets/icons/android/com.ikea.inter.homesmart.system2.png" width="56" height="56" alt="IKEA Home smart icon"></a><br><a href="../apps/android/inter-ikea-systems-b-v/ikea-home-smart/README.md"><sub><b>IKEA Home smart</b></sub></a><br><sub>Android · 18 SDKs</sub></td></tr>
+<tr><td align="center" valign="top" width="16%"><a href="../apps/ios/inter-ikea-systems-b-v/ikea/README.md"><img src="../assets/icons/ios/1452164827.png" width="56" height="56" alt="IKEA icon"></a><br><a href="../apps/ios/inter-ikea-systems-b-v/ikea/README.md"><sub><b>IKEA</b></sub></a><br><sub>iOS · 57 SDKs</sub></td><td align="center" valign="top" width="16%"><a href="../apps/android/inter-ikea-systems-b-v/ikea-home-smart/README.md"><img src="../assets/icons/android/com.ikea.inter.homesmart.system2.png" width="56" height="56" alt="IKEA Home smart icon"></a><br><a href="../apps/android/inter-ikea-systems-b-v/ikea-home-smart/README.md"><sub><b>IKEA Home smart</b></sub></a><br><sub>Android · 18 SDKs</sub></td></tr>
 </table>
 
 ## Apps
 
 | | App | Platform | Versions | Latest | Analysed | SDKs | Tracked |
 |---|---|---|---|---|---|---|---|
+| <img src="../assets/icons/ios/1452164827.png" width="20" height="20" alt="IKEA icon"> | [IKEA](../apps/ios/inter-ikea-systems-b-v/ikea/README.md) | iOS | 1 | 5.15.0 | 2026-12-06 | 57 | No |
 | <img src="../assets/icons/android/com.ikea.inter.homesmart.system2.png" width="20" height="20" alt="IKEA Home smart icon"> | [IKEA Home smart](../apps/android/inter-ikea-systems-b-v/ikea-home-smart/README.md) | Android | 3 | 1.75.0 | 2026-11-19 | 18 | No |
 
 ## SDKs by category
@@ -21,6 +22,13 @@ The company name is the developer name on the store listing.
 Counted across the latest version of each app.
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="../assets/charts/companies/inter-ikea-systems-b-v-dark.svg"><img alt="SDKs by category" src="../assets/charts/companies/inter-ikea-systems-b-v-light.svg"></picture>
+
+## SDKs shared across their apps
+
+| SDK | Apps |
+|---|---|
+| Firebase | 2 of 2 |
+| Room | 2 of 2 |
 
 ---
 

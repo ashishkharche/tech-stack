@@ -4,7 +4,7 @@
 
 The company name is the developer name on the store listing.
 
-**2** apps (1 iOS, 1 Android) · **2** versions · **90** distinct SDKs across their latest versions
+**2** apps (1 iOS, 1 Android) · **3** versions · **90** distinct SDKs across their latest versions
 
 <table>
 <tr><td align="center" valign="top" width="16%"><a href="../apps/ios/butterfly-effect-pte-ltd/manus/README.md"><img src="../assets/icons/ios/6740909540.png" width="56" height="56" alt="Manus icon"></a><br><a href="../apps/ios/butterfly-effect-pte-ltd/manus/README.md"><sub><b>Manus</b></sub></a><br><sub>iOS · 63 SDKs</sub></td><td align="center" valign="top" width="16%"><a href="../apps/android/butterfly-effect-pte-ltd/manus-ai/README.md"><img src="../assets/icons/android/tech.butterfly.app.png" width="56" height="56" alt="Manus AI icon"></a><br><a href="../apps/android/butterfly-effect-pte-ltd/manus-ai/README.md"><sub><b>Manus AI</b></sub></a><br><sub>Android · 32 SDKs</sub></td></tr>
@@ -15,7 +15,7 @@ The company name is the developer name on the store listing.
 | | App | Platform | Versions | Latest | Analysed | SDKs | Tracked |
 |---|---|---|---|---|---|---|---|
 | <img src="../assets/icons/ios/6740909540.png" width="20" height="20" alt="Manus icon"> | [Manus - AI Agent & Automation](../apps/ios/butterfly-effect-pte-ltd/manus/README.md) | iOS | 1 | 26.19.2 | 2026-10-24 | 63 | Yes |
-| <img src="../assets/icons/android/tech.butterfly.app.png" width="20" height="20" alt="Manus AI icon"> | [Manus AI](../apps/android/butterfly-effect-pte-ltd/manus-ai/README.md) | Android | 1 | 26.19.2 | 2026-10-24 | 32 | Yes |
+| <img src="../assets/icons/android/tech.butterfly.app.png" width="20" height="20" alt="Manus AI icon"> | [Manus AI](../apps/android/butterfly-effect-pte-ltd/manus-ai/README.md) | Android | 2 | 26.20.6 | 2026-12-06 | 32 | Yes |
 
 ## SDKs by category
 

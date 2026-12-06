@@ -15,13 +15,13 @@
       "unknown": false
     }
   },
-  "version": "4.143.0",
+  "version": "4.144.0",
   "public_store_build": true,
   "dates": {
-    "captured_at": "2026-11-28T17:08:34Z",
+    "captured_at": "2026-12-06T20:21:11Z",
     "store_first_seen_at": null,
     "store_updated_at": null,
-    "exported_at": "2026-11-28T17:48:00Z"
+    "exported_at": "2026-12-06T20:59:43Z"
   },
   "source": {
     "kind": "static_binary_analysis",
@@ -36,7 +36,7 @@
     "stale": false
   },
   "stack": {
-    "sdk_count": 123,
+    "sdk_count": 122,
     "languages": [
       "C/C++",
       "Metal (shaders)",
@@ -791,12 +791,6 @@
       {
         "name": "Voodooio",
         "version": "1.6.1",
-        "category": "other",
-        "confidence": "observed"
-      },
-      {
-        "name": "VungleAdsSDK",
-        "version": "1.0",
         "category": "other",
         "confidence": "observed"
       },

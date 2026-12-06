@@ -2,7 +2,7 @@
 
 # Companies
 
-326 companies. Each name is the developer name on the store listing.
+327 companies. Each name is the developer name on the store listing.
 
 | | Company | Apps | iOS | Android | Versions | SDKs (distinct) |
 |---|---|---|---|---|---|---|
@@ -23,7 +23,7 @@
 | <img src="../assets/icons/ios/510855668.png" width="20" height="20" alt="Amazon Music icon"> <img src="../assets/icons/ios/545519333.png" width="20" height="20" alt="Amazon Prime Video icon"> | [AMZN Mobile LLC](amzn-mobile-llc.md) | 2 | 2 | 0 | 2 | 108 |
 | <img src="../assets/icons/android/com.audible.application.png" width="20" height="20" alt="Audible icon"> <img src="../assets/icons/ios/379693831.png" width="20" height="20" alt="Audible icon"> | [Audible, Inc.](audible-inc.md) | 2 | 1 | 1 | 2 | 70 |
 | <img src="../assets/icons/android/xyz.blueskyweb.app.png" width="20" height="20" alt="Bluesky icon"> <img src="../assets/icons/ios/6444370199.png" width="20" height="20" alt="Bluesky Social icon"> | [Bluesky PBLLC](bluesky-pbllc.md) | 2 | 1 | 1 | 4 | 36 |
-| <img src="../assets/icons/ios/6740909540.png" width="20" height="20" alt="Manus icon"> <img src="../assets/icons/android/tech.butterfly.app.png" width="20" height="20" alt="Manus AI icon"> | [BUTTERFLY EFFECT PTE. LTD.](butterfly-effect-pte-ltd.md) | 2 | 1 | 1 | 2 | 90 |
+| <img src="../assets/icons/ios/6740909540.png" width="20" height="20" alt="Manus icon"> <img src="../assets/icons/android/tech.butterfly.app.png" width="20" height="20" alt="Manus AI icon"> | [BUTTERFLY EFFECT PTE. LTD.](butterfly-effect-pte-ltd.md) | 2 | 1 | 1 | 3 | 90 |
 | <img src="../assets/icons/android/com.lemon.lvoverseas.png" width="20" height="20" alt="CapCut icon"> <img src="../assets/icons/ios/1500855883.png" width="20" height="20" alt="CapCut icon"> | [Bytedance Pte. Ltd.](bytedance-pte-ltd.md) | 2 | 1 | 1 | 4 | 196 |
 | <img src="../assets/icons/ios/897446215.png" width="20" height="20" alt="Canva AI Photo &amp; Video Editor icon"> <img src="../assets/icons/android/com.canva.editor.png" width="20" height="20" alt="Canva icon"> | [Canva](canva.md) | 2 | 1 | 1 | 2 | 94 |
 | <img src="../assets/icons/ios/329913454.png" width="20" height="20" alt="Crunchyroll icon"> <img src="../assets/icons/android/com.crunchyroll.manga.png" width="20" height="20" alt="Crunchyroll Manga icon"> | [Crunchyroll, LLC](crunchyroll-llc.md) | 2 | 1 | 1 | 2 | 57 |
@@ -36,6 +36,7 @@
 | <img src="../assets/icons/ios/1439872423.png" width="20" height="20" alt="Nykaa Fashion icon"> <img src="../assets/icons/ios/1423089781.png" width="20" height="20" alt="Nykaa Man-Men's Shopping App icon"> | [FSN E-COMMERCE VENTURES PRIVATE LIMITED](fsn-e-commerce-ventures-private-limited.md) | 2 | 2 | 0 | 2 | 95 |
 | <img src="../assets/icons/android/com.clearchannel.iheartradio.controller.png" width="20" height="20" alt="iHeart icon"> <img src="../assets/icons/android/com.clearchannel.iheartradio.tv.png" width="20" height="20" alt="iHeartRadio for Google TV icon"> | [iHeartMedia, Inc.](iheartmedia-inc.md) | 2 | 0 | 2 | 2 | 52 |
 | <img src="../assets/icons/ios/6755483070.png" width="20" height="20" alt="Legalmail Mobile icon"> <img src="../assets/icons/ios/1300573997.png" width="20" height="20" alt="My Infocert icon"> | [InfoCert S.p.A.](infocert-s-p-a.md) | 2 | 2 | 0 | 3 | 60 |
+| <img src="../assets/icons/ios/1452164827.png" width="20" height="20" alt="IKEA icon"> <img src="../assets/icons/android/com.ikea.inter.homesmart.system2.png" width="20" height="20" alt="IKEA Home smart icon"> | [Inter IKEA Systems B.V](inter-ikea-systems-b-v.md) | 2 | 1 | 1 | 4 | 73 |
 | <img src="../assets/icons/android/com.joybuy.jdi.png" width="20" height="20" alt="Joybuy-Don't Just Buy! icon"> <img src="../assets/icons/ios/6740224837.png" width="20" height="20" alt="Joybuy-Don't just buy, Joybuy! icon"> | [Joybuy](joybuy.md) | 2 | 1 | 1 | 2 | 136 |
 | <img src="../assets/icons/android/de.kba.ikfz.png" width="20" height="20" alt="i-Kfz icon"> <img src="../assets/icons/ios/6742321547.png" width="20" height="20" alt="i-Kfz icon"> | [Kraftfahrt-Bundesamt](kraftfahrt-bundesamt.md) | 2 | 1 | 1 | 2 | 9 |
 | <img src="../assets/icons/android/com.lowes.android.png" width="20" height="20" alt="Lowe's icon"> <img src="../assets/icons/android/com.lowes.serviceproviders.png" width="20" height="20" alt="Lowe's Provider icon"> | [Lowe's Companies, Inc.](lowe-s-companies-inc.md) | 2 | 0 | 2 | 4 | 42 |
@@ -85,7 +86,7 @@
 | <img src="../assets/icons/ios/432274380.png" width="20" height="20" alt="知乎 icon"> | [Beijing Zhizhetianxia Technology Co., Ltd.](beijing-zhizhetianxia-technology-co-ltd.md) | 1 | 1 | 0 | 1 | 214 |
 | <img src="../assets/icons/android/ma.safe.bn.jpg" width="20" height="20" alt="Breaking News icon"> | [Beloud.com](beloud-com.md) | 1 | 0 | 1 | 2 | 28 |
 | <img src="../assets/icons/ios/1470373330.png" width="20" height="20" alt="Remini icon"> | [BENDING SPOONS OPERATIONS SPA](bending-spoons-operations-spa.md) | 1 | 1 | 0 | 5 | 87 |
-| <img src="../assets/icons/ios/1459645446.png" width="20" height="20" alt="BeReal icon"> | [BeReal](bereal.md) | 1 | 1 | 0 | 5 | 123 |
+| <img src="../assets/icons/ios/1459645446.png" width="20" height="20" alt="BeReal icon"> | [BeReal](bereal.md) | 1 | 1 | 0 | 6 | 122 |
 | <img src="../assets/icons/ios/960335206.png" width="20" height="20" alt="Blinkit icon"> | [BLINK COMMERCE PRIVATE LIMITED](blink-commerce-private-limited.md) | 1 | 1 | 0 | 1 | 58 |
 | <img src="../assets/icons/ios/904894760.png" width="20" height="20" alt="bol icon"> | [bol.com](bol-com.md) | 1 | 1 | 0 | 1 | 69 |
 | <img src="../assets/icons/ios/675033630.png" width="20" height="20" alt="Bolt icon"> | [BOLT TECHNOLOGY OU](bolt-technology-ou.md) | 1 | 1 | 0 | 1 | 51 |
@@ -136,6 +137,7 @@
 | <img src="../assets/icons/ios/6744020056.png" width="20" height="20" alt="Flex HRM icon"> | [Flex Applications AB](flex-applications-ab.md) | 1 | 1 | 0 | 1 | 18 |
 | <img src="../assets/icons/ios/742044692.png" width="20" height="20" alt="Flipkart icon"> | [Flipkart Internet Private Limited](flipkart-internet-private-limited.md) | 1 | 1 | 0 | 1 | 46 |
 | <img src="../assets/icons/ios/1643523286.png" width="20" height="20" alt="FNAC SPECTACLES icon"> | [Fnac](fnac.md) | 1 | 1 | 0 | 1 | 48 |
+| <img src="../assets/icons/ios/6810115234.png" width="20" height="20" alt="Cam Translate icon"> | [Fuzhou Tufei Technology Co., Ltd.](fuzhou-tufei-technology-co-ltd.md) | 1 | 1 | 0 | 1 | 45 |
 | <img src="../assets/icons/ios/1458351041.png" width="20" height="20" alt="Carte Vitale icon"> | [GIE SESAM Vitale](gie-sesam-vitale.md) | 1 | 1 | 0 | 2 | 23 |
 | <img src="../assets/icons/ios/1477376905.png" width="20" height="20" alt="GitHub icon"> | [GitHub](github.md) | 1 | 1 | 0 | 4 | 65 |
 | <img src="../assets/icons/android/com.airgoat.goat.png" width="20" height="20" alt="GOAT icon"> | [GOAT](goat.md) | 1 | 0 | 1 | 2 | 34 |
@@ -166,7 +168,6 @@
 | <img src="../assets/icons/android/uk.co.inpost.inmobile.png" width="20" height="20" alt="InPost icon"> | [InPost UK Ltd](inpost-uk-ltd.md) | 1 | 0 | 1 | 1 | 38 |
 | <img src="../assets/icons/android/com.InsanityGroup.SkinsProjetoGrau2.png" width="20" height="20" alt="Skins Projeto Grau 2 icon"> | [Insanity Group](insanity-group.md) | 1 | 0 | 1 | 1 | 8 |
 | <img src="../assets/icons/android/com.instacart.client.png" width="20" height="20" alt="Instacart icon"> | [Instacart](instacart.md) | 1 | 0 | 1 | 2 | 47 |
-| <img src="../assets/icons/android/com.ikea.inter.homesmart.system2.png" width="20" height="20" alt="IKEA Home smart icon"> | [Inter IKEA Systems B.V](inter-ikea-systems-b-v.md) | 1 | 0 | 1 | 3 | 18 |
 | <img src="../assets/icons/ios/6756368191.png" width="20" height="20" alt="JetBrains Air icon"> | [JetBrains](jetbrains.md) | 1 | 1 | 0 | 1 | 21 |
 | <img src="../assets/icons/android/cloud.jetbrains.air.mobile.png" width="20" height="20" alt="JetBrains Air icon"> | [JetBrains s.r.o.](jetbrains-s-r-o.md) | 1 | 0 | 1 | 1 | 19 |
 | <img src="../assets/icons/ios/6747077366.png" width="20" height="20" alt="Go JET Rent Scooters icon"> | [JETSHR LTDA](jetshr-ltda.md) | 1 | 1 | 0 | 1 | 55 |

@@ -13,8 +13,8 @@
 | Company | [BUTTERFLY EFFECT PTE. LTD.](../../../../companies/butterfly-effect-pte-ltd.md) |
 | Store id | `tech.butterfly.app` |
 | Bundle / package id | `tech.butterfly.app` |
-| Latest version | 26.19.2 (analysed 2026-10-24) |
-| Versions tracked | 1 |
+| Latest version | 26.20.6 (analysed 2026-12-06) |
+| Versions tracked | 2 |
 | SDKs in latest version | 32 |
 | Languages | C/C++ (native), Flutter / Dart, Java, Kotlin |
 | UI | Coil, Glide, Jetpack Compose |
@@ -56,6 +56,7 @@ Advertising ID, Biometric auth, Bluetooth, Camera, Fingerprint auth, Foreground 
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
+| 26.20.6 | 2026-12-06 | 2026-12-04 | 32 | +0 / −0 | Yes | No | [26.20.6.json](26.20.6.json) |
 | 26.19.2 | 2026-10-24 | 2026-10-22 | 32 |  | Yes | No | [26.19.2.json](26.19.2.json) |
 
 ---

@@ -7,7 +7,7 @@
     "store": "app_store",
     "store_id": "6767085653",
     "bundle_id": "co.anysphere.cursor",
-    "active": false,
+    "active": true,
     "company": {
       "name": "X Corp.",
       "slug": "x-corp",
@@ -21,7 +21,7 @@
     "captured_at": "2026-12-02T23:28:04Z",
     "store_first_seen_at": null,
     "store_updated_at": null,
-    "exported_at": "2026-12-04T21:11:22Z"
+    "exported_at": "2026-12-06T20:59:43Z"
   },
   "source": {
     "kind": "static_binary_analysis",

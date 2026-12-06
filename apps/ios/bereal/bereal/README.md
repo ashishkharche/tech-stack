@@ -13,9 +13,9 @@
 | Company | [BeReal](../../../../companies/bereal.md) |
 | Store id | `1459645446` |
 | Bundle / package id | `AlexisBarreyat.BeReal` |
-| Latest version | 4.143.0 (analysed 2026-11-28) |
-| Versions tracked | 5 |
-| SDKs in latest version | 123 |
+| Latest version | 4.144.0 (analysed 2026-12-06) |
+| Versions tracked | 6 |
+| SDKs in latest version | 122 |
 | Languages | C/C++, Metal (shaders), Objective-C, Swift |
 | UI | Lottie (animations), SwiftUI, UIKit |
 | Build | Swift Package Manager (SwiftPM) |
@@ -30,7 +30,7 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/charts/apps/ios/bereal/bereal-dark.svg"><img alt="SDKs by category" src="../../../../assets/charts/apps/ios/bereal/bereal-light.svg"></picture>
 
-- **Other** (53): AdMeasurement, AppHarbrSDK 1.38.3, Atoms, BRPushKit, Cache, CameraKitData, ContactPermissionPresentation, CoreChatData, CoreExtension 1.0, CrashReporter, Diagnostics 1.0, EmojiKitData, EmojiKitPresentation, Entities 1.0, EntitiesStore, FaceTecSDK 9.7.88, FactoryKit, FeatureCameraPresentation, FeatureChatPresentation, FeatureDraftsPresentation, FeatureMusicPresentation, FeatureSharingPresentation, FeedsFeaturePresentation, FeedsUIPresentation, GULUserDefaults 1.0, HyBid 3.8.0, LegacyDesignSystem, LocalisationKit, MemoriesPresentation, OnboardingPresentation, OpenWrapSDK 5.3.0, PreludeCore 1.0, PreludeKit 1.0, ProfileOnboardingPresentation, ProfilePresentation, Pubnativenet 1.6.3, RealComponents, RelationshipsPresentation, RSKImageCropper, SDKConfigurations 2.0.0, Shake 17.2.3, SlidesRecapPresentation, StreakRecoveryPresentation, third-party-IsAppEncrypted 1.0, VideoGenerationKitDomain, VoodooAdn 1.0, Voodooio 1.6.1, VungleAdsSDK 1.0, WebViewKit, YotiNetwork 4.0.0, YotiSDKCore 10.0.1, YotiSDKDesign 24.0.1, YotiSDKFace 15.0.0
+- **Other** (52): AdMeasurement, AppHarbrSDK 1.38.3, Atoms, BRPushKit, Cache, CameraKitData, ContactPermissionPresentation, CoreChatData, CoreExtension 1.0, CrashReporter, Diagnostics 1.0, EmojiKitData, EmojiKitPresentation, Entities 1.0, EntitiesStore, FaceTecSDK 9.7.88, FactoryKit, FeatureCameraPresentation, FeatureChatPresentation, FeatureDraftsPresentation, FeatureMusicPresentation, FeatureSharingPresentation, FeedsFeaturePresentation, FeedsUIPresentation, GULUserDefaults 1.0, HyBid 3.8.0, LegacyDesignSystem, LocalisationKit, MemoriesPresentation, OnboardingPresentation, OpenWrapSDK 5.3.0, PreludeCore 1.0, PreludeKit 1.0, ProfileOnboardingPresentation, ProfilePresentation, Pubnativenet 1.6.3, RealComponents, RelationshipsPresentation, RSKImageCropper, SDKConfigurations 2.0.0, Shake 17.2.3, SlidesRecapPresentation, StreakRecoveryPresentation, third-party-IsAppEncrypted 1.0, VideoGenerationKitDomain, VoodooAdn 1.0, Voodooio 1.6.1, WebViewKit, YotiNetwork 4.0.0, YotiSDKCore 10.0.1, YotiSDKDesign 24.0.1, YotiSDKFace 15.0.0
 - **Firebase** (15): BRFirebaseAuth 1.0, BRFirebaseCore 1.0, BRFirebaseInstallations 1.0, BRFirebaseMessaging 1.0, FBLPromises, Firebase 1.0, FirebaseAuth, FirebaseCore, FirebaseCoreInternal, FirebaseInstallations, GoogleDataTransport, GoogleUtilities 1.0, gRPC, nanopb, Promises
 - **Analytics** (8): Adjust 1.0, AdjustSdk, Amplitude 1.0, FirebaseAnalytics 11.15.0, GoogleAppMeasurement 11.15.0, GoogleAppMeasurementIdentitySupport 11.15.0, Kronos, SCSDKCoreKit 2.5.0
 - **Ads** (7): AppLovin 110400.0.0, Google Mobile Ads (AdMob), GoogleAdsOnDeviceConversion 2.1.0, GoogleMobileAds 12.14.0, InMobiSDK 11.4.0, MolocoSDK 4.6.1, Pubmatic 1.6.3
@@ -67,6 +67,7 @@ App Groups, Associated Domains (Universal Links), Background App Refresh, Backgr
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
+| 4.144.0 | 2026-12-06 |  | 122 | +0 / −1 | Yes | Yes | [4.144.0.json](4.144.0.json) |
 | 4.143.0 | 2026-11-28 |  | 123 | +0 / −1 | Yes | Yes | [4.143.0.json](4.143.0.json) |
 | 4.100.0 | 2026-11-16 |  | 124 | +0 / −0 | Yes | Yes | [4.100.0.json](4.100.0.json) |
 | 4.99.0 | 2026-11-02 | 2026-11-02 | 124 | +16 / −26 | Yes | Yes | [4.99.0.json](4.99.0.json) |
@@ -75,6 +76,7 @@ App Groups, Associated Domains (Universal Links), Background App Refresh, Backgr
 
 ### SDK changes between versions
 
+- 4.143.0 → 4.144.0: removed VungleAdsSDK
 - 4.100.0 → 4.143.0: removed Proxyman
 - 4.79.1 → 4.99.0: added ADNSwiftProtobuf, BRPushKit, CoreChatData, CoreExtension, Diagnostics, FactoryKit, FeatureChatPresentation, FeatureMusicPresentation, FeatureSharingPresentation, FirebaseAnalytics, GoogleAppMeasurement, GoogleAppMeasurementIdentitySupport, LocalisationKit, PreludeKit, Pubnativenet, VideoGenerationKitDomain; removed AdsGlobalPackage, BRGoogleAdsOnDeviceConversion, BRLogKit, BRPreludeKit, BRVideoKit, ChatData, ChatPresentation, CoreSharingDomain, Datadog, DiagnosticsData, DiagnosticsDomain, Factory, FeaturePOVPresentation, FeatureReactionsPresentation, KeychainAccess, Localisation, MusicPresentation, PAGAdSDK, PushNotificationDomain, RxCocoa, RxRelay, RxSwift, Sentry, UnityAds, WorldCup26Data, WorldCup26Presentation
 - 4.77.2 → 4.79.1: added DiagnosticsData, DiagnosticsDomain, WorldCup26Data, WorldCup26Presentation; removed adapter, BigoADS

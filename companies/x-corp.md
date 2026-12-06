@@ -14,7 +14,7 @@ The company name is the developer name on the store listing.
 
 | | App | Platform | Versions | Latest | Analysed | SDKs | Tracked |
 |---|---|---|---|---|---|---|---|
-| <img src="../assets/icons/ios/6767085653.png" width="20" height="20" alt="Grok Build icon"> | [Grok Build](../apps/ios/x-corp/grok-build/README.md) | iOS | 1 | 1.21.1 | 2026-12-02 | 7 | No |
+| <img src="../assets/icons/ios/6767085653.png" width="20" height="20" alt="Grok Build icon"> | [Grok Build](../apps/ios/x-corp/grok-build/README.md) | iOS | 1 | 1.21.1 | 2026-12-02 | 7 | Yes |
 | <img src="../assets/icons/ios/6804636341.png" width="20" height="20" alt="Grok for Intune icon"> | [Grok for Intune](../apps/ios/x-corp/grok-for-intune/README.md) | iOS | 1 | 1.4.61 | 2026-12-02 | 46 | No |
 
 ## SDKs by category
