@@ -224,7 +224,7 @@
 | <img src="../assets/icons/ios/1508186374.png" width="20" height="20" alt="Peacock TV icon"> | [Peacock TV LLC](peacock-tv-llc.md) | 1 | 1 | 0 | 1 | 40 |
 | <img src="../assets/icons/ios/1668000334.png" width="20" height="20" alt="Perplexity icon"> | [Perplexity AI, Inc.](perplexity-ai-inc.md) | 1 | 1 | 0 | 1 | 26 |
 | <img src="../assets/icons/android/ai.perplexity.app.android.png" width="20" height="20" alt="Perplexity icon"> | [PerplexityAI](perplexityai.md) | 1 | 0 | 1 | 1 | 37 |
-| <img src="../assets/icons/ios/1455009060.png" width="20" height="20" alt="Photoroom icon"> | [Photoroom](photoroom.md) | 1 | 1 | 0 | 6 | 93 |
+| <img src="../assets/icons/ios/1455009060.png" width="20" height="20" alt="Photoroom icon"> | [Photoroom](photoroom.md) | 1 | 1 | 0 | 7 | 93 |
 | <img src="../assets/icons/android/com.photoroom.app.png" width="20" height="20" alt="Photoroom icon"> | [Photoroom AI Photo Editor](photoroom-ai-photo-editor.md) | 1 | 0 | 1 | 1 | 37 |
 | <img src="../assets/icons/android/com.pickle.client.png" width="20" height="20" alt="Pickle icon"> | [Pickle, Inc.](pickle-inc.md) | 1 | 0 | 1 | 2 | 28 |
 | <img src="../assets/icons/ios/587366035.png" width="20" height="20" alt="Picsart AI Photo Editor, Video icon"> | [PicsArt, Inc.](picsart-inc.md) | 1 | 1 | 0 | 1 | 47 |
@@ -261,7 +261,7 @@
 | <img src="../assets/icons/android/com.shopee.id.png" width="20" height="20" alt="Shopee Indonesia icon"> | [Shopee Indonesia](shopee-indonesia.md) | 1 | 0 | 1 | 1 | 43 |
 | <img src="../assets/icons/ios/6818197538.png" width="20" height="20" alt="foo icon"> | [shota takeda](shota-takeda.md) | 1 | 1 | 0 | 1 | 69 |
 | <img src="../assets/icons/ios/6813012717.png" width="20" height="20" alt="Who Calling Pro icon"> | [SHUBHAMKUMAR PATEL](shubhamkumar-patel.md) | 1 | 1 | 0 | 1 | 4 |
-| <img src="../assets/icons/android/org.thoughtcrime.securesms.png" width="20" height="20" alt="Signal Private Messenger icon"> | [Signal Foundation](signal-foundation.md) | 1 | 0 | 1 | 2 | 22 |
+| <img src="../assets/icons/android/org.thoughtcrime.securesms.png" width="20" height="20" alt="Signal Private Messenger icon"> | [Signal Foundation](signal-foundation.md) | 1 | 0 | 1 | 3 | 22 |
 | <img src="../assets/icons/ios/874139669.png" width="20" height="20" alt="Signal icon"> | [Signal Messenger, LLC](signal-messenger-llc.md) | 1 | 1 | 0 | 2 | 9 |
 | <img src="../assets/icons/ios/6751497996.png" width="20" height="20" alt="YouPlay icon"> | [Simon Zvara](simon-zvara.md) | 1 | 1 | 0 | 1 | 38 |
 | <img src="../assets/icons/ios/350962117.png" width="20" height="20" alt="微博 icon"> | [SINA Corporation](sina-corporation.md) | 1 | 1 | 0 | 1 | 51 |

@@ -16,8 +16,8 @@
 <rect x="114.1" y="218.7" width="12.6" height="1.5" rx="2" fill="#090A0B"/>
 <text x="120.4" y="213.7" font-size="11" text-anchor="middle" fill="#4D5755">1</text>
 <text x="127.6" y="238.0" font-size="12" text-anchor="middle" fill="#090A0B">22</text>
-<rect x="161.1" y="191.7" width="12.6" height="28.3" rx="2" fill="#090A0B"/>
-<text x="167.4" y="186.7" font-size="11" text-anchor="middle" fill="#4D5755">21</text>
+<rect x="161.1" y="193.0" width="12.6" height="27.0" rx="2" fill="#090A0B"/>
+<text x="167.4" y="188.0" font-size="11" text-anchor="middle" fill="#4D5755">20</text>
 <text x="174.7" y="238.0" font-size="12" text-anchor="middle" fill="#090A0B">23</text>
 <rect x="208.2" y="164.7" width="12.6" height="55.3" rx="2" fill="#090A0B"/>
 <text x="214.5" y="159.7" font-size="11" text-anchor="middle" fill="#4D5755">41</text>
@@ -31,8 +31,8 @@
 <rect x="349.4" y="180.9" width="12.6" height="39.1" rx="2" fill="#090A0B"/>
 <text x="355.6" y="175.9" font-size="11" text-anchor="middle" fill="#4D5755">29</text>
 <text x="362.9" y="238.0" font-size="12" text-anchor="middle" fill="#090A0B">28</text>
-<rect x="396.4" y="160.6" width="12.6" height="59.4" rx="2" fill="#090A0B"/>
-<text x="402.7" y="155.6" font-size="11" text-anchor="middle" fill="#4D5755">44</text>
+<rect x="396.4" y="159.3" width="12.6" height="60.7" rx="2" fill="#090A0B"/>
+<text x="402.7" y="154.3" font-size="11" text-anchor="middle" fill="#4D5755">45</text>
 <text x="410.0" y="238.0" font-size="12" text-anchor="middle" fill="#090A0B">29</text>
 <rect x="443.5" y="216.0" width="12.6" height="4.0" rx="2" fill="#090A0B"/>
 <text x="449.8" y="211.0" font-size="11" text-anchor="middle" fill="#4D5755">3</text>

@@ -13,8 +13,8 @@
 | Company | [Photoroom](../../../../companies/photoroom.md) |
 | Store id | `1455009060` |
 | Bundle / package id | `com.dr1ven.eraser` |
-| Latest version | 2026.49.02 (analysed 2026-12-01) |
-| Versions tracked | 6 |
+| Latest version | 2026.49.03 (analysed 2026-12-06) |
+| Versions tracked | 7 |
 | SDKs in latest version | 93 |
 | Languages | C/C++, Metal (shaders), Objective-C, Swift |
 | UI | Intercom UI, Lottie (animations), SwiftUI, UIKit |
@@ -64,6 +64,7 @@ App Groups, Associated Domains (Universal Links), Background Push, Communication
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
+| 2026.49.03 | 2026-12-06 | 2026-12-02 | 93 | +0 / −0 | Yes | Yes | [2026.49.03.json](2026.49.03.json) |
 | 2026.49.02 | 2026-12-01 | 2026-12-01 | 93 | +9 / −4 | Yes | Yes | [2026.49.02.json](2026.49.02.json) |
 | 2026.48.01 | 2026-11-27 | 2026-11-23 | 88 | +0 / −0 | Yes | Yes | [2026.48.01.json](2026.48.01.json) |
 | 2026.47.01 | 2026-11-21 | 2026-11-16 | 88 | +2 / −6 | Yes | Yes | [2026.47.01.json](2026.47.01.json) |

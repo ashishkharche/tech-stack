@@ -13,13 +13,13 @@
 | Company | [Signal Foundation](../../../../companies/signal-foundation.md) |
 | Store id | `org.thoughtcrime.securesms` |
 | Bundle / package id | `org.thoughtcrime.securesms` |
-| Latest version | 8.32.3 (analysed 2026-10-23) |
-| Versions tracked | 2 |
+| Latest version | 8.37.3 (analysed 2026-12-06) |
+| Versions tracked | 3 |
 | SDKs in latest version | 22 |
 | Languages | C/C++ (native), Java, Kotlin |
 | UI | Glide, Jetpack Compose, Lottie, Material Components |
 | Build | Gradle (inferred) |
-| Minimum OS | API 23, targets API 36 |
+| Minimum OS | API 29, targets API 36 |
 | Devices / ABIs | Android |
 | Capabilities | 20 |
 | Declares tracking | No |
@@ -53,6 +53,7 @@ Approximate location, Biometric auth, Bluetooth, Bluetooth (connect), Camera, Co
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
+| 8.37.3 | 2026-12-06 |  | 22 | +0 / −0 | No | No | [8.37.3.json](8.37.3.json) |
 | 8.32.3 | 2026-10-23 | 2026-10-22 | 22 | +0 / −2 | No | No | [8.32.3.json](8.32.3.json) |
 | 8.12.4 | 2026-06-19 |  | 24 |  | No | No | [8.12.4.json](8.12.4.json) |
 

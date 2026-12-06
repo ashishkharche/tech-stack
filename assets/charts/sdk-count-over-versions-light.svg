@@ -15,29 +15,30 @@
 <circle cx="670.0" cy="18.0" r="2.6" fill="#090A0B"/>
 <text x="684.0" y="34" font-size="13" fill="#4D5755">6 → 7 SDKs</text>
 <text x="684.0" y="50" font-size="11" fill="#4D5755">8 versions</text>
-<text x="162.34" y="80" font-size="13" text-anchor="end" fill="#090A0B">Pinduoduo (iOS)</text>
+<text x="162.34" y="80" font-size="13" text-anchor="end" fill="#090A0B">Photoroom (iOS)</text>
 <line x1="174.34" y1="96.5" x2="670.0" y2="96.5" stroke="#D9E1DD"/>
-<polyline fill="none" stroke-width="2" stroke-linejoin="round" stroke="#090A0B" points="174.3,88.0 256.9,88.0 339.6,88.0 422.2,88.0 504.8,88.0 587.4,88.0 670.0,88.0"/>
-<circle cx="174.3" cy="88.0" r="2.6" fill="#090A0B"/>
+<polyline fill="none" stroke-width="2" stroke-linejoin="round" stroke="#090A0B" points="174.3,68.0 256.9,88.0 339.6,68.0 422.2,84.0 504.8,84.0 587.4,64.0 670.0,64.0"/>
+<circle cx="174.3" cy="68.0" r="2.6" fill="#090A0B"/>
 <circle cx="256.9" cy="88.0" r="2.6" fill="#090A0B"/>
-<circle cx="339.6" cy="88.0" r="2.6" fill="#090A0B"/>
-<circle cx="422.2" cy="88.0" r="2.6" fill="#090A0B"/>
-<circle cx="504.8" cy="88.0" r="2.6" fill="#090A0B"/>
-<circle cx="587.4" cy="88.0" r="2.6" fill="#090A0B"/>
-<circle cx="670.0" cy="88.0" r="2.6" fill="#090A0B"/>
-<text x="684.0" y="80" font-size="13" fill="#4D5755">71 → 71 SDKs</text>
+<circle cx="339.6" cy="68.0" r="2.6" fill="#090A0B"/>
+<circle cx="422.2" cy="84.0" r="2.6" fill="#090A0B"/>
+<circle cx="504.8" cy="84.0" r="2.6" fill="#090A0B"/>
+<circle cx="587.4" cy="64.0" r="2.6" fill="#090A0B"/>
+<circle cx="670.0" cy="64.0" r="2.6" fill="#090A0B"/>
+<text x="684.0" y="80" font-size="13" fill="#4D5755">92 → 93 SDKs</text>
 <text x="684.0" y="96" font-size="11" fill="#4D5755">7 versions</text>
-<text x="162.34" y="126" font-size="13" text-anchor="end" fill="#090A0B">Photoroom (iOS)</text>
+<text x="162.34" y="126" font-size="13" text-anchor="end" fill="#090A0B">Pinduoduo (iOS)</text>
 <line x1="174.34" y1="142.5" x2="670.0" y2="142.5" stroke="#D9E1DD"/>
-<polyline fill="none" stroke-width="2" stroke-linejoin="round" stroke="#090A0B" points="174.3,114.0 273.5,134.0 372.6,114.0 471.7,130.0 570.9,130.0 670.0,110.0"/>
-<circle cx="174.3" cy="114.0" r="2.6" fill="#090A0B"/>
-<circle cx="273.5" cy="134.0" r="2.6" fill="#090A0B"/>
-<circle cx="372.6" cy="114.0" r="2.6" fill="#090A0B"/>
-<circle cx="471.7" cy="130.0" r="2.6" fill="#090A0B"/>
-<circle cx="570.9" cy="130.0" r="2.6" fill="#090A0B"/>
-<circle cx="670.0" cy="110.0" r="2.6" fill="#090A0B"/>
-<text x="684.0" y="126" font-size="13" fill="#4D5755">92 → 93 SDKs</text>
-<text x="684.0" y="142" font-size="11" fill="#4D5755">6 versions</text>
+<polyline fill="none" stroke-width="2" stroke-linejoin="round" stroke="#090A0B" points="174.3,134.0 256.9,134.0 339.6,134.0 422.2,134.0 504.8,134.0 587.4,134.0 670.0,134.0"/>
+<circle cx="174.3" cy="134.0" r="2.6" fill="#090A0B"/>
+<circle cx="256.9" cy="134.0" r="2.6" fill="#090A0B"/>
+<circle cx="339.6" cy="134.0" r="2.6" fill="#090A0B"/>
+<circle cx="422.2" cy="134.0" r="2.6" fill="#090A0B"/>
+<circle cx="504.8" cy="134.0" r="2.6" fill="#090A0B"/>
+<circle cx="587.4" cy="134.0" r="2.6" fill="#090A0B"/>
+<circle cx="670.0" cy="134.0" r="2.6" fill="#090A0B"/>
+<text x="684.0" y="126" font-size="13" fill="#4D5755">71 → 71 SDKs</text>
+<text x="684.0" y="142" font-size="11" fill="#4D5755">7 versions</text>
 <text x="162.34" y="172" font-size="13" text-anchor="end" fill="#090A0B">Shop (iOS)</text>
 <line x1="174.34" y1="188.5" x2="670.0" y2="188.5" stroke="#D9E1DD"/>
 <polyline fill="none" stroke-width="2" stroke-linejoin="round" stroke="#090A0B" points="174.3,156.0 273.5,156.0 372.6,156.0 471.7,180.0 570.9,180.0 670.0,180.0"/>

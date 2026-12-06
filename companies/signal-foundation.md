@@ -4,7 +4,7 @@
 
 The company name is the developer name on the store listing.
 
-**1** apps (0 iOS, 1 Android) · **2** versions · **22** distinct SDKs across their latest versions
+**1** apps (0 iOS, 1 Android) · **3** versions · **22** distinct SDKs across their latest versions
 
 <table>
 <tr><td align="center" valign="top" width="16%"><a href="../apps/android/signal-foundation/signal-private-messenger/README.md"><img src="../assets/icons/android/org.thoughtcrime.securesms.png" width="56" height="56" alt="Signal Private Messenger icon"></a><br><a href="../apps/android/signal-foundation/signal-private-messenger/README.md"><sub><b>Signal Private Messenger</b></sub></a><br><sub>Android · 22 SDKs</sub></td></tr>
@@ -14,7 +14,7 @@ The company name is the developer name on the store listing.
 
 | | App | Platform | Versions | Latest | Analysed | SDKs | Tracked |
 |---|---|---|---|---|---|---|---|
-| <img src="../assets/icons/android/org.thoughtcrime.securesms.png" width="20" height="20" alt="Signal Private Messenger icon"> | [Signal Private Messenger](../apps/android/signal-foundation/signal-private-messenger/README.md) | Android | 2 | 8.32.3 | 2026-10-23 | 22 | No |
+| <img src="../assets/icons/android/org.thoughtcrime.securesms.png" width="20" height="20" alt="Signal Private Messenger icon"> | [Signal Private Messenger](../apps/android/signal-foundation/signal-private-messenger/README.md) | Android | 3 | 8.37.3 | 2026-12-06 | 22 | No |
 
 ## SDKs by category
 
