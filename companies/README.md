@@ -2,7 +2,7 @@
 
 # Companies
 
-330 companies. Each name is the developer name on the store listing.
+331 companies. Each name is the developer name on the store listing.
 
 | | Company | Apps | iOS | Android | Versions | SDKs (distinct) |
 |---|---|---|---|---|---|---|
@@ -41,7 +41,7 @@
 | <img src="../assets/icons/android/de.kba.ikfz.png" width="20" height="20" alt="i-Kfz icon"> <img src="../assets/icons/ios/6742321547.png" width="20" height="20" alt="i-Kfz icon"> | [Kraftfahrt-Bundesamt](kraftfahrt-bundesamt.md) | 2 | 1 | 1 | 2 | 9 |
 | <img src="../assets/icons/android/com.lowes.android.png" width="20" height="20" alt="Lowe's icon"> <img src="../assets/icons/android/com.lowes.serviceproviders.png" width="20" height="20" alt="Lowe's Provider icon"> | [Lowe's Companies, Inc.](lowe-s-companies-inc.md) | 2 | 0 | 2 | 4 | 42 |
 | <img src="../assets/icons/android/com.mercari.global.png" width="20" height="20" alt="Mercari Japan icon"> <img src="../assets/icons/android/com.mercariapp.mercari.png" width="20" height="20" alt="Mercari icon"> | [Mercari, Inc](mercari-inc.md) | 2 | 0 | 2 | 4 | 60 |
-| <img src="../assets/icons/android/ai.mistral.chat.png" width="20" height="20" alt="Le Chat by Mistral AI icon"> <img src="../assets/icons/ios/6740410176.png" width="20" height="20" alt="Le Chat by Mistral AI icon"> | [Mistral AI](mistral-ai.md) | 2 | 1 | 1 | 2 | 54 |
+| <img src="../assets/icons/android/ai.mistral.chat.png" width="20" height="20" alt="Le Chat by Mistral AI icon"> <img src="../assets/icons/ios/6740410176.png" width="20" height="20" alt="Le Chat by Mistral AI icon"> | [Mistral AI](mistral-ai.md) | 2 | 1 | 1 | 3 | 46 |
 | <img src="../assets/icons/android/com.moonshot.kimichat.png" width="20" height="20" alt="Kimi icon"> <img src="../assets/icons/ios/6474233312.png" width="20" height="20" alt="Kimi icon"> | [Moonshot AI](moonshot-ai.md) | 2 | 1 | 1 | 4 | 108 |
 | <img src="../assets/icons/android/com.navercorp.navershopping.jpg" width="20" height="20" alt="네이버플러스 스토어 icon"> <img src="../assets/icons/ios/6738063154.png" width="20" height="20" alt="네이버플러스 스토어 icon"> | [NAVER Corp.](naver-corp.md) | 2 | 1 | 1 | 3 | 75 |
 | <img src="../assets/icons/ios/6759314623.png" width="20" height="20" alt="Dubai Mall Online icon"> <img src="../assets/icons/ios/1269038866.png" width="20" height="20" alt="noon Shopping, Food, Grocery icon"> | [noon E Commerce](noon-e-commerce.md) | 2 | 2 | 0 | 3 | 92 |
@@ -103,7 +103,7 @@
 | <img src="../assets/icons/android/com.coretoolslab.pdfreader.pdfeditor.png" width="20" height="20" alt="PDF Reader &amp; PDF Viewer icon"> | [CoreTools Lab](coretools-lab.md) | 1 | 0 | 1 | 1 | 33 |
 | <img src="../assets/icons/android/io.poshwatch.mobile.png" width="20" height="20" alt="Poshmark Bot icon"> | [Cosmic Kettle Software OÜ](cosmic-kettle-software-ou.md) | 1 | 0 | 1 | 1 | 21 |
 | <img src="../assets/icons/android/com.ms.costco.png" width="20" height="20" alt="MyCostco Employee Portal icon"> | [Costco Wholesale](costco-wholesale.md) | 1 | 0 | 1 | 1 | 36 |
-| <img src="../assets/icons/ios/1463753771.png" width="20" height="20" alt="쿠펀치 icon"> | [Coupang Corp.](coupang-corp.md) | 1 | 1 | 0 | 1 | 29 |
+| <img src="../assets/icons/ios/1463753771.png" width="20" height="20" alt="쿠펀치 icon"> | [Coupang Corp.](coupang-corp.md) | 1 | 1 | 0 | 2 | 29 |
 | <img src="../assets/icons/ios/1625279562.png" width="20" height="20" alt="CouponBirds icon"> | [CouponBirds Inc](couponbirds-inc.md) | 1 | 1 | 0 | 1 | 38 |
 | <img src="../assets/icons/android/com.curebase.walgreens.png" width="20" height="20" alt="Walgreens Clinical Trials icon"> | [Curebase](curebase.md) | 1 | 0 | 1 | 2 | 21 |
 | <img src="../assets/icons/android/com.cvshealth.specialtyrx.png" width="20" height="20" alt="CVS Specialty icon"> | [CVS Pharmacy](cvs-pharmacy.md) | 1 | 0 | 1 | 1 | 26 |
@@ -166,7 +166,7 @@
 | <img src="../assets/icons/android/com.imo.android.imoim.jpg" width="20" height="20" alt="imo-International Calls &amp; Chat icon"> | [imo.im](imo-im.md) | 1 | 0 | 1 | 1 | 37 |
 | <img src="../assets/icons/android/com.glassdoor.app.png" width="20" height="20" alt="Glassdoor icon"> | [Indeed, Inc.](indeed-inc.md) | 1 | 0 | 1 | 1 | 16 |
 | <img src="../assets/icons/ios/6762150545.png" width="20" height="20" alt="InfoMentor icon"> | [InfoMentor P.O.D.B AB](infomentor-p-o-d-b-ab.md) | 1 | 1 | 0 | 1 | 8 |
-| <img src="../assets/icons/android/uk.co.inpost.inmobile.png" width="20" height="20" alt="InPost icon"> | [InPost UK Ltd](inpost-uk-ltd.md) | 1 | 0 | 1 | 1 | 38 |
+| <img src="../assets/icons/android/uk.co.inpost.inmobile.png" width="20" height="20" alt="InPost icon"> | [InPost UK Ltd](inpost-uk-ltd.md) | 1 | 0 | 1 | 2 | 38 |
 | <img src="../assets/icons/android/com.InsanityGroup.SkinsProjetoGrau2.png" width="20" height="20" alt="Skins Projeto Grau 2 icon"> | [Insanity Group](insanity-group.md) | 1 | 0 | 1 | 1 | 8 |
 | <img src="../assets/icons/android/com.instacart.client.png" width="20" height="20" alt="Instacart icon"> | [Instacart](instacart.md) | 1 | 0 | 1 | 2 | 47 |
 | <img src="../assets/icons/ios/6756368191.png" width="20" height="20" alt="JetBrains Air icon"> | [JetBrains](jetbrains.md) | 1 | 1 | 0 | 1 | 21 |
@@ -200,7 +200,7 @@
 | <img src="../assets/icons/ios/627410001.png" width="20" height="20" alt="Autofirma App icon"> | [Ministerio de Asuntos Economicos y Transformacion Digital](ministerio-de-asuntos-economicos-y-transformacion-digital.md) | 1 | 1 | 0 | 1 | 0 |
 | <img src="../assets/icons/ios/6836352314.png" width="20" height="20" alt="Elecciones Generales 29N icon"> | [Ministerio del Interior](ministerio-del-interior.md) | 1 | 1 | 0 | 1 | 22 |
 | <img src="../assets/icons/ios/6469515422.png" width="20" height="20" alt="Nusuk icon"> | [Ministry of Hajj and Umrah](ministry-of-hajj-and-umrah.md) | 1 | 1 | 0 | 1 | 87 |
-| <img src="../assets/icons/ios/1370293473.png" width="20" height="20" alt="VPN icon"> | [Mobile Jump Pte Ltd](mobile-jump-pte-ltd.md) | 1 | 1 | 0 | 2 | 79 |
+| <img src="../assets/icons/ios/1370293473.png" width="20" height="20" alt="VPN icon"> | [Mobile Jump Pte Ltd](mobile-jump-pte-ltd.md) | 1 | 1 | 0 | 3 | 76 |
 | <img src="../assets/icons/ios/6754709202.png" width="20" height="20" alt="Q | كيو icon"> | [MOHAMMED BIN HALABI](mohammed-bin-halabi.md) | 1 | 1 | 0 | 1 | 36 |
 | <img src="../assets/icons/android/com.jmireports.bluesky.png" width="20" height="20" alt="BlueSkyVUE icon"> | [MorelandConnect](morelandconnect.md) | 1 | 0 | 1 | 1 | 32 |
 | <img src="../assets/icons/ios/1570860098.png" width="20" height="20" alt="myMTN NG icon"> | [MTN Nigeria](mtn-nigeria.md) | 1 | 1 | 0 | 1 | 41 |
@@ -321,6 +321,7 @@
 | <img src="../assets/icons/android/com.wendys.nutritiontool.png" width="20" height="20" alt="Wendy’s icon"> | [Wendy's Int'l., LLC](wendy-s-int-l-llc.md) | 1 | 0 | 1 | 1 | 39 |
 | <img src="../assets/icons/ios/1488269261.png" width="20" height="20" alt="Whatnot icon"> | [Whatnot Inc.](whatnot-inc.md) | 1 | 1 | 0 | 4 | 363 |
 | <img src="../assets/icons/ios/382535825.png" width="20" height="20" alt="알바몬 icon"> | [WORXPHERE LLC.](worxphere-llc.md) | 1 | 1 | 0 | 1 | 71 |
+| <img src="../assets/icons/android/cn.xender.png" width="20" height="20" alt="Xender icon"> | [Xender File Sharing Team](xender-file-sharing-team.md) | 1 | 0 | 1 | 1 | 22 |
 | <img src="../assets/icons/ios/741292507.png" width="20" height="20" alt="rednote icon"> | [Xingin](xingin.md) | 1 | 1 | 0 | 1 | 139 |
 | <img src="../assets/icons/android/com.yelp.android.png" width="20" height="20" alt="Yelp icon"> | [Yelp, Inc](yelp-inc.md) | 1 | 0 | 1 | 2 | 34 |
 | <img src="../assets/icons/ios/373034841.png" width="20" height="20" alt="Yemeksepeti icon"> | [YEMEK SEPETI ELEKTRONIK ILETISIM PERAKENDE GIDA LOJISTIK ANONIM SIRKETI](yemek-sepeti-elektronik-iletisim-perakende-gida-lojistik-ano.md) | 1 | 1 | 0 | 1 | 130 |

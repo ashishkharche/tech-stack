@@ -4,7 +4,7 @@
 
 The company name is the developer name on the store listing.
 
-**1** apps (0 iOS, 1 Android) · **1** versions · **38** distinct SDKs across their latest versions
+**1** apps (0 iOS, 1 Android) · **2** versions · **38** distinct SDKs across their latest versions
 
 <table>
 <tr><td align="center" valign="top" width="16%"><a href="../apps/android/inpost-uk-ltd/inpost/README.md"><img src="../assets/icons/android/uk.co.inpost.inmobile.png" width="56" height="56" alt="InPost icon"></a><br><a href="../apps/android/inpost-uk-ltd/inpost/README.md"><sub><b>InPost</b></sub></a><br><sub>Android · 38 SDKs</sub></td></tr>
@@ -14,7 +14,7 @@ The company name is the developer name on the store listing.
 
 | | App | Platform | Versions | Latest | Analysed | SDKs | Tracked |
 |---|---|---|---|---|---|---|---|
-| <img src="../assets/icons/android/uk.co.inpost.inmobile.png" width="20" height="20" alt="InPost icon"> | [InPost](../apps/android/inpost-uk-ltd/inpost/README.md) | Android | 1 | 2.20.1 | 2026-11-14 | 38 | No |
+| <img src="../assets/icons/android/uk.co.inpost.inmobile.png" width="20" height="20" alt="InPost icon"> | [InPost](../apps/android/inpost-uk-ltd/inpost/README.md) | Android | 2 | 2.21.1 | 2026-12-07 | 38 | No |
 
 ## SDKs by category
 

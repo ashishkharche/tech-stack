@@ -4,7 +4,7 @@
 
 The company name is the developer name on the store listing.
 
-**1** apps (1 iOS, 0 Android) · **1** versions · **29** distinct SDKs across their latest versions
+**1** apps (1 iOS, 0 Android) · **2** versions · **29** distinct SDKs across their latest versions
 
 <table>
 <tr><td align="center" valign="top" width="16%"><a href="../apps/ios/coupang-corp/app/README.md"><img src="../assets/icons/ios/1463753771.png" width="56" height="56" alt="쿠펀치 icon"></a><br><a href="../apps/ios/coupang-corp/app/README.md"><sub><b>쿠펀치</b></sub></a><br><sub>iOS · 29 SDKs</sub></td></tr>
@@ -14,7 +14,7 @@ The company name is the developer name on the store listing.
 
 | | App | Platform | Versions | Latest | Analysed | SDKs | Tracked |
 |---|---|---|---|---|---|---|---|
-| <img src="../assets/icons/ios/1463753771.png" width="20" height="20" alt="쿠펀치 icon"> | [쿠펀치](../apps/ios/coupang-corp/app/README.md) | iOS | 1 | 1.7.01 | 2026-12-01 | 29 | No |
+| <img src="../assets/icons/ios/1463753771.png" width="20" height="20" alt="쿠펀치 icon"> | [쿠펀치](../apps/ios/coupang-corp/app/README.md) | iOS | 2 | 1.7.10 | 2026-12-07 | 29 | No |
 
 ## SDKs by category
 

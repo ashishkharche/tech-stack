@@ -4,7 +4,7 @@
 
 # InPost
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/badges/android-dark.svg"><img alt="Android" src="../../../../assets/badges/android-light.svg"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/badges/inactive-dark.svg"><img alt="No longer tracked" src="../../../../assets/badges/inactive-light.svg"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/badges/floor-dark.svg"><img alt="SDK list is a floor" src="../../../../assets/badges/floor-light.svg"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/badges/android-dark.svg"><img alt="Android" src="../../../../assets/badges/android-light.svg"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/badges/inactive-dark.svg"><img alt="No longer tracked" src="../../../../assets/badges/inactive-light.svg"></picture>
 
 [Google Play](https://play.google.com/store/apps/details?id=uk.co.inpost.inmobile) · [latest.json](latest.json)
 
@@ -13,12 +13,12 @@
 | Company | [InPost UK Ltd](../../../../companies/inpost-uk-ltd.md) |
 | Store id | `uk.co.inpost.inmobile` |
 | Bundle / package id | `uk.co.inpost.inmobile` |
-| Latest version | 2.20.1 (analysed 2026-11-14) |
-| Versions tracked | 1 |
+| Latest version | 2.21.1 (analysed 2026-12-07) |
+| Versions tracked | 2 |
 | SDKs in latest version | 38 |
 | Languages | C/C++ (native), Java, Kotlin |
 | UI | Coil, Glide, Jetpack Compose, Lottie, Material Components, Picasso |
-| Build | Gradle (inferred), R8 / ProGuard (name obfuscation detected) |
+| Build | Gradle (inferred) |
 | Minimum OS | API 29, targets API 36 |
 | Devices / ABIs | Android |
 | Capabilities | 9 |
@@ -58,6 +58,7 @@ Advertising ID, Approximate location, Background location, Camera, Contacts (rea
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
+| 2.21.1 | 2026-12-07 |  | 38 | +0 / −0 | No | No | [2.21.1.json](2.21.1.json) |
 | 2.20.1 | 2026-11-14 |  | 38 |  | Yes | No | [2.20.1.json](2.20.1.json) |
 
 ---

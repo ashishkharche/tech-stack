@@ -13,9 +13,9 @@
 | Company | [Mobile Jump Pte Ltd](../../../../companies/mobile-jump-pte-ltd.md) |
 | Store id | `1370293473` |
 | Bundle / package id | `mobi.mobilejump.freevpn` |
-| Latest version | 2.64.0 (analysed 2026-12-05) |
-| Versions tracked | 2 |
-| SDKs in latest version | 79 |
+| Latest version | 2.65.0 (analysed 2026-12-07) |
+| Versions tracked | 3 |
+| SDKs in latest version | 76 |
 | Languages | C/C++, Objective-C, Swift |
 | UI | SwiftUI, UIKit |
 | Build | Swift Package Manager (SwiftPM) |
@@ -30,7 +30,7 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/charts/apps/ios/mobile-jump-pte-ltd/vpn-dark.svg"><img alt="SDKs by category" src="../../../../assets/charts/apps/ios/mobile-jump-pte-ltd/vpn-light.svg"></picture>
 
-- **Other** (36): Adapty 4.1.0, AdaptyPaywallKit, AdaptyUI, Ads, AlertKit, app-check 11.3.2, Appodeal, BidMachine 3.8.2, BigoADSRes 6.1.0, CloudXCore 1.0, ConnectionDiagnosticsUI, cryptoswift 1.10.0, DeviceKit 5.8.0, FactoryKit 3.4.0, google-ads-on-device-conversion-ios-sdk 2.3.0, HelpAndSupport, interop-ios-for-google-sdks 101.0.0, InviteQRCodeUI, IronSourceAdQualityPrivacyInfo 9.12.1, IronSourcePrivacyInfo 9.8.0, LocationServices, Masonry 1.0.2, MyAccountUI, OpenSSL 3.6.0001, PurchasesUI, RateUs, Referrals, Repositories, ServerListUI, SetupChecklistUI, StyleKit, swift-clocks 1.1.1, swift-concurrency-extras 1.4.1, swiftdate 7.0.0, UnityCoherenceLib 0.2.0, xctest-dynamic-overlay 1.13.1
+- **Other** (33): Adapty 4.1.0, AdaptyPaywallKit, AdaptyUI, AlertKit, app-check 11.3.2, Appodeal, BidMachine 3.8.2, BigoADSRes 6.1.0, CloudXCore 1.0, ConnectionDiagnosticsUI, cryptoswift 1.10.0, DeviceKit 5.8.0, FactoryKit 3.4.0, google-ads-on-device-conversion-ios-sdk 2.3.0, HelpAndSupport, interop-ios-for-google-sdks 101.0.0, InviteQRCodeUI, LocationServices, Masonry 1.0.2, MyAccountUI, OpenSSL 3.6.0001, PurchasesUI, RateUs, Referrals, Repositories, ServerListUI, SetupChecklistUI, StyleKit, swift-clocks 1.1.1, swift-concurrency-extras 1.4.1, swiftdate 7.0.0, UnityCoherenceLib 0.2.0, xctest-dynamic-overlay 1.13.1
 - **Firebase** (13): abseil 1.2024072200.0, FBLPromises, Firebase, FirebaseCore, FirebaseCoreInternal, FirebaseInstallations, FirebaseRemoteConfig, GoogleDataTransport 10.1.1, GoogleUtilities 8.1.3, gRPC 1.69.1, leveldb 1.22.5, nanopb 2.30910.1, Promises 2.4.1
 - **Ads** (8): BigoADS 6.1.0, FBAudienceNetwork 1.0, Google Mobile Ads (AdMob), GoogleAdsOnDeviceConversion 2.3.0, GoogleMobileAds 13.11.0, InMobiSDK 11.5.0, MolocoSDK 4.11.1, VungleAds 7.7.8
 - **Analytics** (7): FacebookAEM, FacebookCore, FBAEMKit 1.0, FBSDKCoreKit 1.0, FirebaseAnalytics 11.15.0, GoogleAppMeasurement 11.15.0, GoogleAppMeasurementIdentitySupport 11.15.0
@@ -61,11 +61,13 @@ App Groups, Background Push, Keychain Sharing, Network Extensions, Personal VPN,
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
+| 2.65.0 | 2026-12-07 |  | 76 | +0 / −3 | Yes | Yes | [2.65.0.json](2.65.0.json) |
 | 2.64.0 | 2026-12-05 |  | 79 | +2 / −0 | Yes | Yes | [2.64.0.json](2.64.0.json) |
 | 2.63.0 | 2026-11-30 |  | 77 |  | Yes | Yes | [2.63.0.json](2.63.0.json) |
 
 ### SDK changes between versions
 
+- 2.64.0 → 2.65.0: removed Ads, IronSourceAdQualityPrivacyInfo, IronSourcePrivacyInfo
 - 2.63.0 → 2.64.0: added Appodeal, BidMachine
 
 ---

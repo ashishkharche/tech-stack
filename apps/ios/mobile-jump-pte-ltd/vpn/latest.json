@@ -15,13 +15,13 @@
       "unknown": false
     }
   },
-  "version": "2.64.0",
+  "version": "2.65.0",
   "public_store_build": true,
   "dates": {
-    "captured_at": "2026-12-05T16:34:25Z",
+    "captured_at": "2026-12-07T16:19:33Z",
     "store_first_seen_at": null,
     "store_updated_at": null,
-    "exported_at": "2026-12-05T17:03:54Z"
+    "exported_at": "2026-12-07T20:55:42Z"
   },
   "source": {
     "kind": "static_binary_analysis",
@@ -36,7 +36,7 @@
     "stale": false
   },
   "stack": {
-    "sdk_count": 79,
+    "sdk_count": 76,
     "languages": [
       "C/C++",
       "Objective-C",
@@ -358,12 +358,6 @@
         "confidence": "observed"
       },
       {
-        "name": "Ads",
-        "version": null,
-        "category": "other",
-        "confidence": "observed"
-      },
-      {
         "name": "AlertKit",
         "version": null,
         "category": "other",
@@ -444,18 +438,6 @@
       {
         "name": "InviteQRCodeUI",
         "version": null,
-        "category": "other",
-        "confidence": "observed"
-      },
-      {
-        "name": "IronSourceAdQualityPrivacyInfo",
-        "version": "9.12.1",
-        "category": "other",
-        "confidence": "observed"
-      },
-      {
-        "name": "IronSourcePrivacyInfo",
-        "version": "9.8.0",
         "category": "other",
         "confidence": "observed"
       },

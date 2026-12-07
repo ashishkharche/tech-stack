@@ -13,13 +13,13 @@
 | Company | [Mistral AI](../../../../companies/mistral-ai.md) |
 | Store id | `ai.mistral.chat` |
 | Bundle / package id | `ai.mistral.chat` |
-| Latest version | 2.16.0 (analysed 2026-10-24) |
-| Versions tracked | 1 |
-| SDKs in latest version | 34 |
+| Latest version | 2.21.0 (analysed 2026-12-07) |
+| Versions tracked | 2 |
+| SDKs in latest version | 26 |
 | Languages | C/C++ (native), Java, Kotlin, React Native / JavaScript |
 | UI | Fresco, Glide, Jetpack Compose, Material Components |
 | Build | Gradle (inferred) |
-| Minimum OS | API 24, targets API 36 |
+| Minimum OS | API 29, targets API 36 |
 | Devices / ABIs | Android |
 | Capabilities | 10 |
 | Declares tracking | Yes |
@@ -29,21 +29,19 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/charts/apps/android/mistral-ai/le-chat-dark.svg"><img alt="SDKs by category" src="../../../../assets/charts/apps/android/mistral-ai/le-chat-light.svg"></picture>
 
-- **UI and rendering** (7): AndroidSVG, FlashList, Fresco, Glide, Jetpack Compose, Material Components, React Native Reanimated
+- **UI and rendering** (5): Fresco, Glide, Jetpack Compose, Material Components, React Native Reanimated
 - **Networking** (4): axios, Cronet, Cronet (Chromium net), OkHttp
-- **Storage** (4): DataStore, Okio, Realm, Room
 - **Firebase** (3): Firebase, Google DataTransport, Google Play services
-- **Voice** (3): LiveKit, Twilio, WebRTC
-- **Analytics** (2): Branch, Firebase Analytics
 - **Crash and performance** (2): Sentry, Sentry (native)
 - **Media** (2): ExoPlayer, FFmpeg
+- **Storage** (2): Realm, Room
+- **Voice** (2): LiveKit, WebRTC
+- **Analytics** (1): Branch
 - **Architecture** (1): MobX
 - **Sign-in and auth** (1): Google Sign-In / Auth
 - **Feature flags** (1): Statsig
-- **Maps and location** (1): Google Location
 - **Messaging and push** (1): Firebase Messaging
 - **Payments** (1): Google Play Billing
-- **Reactive and async** (1): Kotlin Coroutines
 
 <details>
 <summary>Capabilities (10)</summary>
@@ -56,7 +54,12 @@ Bluetooth, Camera, Draw over other apps, Foreground service, Foreground service:
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
+| 2.21.0 | 2026-12-07 | 2026-12-04 | 26 | +0 / −8 | No | No | [2.21.0.json](2.21.0.json) |
 | 2.16.0 | 2026-10-24 | 2026-10-21 | 34 |  | No | No | [2.16.0.json](2.16.0.json) |
+
+### SDK changes between versions
+
+- 2.16.0 → 2.21.0: removed AndroidSVG, DataStore, Firebase Analytics, FlashList, Google Location, Kotlin Coroutines, Okio, Twilio
 
 ---
 

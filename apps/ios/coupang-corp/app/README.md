@@ -13,8 +13,8 @@
 | Company | [Coupang Corp.](../../../../companies/coupang-corp.md) |
 | Store id | `1463753771` |
 | Bundle / package id | `com.coupang.app.coupunch` |
-| Latest version | 1.7.01 (analysed 2026-12-01) |
-| Versions tracked | 1 |
+| Latest version | 1.7.10 (analysed 2026-12-07) |
+| Versions tracked | 2 |
 | SDKs in latest version | 29 |
 | Languages | C/C++, Flutter / Dart, Objective-C, Swift |
 | UI | SwiftUI, UIKit |
@@ -55,6 +55,7 @@ Background App Refresh, Background Push, Push Notifications (APNs)
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
+| 1.7.10 | 2026-12-07 |  | 29 | +0 / −0 | Yes | Yes | [1.7.10.json](1.7.10.json) |
 | 1.7.01 | 2026-12-01 |  | 29 |  | Yes | Yes | [1.7.01.json](1.7.01.json) |
 
 ---

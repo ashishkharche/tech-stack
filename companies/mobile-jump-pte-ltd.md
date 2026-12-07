@@ -4,17 +4,17 @@
 
 The company name is the developer name on the store listing.
 
-**1** apps (1 iOS, 0 Android) · **2** versions · **79** distinct SDKs across their latest versions
+**1** apps (1 iOS, 0 Android) · **3** versions · **76** distinct SDKs across their latest versions
 
 <table>
-<tr><td align="center" valign="top" width="16%"><a href="../apps/ios/mobile-jump-pte-ltd/vpn/README.md"><img src="../assets/icons/ios/1370293473.png" width="56" height="56" alt="VPN icon"></a><br><a href="../apps/ios/mobile-jump-pte-ltd/vpn/README.md"><sub><b>VPN</b></sub></a><br><sub>iOS · 79 SDKs</sub></td></tr>
+<tr><td align="center" valign="top" width="16%"><a href="../apps/ios/mobile-jump-pte-ltd/vpn/README.md"><img src="../assets/icons/ios/1370293473.png" width="56" height="56" alt="VPN icon"></a><br><a href="../apps/ios/mobile-jump-pte-ltd/vpn/README.md"><sub><b>VPN</b></sub></a><br><sub>iOS · 76 SDKs</sub></td></tr>
 </table>
 
 ## Apps
 
 | | App | Platform | Versions | Latest | Analysed | SDKs | Tracked |
 |---|---|---|---|---|---|---|---|
-| <img src="../assets/icons/ios/1370293473.png" width="20" height="20" alt="VPN icon"> | [VPN - Super Unlimited Proxy ™](../apps/ios/mobile-jump-pte-ltd/vpn/README.md) | iOS | 2 | 2.64.0 | 2026-12-05 | 79 | No |
+| <img src="../assets/icons/ios/1370293473.png" width="20" height="20" alt="VPN icon"> | [VPN - Super Unlimited Proxy ™](../apps/ios/mobile-jump-pte-ltd/vpn/README.md) | iOS | 3 | 2.65.0 | 2026-12-07 | 76 | No |
 
 ## SDKs by category
 

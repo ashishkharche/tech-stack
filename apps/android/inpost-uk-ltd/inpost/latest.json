@@ -15,13 +15,13 @@
       "unknown": false
     }
   },
-  "version": "2.20.1",
+  "version": "2.21.1",
   "public_store_build": true,
   "dates": {
-    "captured_at": "2026-11-14T05:28:35Z",
+    "captured_at": "2026-12-07T16:35:22Z",
     "store_first_seen_at": null,
     "store_updated_at": null,
-    "exported_at": "2026-11-14T05:32:40Z"
+    "exported_at": "2026-12-07T20:55:42Z"
   },
   "source": {
     "kind": "static_binary_analysis",
@@ -29,7 +29,7 @@
     "tool": "static-analyzer"
   },
   "confidence": {
-    "sdk_list_is_floor": true,
+    "sdk_list_is_floor": false,
     "binary_encrypted": false,
     "packed": false,
     "packers": [],
@@ -52,8 +52,7 @@
       "Picasso"
     ],
     "build_system": [
-      "Gradle (inferred)",
-      "R8 / ProGuard (name obfuscation detected)"
+      "Gradle (inferred)"
     ],
     "sdks": [
       {
@@ -331,6 +330,7 @@
         "android.permission.POST_NOTIFICATIONS",
         "android.permission.READ_CONTACTS",
         "android.permission.RECEIVE_BOOT_COMPLETED",
+        "android.permission.REORDER_TASKS",
         "android.permission.VIBRATE",
         "android.permission.WAKE_LOCK",
         "android.permission.WRITE_EXTERNAL_STORAGE",

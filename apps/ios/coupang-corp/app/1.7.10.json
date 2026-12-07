@@ -1,0 +1,291 @@
+{
+  "schema_version": "1.1",
+  "app": {
+    "name": "쿠펀치",
+    "slug": "app",
+    "platform": "ios",
+    "store": "app_store",
+    "store_id": "1463753771",
+    "bundle_id": "com.coupang.app.coupunch",
+    "active": false,
+    "company": {
+      "name": "Coupang Corp.",
+      "slug": "coupang-corp",
+      "source": "store_listing_developer",
+      "unknown": false
+    }
+  },
+  "version": "1.7.10",
+  "public_store_build": true,
+  "dates": {
+    "captured_at": "2026-12-07T20:19:17Z",
+    "store_first_seen_at": null,
+    "store_updated_at": null,
+    "exported_at": "2026-12-07T20:55:42Z"
+  },
+  "source": {
+    "kind": "static_binary_analysis",
+    "artifact": "ipa",
+    "tool": "static-analyzer"
+  },
+  "confidence": {
+    "sdk_list_is_floor": true,
+    "binary_encrypted": true,
+    "packed": false,
+    "packers": [],
+    "stale": false
+  },
+  "stack": {
+    "sdk_count": 29,
+    "languages": [
+      "C/C++",
+      "Flutter / Dart",
+      "Objective-C",
+      "Swift"
+    ],
+    "frameworks": [
+      "AVFoundation (audio/video)",
+      "AVKit",
+      "Combine (reactive)",
+      "Core Image",
+      "CryptoKit",
+      "Local Authentication (Face ID / Touch ID)",
+      "Media Player",
+      "MetricKit (diagnostics)",
+      "Network.framework",
+      "PDFKit",
+      "Photos",
+      "PhotosUI",
+      "SafariServices",
+      "StoreKit (in-app purchase)",
+      "SwiftUI",
+      "UIKit",
+      "User Notifications"
+    ],
+    "ui_graphics": [
+      "SwiftUI",
+      "UIKit"
+    ],
+    "build_system": [
+      "Swift Package Manager (SwiftPM)"
+    ],
+    "sdks": [
+      {
+        "name": "Mixpanel",
+        "version": "2.4.4",
+        "category": "analytics",
+        "confidence": "observed"
+      },
+      {
+        "name": "FirebaseCrashlytics",
+        "version": "10.25.0",
+        "category": "crash_perf",
+        "confidence": "observed"
+      },
+      {
+        "name": "FirebaseMessaging",
+        "version": "10.25.0",
+        "category": "messaging",
+        "confidence": "observed"
+      },
+      {
+        "name": "FBLPromises",
+        "version": "2.4.0",
+        "category": "firebase",
+        "confidence": "observed"
+      },
+      {
+        "name": "Firebase",
+        "version": "10.29.0",
+        "category": "firebase",
+        "confidence": "observed"
+      },
+      {
+        "name": "FirebaseCore",
+        "version": "10.25.0",
+        "category": "firebase",
+        "confidence": "observed"
+      },
+      {
+        "name": "FirebaseCoreInternal",
+        "version": "10.29.0",
+        "category": "firebase",
+        "confidence": "observed"
+      },
+      {
+        "name": "FirebaseInstallations",
+        "version": "10.29.0",
+        "category": "firebase",
+        "confidence": "observed"
+      },
+      {
+        "name": "FirebaseRemoteConfig",
+        "version": "10.25.0",
+        "category": "firebase",
+        "confidence": "observed"
+      },
+      {
+        "name": "GoogleDataTransport",
+        "version": "9.4.1",
+        "category": "firebase",
+        "confidence": "observed"
+      },
+      {
+        "name": "GoogleUtilities",
+        "version": "7.13.3",
+        "category": "firebase",
+        "confidence": "observed"
+      },
+      {
+        "name": "nanopb",
+        "version": "2.30910.0",
+        "category": "firebase",
+        "confidence": "observed"
+      },
+      {
+        "name": "Promises",
+        "version": "2.4.0",
+        "category": "firebase",
+        "confidence": "observed"
+      },
+      {
+        "name": "SDWebImage",
+        "version": "5.19.7",
+        "category": "rendering",
+        "confidence": "observed"
+      },
+      {
+        "name": "SwiftyGif",
+        "version": "5.4.5",
+        "category": "rendering",
+        "confidence": "observed"
+      },
+      {
+        "name": "c",
+        "version": "1.0",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "darwin",
+        "version": "10.0.0",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "DKImagePickerController",
+        "version": "4.3.9",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "DKPhotoGallery",
+        "version": "0.0.19",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "Flutter",
+        "version": "1.0",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "foundation",
+        "version": "0.0.1",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "MTBBarcodeScanner",
+        "version": "5.0.11",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "override",
+        "version": "0.0.1",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "picker",
+        "version": "0.0.1",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "plus",
+        "version": "0.2.6",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "ScreenProtectorKit",
+        "version": "1.3.1",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "screenshot",
+        "version": "0.0.1",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "test",
+        "version": "0.0.1",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "wkwebview",
+        "version": "0.0.1",
+        "category": "other",
+        "confidence": "observed"
+      }
+    ],
+    "platform": {
+      "min_os": "15.0",
+      "min_sdk": null,
+      "target_sdk": null,
+      "build_sdk": "iphoneos26.4",
+      "xcode": "26.4",
+      "device_families": [
+        "iPhone",
+        "iPad"
+      ],
+      "abis": [],
+      "localization_count": 1
+    },
+    "capabilities": [
+      "Background App Refresh",
+      "Background Push",
+      "Push Notifications (APNs)"
+    ],
+    "privacy": {
+      "declares_tracking": false,
+      "tracking_domain_count": 0,
+      "collected_data_types": [
+        "Contacts",
+        "CrashData",
+        "DeviceID",
+        "Name",
+        "OtherDataTypes",
+        "OtherDiagnosticData",
+        "PhoneNumber",
+        "PhotosorVideos",
+        "PhysicalAddress",
+        "ProductInteraction",
+        "UserID"
+      ],
+      "required_reason_apis": [
+        "FileTimestamp",
+        "SystemBootTime",
+        "UserDefaults"
+      ],
+      "android_permissions": []
+    }
+  },
+  "inferred": []
+}
