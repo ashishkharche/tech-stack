@@ -9,7 +9,7 @@
 <!-- ts:begin intro -->
 <p align="center">The SDKs, languages and frameworks in public App Store and Google Play builds, read from the binaries. One JSON file per app version.</p>
 
-<p align="center">457 apps · 677 versions · 328 companies · 6,034 SDKs</p>
+<p align="center">459 apps · 680 versions · 330 companies · 6,054 SDKs</p>
 
 <p align="center"><a href="#how-apps-are-built">Findings</a> · <a href="#explore-the-apps">Browse the apps</a> · <a href="docs/data-notes.md">About the data</a></p>
 
@@ -19,7 +19,7 @@
 <!-- ts:begin story -->
 ## How apps are built
 
-SwiftUI is in 259 of 268 iOS apps, and Jetpack Compose is in 147 of 189 Android apps. 120 apps also use a cross-platform runtime.
+SwiftUI is in 261 of 270 iOS apps, and Jetpack Compose is in 147 of 189 Android apps. 121 apps also use a cross-platform runtime.
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/charts/languages-dark.svg"><img alt="Languages and runtimes" src="assets/charts/languages-light.svg"></picture>
 
@@ -27,7 +27,7 @@ SwiftUI is in 259 of 268 iOS apps, and Jetpack Compose is in 147 of 189 Android 
 
 ## What most apps ship
 
-Firebase is in 309 of 457 apps. 79% of apps ship at least one analytics SDK.
+Firebase is in 310 of 459 apps. 79% of apps ship at least one analytics SDK.
 
 **Most used SDKs**
 
@@ -75,7 +75,7 @@ The median app ships 38 SDKs on iOS and 31 on Android. Whatnot (iOS) has the mos
 
 ## How apps change between versions
 
-120 of 220 updates changed the SDK list. Together they added 280 SDKs and removed 539.
+121 of 221 updates changed the SDK list. Together they added 280 SDKs and removed 540.
 
 **SDKs added and removed between versions**
 
@@ -107,7 +107,7 @@ The most common minimum is iOS 15 and Android API 29. The most common Android ta
 
 ## Who makes the apps
 
-Google and Google LLC share the most apps, with 21 each. 271 of 328 companies have one app each.
+Google and Google LLC share the most apps, with 21 each. 273 of 330 companies have one app each.
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/charts/top-companies-dark.svg"><img alt="Companies with the most apps" src="assets/charts/top-companies-light.svg"></picture>
 
@@ -129,14 +129,14 @@ Google and Google LLC share the most apps, with 21 each. 271 of 328 companies ha
 ### Recently analysed
 
 <table>
-<tr><td align="center" valign="top" width="16%"><a href="apps/ios/weaive-inc/latent/README.md"><img src="assets/icons/ios/6788947658.png" width="56" height="56" alt="Latent icon"></a><br><a href="apps/ios/weaive-inc/latent/README.md"><sub><b>Latent</b></sub></a><br><sub>iOS · 2026-12-07</sub></td><td align="center" valign="top" width="16%"><a href="apps/ios/meta-platforms-inc/muse-from-meta/README.md"><img src="assets/icons/ios/6760173601.png" width="56" height="56" alt="Muse from Meta icon"></a><br><a href="apps/ios/meta-platforms-inc/muse-from-meta/README.md"><sub><b>Muse from Meta</b></sub></a><br><sub>iOS · 2026-12-07</sub></td><td align="center" valign="top" width="16%"><a href="apps/android/butterfly-effect-pte-ltd/manus-ai/README.md"><img src="assets/icons/android/tech.butterfly.app.png" width="56" height="56" alt="Manus AI icon"></a><br><a href="apps/android/butterfly-effect-pte-ltd/manus-ai/README.md"><sub><b>Manus AI</b></sub></a><br><sub>Android · 2026-12-06</sub></td><td align="center" valign="top" width="16%"><a href="apps/ios/fuzhou-tufei-technology-co-ltd/cam-translate/README.md"><img src="assets/icons/ios/6810115234.png" width="56" height="56" alt="Cam Translate icon"></a><br><a href="apps/ios/fuzhou-tufei-technology-co-ltd/cam-translate/README.md"><sub><b>Cam Translate</b></sub></a><br><sub>iOS · 2026-12-06</sub></td><td align="center" valign="top" width="16%"><a href="apps/ios/inter-ikea-systems-b-v/ikea/README.md"><img src="assets/icons/ios/1452164827.png" width="56" height="56" alt="IKEA icon"></a><br><a href="apps/ios/inter-ikea-systems-b-v/ikea/README.md"><sub><b>IKEA</b></sub></a><br><sub>iOS · 2026-12-06</sub></td><td align="center" valign="top" width="16%"><a href="apps/ios/bereal/bereal/README.md"><img src="assets/icons/ios/1459645446.png" width="56" height="56" alt="BeReal icon"></a><br><a href="apps/ios/bereal/bereal/README.md"><sub><b>BeReal</b></sub></a><br><sub>iOS · 2026-12-06</sub></td></tr>
-<tr><td align="center" valign="top" width="16%"><a href="apps/android/signal-foundation/signal-private-messenger/README.md"><img src="assets/icons/android/org.thoughtcrime.securesms.png" width="56" height="56" alt="Signal Private Messenger icon"></a><br><a href="apps/android/signal-foundation/signal-private-messenger/README.md"><sub><b>Signal Private Messenger</b></sub></a><br><sub>Android · 2026-12-06</sub></td><td align="center" valign="top" width="16%"><a href="apps/ios/photoroom/photoroom/README.md"><img src="assets/icons/ios/1455009060.png" width="56" height="56" alt="Photoroom icon"></a><br><a href="apps/ios/photoroom/photoroom/README.md"><sub><b>Photoroom</b></sub></a><br><sub>iOS · 2026-12-06</sub></td><td align="center" valign="top" width="16%"><a href="apps/android/skyscanner-ltd/skyscanner-flights-hotels-cars/README.md"><img src="assets/icons/android/net.skyscanner.android.main.png" width="56" height="56" alt="Skyscanner Flights Hotels Cars icon"></a><br><a href="apps/android/skyscanner-ltd/skyscanner-flights-hotels-cars/README.md"><sub><b>Skyscanner Flights Hotels Cars</b></sub></a><br><sub>Android · 2026-12-06</sub></td><td align="center" valign="top" width="16%"><a href="apps/ios/bolt-technology-ou/bolt/README.md"><img src="assets/icons/ios/675033630.png" width="56" height="56" alt="Bolt icon"></a><br><a href="apps/ios/bolt-technology-ou/bolt/README.md"><sub><b>Bolt</b></sub></a><br><sub>iOS · 2026-12-06</sub></td><td align="center" valign="top" width="16%"><a href="apps/ios/eslab-kahve-gida-sanayi-ve-ticaret-anonim-sirketi/espressolab/README.md"><img src="assets/icons/ios/1563181003.png" width="56" height="56" alt="Espressolab icon"></a><br><a href="apps/ios/eslab-kahve-gida-sanayi-ve-ticaret-anonim-sirketi/espressolab/README.md"><sub><b>Espressolab</b></sub></a><br><sub>iOS · 2026-12-06</sub></td><td align="center" valign="top" width="16%"><a href="apps/ios/life-home-health-care/life-pharmacy/README.md"><img src="assets/icons/ios/1450835575.png" width="56" height="56" alt="LIFE Pharmacy icon"></a><br><a href="apps/ios/life-home-health-care/life-pharmacy/README.md"><sub><b>LIFE Pharmacy</b></sub></a><br><sub>iOS · 2026-12-06</sub></td></tr>
+<tr><td align="center" valign="top" width="16%"><a href="apps/android/twitch-interactive-inc/twitch/README.md"><img src="assets/icons/android/tv.twitch.android.app.png" width="56" height="56" alt="Twitch icon"></a><br><a href="apps/android/twitch-interactive-inc/twitch/README.md"><sub><b>Twitch</b></sub></a><br><sub>Android · 2026-12-07</sub></td><td align="center" valign="top" width="16%"><a href="apps/ios/luke-meehan/setline/README.md"><img src="assets/icons/ios/6758883667.png" width="56" height="56" alt="Setline icon"></a><br><a href="apps/ios/luke-meehan/setline/README.md"><sub><b>Setline</b></sub></a><br><sub>iOS · 2026-12-07</sub></td><td align="center" valign="top" width="16%"><a href="apps/ios/glovoapp-23-sl/glovo/README.md"><img src="assets/icons/ios/951812684.png" width="56" height="56" alt="Glovo icon"></a><br><a href="apps/ios/glovoapp-23-sl/glovo/README.md"><sub><b>Glovo</b></sub></a><br><sub>iOS · 2026-12-07</sub></td><td align="center" valign="top" width="16%"><a href="apps/ios/weaive-inc/latent/README.md"><img src="assets/icons/ios/6788947658.png" width="56" height="56" alt="Latent icon"></a><br><a href="apps/ios/weaive-inc/latent/README.md"><sub><b>Latent</b></sub></a><br><sub>iOS · 2026-12-07</sub></td><td align="center" valign="top" width="16%"><a href="apps/ios/meta-platforms-inc/muse-from-meta/README.md"><img src="assets/icons/ios/6760173601.png" width="56" height="56" alt="Muse from Meta icon"></a><br><a href="apps/ios/meta-platforms-inc/muse-from-meta/README.md"><sub><b>Muse from Meta</b></sub></a><br><sub>iOS · 2026-12-07</sub></td><td align="center" valign="top" width="16%"><a href="apps/android/butterfly-effect-pte-ltd/manus-ai/README.md"><img src="assets/icons/android/tech.butterfly.app.png" width="56" height="56" alt="Manus AI icon"></a><br><a href="apps/android/butterfly-effect-pte-ltd/manus-ai/README.md"><sub><b>Manus AI</b></sub></a><br><sub>Android · 2026-12-06</sub></td></tr>
+<tr><td align="center" valign="top" width="16%"><a href="apps/ios/fuzhou-tufei-technology-co-ltd/cam-translate/README.md"><img src="assets/icons/ios/6810115234.png" width="56" height="56" alt="Cam Translate icon"></a><br><a href="apps/ios/fuzhou-tufei-technology-co-ltd/cam-translate/README.md"><sub><b>Cam Translate</b></sub></a><br><sub>iOS · 2026-12-06</sub></td><td align="center" valign="top" width="16%"><a href="apps/ios/inter-ikea-systems-b-v/ikea/README.md"><img src="assets/icons/ios/1452164827.png" width="56" height="56" alt="IKEA icon"></a><br><a href="apps/ios/inter-ikea-systems-b-v/ikea/README.md"><sub><b>IKEA</b></sub></a><br><sub>iOS · 2026-12-06</sub></td><td align="center" valign="top" width="16%"><a href="apps/ios/bereal/bereal/README.md"><img src="assets/icons/ios/1459645446.png" width="56" height="56" alt="BeReal icon"></a><br><a href="apps/ios/bereal/bereal/README.md"><sub><b>BeReal</b></sub></a><br><sub>iOS · 2026-12-06</sub></td><td align="center" valign="top" width="16%"><a href="apps/android/signal-foundation/signal-private-messenger/README.md"><img src="assets/icons/android/org.thoughtcrime.securesms.png" width="56" height="56" alt="Signal Private Messenger icon"></a><br><a href="apps/android/signal-foundation/signal-private-messenger/README.md"><sub><b>Signal Private Messenger</b></sub></a><br><sub>Android · 2026-12-06</sub></td><td align="center" valign="top" width="16%"><a href="apps/ios/photoroom/photoroom/README.md"><img src="assets/icons/ios/1455009060.png" width="56" height="56" alt="Photoroom icon"></a><br><a href="apps/ios/photoroom/photoroom/README.md"><sub><b>Photoroom</b></sub></a><br><sub>iOS · 2026-12-06</sub></td><td align="center" valign="top" width="16%"><a href="apps/android/skyscanner-ltd/skyscanner-flights-hotels-cars/README.md"><img src="assets/icons/android/net.skyscanner.android.main.png" width="56" height="56" alt="Skyscanner Flights Hotels Cars icon"></a><br><a href="apps/android/skyscanner-ltd/skyscanner-flights-hotels-cars/README.md"><sub><b>Skyscanner Flights Hotels Cars</b></sub></a><br><sub>Android · 2026-12-06</sub></td></tr>
 </table>
 
 ### All apps
 
 <details>
-<summary>iOS (268 apps)</summary>
+<summary>iOS (270 apps)</summary>
 
 | | App | Company | Latest | SDKs |
 |---|---|---|---|---|
@@ -214,6 +214,7 @@ Google and Google LLC share the most apps, with 21 each. 271 of 328 companies ha
 | <img src="assets/icons/ios/6753807741.png" width="20" height="20" alt="frenzy icon"> | [frenzy - friends only](apps/ios/fire-apps-ltd/frenzy/README.md) | [Fire Apps Ltd](companies/fire-apps-ltd.md) | 1.111.0 | 18 |
 | <img src="assets/icons/ios/6737527615.png" width="20" height="20" alt="Gemini Notebook icon"> | [Gemini Notebook](apps/ios/google/gemini-notebook/README.md) | [Google](companies/google.md) | 1.64.1 | 14 |
 | <img src="assets/icons/ios/1477376905.png" width="20" height="20" alt="GitHub icon"> | [GitHub](apps/ios/github/github/README.md) | [GitHub](companies/github.md) | 1.285.0 | 65 |
+| <img src="assets/icons/ios/951812684.png" width="20" height="20" alt="Glovo icon"> | [Glovo: Food & Grocery Delivery](apps/ios/glovoapp-23-sl/glovo/README.md) | [Glovoapp 23 SL](companies/glovoapp-23-sl.md) | 2026.49.0 | 75 |
 | <img src="assets/icons/ios/422689480.png" width="20" height="20" alt="Gmail icon"> | [Gmail - Email by Google](apps/ios/google/gmail-email-by-google/README.md) | [Google](companies/google.md) | 6.0.260525 | 14 |
 | <img src="assets/icons/ios/6747077366.png" width="20" height="20" alt="Go JET Rent Scooters icon"> | [Go JET Rent Scooters](apps/ios/jetshr-ltda/go-jet-rent-scooters/README.md) | [JETSHR LTDA](companies/jetshr-ltda.md) | 1.3.38 | 55 |
 | <img src="assets/icons/ios/284815942.png" width="20" height="20" alt="Google icon"> | [Google](apps/ios/google/google/README.md) | [Google](companies/google.md) | 423.5 | 13 |
@@ -345,6 +346,7 @@ Google and Google LLC share the most apps, with 21 each. 271 of 328 companies ha
 | <img src="assets/icons/ios/6813649254.png" width="20" height="20" alt="Rex by Superlogical icon"> | [Rex by Superlogical](apps/ios/superlogical/rex/README.md) | [Superlogical](companies/superlogical.md) | 1.0.0 | 5 |
 | <img src="assets/icons/ios/482066631.png" width="20" height="20" alt="Roku Remote (Official) icon"> | [Roku Remote (Official)](apps/ios/roku-inc/roku-remote-official/README.md) | [ROKU INC](companies/roku-inc.md) | 14.1.2 | 39 |
 | <img src="assets/icons/ios/1020136055.png" width="20" height="20" alt="SBS icon"> | [SBS - 온에어 제공, VOD 7만편 제공](apps/ios/sbs-i-m-co-ltd/sbs/README.md) | [SBS I&M Co., Ltd.](companies/sbs-i-m-co-ltd.md) | 3.31.0 | 47 |
+| <img src="assets/icons/ios/6758883667.png" width="20" height="20" alt="Setline icon"> | [Setline](apps/ios/luke-meehan/setline/README.md) | [Luke Meehan](companies/luke-meehan.md) | 3.0 | 25 |
 | <img src="assets/icons/ios/6587576438.png" width="20" height="20" alt="setlog icon"> | [setlog - friends camera](apps/ios/new-chat/setlog/README.md) | [new chat](companies/new-chat.md) | 2.7.7 | 1 |
 | <img src="assets/icons/ios/284993459.png" width="20" height="20" alt="Shazam icon"> | [Shazam: Find Music & Concerts](apps/ios/apple/shazam/README.md) | [Apple](companies/apple.md) | 26.11.0 | 1 |
 | <img src="assets/icons/ios/878577184.png" width="20" height="20" alt="SHEIN icon"> | [SHEIN - Shopping Online](apps/ios/roadget-business-pte-ltd/shein/README.md) | [ROADGET BUSINESS PTE. LTD.](companies/roadget-business-pte-ltd.md) | 15.5.6 | 41 |
@@ -586,7 +588,7 @@ Google and Google LLC share the most apps, with 21 each. 271 of 328 companies ha
 | <img src="assets/icons/android/com.tripadvisor.tripadvisor.png" width="20" height="20" alt="Tripadvisor icon"> | [Tripadvisor: Plan & Book Trips](apps/android/tripadvisor/tripadvisor/README.md) | [Tripadvisor](companies/tripadvisor.md) | 70.6 | 35 |
 | <img src="assets/icons/android/com.tubitv.png" width="20" height="20" alt="Tubi icon"> | [Tubi: Free Movies & Live TV](apps/android/tubi-tv/tubi/README.md) | [Tubi TV](companies/tubi-tv.md) | 10.22.1 | 46 |
 | <img src="assets/icons/android/com.keylesspalace.tusky.png" width="20" height="20" alt="Tusky for Mastodon icon"> | [Tusky for Mastodon](apps/android/tusky-team/tusky-for-mastodon/README.md) | [Tusky Team](companies/tusky-team.md) | 32.2 | 9 |
-| <img src="assets/icons/android/tv.twitch.android.app.png" width="20" height="20" alt="Twitch icon"> | [Twitch: Live Streaming](apps/android/twitch-interactive-inc/twitch/README.md) | [Twitch Interactive, Inc.](companies/twitch-interactive-inc.md) | 13.0.0.2 | 5 |
+| <img src="assets/icons/android/tv.twitch.android.app.png" width="20" height="20" alt="Twitch icon"> | [Twitch: Live Streaming](apps/android/twitch-interactive-inc/twitch/README.md) | [Twitch Interactive, Inc.](companies/twitch-interactive-inc.md) | 13.0.0.3 | 4 |
 | <img src="assets/icons/android/com.ubercab.png" width="20" height="20" alt="Uber icon"> | [Uber - Request a ride](apps/android/uber-technologies-inc/uber/README.md) | [Uber Technologies, Inc.](companies/uber-technologies-inc.md) | 4.634.10003 | 41 |
 | <img src="assets/icons/android/com.ubercab.eats.png" width="20" height="20" alt="Uber Eats icon"> | [Uber Eats: Food and Grocery](apps/android/uber-technologies-inc/uber-eats/README.md) | [Uber Technologies, Inc.](companies/uber-technologies-inc.md) | 6.326.10001 | 38 |
 | <img src="assets/icons/android/com.vevor.store.png" width="20" height="20" alt="VEVOR icon"> | [VEVOR](apps/android/vevor-store-llc/vevor/README.md) | [VEVOR STORE LLC](companies/vevor-store-llc.md) | v3.6.0 | 46 |

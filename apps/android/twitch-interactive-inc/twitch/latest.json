@@ -15,13 +15,13 @@
       "unknown": false
     }
   },
-  "version": "13.0.0.2",
+  "version": "13.0.0.3",
   "public_store_build": true,
   "dates": {
-    "captured_at": "2026-06-19T04:33:17Z",
+    "captured_at": "2026-12-07T08:35:02Z",
     "store_first_seen_at": null,
     "store_updated_at": null,
-    "exported_at": "2026-12-04T21:11:22Z"
+    "exported_at": "2026-12-07T08:51:23Z"
   },
   "source": {
     "kind": "static_binary_analysis",
@@ -36,17 +36,17 @@
     "stale": false
   },
   "stack": {
-    "sdk_count": 5,
+    "sdk_count": 4,
     "languages": [
       "C/C++ (native)",
-      "Java"
+      "Java",
+      "Kotlin"
     ],
     "frameworks": [],
     "ui_graphics": [
       "Android Views (inferred)"
     ],
     "build_system": [
-      "Android Gradle Plugin 8.1.1",
       "Gradle (inferred)",
       "R8 / ProGuard (name obfuscation detected)"
     ],
@@ -65,7 +65,7 @@
       },
       {
         "name": "OkHttp",
-        "version": "3.12.11",
+        "version": null,
         "category": "networking",
         "confidence": "observed"
       },
@@ -73,12 +73,6 @@
         "name": "Room",
         "version": null,
         "category": "storage",
-        "confidence": "observed"
-      },
-      {
-        "name": "Jetpack Compose",
-        "version": null,
-        "category": "rendering",
         "confidence": "observed"
       }
     ],
@@ -118,35 +112,5 @@
       ]
     }
   },
-  "inferred": [
-    {
-      "kind": "analysis",
-      "method": "model_written_summary_of_detected_signals",
-      "note": "Written by a language model from the analysis; treat as unverified.",
-      "generated_at": "2026-06-10T18:26:14Z",
-      "headline": null,
-      "insights": [
-        {
-          "theme": "languages",
-          "title": "Java plus native C/C++ with R8 obfuscation",
-          "detail": "Uses Java and C/C++ runtimes; partial code recovery due to R8/ProGuard obfuscation on the binary."
-        },
-        {
-          "theme": "notable",
-          "title": "WebView with JavaScript bridge",
-          "detail": "Detects WebView, WebView JavaScript bridge, reflection, and process exec capabilities in the binary."
-        },
-        {
-          "theme": "sdks",
-          "title": "OkHttp networking and Room persistence",
-          "detail": "Third-party SDKs include OkHttp for networking and Room for local storage among the four observed SDKs."
-        },
-        {
-          "theme": "platform",
-          "title": "Foreground service and legacy min SDK",
-          "detail": "Targets SDK 34 but minimum SDK 21; declares FOREGROUND_SERVICE plus 4 services and 10 receivers."
-        }
-      ]
-    }
-  ]
+  "inferred": []
 }

@@ -13,12 +13,12 @@
 | Company | [Twitch Interactive, Inc.](../../../../companies/twitch-interactive-inc.md) |
 | Store id | `tv.twitch.android.app` |
 | Bundle / package id | `tv.twitch.android.app` |
-| Latest version | 13.0.0.2 (analysed 2026-06-19) |
-| Versions tracked | 1 |
-| SDKs in latest version | 5 |
-| Languages | C/C++ (native), Java |
+| Latest version | 13.0.0.3 (analysed 2026-12-07) |
+| Versions tracked | 2 |
+| SDKs in latest version | 4 |
+| Languages | C/C++ (native), Java, Kotlin |
 | UI | Android Views (inferred) |
-| Build | Android Gradle Plugin 8.1.1, Gradle (inferred), R8 / ProGuard (name obfuscation detected) |
+| Build | Gradle (inferred), R8 / ProGuard (name obfuscation detected) |
 | Minimum OS | API 21, targets API 34 |
 | Devices / ABIs | Android |
 | Capabilities | 2 |
@@ -30,8 +30,7 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/charts/apps/android/twitch-interactive-inc/twitch-dark.svg"><img alt="SDKs by category" src="../../../../assets/charts/apps/android/twitch-interactive-inc/twitch-light.svg"></picture>
 
 - **Crash and performance** (2): Sentry, Sentry (native)
-- **Networking** (1): OkHttp 3.12.11
-- **UI and rendering** (1): Jetpack Compose
+- **Networking** (1): OkHttp
 - **Storage** (1): Room
 
 <details>
@@ -45,7 +44,12 @@ Advertising ID, Foreground service
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
+| 13.0.0.3 | 2026-12-07 |  | 4 | +0 / −1 | Yes | No | [13.0.0.3.json](13.0.0.3.json) |
 | 13.0.0.2 | 2026-06-19 |  | 5 |  | Yes | No | [13.0.0.2.json](13.0.0.2.json) |
+
+### SDK changes between versions
+
+- 13.0.0.2 → 13.0.0.3: removed Jetpack Compose
 
 ---
 

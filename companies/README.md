@@ -2,7 +2,7 @@
 
 # Companies
 
-328 companies. Each name is the developer name on the store listing.
+330 companies. Each name is the developer name on the store listing.
 
 | | Company | Apps | iOS | Android | Versions | SDKs (distinct) |
 |---|---|---|---|---|---|---|
@@ -57,7 +57,7 @@
 | <img src="../assets/icons/android/com.einnovation.temu.png" width="20" height="20" alt="Temu icon"> <img src="../assets/icons/ios/1641486558.png" width="20" height="20" alt="Temu icon"> | [Temu](temu.md) | 2 | 1 | 1 | 3 | 50 |
 | <img src="../assets/icons/ios/1498607143.png" width="20" height="20" alt="Lemon8 icon"> <img src="../assets/icons/ios/835599320.png" width="20" height="20" alt="TikTok icon"> | [TikTok Ltd.](tiktok-ltd.md) | 2 | 2 | 0 | 3 | 153 |
 | <img src="../assets/icons/android/de.traderepublic.app.png" width="20" height="20" alt="Trade Republic icon"> <img src="../assets/icons/ios/1410703839.png" width="20" height="20" alt="Trade Republic icon"> | [Trade Republic Bank GmbH](trade-republic-bank-gmbh.md) | 2 | 1 | 1 | 2 | 104 |
-| <img src="../assets/icons/android/tv.twitch.android.app.png" width="20" height="20" alt="Twitch icon"> <img src="../assets/icons/ios/460177396.png" width="20" height="20" alt="Twitch icon"> | [Twitch Interactive, Inc.](twitch-interactive-inc.md) | 2 | 1 | 1 | 2 | 43 |
+| <img src="../assets/icons/android/tv.twitch.android.app.png" width="20" height="20" alt="Twitch icon"> <img src="../assets/icons/ios/460177396.png" width="20" height="20" alt="Twitch icon"> | [Twitch Interactive, Inc.](twitch-interactive-inc.md) | 2 | 1 | 1 | 3 | 42 |
 | <img src="../assets/icons/android/com.wayfair.wayfair.png" width="20" height="20" alt="Wayfair icon"> <img src="../assets/icons/android/com.wayfair.wayhome.png" width="20" height="20" alt="Wayfair Service Pro icon"> | [Wayfair, LLC](wayfair-llc.md) | 2 | 0 | 2 | 3 | 47 |
 | <img src="../assets/icons/ios/1386412985.png" width="20" height="20" alt="WhatsApp Business icon"> <img src="../assets/icons/ios/310633997.png" width="20" height="20" alt="WhatsApp Messenger icon"> | [WhatsApp Inc.](whatsapp-inc.md) | 2 | 2 | 0 | 10 | 7 |
 | <img src="../assets/icons/android/com.whatsapp.w4b.png" width="20" height="20" alt="WhatsApp Business icon"> <img src="../assets/icons/android/com.whatsapp.png" width="20" height="20" alt="WhatsApp Messenger icon"> | [WhatsApp LLC](whatsapp-llc.md) | 2 | 0 | 2 | 4 | 25 |
@@ -140,6 +140,7 @@
 | <img src="../assets/icons/ios/6810115234.png" width="20" height="20" alt="Cam Translate icon"> | [Fuzhou Tufei Technology Co., Ltd.](fuzhou-tufei-technology-co-ltd.md) | 1 | 1 | 0 | 1 | 45 |
 | <img src="../assets/icons/ios/1458351041.png" width="20" height="20" alt="Carte Vitale icon"> | [GIE SESAM Vitale](gie-sesam-vitale.md) | 1 | 1 | 0 | 2 | 23 |
 | <img src="../assets/icons/ios/1477376905.png" width="20" height="20" alt="GitHub icon"> | [GitHub](github.md) | 1 | 1 | 0 | 4 | 65 |
+| <img src="../assets/icons/ios/951812684.png" width="20" height="20" alt="Glovo icon"> | [Glovoapp 23 SL](glovoapp-23-sl.md) | 1 | 1 | 0 | 1 | 75 |
 | <img src="../assets/icons/android/com.airgoat.goat.png" width="20" height="20" alt="GOAT icon"> | [GOAT](goat.md) | 1 | 0 | 1 | 2 | 34 |
 | <img src="../assets/icons/android/com.main.gopuff.png" width="20" height="20" alt="Gopuff icon"> | [Gopuff](gopuff.md) | 1 | 0 | 1 | 1 | 51 |
 | <img src="../assets/icons/ios/1590142959.png" width="20" height="20" alt="France Identité icon"> | [Gouvernement Francais](gouvernement-francais.md) | 1 | 1 | 0 | 1 | 35 |
@@ -185,6 +186,7 @@
 | <img src="../assets/icons/ios/288429040.png" width="20" height="20" alt="LinkedIn icon"> | [LinkedIn Corporation](linkedin-corporation.md) | 1 | 1 | 0 | 1 | 18 |
 | <img src="../assets/icons/ios/6466177782.png" width="20" height="20" alt="LFDY icon"> | [Live Fast Die Young](live-fast-die-young.md) | 1 | 1 | 0 | 1 | 60 |
 | <img src="../assets/icons/ios/1158555867.png" width="20" height="20" alt="Replika icon"> | [Luka, Inc.](luka-inc.md) | 1 | 1 | 0 | 5 | 80 |
+| <img src="../assets/icons/ios/6758883667.png" width="20" height="20" alt="Setline icon"> | [Luke Meehan](luke-meehan.md) | 1 | 1 | 0 | 1 | 25 |
 | <img src="../assets/icons/ios/6812807809.png" width="20" height="20" alt="BeFitWay icon"> | [MARKETING AFFILIATES LTDA](marketing-affiliates-ltda.md) | 1 | 1 | 0 | 1 | 24 |
 | <img src="../assets/icons/android/com.marriott.mrt.png" width="20" height="20" alt="Marriott Bonvoy icon"> | [Marriott International](marriott-international.md) | 1 | 0 | 1 | 1 | 29 |
 | <img src="../assets/icons/ios/1571998974.png" width="20" height="20" alt="Mastodon icon"> | [Mastodon GmbH](mastodon-gmbh.md) | 1 | 1 | 0 | 2 | 14 |
