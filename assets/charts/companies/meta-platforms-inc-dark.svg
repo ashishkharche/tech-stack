@@ -21,15 +21,15 @@
 <rect x="163.2" y="120" width="203.4" height="14" rx="3" fill="#F1F6F3"/>
 <text x="374.6" y="130" font-size="13" fill="#A9B2BC">5</text>
 <text x="151.15999999999997" y="152" font-size="13" text-anchor="end" fill="#F1F6F3">Maps and location</text>
-<rect x="163.2" y="142" width="162.7" height="14" rx="3" fill="#F1F6F3"/>
-<text x="333.9" y="152" font-size="13" fill="#A9B2BC">4</text>
-<text x="151.15999999999997" y="174" font-size="13" text-anchor="end" fill="#F1F6F3">Storage</text>
+<rect x="163.2" y="142" width="203.4" height="14" rx="3" fill="#F1F6F3"/>
+<text x="374.6" y="152" font-size="13" fill="#A9B2BC">5</text>
+<text x="151.15999999999997" y="174" font-size="13" text-anchor="end" fill="#F1F6F3">Analytics</text>
 <rect x="163.2" y="164" width="162.7" height="14" rx="3" fill="#F1F6F3"/>
 <text x="333.9" y="174" font-size="13" fill="#A9B2BC">4</text>
-<text x="151.15999999999997" y="196" font-size="13" text-anchor="end" fill="#F1F6F3">Ads</text>
-<rect x="163.2" y="186" width="122.1" height="14" rx="3" fill="#F1F6F3"/>
-<text x="293.2" y="196" font-size="13" fill="#A9B2BC">3</text>
-<text x="151.15999999999997" y="218" font-size="13" text-anchor="end" fill="#F1F6F3">Analytics</text>
+<text x="151.15999999999997" y="196" font-size="13" text-anchor="end" fill="#F1F6F3">Storage</text>
+<rect x="163.2" y="186" width="162.7" height="14" rx="3" fill="#F1F6F3"/>
+<text x="333.9" y="196" font-size="13" fill="#A9B2BC">4</text>
+<text x="151.15999999999997" y="218" font-size="13" text-anchor="end" fill="#F1F6F3">Ads</text>
 <rect x="163.2" y="208" width="122.1" height="14" rx="3" fill="#F1F6F3"/>
 <text x="293.2" y="218" font-size="13" fill="#A9B2BC">3</text>
 <text x="151.15999999999997" y="240" font-size="13" text-anchor="end" fill="#F1F6F3">Logging and diagnostics</text>

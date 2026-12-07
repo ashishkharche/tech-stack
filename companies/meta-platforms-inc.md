@@ -4,10 +4,11 @@
 
 The company name is the developer name on the store listing.
 
-**6** apps (3 iOS, 3 Android) · **12** versions · **46** distinct SDKs across their latest versions
+**7** apps (4 iOS, 3 Android) · **13** versions · **46** distinct SDKs across their latest versions
 
 <table>
 <tr><td align="center" valign="top" width="16%"><a href="../apps/android/meta-platforms-inc/facebook/README.md"><img src="../assets/icons/android/com.facebook.katana.png" width="56" height="56" alt="Facebook icon"></a><br><a href="../apps/android/meta-platforms-inc/facebook/README.md"><sub><b>Facebook</b></sub></a><br><sub>Android · 2 SDKs</sub></td><td align="center" valign="top" width="16%"><a href="../apps/ios/meta-platforms-inc/facebook/README.md"><img src="../assets/icons/ios/284882215.png" width="56" height="56" alt="Facebook icon"></a><br><a href="../apps/ios/meta-platforms-inc/facebook/README.md"><sub><b>Facebook</b></sub></a><br><sub>iOS · 11 SDKs</sub></td><td align="center" valign="top" width="16%"><a href="../apps/ios/meta-platforms-inc/messenger/README.md"><img src="../assets/icons/ios/454638411.png" width="56" height="56" alt="Messenger icon"></a><br><a href="../apps/ios/meta-platforms-inc/messenger/README.md"><sub><b>Messenger</b></sub></a><br><sub>iOS · 1 SDKs</sub></td><td align="center" valign="top" width="16%"><a href="../apps/android/meta-platforms-inc/meta-ai/README.md"><img src="../assets/icons/android/com.facebook.stella.png" width="56" height="56" alt="Meta AI icon"></a><br><a href="../apps/android/meta-platforms-inc/meta-ai/README.md"><sub><b>Meta AI</b></sub></a><br><sub>Android · 32 SDKs</sub></td><td align="center" valign="top" width="16%"><a href="../apps/ios/meta-platforms-inc/meta-ai/README.md"><img src="../assets/icons/ios/1558240027.png" width="56" height="56" alt="Meta AI icon"></a><br><a href="../apps/ios/meta-platforms-inc/meta-ai/README.md"><sub><b>Meta AI</b></sub></a><br><sub>iOS · 6 SDKs</sub></td><td align="center" valign="top" width="16%"><a href="../apps/android/meta-platforms-inc/muse-from-meta/README.md"><img src="../assets/icons/android/com.facebook.aura.png" width="56" height="56" alt="Muse from Meta icon"></a><br><a href="../apps/android/meta-platforms-inc/muse-from-meta/README.md"><sub><b>Muse from Meta</b></sub></a><br><sub>Android · 23 SDKs</sub></td></tr>
+<tr><td align="center" valign="top" width="16%"><a href="../apps/ios/meta-platforms-inc/muse-from-meta/README.md"><img src="../assets/icons/ios/6760173601.png" width="56" height="56" alt="Muse from Meta icon"></a><br><a href="../apps/ios/meta-platforms-inc/muse-from-meta/README.md"><sub><b>Muse from Meta</b></sub></a><br><sub>iOS · 2 SDKs</sub></td></tr>
 </table>
 
 ## Apps
@@ -20,6 +21,7 @@ The company name is the developer name on the store listing.
 | <img src="../assets/icons/android/com.facebook.stella.png" width="20" height="20" alt="Meta AI icon"> | [Meta AI](../apps/android/meta-platforms-inc/meta-ai/README.md) | Android | 1 | 295.0.0.37.164 | 2026-10-24 | 32 | Yes |
 | <img src="../assets/icons/ios/1558240027.png" width="20" height="20" alt="Meta AI icon"> | [Meta AI](../apps/ios/meta-platforms-inc/meta-ai/README.md) | iOS | 5 | 297.0.0 | 2026-11-04 | 6 | Yes |
 | <img src="../assets/icons/android/com.facebook.aura.png" width="20" height="20" alt="Muse from Meta icon"> | [Muse from Meta](../apps/android/meta-platforms-inc/muse-from-meta/README.md) | Android | 1 | 14.0.0.4.149 | 2026-11-01 | 23 | Yes |
+| <img src="../assets/icons/ios/6760173601.png" width="20" height="20" alt="Muse from Meta icon"> | [Muse from Meta](../apps/ios/meta-platforms-inc/muse-from-meta/README.md) | iOS | 1 | 19.0.0 | 2026-12-07 | 2 | Yes |
 
 ## SDKs by category
 
@@ -31,26 +33,26 @@ Counted across the latest version of each app.
 
 | SDK | Apps |
 |---|---|
-| Facebook SDK | 3 of 6 |
-| Kotlin Coroutines | 3 of 6 |
-| libPhoneNumber | 3 of 6 |
-| Credential Manager | 2 of 6 |
-| DataStore | 2 of 6 |
-| ExoPlayer | 2 of 6 |
-| Firebase | 2 of 6 |
-| Firebase Messaging | 2 of 6 |
-| Flipper | 2 of 6 |
-| Fresco | 2 of 6 |
-| Google DataTransport | 2 of 6 |
-| Google Location | 2 of 6 |
-| Google Mobile Ads (AdMob) | 2 of 6 |
-| Google Play Billing | 2 of 6 |
-| Google Play services | 2 of 6 |
-| Google Sign-In / Auth | 2 of 6 |
-| Jetpack Compose | 2 of 6 |
-| Lottie | 2 of 6 |
-| Mapbox | 2 of 6 |
-| Material Components | 2 of 6 |
+| Facebook SDK | 4 of 7 |
+| Kotlin Coroutines | 3 of 7 |
+| libPhoneNumber | 3 of 7 |
+| Mapbox | 3 of 7 |
+| Credential Manager | 2 of 7 |
+| DataStore | 2 of 7 |
+| ExoPlayer | 2 of 7 |
+| Firebase | 2 of 7 |
+| Firebase Messaging | 2 of 7 |
+| Flipper | 2 of 7 |
+| Fresco | 2 of 7 |
+| Google DataTransport | 2 of 7 |
+| Google Location | 2 of 7 |
+| Google Mobile Ads (AdMob) | 2 of 7 |
+| Google Play Billing | 2 of 7 |
+| Google Play services | 2 of 7 |
+| Google Sign-In / Auth | 2 of 7 |
+| Jetpack Compose | 2 of 7 |
+| Lottie | 2 of 7 |
+| Material Components | 2 of 7 |
 
 ---
 

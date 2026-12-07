@@ -19,9 +19,9 @@
   "public_store_build": true,
   "dates": {
     "captured_at": "2026-12-02T23:28:04Z",
-    "store_first_seen_at": null,
-    "store_updated_at": null,
-    "exported_at": "2026-12-06T20:59:43Z"
+    "store_first_seen_at": "2026-12-07T00:00:12Z",
+    "store_updated_at": "2026-12-02T18:34:41Z",
+    "exported_at": "2026-12-07T04:55:55Z"
   },
   "source": {
     "kind": "static_binary_analysis",

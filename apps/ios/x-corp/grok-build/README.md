@@ -55,7 +55,7 @@ App Attest, Associated Domains (Universal Links), Background Audio, Keychain Sha
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
-| 1.21.1 | 2026-12-02 |  | 7 |  | Yes | Yes | [1.21.1.json](1.21.1.json) |
+| 1.21.1 | 2026-12-02 | 2026-12-02 | 7 |  | Yes | Yes | [1.21.1.json](1.21.1.json) |
 
 ---
 
