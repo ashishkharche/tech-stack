@@ -2,7 +2,7 @@
 
 # Companies
 
-332 companies. Each name is the developer name on the store listing.
+334 companies. Each name is the developer name on the store listing.
 
 | | Company | Apps | iOS | Android | Versions | SDKs (distinct) |
 |---|---|---|---|---|---|---|
@@ -215,6 +215,7 @@
 | <img src="../assets/icons/ios/6737783441.png" width="20" height="20" alt="(Not Boring) Camera icon"> | [Not Boring Software LLC](not-boring-software-llc.md) | 1 | 1 | 0 | 1 | 2 |
 | <img src="../assets/icons/ios/1232780281.png" width="20" height="20" alt="Notion icon"> | [Notion Labs, Incorporated](notion-labs-incorporated.md) | 1 | 1 | 0 | 2 | 38 |
 | <img src="../assets/icons/ios/784387995.png" width="20" height="20" alt="m.tix icon"> | [Nusantara Sejahtera Raya, PT](nusantara-sejahtera-raya-pt.md) | 1 | 1 | 0 | 1 | 26 |
+| <img src="../assets/icons/ios/484504034.png" width="20" height="20" alt="Odido icon"> | [Odido Netherlands B.V.](odido-netherlands-b-v.md) | 1 | 1 | 0 | 1 | 38 |
 | <img src="../assets/icons/android/com.trusted.pdfeditor.pdfreader.png" width="20" height="20" alt="PDF ProX icon"> | [Office Suite Pro](office-suite-pro.md) | 1 | 0 | 1 | 1 | 34 |
 | <img src="../assets/icons/ios/1605170923.png" width="20" height="20" alt="GoWish icon"> | [Onskeskyen ApS](onskeskyen-aps.md) | 1 | 1 | 0 | 1 | 45 |
 | <img src="../assets/icons/android/com.openai.chatgpt.png" width="20" height="20" alt="ChatGPT icon"> | [OpenAI](openai.md) | 1 | 0 | 1 | 1 | 36 |
@@ -296,6 +297,7 @@
 | <img src="../assets/icons/android/com.thehomedepot.png" width="20" height="20" alt="The Home Depot icon"> | [The Home Depot, Inc](the-home-depot-inc.md) | 1 | 0 | 1 | 1 | 48 |
 | <img src="../assets/icons/ios/284862083.png" width="20" height="20" alt="NYTimes icon"> | [The New York Times Company](the-new-york-times-company.md) | 1 | 1 | 0 | 1 | 30 |
 | <img src="../assets/icons/ios/500003565.png" width="20" height="20" alt="Ticketmaster－Buy, Sell Tickets icon"> | [Ticketmaster](ticketmaster.md) | 1 | 1 | 0 | 1 | 35 |
+| <img src="../assets/icons/ios/541042137.png" width="20" height="20" alt="TicketOne icon"> | [TicketOne S.p.A.](ticketone-s-p-a.md) | 1 | 1 | 0 | 1 | 48 |
 | <img src="../assets/icons/ios/524362642.png" width="20" height="20" alt="Trendyol icon"> | [trendyol.com](trendyol-com.md) | 1 | 1 | 0 | 1 | 299 |
 | <img src="../assets/icons/android/ctrip.english.png" width="20" height="20" alt="Trip.com icon"> | [Trip.com](trip-com.md) | 1 | 0 | 1 | 1 | 37 |
 | <img src="../assets/icons/ios/681752345.png" width="20" height="20" alt="Trip.com icon"> | [Trip.com Travel Singapore Pte. Ltd.](trip-com-travel-singapore-pte-ltd.md) | 1 | 1 | 0 | 1 | 71 |
@@ -335,7 +337,7 @@
 | <img src="../assets/icons/android/com.gowish.app.jpg" width="20" height="20" alt="GoWish icon"> | [Ønskeskyen ApS](nskeskyen-aps.md) | 1 | 0 | 1 | 2 | 30 |
 | <img src="../assets/icons/ios/6741471889.png" width="20" height="20" alt="Mawhiba icon"> | [موهبة](mawhiba.md) | 1 | 1 | 0 | 1 | 18 |
 | <img src="../assets/icons/ios/1476359069.png" width="20" height="20" alt="MynaApp (formerly Mynaportal) icon"> | [デジタル庁](go.md) | 1 | 1 | 0 | 2 | 180 |
-| <img src="../assets/icons/ios/1044283059.png" width="20" height="20" alt="Pinduoduo icon"> | [上海寻梦信息技术有限公司](shanghai-xunmeng-information-technology-co-ltd.md) | 1 | 1 | 0 | 7 | 71 |
+| <img src="../assets/icons/ios/1044283059.png" width="20" height="20" alt="Pinduoduo icon"> | [上海寻梦信息技术有限公司](shanghai-xunmeng-information-technology-co-ltd.md) | 1 | 1 | 0 | 8 | 71 |
 | <img src="../assets/icons/android/com.xingin.xhs.png" width="20" height="20" alt="rednote icon"> | [行吟信息科技(上海)有限公司](xingin-information-technology-shanghai-co-ltd.md) | 1 | 0 | 1 | 2 | 34 |
 | <img src="../assets/icons/ios/6462396737.png" width="20" height="20" alt="LH청약플러스 icon"> | [한국토지주택공사](lh.md) | 1 | 1 | 0 | 1 | 40 |
 

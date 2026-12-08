@@ -1,0 +1,347 @@
+{
+  "schema_version": "1.1",
+  "app": {
+    "name": "Odido",
+    "slug": "odido",
+    "platform": "ios",
+    "store": "app_store",
+    "store_id": "484504034",
+    "bundle_id": "nl.tmobile.mytmobile",
+    "active": false,
+    "company": {
+      "name": "Odido Netherlands B.V.",
+      "slug": "odido-netherlands-b-v",
+      "source": "store_listing_developer",
+      "unknown": false
+    }
+  },
+  "version": "9.11.0",
+  "public_store_build": true,
+  "dates": {
+    "captured_at": "2026-12-08T08:30:04Z",
+    "store_first_seen_at": null,
+    "store_updated_at": null,
+    "exported_at": "2026-12-08T08:57:22Z"
+  },
+  "source": {
+    "kind": "static_binary_analysis",
+    "artifact": "ipa",
+    "tool": "static-analyzer"
+  },
+  "confidence": {
+    "sdk_list_is_floor": true,
+    "binary_encrypted": true,
+    "packed": false,
+    "packers": [],
+    "stale": false
+  },
+  "stack": {
+    "sdk_count": 38,
+    "languages": [
+      "C/C++",
+      "Objective-C",
+      "Swift"
+    ],
+    "frameworks": [
+      "AdSupport (IDFA)",
+      "AVFoundation (audio/video)",
+      "AVKit",
+      "CallKit (VoIP)",
+      "Combine (reactive)",
+      "Contacts",
+      "Core Data",
+      "Core Image",
+      "Core Location",
+      "CryptoKit",
+      "Local Authentication (Face ID / Touch ID)",
+      "MapKit",
+      "MessageUI (mail / SMS compose)",
+      "MetricKit (diagnostics)",
+      "Network.framework",
+      "SiriKit (Intents)",
+      "StoreKit (in-app purchase)",
+      "SwiftUI",
+      "UIKit",
+      "User Notifications",
+      "Watch Connectivity"
+    ],
+    "ui_graphics": [
+      "Lottie (animations)",
+      "SwiftUI",
+      "UIKit"
+    ],
+    "build_system": [
+      "Swift Package Manager (SwiftPM)"
+    ],
+    "sdks": [
+      {
+        "name": "FirebaseCrashlytics",
+        "version": "10.29.0",
+        "category": "crash_perf",
+        "confidence": "observed"
+      },
+      {
+        "name": "Usercentrics",
+        "version": "1.0",
+        "category": "privacy_consent",
+        "confidence": "observed"
+      },
+      {
+        "name": "Alamofire",
+        "version": "4.9.1",
+        "category": "networking",
+        "confidence": "observed"
+      },
+      {
+        "name": "CocoaAsyncSocket",
+        "version": "7.6.5",
+        "category": "networking",
+        "confidence": "observed"
+      },
+      {
+        "name": "SAMKeychain",
+        "version": "1.5.3",
+        "category": "storage",
+        "confidence": "observed"
+      },
+      {
+        "name": "CodableKeychain",
+        "version": "1.0.0",
+        "category": "serialization",
+        "confidence": "observed"
+      },
+      {
+        "name": "SwiftyJSON",
+        "version": "5.0.2",
+        "category": "serialization",
+        "confidence": "observed"
+      },
+      {
+        "name": "FBLPromises",
+        "version": "2.4.1",
+        "category": "firebase",
+        "confidence": "observed"
+      },
+      {
+        "name": "Firebase",
+        "version": "10.29.0",
+        "category": "firebase",
+        "confidence": "observed"
+      },
+      {
+        "name": "FirebaseCore",
+        "version": "10.29.0",
+        "category": "firebase",
+        "confidence": "observed"
+      },
+      {
+        "name": "FirebaseCoreInternal",
+        "version": "10.29.0",
+        "category": "firebase",
+        "confidence": "observed"
+      },
+      {
+        "name": "FirebaseInstallations",
+        "version": "10.29.0",
+        "category": "firebase",
+        "confidence": "observed"
+      },
+      {
+        "name": "FirebasePerformance",
+        "version": "10.29.0",
+        "category": "firebase",
+        "confidence": "observed"
+      },
+      {
+        "name": "FirebaseRemoteConfig",
+        "version": "10.29.0",
+        "category": "firebase",
+        "confidence": "observed"
+      },
+      {
+        "name": "GoogleDataTransport",
+        "version": "9.4.1",
+        "category": "firebase",
+        "confidence": "observed"
+      },
+      {
+        "name": "GoogleUtilities",
+        "version": "7.13.3",
+        "category": "firebase",
+        "confidence": "observed"
+      },
+      {
+        "name": "nanopb",
+        "version": "2.30910.0",
+        "category": "firebase",
+        "confidence": "observed"
+      },
+      {
+        "name": "Promises",
+        "version": "2.4.1",
+        "category": "firebase",
+        "confidence": "observed"
+      },
+      {
+        "name": "Lottie",
+        "version": "4.3.3",
+        "category": "rendering",
+        "confidence": "observed"
+      },
+      {
+        "name": "SDWebImage",
+        "version": "5.21.7",
+        "category": "rendering",
+        "confidence": "observed"
+      },
+      {
+        "name": "SDWebImageSwiftUI",
+        "version": "2.2.7",
+        "category": "rendering",
+        "confidence": "observed"
+      },
+      {
+        "name": "SnapKit",
+        "version": "5.7.1",
+        "category": "rendering",
+        "confidence": "observed"
+      },
+      {
+        "name": "CocoaLumberjack",
+        "version": "3.9.1",
+        "category": "debugging",
+        "confidence": "observed"
+      },
+      {
+        "name": "Swinject",
+        "version": "2.8.4",
+        "category": "architecture",
+        "confidence": "observed"
+      },
+      {
+        "name": "ActiveLabel",
+        "version": "1.1.0",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "Atributika",
+        "version": "4.10.1",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "BlueConicClient",
+        "version": "5.2.1",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "CCryptoBoringSSL",
+        "version": null,
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "CCryptoBoringSSLShims",
+        "version": null,
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "CodeScanner",
+        "version": null,
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "Crypto",
+        "version": null,
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "CryptoBoringWrapper",
+        "version": null,
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "CryptoExtras",
+        "version": null,
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "CryptoSwift",
+        "version": null,
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "DeviceKit",
+        "version": "5.8.0",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "Eureka",
+        "version": "5.5.0",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "SelligentMobileSDK",
+        "version": "3.8.6",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "UsercentricsUI",
+        "version": null,
+        "category": "other",
+        "confidence": "observed"
+      }
+    ],
+    "platform": {
+      "min_os": "15.5",
+      "min_sdk": null,
+      "target_sdk": null,
+      "build_sdk": "iphoneos26.5",
+      "xcode": "26.6",
+      "device_families": [
+        "iPhone"
+      ],
+      "abis": [],
+      "localization_count": 3
+    },
+    "capabilities": [
+      "App Groups",
+      "Associated Domains (Universal Links)",
+      "Background Push",
+      "Keychain Sharing",
+      "Push Notifications (APNs)",
+      "SiriKit"
+    ],
+    "privacy": {
+      "declares_tracking": false,
+      "tracking_domain_count": 0,
+      "collected_data_types": [
+        "CoarseLocation",
+        "CrashData",
+        "OtherDataTypes",
+        "OtherDiagnosticData",
+        "ProductInteraction",
+        "UserID"
+      ],
+      "required_reason_apis": [
+        "DiskSpace",
+        "FileTimestamp",
+        "SystemBootTime",
+        "UserDefaults"
+      ],
+      "android_permissions": []
+    }
+  },
+  "inferred": []
+}

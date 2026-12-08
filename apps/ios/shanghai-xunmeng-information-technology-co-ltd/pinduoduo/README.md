@@ -13,8 +13,8 @@
 | Company | [上海寻梦信息技术有限公司](../../../../companies/shanghai-xunmeng-information-technology-co-ltd.md) |
 | Store id | `1044283059` |
 | Bundle / package id | `com.xunmeng.pinduoduo` |
-| Latest version | 8.34.0 (analysed 2026-11-30) |
-| Versions tracked | 7 |
+| Latest version | 8.35.0 (analysed 2026-12-08) |
+| Versions tracked | 8 |
 | SDKs in latest version | 71 |
 | Languages | C/C++, Metal (shaders), Objective-C, Swift |
 | UI | SwiftUI, UIKit |
@@ -30,13 +30,13 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/charts/apps/ios/shanghai-xunmeng-information-technology-co-ltd/pinduoduo-dark.svg"><img alt="SDKs by category" src="../../../../assets/charts/apps/ios/shanghai-xunmeng-information-technology-co-ltd/pinduoduo-light.svg"></picture>
 
-- **Other** (67): AlipaySDK, AlmightyContainer 8.33.1, AMFaceDetectBase 6.87.15, AMMobileKeychain, AMNavigation 8.34.5, AMSecurityPolicy 2.1.136, APPAvAlbum 2.0.268, effect, PDDAddressScene 8.34.3, PDDAvAlbum, PDDAVBaseKit 8.34.1, PDDAVFloatWindow 8.34.2, PDDAVGallery 8.34.2, PDDAVUtil, PDDBasePhotoBrowser 8.34.4, PDDBizUIKit 8.34.11, PDDBootScene 8.34.3, PDDChatScene 8.34.2, PDDComment 8.28.40, PDDCommentListScene 8.34.9, PDDCommentScene 8.34.6, PDDContentBrowserScene 8.33.1, PDDDynamicView 8.33.1, PDDEffectUIKit 6.14.75, PDDExpressScene 8.33.1, PDDFavorite 8.33.1, PDDFavoriteScene 8.33.7, PDDGoodsDetail 8.34.17, PDDGoodsDetailScene 8.34.15, PDDGoodsListing 8.33.3, PDDGoodsSku 9.1.1643, PDDHomeScene 8.34.6, PDDHybrid 5.78.87, PDDLego 8.34.2, PDDLive 8.33.3, PDDLivePublishScene 8.33.1, PDDLiveScene 8.34.3, PDDLiveTabScene 8.34.2, PDDLiveTabService 8.33.1, PDDMall 8.34.3, PDDMallScene 8.34.6, PDDMCEffect, PDDMediaPage 8.34.2, PDDMomentsScene 8.34.3, PDDMPEffectRender, pddOpus 8.30.0, PDDOrder 8.34.2, PDDOrderListScene 8.34.6, PDDPayBizUIKit 8.34.7, PDDPersonalScene 8.34.3, PDDSafeModeScene 8.33.2, PDDSearch 8.34.2, PDDSearchKit 8.34.2, PDDSearchScene 8.34.4, PDDShareImageTemplates 8.34.0, PDDShareSharePages 8.34.0, PDDShoppingCartScene 8.33.1, PDDShoppingCartService 8.33.1, PDDSocial 8.34.3, PDDUser 7.91.53, PDDVideoPageScene 8.34.2, PDDVideoPageService 8.34.1, PDDWeb 5.78.530, PTZImagePicker 8.34.2, renderEngine, SGQRCode, TronPlayerMetal 8.34.1
-- **Payments** (4): DuoduoWallet 2.18.161, PDDPaymentKit 8.34.7, PDDWalletPay 8.34.2, PDDWalletScene 8.33.2
+- **Other** (67): AlipaySDK, AlmightyContainer 8.33.1, AMFaceDetectBase 6.87.15, AMMobileKeychain, AMNavigation 8.35.2, AMSecurityPolicy 8.35.3, APPAvAlbum 2.0.268, effect, PDDAddressScene 8.34.3, PDDAvAlbum, PDDAVBaseKit 8.34.1, PDDAVFloatWindow 8.34.2, PDDAVGallery 8.35.1, PDDAVUtil, PDDBasePhotoBrowser 8.35.3, PDDBizUIKit 8.35.13, PDDBootScene 8.35.1, PDDChatScene 8.35.3, PDDComment 8.28.47, PDDCommentListScene 8.35.4, PDDCommentScene 8.35.7, PDDContentBrowserScene 8.33.1, PDDDynamicView 8.33.1, PDDEffectUIKit 6.14.75, PDDExpressScene 8.33.1, PDDFavorite 8.33.1, PDDFavoriteScene 8.35.2, PDDGoodsDetail 8.35.8, PDDGoodsDetailScene 8.35.7, PDDGoodsListing 8.33.3, PDDGoodsSku 9.1.1652, PDDHomeScene 8.35.1, PDDHybrid 5.78.88, PDDLego 8.35.2, PDDLive 8.33.3, PDDLivePublishScene 8.33.1, PDDLiveScene 8.35.2, PDDLiveTabScene 8.35.1, PDDLiveTabService 8.33.1, PDDMall 8.35.6, PDDMallScene 8.35.7, PDDMCEffect, PDDMediaPage 8.35.1, PDDMomentsScene 8.35.3, PDDMPEffectRender, pddOpus 8.30.0, PDDOrder 8.35.5, PDDOrderListScene 8.35.6, PDDPayBizUIKit 8.35.2, PDDPersonalScene 8.35.5, PDDSafeModeScene 8.33.2, PDDSearch 8.35.2, PDDSearchKit 8.35.2, PDDSearchScene 8.35.2, PDDShareImageTemplates 8.35.1, PDDShareSharePages 8.35.1, PDDShoppingCartScene 8.33.1, PDDShoppingCartService 8.33.1, PDDSocial 8.35.4, PDDUser 7.91.53, PDDVideoPageScene 8.35.1, PDDVideoPageService 8.34.1, PDDWeb 5.78.531, PTZImagePicker 8.35.1, renderEngine, SGQRCode, TronPlayerMetal 8.35.1
+- **Payments** (4): DuoduoWallet 2.18.165, PDDPaymentKit 8.35.5, PDDWalletPay 8.35.2, PDDWalletScene 8.35.2
 
 <details>
-<summary>Frameworks (33)</summary>
+<summary>Frameworks (34)</summary>
 
-ActivityKit (Live Activities), AdServices (Apple Search Ads attribution), AdSupport (IDFA), Authentication Services (Sign in with Apple / passkeys), AVFoundation (audio/video), AVKit, Background Tasks, CloudKit, Contacts, Core Bluetooth, Core Image, Core Location, Core ML, Core Motion, DeviceCheck / App Attest, EventKit (Calendar / Reminders), Local Authentication (Face ID / Touch ID), Media Player, MessageUI (mail / SMS compose), MetalKit, MetricKit (diagnostics), Network.framework, PassKit (Wallet / Apple Pay), Photos, PhotosUI, SiriKit (Intents), SpriteKit, StoreKit (in-app purchase), SwiftUI, UIKit, User Notifications, Watch Connectivity, WidgetKit (widgets)
+ActivityKit (Live Activities), AdServices (Apple Search Ads attribution), AdSupport (IDFA), App Intents, Authentication Services (Sign in with Apple / passkeys), AVFoundation (audio/video), AVKit, Background Tasks, CloudKit, Contacts, Core Bluetooth, Core Image, Core Location, Core ML, Core Motion, DeviceCheck / App Attest, EventKit (Calendar / Reminders), Local Authentication (Face ID / Touch ID), Media Player, MessageUI (mail / SMS compose), MetalKit, MetricKit (diagnostics), Network.framework, PassKit (Wallet / Apple Pay), Photos, PhotosUI, SiriKit (Intents), SpriteKit, StoreKit (in-app purchase), SwiftUI, UIKit, User Notifications, Watch Connectivity, WidgetKit (widgets)
 
 </details>
 
@@ -51,6 +51,7 @@ App Groups, Apple Pay, Associated Domains (Universal Links), Background App Refr
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
+| 8.35.0 | 2026-12-08 |  | 71 | +0 / −0 | Yes | Yes | [8.35.0.json](8.35.0.json) |
 | 8.34.0 | 2026-11-30 |  | 71 | +0 / −0 | Yes | Yes | [8.34.0.json](8.34.0.json) |
 | 8.33.0 | 2026-11-23 |  | 71 | +0 / −0 | Yes | Yes | [8.33.0.json](8.33.0.json) |
 | 8.32.0 | 2026-11-17 |  | 71 | +0 / −0 | Yes | Yes | [8.32.0.json](8.32.0.json) |
