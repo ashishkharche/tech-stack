@@ -2,7 +2,7 @@
 
 # Companies
 
-334 companies. Each name is the developer name on the store listing.
+335 companies. Each name is the developer name on the store listing.
 
 | | Company | Apps | iOS | Android | Versions | SDKs (distinct) |
 |---|---|---|---|---|---|---|
@@ -12,7 +12,7 @@
 | <img src="../assets/icons/android/com.facebook.katana.png" width="20" height="20" alt="Facebook icon"> <img src="../assets/icons/ios/284882215.png" width="20" height="20" alt="Facebook icon"> <img src="../assets/icons/ios/454638411.png" width="20" height="20" alt="Messenger icon"> <img src="../assets/icons/android/com.facebook.stella.png" width="20" height="20" alt="Meta AI icon"> <img src="../assets/icons/ios/1558240027.png" width="20" height="20" alt="Meta AI icon"> | [Meta Platforms, Inc.](meta-platforms-inc.md) | 7 | 4 | 3 | 13 | 46 |
 | <img src="../assets/icons/android/com.disney.disneyplus.png" width="20" height="20" alt="Disney+ icon"> <img src="../assets/icons/ios/1446075923.png" width="20" height="20" alt="Disney+ icon"> <img src="../assets/icons/android/com.espn.fantasy.lm.football.png" width="20" height="20" alt="ESPN Fantasy Sports icon"> <img src="../assets/icons/ios/317469184.png" width="20" height="20" alt="ESPN icon"> <img src="../assets/icons/android/com.hulu.plus.png" width="20" height="20" alt="Hulu icon"> | [Disney](disney.md) | 5 | 2 | 3 | 11 | 141 |
 | <img src="../assets/icons/ios/6738967378.png" width="20" height="20" alt="Edits icon"> <img src="../assets/icons/ios/389801252.png" width="20" height="20" alt="Instagram icon"> <img src="../assets/icons/ios/6756442328.png" width="20" height="20" alt="Instants icon"> <img src="../assets/icons/ios/6446901002.png" width="20" height="20" alt="Threads icon"> | [Instagram, Inc.](instagram-inc.md) | 4 | 4 | 0 | 5 | 17 |
-| <img src="../assets/icons/android/com.ubercab.png" width="20" height="20" alt="Uber icon"> <img src="../assets/icons/ios/368677368.png" width="20" height="20" alt="Uber icon"> <img src="../assets/icons/ios/1058959277.png" width="20" height="20" alt="Uber Eats icon"> <img src="../assets/icons/android/com.ubercab.eats.png" width="20" height="20" alt="Uber Eats icon"> | [Uber Technologies, Inc.](uber-technologies-inc.md) | 4 | 2 | 2 | 8 | 147 |
+| <img src="../assets/icons/android/com.ubercab.png" width="20" height="20" alt="Uber icon"> <img src="../assets/icons/ios/368677368.png" width="20" height="20" alt="Uber icon"> <img src="../assets/icons/ios/1058959277.png" width="20" height="20" alt="Uber Eats icon"> <img src="../assets/icons/android/com.ubercab.eats.png" width="20" height="20" alt="Uber Eats icon"> | [Uber Technologies, Inc.](uber-technologies-inc.md) | 4 | 2 | 2 | 9 | 147 |
 | <img src="../assets/icons/android/com.handmark.sportcaster.png" width="20" height="20" alt="CBS Sports icon"> <img src="../assets/icons/android/com.cbs.app.png" width="20" height="20" alt="Paramount+ icon"> <img src="../assets/icons/android/com.cbs.ott.png" width="20" height="20" alt="Paramount+ icon"> | [CBS Interactive, Inc.](cbs-interactive-inc.md) | 3 | 0 | 3 | 5 | 56 |
 | <img src="../assets/icons/android/me.lyft.android.png" width="20" height="20" alt="Lyft icon"> <img src="../assets/icons/ios/529379082.png" width="20" height="20" alt="Lyft icon"> <img src="../assets/icons/ios/6748404131.png" width="20" height="20" alt="TfL Santander Cycles icon"> | [Lyft, Inc.](lyft-inc.md) | 3 | 2 | 1 | 4 | 55 |
 | <img src="../assets/icons/android/com.netflix.mediaclient.png" width="20" height="20" alt="Netflix icon"> <img src="../assets/icons/ios/363590051.png" width="20" height="20" alt="Netflix icon"> <img src="../assets/icons/ios/6447582581.png" width="20" height="20" alt="Netflix Game Controller icon"> | [Netflix, Inc.](netflix-inc.md) | 3 | 2 | 1 | 3 | 129 |
@@ -178,6 +178,7 @@
 | <img src="../assets/icons/android/me.karmalab.talk.png" width="20" height="20" alt="KARMA Secure Messenger icon"> | [Karmalab Inc.](karmalab-inc.md) | 1 | 0 | 1 | 1 | 28 |
 | <img src="../assets/icons/ios/1484296272.png" width="20" height="20" alt="Knowunity icon"> | [Knowunity GmbH](knowunity-gmbh.md) | 1 | 1 | 0 | 2 | 60 |
 | <img src="../assets/icons/android/com.kohls.mcommerce.opal.png" width="20" height="20" alt="Kohl's icon"> | [Kohls](kohls.md) | 1 | 0 | 1 | 3 | 40 |
+| <img src="../assets/icons/ios/1253773772.png" width="20" height="20" alt="세븐일레븐 icon"> | [Korea Seven Co., Ltd.](korea-seven-co-ltd.md) | 1 | 1 | 0 | 1 | 30 |
 | <img src="../assets/icons/ios/6472232952.png" width="20" height="20" alt="Koupon icon"> | [Koupon Inc.](koupon-inc.md) | 1 | 1 | 0 | 1 | 38 |
 | <img src="../assets/icons/ios/6768240254.png" width="20" height="20" alt="FreeDrama icon"> | [Kuku Technologies Limited](kuku-technologies-limited.md) | 1 | 1 | 0 | 1 | 81 |
 | <img src="../assets/icons/ios/1589255019.png" width="20" height="20" alt="Mon espace santé icon"> | [l'Assurance Maladie](l-assurance-maladie.md) | 1 | 1 | 0 | 1 | 50 |
