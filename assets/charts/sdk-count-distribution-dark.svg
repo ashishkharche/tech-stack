@@ -7,9 +7,9 @@
 <rect x="70.53999999999999" y="8" width="12" height="12" rx="3" fill="#3DDC84"/>
 <text x="88.53999999999999" y="18" font-size="13" fill="#A9B2BC">Android</text>
 <line x1="10" y1="210.5" x2="810" y2="210.5" stroke="#262A2D"/>
-<rect x="44.1" y="140.4" width="46.0" height="69.6" rx="2" fill="#0091FF"/>
-<rect x="44.1" y="108.6" width="46.0" height="29.7" rx="2" fill="#3DDC84"/>
-<text x="67.1" y="102.6" font-size="12" text-anchor="middle" fill="#A9B2BC">115</text>
+<rect x="44.1" y="139.5" width="46.0" height="70.5" rx="2" fill="#0091FF"/>
+<rect x="44.1" y="107.8" width="46.0" height="29.7" rx="2" fill="#3DDC84"/>
+<text x="67.1" y="101.8" font-size="12" text-anchor="middle" fill="#A9B2BC">116</text>
 <text x="67.1" y="228.0" font-size="12" text-anchor="middle" fill="#F1F6F3">0–19</text>
 <rect x="158.4" y="152.7" width="46.0" height="57.3" rx="2" fill="#0091FF"/>
 <rect x="158.4" y="54.0" width="46.0" height="96.7" rx="2" fill="#3DDC84"/>
@@ -26,8 +26,8 @@
 <rect x="501.3" y="190.6" width="46.0" height="19.4" rx="2" fill="#0091FF"/>
 <text x="524.3" y="184.6" font-size="12" text-anchor="middle" fill="#A9B2BC">22</text>
 <text x="524.3" y="228.0" font-size="12" text-anchor="middle" fill="#F1F6F3">80–99</text>
-<rect x="615.6" y="198.5" width="46.0" height="11.5" rx="2" fill="#0091FF"/>
-<text x="638.6" y="192.5" font-size="12" text-anchor="middle" fill="#A9B2BC">13</text>
+<rect x="615.6" y="197.7" width="46.0" height="12.3" rx="2" fill="#0091FF"/>
+<text x="638.6" y="191.7" font-size="12" text-anchor="middle" fill="#A9B2BC">14</text>
 <text x="638.6" y="228.0" font-size="12" text-anchor="middle" fill="#F1F6F3">100–149</text>
 <rect x="729.9" y="202.1" width="46.0" height="7.9" rx="2" fill="#0091FF"/>
 <text x="752.9" y="196.1" font-size="12" text-anchor="middle" fill="#A9B2BC">9</text>

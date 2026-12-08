@@ -13,8 +13,8 @@
 | Company | [BENDING SPOONS OPERATIONS SPA](../../../../companies/bending-spoons-operations-spa.md) |
 | Store id | `1470373330` |
 | Bundle / package id | `com.bigwinepot.nwdn.international` |
-| Latest version | 2.10.229 (analysed 2026-12-01) |
-| Versions tracked | 5 |
+| Latest version | 2.10.231 (analysed 2026-12-08) |
+| Versions tracked | 6 |
 | SDKs in latest version | 87 |
 | Languages | C/C++, Metal (shaders), Objective-C, Swift |
 | UI | Lottie (animations), SwiftUI, UIKit |
@@ -61,6 +61,7 @@ App Attest, App Groups, Apple Pay, Associated Domains (Universal Links), Keychai
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
+| 2.10.231 | 2026-12-08 | 2026-12-07 | 87 | +0 / −0 | Yes | Yes | [2.10.231.json](2.10.231.json) |
 | 2.10.229 | 2026-12-01 | 2026-11-30 | 87 | +0 / −0 | Yes | Yes | [2.10.229.json](2.10.229.json) |
 | 2.10.228 | 2026-11-28 | 2026-11-26 | 87 | +0 / −0 | Yes | Yes | [2.10.228.json](2.10.228.json) |
 | 2.10.225 | 2026-11-16 | 2026-11-12 | 87 | +0 / −0 | Yes | Yes | [2.10.225.json](2.10.225.json) |

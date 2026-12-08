@@ -15,13 +15,13 @@
       "unknown": false
     }
   },
-  "version": "2.10.229",
+  "version": "2.10.231",
   "public_store_build": true,
   "dates": {
-    "captured_at": "2026-12-01T20:20:51Z",
-    "store_first_seen_at": "2026-11-30T12:00:05Z",
-    "store_updated_at": "2026-11-30T09:13:48Z",
-    "exported_at": "2026-12-04T21:11:22Z"
+    "captured_at": "2026-12-08T04:20:07Z",
+    "store_first_seen_at": "2026-12-07T12:00:08Z",
+    "store_updated_at": "2026-12-07T09:49:45Z",
+    "exported_at": "2026-12-08T04:51:38Z"
   },
   "source": {
     "kind": "static_binary_analysis",

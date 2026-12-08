@@ -4,16 +4,17 @@
 
 The company name is the developer name on the store listing.
 
-**1** apps (1 iOS, 0 Android) · **1** versions · **1** distinct SDKs across their latest versions
+**2** apps (2 iOS, 0 Android) · **2** versions · **3** distinct SDKs across their latest versions
 
 <table>
-<tr><td align="center" valign="top" width="16%"><a href="../apps/ios/apple/shazam/README.md"><img src="../assets/icons/ios/284993459.png" width="56" height="56" alt="Shazam icon"></a><br><a href="../apps/ios/apple/shazam/README.md"><sub><b>Shazam</b></sub></a><br><sub>iOS · 1 SDKs</sub></td></tr>
+<tr><td align="center" valign="top" width="16%"><a href="../apps/ios/apple/apple-developer/README.md"><img src="../assets/icons/ios/640199958.png" width="56" height="56" alt="Apple Developer icon"></a><br><a href="../apps/ios/apple/apple-developer/README.md"><sub><b>Apple Developer</b></sub></a><br><sub>iOS · 2 SDKs</sub></td><td align="center" valign="top" width="16%"><a href="../apps/ios/apple/shazam/README.md"><img src="../assets/icons/ios/284993459.png" width="56" height="56" alt="Shazam icon"></a><br><a href="../apps/ios/apple/shazam/README.md"><sub><b>Shazam</b></sub></a><br><sub>iOS · 1 SDKs</sub></td></tr>
 </table>
 
 ## Apps
 
 | | App | Platform | Versions | Latest | Analysed | SDKs | Tracked |
 |---|---|---|---|---|---|---|---|
+| <img src="../assets/icons/ios/640199958.png" width="20" height="20" alt="Apple Developer icon"> | [Apple Developer](../apps/ios/apple/apple-developer/README.md) | iOS | 1 | 11.1.2 | 2026-12-08 | 2 | No |
 | <img src="../assets/icons/ios/284993459.png" width="20" height="20" alt="Shazam icon"> | [Shazam: Find Music & Concerts](../apps/ios/apple/shazam/README.md) | iOS | 1 | 26.11.0 | 2026-06-19 | 1 | No |
 
 ## SDKs by category

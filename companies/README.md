@@ -2,7 +2,7 @@
 
 # Companies
 
-331 companies. Each name is the developer name on the store listing.
+332 companies. Each name is the developer name on the store listing.
 
 | | Company | Apps | iOS | Android | Versions | SDKs (distinct) |
 |---|---|---|---|---|---|---|
@@ -21,6 +21,7 @@
 | <img src="../assets/icons/android/com.clubhouse.app.png" width="20" height="20" alt="Clubhouse icon"> <img src="../assets/icons/ios/1503133294.png" width="20" height="20" alt="Clubhouse icon"> | [Alpha Exploration Co.](alpha-exploration-co.md) | 2 | 1 | 1 | 3 | 65 |
 | <img src="../assets/icons/android/com.amazon.mShop.android.shopping.png" width="20" height="20" alt="Amazon Shopping icon"> <img src="../assets/icons/android/com.amazon.avod.thirdpartyclient.png" width="20" height="20" alt="Prime Video icon"> | [Amazon Mobile LLC](amazon-mobile-llc.md) | 2 | 0 | 2 | 2 | 51 |
 | <img src="../assets/icons/ios/510855668.png" width="20" height="20" alt="Amazon Music icon"> <img src="../assets/icons/ios/545519333.png" width="20" height="20" alt="Amazon Prime Video icon"> | [AMZN Mobile LLC](amzn-mobile-llc.md) | 2 | 2 | 0 | 2 | 108 |
+| <img src="../assets/icons/ios/640199958.png" width="20" height="20" alt="Apple Developer icon"> <img src="../assets/icons/ios/284993459.png" width="20" height="20" alt="Shazam icon"> | [Apple](apple.md) | 2 | 2 | 0 | 2 | 3 |
 | <img src="../assets/icons/android/com.audible.application.png" width="20" height="20" alt="Audible icon"> <img src="../assets/icons/ios/379693831.png" width="20" height="20" alt="Audible icon"> | [Audible, Inc.](audible-inc.md) | 2 | 1 | 1 | 2 | 70 |
 | <img src="../assets/icons/android/xyz.blueskyweb.app.png" width="20" height="20" alt="Bluesky icon"> <img src="../assets/icons/ios/6444370199.png" width="20" height="20" alt="Bluesky Social icon"> | [Bluesky PBLLC](bluesky-pbllc.md) | 2 | 1 | 1 | 4 | 36 |
 | <img src="../assets/icons/ios/6740909540.png" width="20" height="20" alt="Manus icon"> <img src="../assets/icons/android/tech.butterfly.app.png" width="20" height="20" alt="Manus AI icon"> | [BUTTERFLY EFFECT PTE. LTD.](butterfly-effect-pte-ltd.md) | 2 | 1 | 1 | 3 | 90 |
@@ -76,7 +77,6 @@
 | <img src="../assets/icons/ios/6818339091.png" width="20" height="20" alt="Skins Projeto Grau 2 icon"> | [Anderson Mateus de Lima](anderson-mateus-de-lima.md) | 1 | 1 | 0 | 1 | 3 |
 | <img src="../assets/icons/ios/6473753684.png" width="20" height="20" alt="Claude by Anthropic icon"> | [Anthropic PBC](anthropic-pbc.md) | 1 | 1 | 0 | 4 | 43 |
 | <img src="../assets/icons/android/com.europark.mobilparkering.png" width="20" height="20" alt="APCOA FLOW icon"> | [APCOA GmbH](apcoa-gmbh.md) | 1 | 0 | 1 | 1 | 26 |
-| <img src="../assets/icons/ios/284993459.png" width="20" height="20" alt="Shazam icon"> | [Apple](apple.md) | 1 | 1 | 0 | 1 | 1 |
 | <img src="../assets/icons/android/co.astra_ai.app.twa.png" width="20" height="20" alt="Astra AI icon"> | [Astra AI](astra-ai.md) | 1 | 0 | 1 | 1 | 12 |
 | <img src="../assets/icons/ios/1070715498.png" width="20" height="20" alt="다이소몰 icon"> | [ASUNGDAISO, Co.,Ltd.](asungdaiso-co-ltd.md) | 1 | 1 | 0 | 1 | 18 |
 | <img src="../assets/icons/android/com.audiomack.png" width="20" height="20" alt="Audiomack icon"> | [Audiomack Music Apps](audiomack-music-apps.md) | 1 | 0 | 1 | 1 | 62 |
@@ -85,7 +85,7 @@
 | <img src="../assets/icons/ios/382201985.png" width="20" height="20" alt="百度-AI智能搜索 icon"> | [Beijing Baidu Netcom Science & Technology Co.,Ltd](beijing-baidu-netcom-science-technology-co-ltd.md) | 1 | 1 | 0 | 1 | 188 |
 | <img src="../assets/icons/ios/432274380.png" width="20" height="20" alt="知乎 icon"> | [Beijing Zhizhetianxia Technology Co., Ltd.](beijing-zhizhetianxia-technology-co-ltd.md) | 1 | 1 | 0 | 1 | 214 |
 | <img src="../assets/icons/android/ma.safe.bn.jpg" width="20" height="20" alt="Breaking News icon"> | [Beloud.com](beloud-com.md) | 1 | 0 | 1 | 2 | 28 |
-| <img src="../assets/icons/ios/1470373330.png" width="20" height="20" alt="Remini icon"> | [BENDING SPOONS OPERATIONS SPA](bending-spoons-operations-spa.md) | 1 | 1 | 0 | 5 | 87 |
+| <img src="../assets/icons/ios/1470373330.png" width="20" height="20" alt="Remini icon"> | [BENDING SPOONS OPERATIONS SPA](bending-spoons-operations-spa.md) | 1 | 1 | 0 | 6 | 87 |
 | <img src="../assets/icons/ios/1459645446.png" width="20" height="20" alt="BeReal icon"> | [BeReal](bereal.md) | 1 | 1 | 0 | 6 | 122 |
 | <img src="../assets/icons/ios/960335206.png" width="20" height="20" alt="Blinkit icon"> | [BLINK COMMERCE PRIVATE LIMITED](blink-commerce-private-limited.md) | 1 | 1 | 0 | 1 | 58 |
 | <img src="../assets/icons/ios/904894760.png" width="20" height="20" alt="bol icon"> | [bol.com](bol-com.md) | 1 | 1 | 0 | 1 | 69 |
@@ -138,6 +138,7 @@
 | <img src="../assets/icons/ios/742044692.png" width="20" height="20" alt="Flipkart icon"> | [Flipkart Internet Private Limited](flipkart-internet-private-limited.md) | 1 | 1 | 0 | 1 | 46 |
 | <img src="../assets/icons/ios/1643523286.png" width="20" height="20" alt="FNAC SPECTACLES icon"> | [Fnac](fnac.md) | 1 | 1 | 0 | 1 | 48 |
 | <img src="../assets/icons/ios/6810115234.png" width="20" height="20" alt="Cam Translate icon"> | [Fuzhou Tufei Technology Co., Ltd.](fuzhou-tufei-technology-co-ltd.md) | 1 | 1 | 0 | 1 | 45 |
+| <img src="../assets/icons/ios/1010631459.png" width="20" height="20" alt="Getcontact icon"> | [GETVERIFY LDA](getverify-lda.md) | 1 | 1 | 0 | 1 | 123 |
 | <img src="../assets/icons/ios/1458351041.png" width="20" height="20" alt="Carte Vitale icon"> | [GIE SESAM Vitale](gie-sesam-vitale.md) | 1 | 1 | 0 | 2 | 23 |
 | <img src="../assets/icons/ios/1477376905.png" width="20" height="20" alt="GitHub icon"> | [GitHub](github.md) | 1 | 1 | 0 | 4 | 65 |
 | <img src="../assets/icons/ios/951812684.png" width="20" height="20" alt="Glovo icon"> | [Glovoapp 23 SL](glovoapp-23-sl.md) | 1 | 1 | 0 | 1 | 75 |
