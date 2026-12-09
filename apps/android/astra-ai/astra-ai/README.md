@@ -13,8 +13,8 @@
 | Company | [Astra AI](../../../../companies/astra-ai.md) |
 | Store id | `co.astra_ai.app.twa` |
 | Bundle / package id | `co.astra_ai.app.twa` |
-| Latest version | 3.7.436 (analysed 2026-11-04) |
-| Versions tracked | 1 |
+| Latest version | 3.9.450 (analysed 2026-12-09) |
+| Versions tracked | 2 |
 | SDKs in latest version | 12 |
 | Languages | C/C++ (native), Java |
 | UI | Android Views (inferred) |
@@ -49,6 +49,7 @@ Advertising ID, Notifications
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
+| 3.9.450 | 2026-12-09 | 2026-11-07 | 12 | +0 / −0 | Yes | No | [3.9.450.json](3.9.450.json) |
 | 3.7.436 | 2026-11-04 | 2026-11-02 | 12 |  | Yes | No | [3.7.436.json](3.7.436.json) |
 
 ---

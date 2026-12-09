@@ -4,7 +4,7 @@
 
 The company name is the developer name on the store listing.
 
-**1** apps (0 iOS, 1 Android) · **1** versions · **12** distinct SDKs across their latest versions
+**1** apps (0 iOS, 1 Android) · **2** versions · **12** distinct SDKs across their latest versions
 
 <table>
 <tr><td align="center" valign="top" width="16%"><a href="../apps/android/astra-ai/astra-ai/README.md"><img src="../assets/icons/android/co.astra_ai.app.twa.png" width="56" height="56" alt="Astra AI icon"></a><br><a href="../apps/android/astra-ai/astra-ai/README.md"><sub><b>Astra AI</b></sub></a><br><sub>Android · 12 SDKs</sub></td></tr>
@@ -14,7 +14,7 @@ The company name is the developer name on the store listing.
 
 | | App | Platform | Versions | Latest | Analysed | SDKs | Tracked |
 |---|---|---|---|---|---|---|---|
-| <img src="../assets/icons/android/co.astra_ai.app.twa.png" width="20" height="20" alt="Astra AI icon"> | [Astra AI: Study & Exam Prep](../apps/android/astra-ai/astra-ai/README.md) | Android | 1 | 3.7.436 | 2026-11-04 | 12 | Yes |
+| <img src="../assets/icons/android/co.astra_ai.app.twa.png" width="20" height="20" alt="Astra AI icon"> | [Astra AI: Study & Exam Prep](../apps/android/astra-ai/astra-ai/README.md) | Android | 2 | 3.9.450 | 2026-12-09 | 12 | Yes |
 
 ## SDKs by category
 

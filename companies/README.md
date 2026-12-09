@@ -2,7 +2,7 @@
 
 # Companies
 
-335 companies. Each name is the developer name on the store listing.
+337 companies. Each name is the developer name on the store listing.
 
 | | Company | Apps | iOS | Android | Versions | SDKs (distinct) |
 |---|---|---|---|---|---|---|
@@ -30,7 +30,7 @@
 | <img src="../assets/icons/ios/329913454.png" width="20" height="20" alt="Crunchyroll icon"> <img src="../assets/icons/android/com.crunchyroll.manga.png" width="20" height="20" alt="Crunchyroll Manga icon"> | [Crunchyroll, LLC](crunchyroll-llc.md) | 2 | 1 | 1 | 2 | 57 |
 | <img src="../assets/icons/android/com.dealseekorg.dealseek.png" width="20" height="20" alt="DealSeek icon"> <img src="../assets/icons/ios/6745274862.png" width="20" height="20" alt="DealSeek icon"> | [DealSeek LLC](dealseek-llc.md) | 2 | 1 | 1 | 2 | 53 |
 | <img src="../assets/icons/android/com.deezer.analytics.png" width="20" height="20" alt="Deezer for Creators icon"> <img src="../assets/icons/android/deezer.android.app.png" width="20" height="20" alt="Deezer icon"> | [Deezer Music](deezer-music.md) | 2 | 0 | 2 | 2 | 28 |
-| <img src="../assets/icons/android/com.deliveroo.orderapp.png" width="20" height="20" alt="Deliveroo icon"> <img src="../assets/icons/ios/1001501844.png" width="20" height="20" alt="Deliveroo icon"> | [Deliveroo](deliveroo.md) | 2 | 1 | 1 | 6 | 141 |
+| <img src="../assets/icons/android/com.deliveroo.orderapp.png" width="20" height="20" alt="Deliveroo icon"> <img src="../assets/icons/ios/1001501844.png" width="20" height="20" alt="Deliveroo icon"> | [Deliveroo](deliveroo.md) | 2 | 1 | 1 | 7 | 146 |
 | <img src="../assets/icons/android/com.discord.png" width="20" height="20" alt="Discord icon"> <img src="../assets/icons/ios/985746746.png" width="20" height="20" alt="Discord icon"> | [Discord Inc.](discord-inc.md) | 2 | 1 | 1 | 4 | 39 |
 | <img src="../assets/icons/android/com.duolingo.png" width="20" height="20" alt="Duolingo icon"> <img src="../assets/icons/ios/570060128.png" width="20" height="20" alt="Duolingo icon"> | [Duolingo](duolingo.md) | 2 | 1 | 1 | 3 | 129 |
 | <img src="../assets/icons/android/duleaf.duapp.splash.png" width="20" height="20" alt="du icon"> <img src="../assets/icons/ios/521545878.png" width="20" height="20" alt="du icon"> | [EITC, du telecom UAE](eitc-du-telecom-uae.md) | 2 | 1 | 1 | 2 | 206 |
@@ -77,7 +77,7 @@
 | <img src="../assets/icons/ios/6818339091.png" width="20" height="20" alt="Skins Projeto Grau 2 icon"> | [Anderson Mateus de Lima](anderson-mateus-de-lima.md) | 1 | 1 | 0 | 1 | 3 |
 | <img src="../assets/icons/ios/6473753684.png" width="20" height="20" alt="Claude by Anthropic icon"> | [Anthropic PBC](anthropic-pbc.md) | 1 | 1 | 0 | 4 | 43 |
 | <img src="../assets/icons/android/com.europark.mobilparkering.png" width="20" height="20" alt="APCOA FLOW icon"> | [APCOA GmbH](apcoa-gmbh.md) | 1 | 0 | 1 | 1 | 26 |
-| <img src="../assets/icons/android/co.astra_ai.app.twa.png" width="20" height="20" alt="Astra AI icon"> | [Astra AI](astra-ai.md) | 1 | 0 | 1 | 1 | 12 |
+| <img src="../assets/icons/android/co.astra_ai.app.twa.png" width="20" height="20" alt="Astra AI icon"> | [Astra AI](astra-ai.md) | 1 | 0 | 1 | 2 | 12 |
 | <img src="../assets/icons/ios/1070715498.png" width="20" height="20" alt="다이소몰 icon"> | [ASUNGDAISO, Co.,Ltd.](asungdaiso-co-ltd.md) | 1 | 1 | 0 | 1 | 18 |
 | <img src="../assets/icons/android/com.audiomack.png" width="20" height="20" alt="Audiomack icon"> | [Audiomack Music Apps](audiomack-music-apps.md) | 1 | 0 | 1 | 1 | 62 |
 | <img src="../assets/icons/ios/380897313.png" width="20" height="20" alt="Australia Post icon"> | [Australia Post](australia-post.md) | 1 | 1 | 0 | 1 | 26 |
@@ -327,6 +327,7 @@
 | <img src="../assets/icons/ios/382535825.png" width="20" height="20" alt="알바몬 icon"> | [WORXPHERE LLC.](worxphere-llc.md) | 1 | 1 | 0 | 1 | 71 |
 | <img src="../assets/icons/android/cn.xender.png" width="20" height="20" alt="Xender icon"> | [Xender File Sharing Team](xender-file-sharing-team.md) | 1 | 0 | 1 | 1 | 22 |
 | <img src="../assets/icons/ios/741292507.png" width="20" height="20" alt="rednote icon"> | [Xingin](xingin.md) | 1 | 1 | 0 | 1 | 139 |
+| <img src="../assets/icons/ios/436731843.png" width="20" height="20" alt="NOL icon"> | [YANOLJA CO.,LTD](yanolja-co-ltd.md) | 1 | 1 | 0 | 1 | 57 |
 | <img src="../assets/icons/android/com.yelp.android.png" width="20" height="20" alt="Yelp icon"> | [Yelp, Inc](yelp-inc.md) | 1 | 0 | 1 | 2 | 34 |
 | <img src="../assets/icons/ios/373034841.png" width="20" height="20" alt="Yemeksepeti icon"> | [YEMEK SEPETI ELEKTRONIK ILETISIM PERAKENDE GIDA LOJISTIK ANONIM SIRKETI](yemek-sepeti-elektronik-iletisim-perakende-gida-lojistik-ano.md) | 1 | 1 | 0 | 1 | 130 |
 | <img src="../assets/icons/ios/1644664646.png" width="20" height="20" alt="A101 icon"> | [YENİ MAĞAZACILIK ANONİM ŞİRKETİ](yeni-magazacilik-anonim-sirketi.md) | 1 | 1 | 0 | 1 | 51 |
@@ -339,6 +340,7 @@
 | <img src="../assets/icons/ios/6741471889.png" width="20" height="20" alt="Mawhiba icon"> | [موهبة](mawhiba.md) | 1 | 1 | 0 | 1 | 18 |
 | <img src="../assets/icons/ios/1476359069.png" width="20" height="20" alt="MynaApp (formerly Mynaportal) icon"> | [デジタル庁](go.md) | 1 | 1 | 0 | 2 | 180 |
 | <img src="../assets/icons/ios/1044283059.png" width="20" height="20" alt="Pinduoduo icon"> | [上海寻梦信息技术有限公司](shanghai-xunmeng-information-technology-co-ltd.md) | 1 | 1 | 0 | 8 | 71 |
+| <img src="../assets/icons/ios/583700738.png" width="20" height="20" alt="中国移动（手机营业厅） icon"> | [中移在线](company-977ca1a6c7.md) | 1 | 1 | 0 | 1 | 125 |
 | <img src="../assets/icons/android/com.xingin.xhs.png" width="20" height="20" alt="rednote icon"> | [行吟信息科技(上海)有限公司](xingin-information-technology-shanghai-co-ltd.md) | 1 | 0 | 1 | 2 | 34 |
 | <img src="../assets/icons/ios/6462396737.png" width="20" height="20" alt="LH청약플러스 icon"> | [한국토지주택공사](lh.md) | 1 | 1 | 0 | 1 | 40 |
 

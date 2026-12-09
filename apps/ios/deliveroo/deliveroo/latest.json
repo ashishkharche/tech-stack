@@ -15,13 +15,13 @@
       "unknown": false
     }
   },
-  "version": "3.350.0",
+  "version": "3.351.0",
   "public_store_build": true,
   "dates": {
-    "captured_at": "2026-12-02T04:22:39Z",
+    "captured_at": "2026-12-09T04:22:31Z",
     "store_first_seen_at": null,
     "store_updated_at": null,
-    "exported_at": "2026-12-04T21:11:22Z"
+    "exported_at": "2026-12-09T04:56:45Z"
   },
   "source": {
     "kind": "static_binary_analysis",
@@ -36,7 +36,7 @@
     "stale": false
   },
   "stack": {
-    "sdk_count": 95,
+    "sdk_count": 100,
     "languages": [
       "C/C++",
       "Metal (shaders)",
@@ -403,6 +403,12 @@
         "confidence": "observed"
       },
       {
+        "name": "Fraud",
+        "version": null,
+        "category": "anti_fraud",
+        "confidence": "observed"
+      },
+      {
         "name": "RecaptchaEnterprise",
         "version": null,
         "category": "anti_fraud",
@@ -477,6 +483,18 @@
       {
         "name": "IconSet",
         "version": "1.0",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "IdentityService",
+        "version": null,
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "IdentityServiceCore",
+        "version": null,
         "category": "other",
         "confidence": "observed"
       },
@@ -613,6 +631,12 @@
         "confidence": "observed"
       },
       {
+        "name": "UnifiedBenefitsPrivate",
+        "version": null,
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
         "name": "UnifiedConsumerBrandedAssetsRoo",
         "version": null,
         "category": "other",
@@ -656,6 +680,12 @@
       },
       {
         "name": "UnifiedUGCSubmissionPrivate",
+        "version": null,
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "UniversalOTP",
         "version": null,
         "category": "other",
         "confidence": "observed"
