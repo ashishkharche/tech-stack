@@ -13,16 +13,16 @@
 | Company | [Gymshark Ltd](../../../../companies/gymshark-ltd.md) |
 | Store id | `1139155460` |
 | Bundle / package id | `com.gymshark.store` |
-| Latest version | 1.92.4 (analysed 2026-11-25) |
-| Versions tracked | 2 |
+| Latest version | 1.93.0 (analysed 2026-12-09) |
+| Versions tracked | 3 |
 | SDKs in latest version | 45 |
 | Languages | C/C++, Objective-C, Swift |
 | UI | Intercom UI, Lottie (animations), SwiftUI, UIKit |
 | Build | Swift Package Manager (SwiftPM) |
 | Minimum OS | iOS 16.0 (built with Xcode 27.1, SDK iphoneos27.1) |
 | Devices / ABIs | iPhone |
-| Localisations | 6 |
-| Capabilities | 6 |
+| Localisations | 7 |
+| Capabilities | 7 |
 | Declares tracking | No |
 | Tracked | No. Kept for history. |
 
@@ -30,7 +30,7 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/charts/apps/ios/gymshark-ltd/gymshark-dark.svg"><img alt="SDKs by category" src="../../../../assets/charts/apps/ios/gymshark-ltd/gymshark-light.svg"></picture>
 
-- **Other** (12): AppIconChangerUI, GSAddress, GSDesignSystem, GSDesignSystemShop, GSMerchandisingUI, GSOnboardingUI, GSWishlistButton, GSWishlistUI, Lokalise 1.0.2, MembershipLoyaltyPresentation, SearchFiltersUI, ShopComponents
+- **Other** (12): AppIconChangerUI, GSAddress, GSDesignSystem, GSMerchandisingUI, GSOnboardingUI, GSProductPageUI, GSWishlistButton, GSWishlistUI, Lokalise 1.0.2, MembershipLoyaltyPresentation, SearchFiltersUI, ShopComponents
 - **Firebase** (10): FBLPromises, Firebase, FirebaseCore, FirebaseCoreInternal, FirebaseInstallations, FirebaseRemoteConfig, GoogleDataTransport, GoogleUtilities, nanopb, Promises
 - **Analytics** (7): BrazeKit 12.1.0, BrazeLocation 12.1.0, FBSDKCoreKit, GoogleAppMeasurementIdentitySupport 12.19.2, mParticle, mParticle-Appboy, mParticle-AppsFlyer
 - **Crash and performance** (5): DatadogCore, DatadogCrashReporting, DatadogRUM, FirebaseCrashlytics, KSCrash
@@ -49,9 +49,9 @@ ActivityKit (Live Activities), AdServices (Apple Search Ads attribution), AdSupp
 </details>
 
 <details>
-<summary>Capabilities (6)</summary>
+<summary>Capabilities (7)</summary>
 
-App Groups, Apple Pay, Associated Domains (Universal Links), Background Push, Keychain Sharing, Push Notifications (APNs)
+App Groups, Apple Pay, Associated Domains (Universal Links), Background Location, Background Push, Keychain Sharing, Push Notifications (APNs)
 
 </details>
 
@@ -59,8 +59,13 @@ App Groups, Apple Pay, Associated Domains (Universal Links), Background Push, Ke
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
+| 1.93.0 | 2026-12-09 |  | 45 | +1 / −1 | Yes | Yes | [1.93.0.json](1.93.0.json) |
 | 1.92.4 | 2026-11-25 |  | 45 | +0 / −0 | Yes | Yes | [1.92.4.json](1.92.4.json) |
 | 1.92.3 | 2026-11-15 |  | 45 |  | Yes | Yes | [1.92.3.json](1.92.3.json) |
+
+### SDK changes between versions
+
+- 1.92.4 → 1.93.0: added GSProductPageUI; removed GSDesignSystemShop
 
 ---
 

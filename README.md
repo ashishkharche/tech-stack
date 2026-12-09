@@ -9,7 +9,7 @@
 <!-- ts:begin intro -->
 <p align="center">The SDKs, languages and frameworks in public App Store and Google Play builds, read from the binaries. One JSON file per app version.</p>
 
-<p align="center">469 apps · 703 versions · 339 companies · 6,212 SDKs</p>
+<p align="center">470 apps · 705 versions · 340 companies · 6,224 SDKs</p>
 
 <p align="center"><a href="#how-apps-are-built">Findings</a> · <a href="#explore-the-apps">Browse the apps</a> · <a href="docs/data-notes.md">About the data</a></p>
 
@@ -19,7 +19,7 @@
 <!-- ts:begin story -->
 ## How apps are built
 
-SwiftUI is in 270 of 279 iOS apps, and Jetpack Compose is in 147 of 190 Android apps. 124 apps also use a cross-platform runtime.
+SwiftUI is in 271 of 280 iOS apps, and Jetpack Compose is in 147 of 190 Android apps. 124 apps also use a cross-platform runtime.
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/charts/languages-dark.svg"><img alt="Languages and runtimes" src="assets/charts/languages-light.svg"></picture>
 
@@ -27,7 +27,7 @@ SwiftUI is in 270 of 279 iOS apps, and Jetpack Compose is in 147 of 190 Android 
 
 ## What most apps ship
 
-Firebase is in 317 of 469 apps. 78% of apps ship at least one analytics SDK.
+Firebase is in 317 of 470 apps. 79% of apps ship at least one analytics SDK.
 
 **Most used SDKs**
 
@@ -75,7 +75,7 @@ The median app ships 38 SDKs on iOS and 30 on Android. Whatnot (iOS) has the mos
 
 ## How apps change between versions
 
-125 of 234 updates changed the SDK list. Together they added 285 SDKs and removed 559.
+126 of 235 updates changed the SDK list. Together they added 286 SDKs and removed 560.
 
 **SDKs added and removed between versions**
 
@@ -107,7 +107,7 @@ The most common minimum is iOS 15 and Android API 29. The most common Android ta
 
 ## Who makes the apps
 
-Google and Google LLC share the most apps, with 21 each. 281 of 339 companies have one app each.
+Google and Google LLC share the most apps, with 21 each. 282 of 340 companies have one app each.
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/charts/top-companies-dark.svg"><img alt="Companies with the most apps" src="assets/charts/top-companies-light.svg"></picture>
 
@@ -129,14 +129,14 @@ Google and Google LLC share the most apps, with 21 each. 281 of 339 companies ha
 ### Recently analysed
 
 <table>
-<tr><td align="center" valign="top" width="16%"><a href="apps/android/goat/goat/README.md"><img src="assets/icons/android/com.airgoat.goat.png" width="56" height="56" alt="GOAT icon"></a><br><a href="apps/android/goat/goat/README.md"><sub><b>GOAT</b></sub></a><br><sub>Android · 2026-12-09</sub></td><td align="center" valign="top" width="16%"><a href="apps/ios/department-of-health-abu-dhabi/sahatna/README.md"><img src="assets/icons/ios/6472413092.png" width="56" height="56" alt="Sahatna icon"></a><br><a href="apps/ios/department-of-health-abu-dhabi/sahatna/README.md"><sub><b>Sahatna</b></sub></a><br><sub>iOS · 2026-12-09</sub></td><td align="center" valign="top" width="16%"><a href="apps/ios/google/google-meet/README.md"><img src="assets/icons/ios/1096918571.png" width="56" height="56" alt="Google Meet icon"></a><br><a href="apps/ios/google/google-meet/README.md"><sub><b>Google Meet</b></sub></a><br><sub>iOS · 2026-12-09</sub></td><td align="center" valign="top" width="16%"><a href="apps/android/american-airlines-inc/american-airlines/README.md"><img src="assets/icons/android/com.aa.android.png" width="56" height="56" alt="American Airlines icon"></a><br><a href="apps/android/american-airlines-inc/american-airlines/README.md"><sub><b>American Airlines</b></sub></a><br><sub>Android · 2026-12-09</sub></td><td align="center" valign="top" width="16%"><a href="apps/ios/topmuse-pte-ltd/muse/README.md"><img src="assets/icons/ios/6755101229.png" width="56" height="56" alt="Muse icon"></a><br><a href="apps/ios/topmuse-pte-ltd/muse/README.md"><sub><b>Muse</b></sub></a><br><sub>iOS · 2026-12-09</sub></td><td align="center" valign="top" width="16%"><a href="apps/ios/asungdaiso-co-ltd/app/README.md"><img src="assets/icons/ios/1070715498.png" width="56" height="56" alt="다이소몰 icon"></a><br><a href="apps/ios/asungdaiso-co-ltd/app/README.md"><sub><b>다이소몰</b></sub></a><br><sub>iOS · 2026-12-09</sub></td></tr>
-<tr><td align="center" valign="top" width="16%"><a href="apps/android/astra-ai/astra-ai/README.md"><img src="assets/icons/android/co.astra_ai.app.twa.png" width="56" height="56" alt="Astra AI icon"></a><br><a href="apps/android/astra-ai/astra-ai/README.md"><sub><b>Astra AI</b></sub></a><br><sub>Android · 2026-12-09</sub></td><td align="center" valign="top" width="16%"><a href="apps/ios/company-977ca1a6c7/app/README.md"><img src="assets/icons/ios/583700738.png" width="56" height="56" alt="中国移动（手机营业厅） icon"></a><br><a href="apps/ios/company-977ca1a6c7/app/README.md"><sub><b>中国移动（手机营业厅）</b></sub></a><br><sub>iOS · 2026-12-09</sub></td><td align="center" valign="top" width="16%"><a href="apps/ios/yanolja-co-ltd/nol/README.md"><img src="assets/icons/ios/436731843.png" width="56" height="56" alt="NOL icon"></a><br><a href="apps/ios/yanolja-co-ltd/nol/README.md"><sub><b>NOL</b></sub></a><br><sub>iOS · 2026-12-09</sub></td><td align="center" valign="top" width="16%"><a href="apps/ios/deliveroo/deliveroo/README.md"><img src="assets/icons/ios/1001501844.png" width="56" height="56" alt="Deliveroo icon"></a><br><a href="apps/ios/deliveroo/deliveroo/README.md"><sub><b>Deliveroo</b></sub></a><br><sub>iOS · 2026-12-09</sub></td><td align="center" valign="top" width="16%"><a href="apps/ios/korea-seven-co-ltd/app/README.md"><img src="assets/icons/ios/1253773772.png" width="56" height="56" alt="세븐일레븐 icon"></a><br><a href="apps/ios/korea-seven-co-ltd/app/README.md"><sub><b>세븐일레븐</b></sub></a><br><sub>iOS · 2026-12-08</sub></td><td align="center" valign="top" width="16%"><a href="apps/ios/uber-technologies-inc/uber-eats/README.md"><img src="assets/icons/ios/1058959277.png" width="56" height="56" alt="Uber Eats icon"></a><br><a href="apps/ios/uber-technologies-inc/uber-eats/README.md"><sub><b>Uber Eats</b></sub></a><br><sub>iOS · 2026-12-08</sub></td></tr>
+<tr><td align="center" valign="top" width="16%"><a href="apps/ios/liangjie-information-technology-chengmai-co-ltd/fotee-cam/README.md"><img src="assets/icons/ios/6746353945.png" width="56" height="56" alt="Fotee Cam icon"></a><br><a href="apps/ios/liangjie-information-technology-chengmai-co-ltd/fotee-cam/README.md"><sub><b>Fotee Cam</b></sub></a><br><sub>iOS · 2026-12-09</sub></td><td align="center" valign="top" width="16%"><a href="apps/ios/gymshark-ltd/gymshark/README.md"><img src="assets/icons/ios/1139155460.png" width="56" height="56" alt="Gymshark icon"></a><br><a href="apps/ios/gymshark-ltd/gymshark/README.md"><sub><b>Gymshark</b></sub></a><br><sub>iOS · 2026-12-09</sub></td><td align="center" valign="top" width="16%"><a href="apps/android/goat/goat/README.md"><img src="assets/icons/android/com.airgoat.goat.png" width="56" height="56" alt="GOAT icon"></a><br><a href="apps/android/goat/goat/README.md"><sub><b>GOAT</b></sub></a><br><sub>Android · 2026-12-09</sub></td><td align="center" valign="top" width="16%"><a href="apps/ios/department-of-health-abu-dhabi/sahatna/README.md"><img src="assets/icons/ios/6472413092.png" width="56" height="56" alt="Sahatna icon"></a><br><a href="apps/ios/department-of-health-abu-dhabi/sahatna/README.md"><sub><b>Sahatna</b></sub></a><br><sub>iOS · 2026-12-09</sub></td><td align="center" valign="top" width="16%"><a href="apps/ios/google/google-meet/README.md"><img src="assets/icons/ios/1096918571.png" width="56" height="56" alt="Google Meet icon"></a><br><a href="apps/ios/google/google-meet/README.md"><sub><b>Google Meet</b></sub></a><br><sub>iOS · 2026-12-09</sub></td><td align="center" valign="top" width="16%"><a href="apps/android/american-airlines-inc/american-airlines/README.md"><img src="assets/icons/android/com.aa.android.png" width="56" height="56" alt="American Airlines icon"></a><br><a href="apps/android/american-airlines-inc/american-airlines/README.md"><sub><b>American Airlines</b></sub></a><br><sub>Android · 2026-12-09</sub></td></tr>
+<tr><td align="center" valign="top" width="16%"><a href="apps/ios/topmuse-pte-ltd/muse/README.md"><img src="assets/icons/ios/6755101229.png" width="56" height="56" alt="Muse icon"></a><br><a href="apps/ios/topmuse-pte-ltd/muse/README.md"><sub><b>Muse</b></sub></a><br><sub>iOS · 2026-12-09</sub></td><td align="center" valign="top" width="16%"><a href="apps/ios/asungdaiso-co-ltd/app/README.md"><img src="assets/icons/ios/1070715498.png" width="56" height="56" alt="다이소몰 icon"></a><br><a href="apps/ios/asungdaiso-co-ltd/app/README.md"><sub><b>다이소몰</b></sub></a><br><sub>iOS · 2026-12-09</sub></td><td align="center" valign="top" width="16%"><a href="apps/android/astra-ai/astra-ai/README.md"><img src="assets/icons/android/co.astra_ai.app.twa.png" width="56" height="56" alt="Astra AI icon"></a><br><a href="apps/android/astra-ai/astra-ai/README.md"><sub><b>Astra AI</b></sub></a><br><sub>Android · 2026-12-09</sub></td><td align="center" valign="top" width="16%"><a href="apps/ios/company-977ca1a6c7/app/README.md"><img src="assets/icons/ios/583700738.png" width="56" height="56" alt="中国移动（手机营业厅） icon"></a><br><a href="apps/ios/company-977ca1a6c7/app/README.md"><sub><b>中国移动（手机营业厅）</b></sub></a><br><sub>iOS · 2026-12-09</sub></td><td align="center" valign="top" width="16%"><a href="apps/ios/yanolja-co-ltd/nol/README.md"><img src="assets/icons/ios/436731843.png" width="56" height="56" alt="NOL icon"></a><br><a href="apps/ios/yanolja-co-ltd/nol/README.md"><sub><b>NOL</b></sub></a><br><sub>iOS · 2026-12-09</sub></td><td align="center" valign="top" width="16%"><a href="apps/ios/deliveroo/deliveroo/README.md"><img src="assets/icons/ios/1001501844.png" width="56" height="56" alt="Deliveroo icon"></a><br><a href="apps/ios/deliveroo/deliveroo/README.md"><sub><b>Deliveroo</b></sub></a><br><sub>iOS · 2026-12-09</sub></td></tr>
 </table>
 
 ### All apps
 
 <details>
-<summary>iOS (279 apps)</summary>
+<summary>iOS (280 apps)</summary>
 
 | | App | Company | Latest | SDKs |
 |---|---|---|---|---|
@@ -210,6 +210,7 @@ Google and Google LLC share the most apps, with 21 each. 281 of 339 companies ha
 | <img src="assets/icons/ios/742044692.png" width="20" height="20" alt="Flipkart icon"> | [Flipkart - Online Shopping App](apps/ios/flipkart-internet-private-limited/flipkart/README.md) | [Flipkart Internet Private Limited](companies/flipkart-internet-private-limited.md) | 11.36.2 | 46 |
 | <img src="assets/icons/ios/1643523286.png" width="20" height="20" alt="FNAC SPECTACLES icon"> | [FNAC SPECTACLES](apps/ios/fnac/fnac-spectacles/README.md) | [Fnac](companies/fnac.md) | 6.19.0 | 48 |
 | <img src="assets/icons/ios/6818197538.png" width="20" height="20" alt="foo icon"> | [foo - location sharing](apps/ios/shota-takeda/foo/README.md) | [shota takeda](companies/shota-takeda.md) | 1.0.7 | 69 |
+| <img src="assets/icons/ios/6746353945.png" width="20" height="20" alt="Fotee Cam icon"> | [Fotee Cam](apps/ios/liangjie-information-technology-chengmai-co-ltd/fotee-cam/README.md) | [Liangjie Information Technology (Chengmai) Co., Ltd.](companies/liangjie-information-technology-chengmai-co-ltd.md) | 5.23.5 | 46 |
 | <img src="assets/icons/ios/1590142959.png" width="20" height="20" alt="France Identité icon"> | [France Identité](apps/ios/gouvernement-francais/france-identit/README.md) | [Gouvernement Francais](companies/gouvernement-francais.md) | 1.3.4433 | 35 |
 | <img src="assets/icons/ios/6768240254.png" width="20" height="20" alt="FreeDrama icon"> | [FreeDrama: Watch Short Stories](apps/ios/kuku-technologies-limited/freedrama/README.md) | [Kuku Technologies Limited](companies/kuku-technologies-limited.md) | 3.8.7 | 81 |
 | <img src="assets/icons/ios/6753807741.png" width="20" height="20" alt="frenzy icon"> | [frenzy - friends only](apps/ios/fire-apps-ltd/frenzy/README.md) | [Fire Apps Ltd](companies/fire-apps-ltd.md) | 1.111.0 | 18 |
@@ -242,7 +243,7 @@ Google and Google LLC share the most apps, with 21 each. 281 of 339 companies ha
 | <img src="assets/icons/ios/6767085653.png" width="20" height="20" alt="Grok Build icon"> | [Grok Build](apps/ios/x-corp/grok-build/README.md) | [X Corp.](companies/x-corp.md) | 1.21.1 | 7 |
 | <img src="assets/icons/ios/6804636341.png" width="20" height="20" alt="Grok for Intune icon"> | [Grok for Intune](apps/ios/x-corp/grok-for-intune/README.md) | [X Corp.](companies/x-corp.md) | 1.4.61 | 46 |
 | <img src="assets/icons/ios/392796698.png" width="20" height="20" alt="GroupMe icon"> | [GroupMe](apps/ios/skype-communications-s-a-r-l/groupme/README.md) | [Skype Communications S.a.r.l](companies/skype-communications-s-a-r-l.md) | 15.76.3 | 76 |
-| <img src="assets/icons/ios/1139155460.png" width="20" height="20" alt="Gymshark icon"> | [Gymshark: Shop Black Friday](apps/ios/gymshark-ltd/gymshark/README.md) | [Gymshark Ltd](companies/gymshark-ltd.md) | 1.92.4 | 45 |
+| <img src="assets/icons/ios/1139155460.png" width="20" height="20" alt="Gymshark icon"> | [Gymshark: Shop Black Friday](apps/ios/gymshark-ltd/gymshark/README.md) | [Gymshark Ltd](companies/gymshark-ltd.md) | 1.93.0 | 45 |
 | <img src="assets/icons/ios/1666653815.png" width="20" height="20" alt="HBO Max icon"> | [HBO Max: Stream Movies & TV](apps/ios/warnermedia-global-digital-services-llc/hbo-max/README.md) | [WarnerMedia Global Digital Services, LLC](companies/warnermedia-global-digital-services-llc.md) | 7.4.0 | 107 |
 | <img src="assets/icons/ios/481035064.png" width="20" height="20" alt="Hepsiburada icon"> | [Hepsiburada: Online Shopping](apps/ios/hepsiburada/hepsiburada/README.md) | [Hepsiburada](companies/hepsiburada.md) | 5.104.0 | 286 |
 | <img src="assets/icons/ios/6477774492.png" width="20" height="20" alt="Hudhud icon"> | [Hudhud: Accurate KSA Maps](apps/ios/hudhud-information-technology-company/hudhud/README.md) | [Hudhud Information Technology Company](companies/hudhud-information-technology-company.md) | 26.45.3 | 38 |
