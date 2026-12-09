@@ -2,11 +2,11 @@
 
 # Companies
 
-338 companies. Each name is the developer name on the store listing.
+339 companies. Each name is the developer name on the store listing.
 
 | | Company | Apps | iOS | Android | Versions | SDKs (distinct) |
 |---|---|---|---|---|---|---|
-| <img src="../assets/icons/ios/6737527615.png" width="20" height="20" alt="Gemini Notebook icon"> <img src="../assets/icons/ios/422689480.png" width="20" height="20" alt="Gmail icon"> <img src="../assets/icons/ios/284815942.png" width="20" height="20" alt="Google icon"> <img src="../assets/icons/ios/388497605.png" width="20" height="20" alt="Google Authenticator icon"> <img src="../assets/icons/ios/909319292.png" width="20" height="20" alt="Google Calendar icon"> | [Google](google.md) | 21 | 21 | 0 | 33 | 85 |
+| <img src="../assets/icons/ios/6737527615.png" width="20" height="20" alt="Gemini Notebook icon"> <img src="../assets/icons/ios/422689480.png" width="20" height="20" alt="Gmail icon"> <img src="../assets/icons/ios/284815942.png" width="20" height="20" alt="Google icon"> <img src="../assets/icons/ios/388497605.png" width="20" height="20" alt="Google Authenticator icon"> <img src="../assets/icons/ios/909319292.png" width="20" height="20" alt="Google Calendar icon"> | [Google](google.md) | 21 | 21 | 0 | 34 | 85 |
 | <img src="../assets/icons/android/com.google.android.gm.png" width="20" height="20" alt="Gmail icon"> <img src="../assets/icons/android/com.google.android.googlequicksearchbox.png" width="20" height="20" alt="Google icon"> <img src="../assets/icons/android/com.google.android.calendar.png" width="20" height="20" alt="Google Calendar icon"> <img src="../assets/icons/android/com.google.android.apps.dynamite.png" width="20" height="20" alt="Google Chat icon"> <img src="../assets/icons/android/com.android.chrome.png" width="20" height="20" alt="Google Chrome icon"> | [Google LLC](google-llc.md) | 21 | 0 | 21 | 30 | 46 |
 | <img src="../assets/icons/android/com.azure.authenticator.png" width="20" height="20" alt="Microsoft Authenticator icon"> <img src="../assets/icons/ios/983156458.png" width="20" height="20" alt="Microsoft Authenticator icon"> <img src="../assets/icons/ios/345323231.png" width="20" height="20" alt="Microsoft Bing Search icon"> <img src="../assets/icons/android/com.microsoft.bingwebmastertools.twa.png" width="20" height="20" alt="Microsoft Bing Webmaster Tools icon"> <img src="../assets/icons/ios/541164041.png" width="20" height="20" alt="Microsoft Copilot icon"> | [Microsoft Corporation](microsoft-corporation.md) | 20 | 8 | 12 | 36 | 253 |
 | <img src="../assets/icons/android/com.facebook.katana.png" width="20" height="20" alt="Facebook icon"> <img src="../assets/icons/ios/284882215.png" width="20" height="20" alt="Facebook icon"> <img src="../assets/icons/ios/454638411.png" width="20" height="20" alt="Messenger icon"> <img src="../assets/icons/android/com.facebook.stella.png" width="20" height="20" alt="Meta AI icon"> <img src="../assets/icons/ios/1558240027.png" width="20" height="20" alt="Meta AI icon"> | [Meta Platforms, Inc.](meta-platforms-inc.md) | 7 | 4 | 3 | 13 | 46 |
@@ -110,6 +110,7 @@
 | <img src="../assets/icons/ios/1422471180.png" width="20" height="20" alt="Dazz Cam icon"> | [DAZZ PTE. LTD.](dazz-pte-ltd.md) | 1 | 1 | 0 | 2 | 19 |
 | <img src="../assets/icons/ios/1510944943.png" width="20" height="20" alt="Cleanup icon"> | [DEEP FLOW SOFTWARE SERVICES](deep-flow-software-services.md) | 1 | 1 | 0 | 1 | 42 |
 | <img src="../assets/icons/android/com.deepseek.chat.png" width="20" height="20" alt="DeepSeek icon"> | [DeepSeek](deepseek.md) | 1 | 0 | 1 | 1 | 11 |
+| <img src="../assets/icons/ios/6472413092.png" width="20" height="20" alt="Sahatna icon"> | [Department of Health Abu Dhabi](department-of-health-abu-dhabi.md) | 1 | 1 | 0 | 1 | 27 |
 | <img src="../assets/icons/ios/518684914.png" width="20" height="20" alt="Depop icon"> | [Depop Ltd](depop-ltd.md) | 1 | 1 | 0 | 1 | 344 |
 | <img src="../assets/icons/android/com.devrok.shieldify.png" width="20" height="20" alt="Shieldify icon"> | [DevRok](devrok.md) | 1 | 0 | 1 | 1 | 17 |
 | <img src="../assets/icons/ios/1290874013.png" width="20" height="20" alt="Chrono-Course icon"> | [Dilltree Inc](dilltree-inc.md) | 1 | 1 | 0 | 1 | 10 |
@@ -142,7 +143,7 @@
 | <img src="../assets/icons/ios/1458351041.png" width="20" height="20" alt="Carte Vitale icon"> | [GIE SESAM Vitale](gie-sesam-vitale.md) | 1 | 1 | 0 | 2 | 23 |
 | <img src="../assets/icons/ios/1477376905.png" width="20" height="20" alt="GitHub icon"> | [GitHub](github.md) | 1 | 1 | 0 | 4 | 65 |
 | <img src="../assets/icons/ios/951812684.png" width="20" height="20" alt="Glovo icon"> | [Glovoapp 23 SL](glovoapp-23-sl.md) | 1 | 1 | 0 | 1 | 75 |
-| <img src="../assets/icons/android/com.airgoat.goat.png" width="20" height="20" alt="GOAT icon"> | [GOAT](goat.md) | 1 | 0 | 1 | 2 | 34 |
+| <img src="../assets/icons/android/com.airgoat.goat.png" width="20" height="20" alt="GOAT icon"> | [GOAT](goat.md) | 1 | 0 | 1 | 3 | 26 |
 | <img src="../assets/icons/android/com.main.gopuff.png" width="20" height="20" alt="Gopuff icon"> | [Gopuff](gopuff.md) | 1 | 0 | 1 | 1 | 51 |
 | <img src="../assets/icons/ios/1590142959.png" width="20" height="20" alt="France Identité icon"> | [Gouvernement Francais](gouvernement-francais.md) | 1 | 1 | 0 | 1 | 35 |
 | <img src="../assets/icons/android/com.grabtaxi.passenger.png" width="20" height="20" alt="Grab icon"> | [Grab Holdings](grab-holdings.md) | 1 | 0 | 1 | 2 | 47 |

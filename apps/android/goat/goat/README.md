@@ -13,11 +13,11 @@
 | Company | [GOAT](../../../../companies/goat.md) |
 | Store id | `com.airgoat.goat` |
 | Bundle / package id | `com.airgoat.goat` |
-| Latest version | 2.14.2 (analysed 2026-11-05) |
-| Versions tracked | 2 |
-| SDKs in latest version | 34 |
+| Latest version | 2.15.4 (analysed 2026-12-09) |
+| Versions tracked | 3 |
+| SDKs in latest version | 26 |
 | Languages | C/C++ (native), Java, Kotlin |
-| UI | Coil, Glide, Jetpack Compose, Material Components |
+| UI | Glide, Jetpack Compose, Material Components |
 | Build | Gradle (inferred) |
 | Minimum OS | API 29, targets API 36 |
 | Devices / ABIs | Android |
@@ -29,22 +29,21 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/charts/apps/android/goat/goat-dark.svg"><img alt="SDKs by category" src="../../../../assets/charts/apps/android/goat/goat-light.svg"></picture>
 
-- **Analytics** (4): AppsFlyer, Branch, Firebase Analytics, Google Analytics (legacy)
-- **UI and rendering** (4): Coil, Glide, Jetpack Compose, Material Components
-- **Storage** (4): DataStore, Okio, Room, SQLDelight
+- **Analytics** (3): AppsFlyer, Branch, Google Analytics (legacy)
 - **Firebase** (3): Firebase, Google DataTransport, Google Play services
 - **Messaging and push** (3): Braze, Firebase Messaging, Zendesk
-- **Networking** (3): Ktor, OkHttp, Retrofit
+- **UI and rendering** (3): Glide, Jetpack Compose, Material Components
 - **Crash and performance** (2): Embrace, OpenTelemetry
 - **Maps and location** (2): Google Location, Google Maps
-- **Reactive and async** (2): Kotlin Coroutines, RxJava
+- **Networking** (2): Ktor, OkHttp
 - **Ads** (1): Google Mobile Ads (AdMob)
 - **Anti-fraud and integrity** (1): Play Integrity
 - **Sign-in and auth** (1): Google Sign-In / Auth
 - **Media** (1): Media3 (ExoPlayer)
 - **Payments** (1): Stripe
 - **Privacy and consent** (1): OneTrust
-- **Telephony** (1): libphonenumber
+- **Reactive and async** (1): Kotlin Coroutines
+- **Storage** (1): Room
 
 <details>
 <summary>Capabilities (6)</summary>
@@ -57,11 +56,13 @@ Advertising ID, Approximate location, Camera, Foreground service, NFC, Notificat
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
+| 2.15.4 | 2026-12-09 |  | 26 | +0 / −8 | No | No | [2.15.4.json](2.15.4.json) |
 | 2.14.2 | 2026-11-05 | 2026-10-05 | 34 | +0 / −10 | No | No | [2.14.2.json](2.14.2.json) |
 | 2.11.0 | 2026-06-19 |  | 44 |  | No | No | [2.11.0.json](2.11.0.json) |
 
 ### SDK changes between versions
 
+- 2.14.2 → 2.15.4: removed Coil, DataStore, Firebase Analytics, libphonenumber, Okio, Retrofit, RxJava, SQLDelight
 - 2.11.0 → 2.14.2: removed Algolia, ARCore, Compose Multiplatform, Filament, Google Play Billing, kotlinx.serialization, mParticle, Play Install Referrer, PubNub, Snap Creative Kit
 
 ---

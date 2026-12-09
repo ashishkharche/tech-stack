@@ -15,13 +15,13 @@
       "unknown": false
     }
   },
-  "version": "385.0",
+  "version": "388.0",
   "public_store_build": true,
   "dates": {
-    "captured_at": "2026-11-18T08:26:30Z",
+    "captured_at": "2026-12-09T16:23:32Z",
     "store_first_seen_at": null,
     "store_updated_at": null,
-    "exported_at": "2026-11-18T09:08:40Z"
+    "exported_at": "2026-12-09T16:59:16Z"
   },
   "source": {
     "kind": "static_binary_analysis",
@@ -162,7 +162,7 @@
       },
       {
         "name": "SystemIcons",
-        "version": "26.45",
+        "version": "26.48",
         "category": "other",
         "confidence": "observed"
       }
