@@ -4,7 +4,7 @@
 
 The company name is the developer name on the store listing.
 
-**1** apps (1 iOS, 0 Android) · **1** versions · **18** distinct SDKs across their latest versions
+**1** apps (1 iOS, 0 Android) · **2** versions · **18** distinct SDKs across their latest versions
 
 <table>
 <tr><td align="center" valign="top" width="16%"><a href="../apps/ios/asungdaiso-co-ltd/app/README.md"><img src="../assets/icons/ios/1070715498.png" width="56" height="56" alt="다이소몰 icon"></a><br><a href="../apps/ios/asungdaiso-co-ltd/app/README.md"><sub><b>다이소몰</b></sub></a><br><sub>iOS · 18 SDKs</sub></td></tr>
@@ -14,7 +14,7 @@ The company name is the developer name on the store listing.
 
 | | App | Platform | Versions | Latest | Analysed | SDKs | Tracked |
 |---|---|---|---|---|---|---|---|
-| <img src="../assets/icons/ios/1070715498.png" width="20" height="20" alt="다이소몰 icon"> | [다이소몰](../apps/ios/asungdaiso-co-ltd/app/README.md) | iOS | 1 | 5.1.44 | 2026-11-10 | 18 | No |
+| <img src="../assets/icons/ios/1070715498.png" width="20" height="20" alt="다이소몰 icon"> | [다이소몰](../apps/ios/asungdaiso-co-ltd/app/README.md) | iOS | 2 | 5.1.45 | 2026-12-09 | 18 | No |
 
 ## SDKs by category
 

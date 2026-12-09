@@ -13,8 +13,8 @@
 | Company | [American Airlines, Inc.](../../../../companies/american-airlines-inc.md) |
 | Store id | `com.aa.android` |
 | Bundle / package id | `com.aa.android` |
-| Latest version | 2026.33 (analysed 2026-11-05) |
-| Versions tracked | 2 |
+| Latest version | 2026.35 (analysed 2026-12-09) |
+| Versions tracked | 3 |
 | SDKs in latest version | 34 |
 | Languages | C/C++ (native), Java, Kotlin |
 | UI | Coil, Glide, Jetpack Compose, Material Components, Picasso |
@@ -55,6 +55,7 @@ Advertising ID, Approximate location, Bluetooth, Camera, Foreground service, NFC
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
+| 2026.35 | 2026-12-09 |  | 34 | +0 / −0 | Yes | No | [2026.35.json](2026.35.json) |
 | 2026.33 | 2026-11-05 | 2026-10-30 | 34 | +2 / −3 | Yes | No | [2026.33.json](2026.33.json) |
 | 2026.18 | 2026-06-25 |  | 35 |  | Yes | No | [2026.18.json](2026.18.json) |
 

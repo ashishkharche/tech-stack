@@ -2,7 +2,7 @@
 
 # Companies
 
-337 companies. Each name is the developer name on the store listing.
+338 companies. Each name is the developer name on the store listing.
 
 | | Company | Apps | iOS | Android | Versions | SDKs (distinct) |
 |---|---|---|---|---|---|---|
@@ -72,13 +72,13 @@
 | <img src="../assets/icons/ios/401626263.png" width="20" height="20" alt="Airbnb icon"> | [Airbnb, Inc.](airbnb-inc.md) | 1 | 1 | 0 | 1 | 23 |
 | <img src="../assets/icons/ios/1532652635.png" width="20" height="20" alt="BEANZ icon"> | [AL BATEEN HOLDINGS LIMITED](al-bateen-holdings-limited.md) | 1 | 1 | 0 | 1 | 42 |
 | <img src="../assets/icons/ios/436672029.png" width="20" height="20" alt="AliExpress icon"> | [Alibaba](alibaba.md) | 1 | 1 | 0 | 1 | 61 |
-| <img src="../assets/icons/android/com.aa.android.png" width="20" height="20" alt="American Airlines icon"> | [American Airlines, Inc.](american-airlines-inc.md) | 1 | 0 | 1 | 2 | 34 |
+| <img src="../assets/icons/android/com.aa.android.png" width="20" height="20" alt="American Airlines icon"> | [American Airlines, Inc.](american-airlines-inc.md) | 1 | 0 | 1 | 3 | 34 |
 | <img src="../assets/icons/ios/6471519217.png" width="20" height="20" alt="Bump icon"> | [amo](amo.md) | 1 | 1 | 0 | 1 | 13 |
 | <img src="../assets/icons/ios/6818339091.png" width="20" height="20" alt="Skins Projeto Grau 2 icon"> | [Anderson Mateus de Lima](anderson-mateus-de-lima.md) | 1 | 1 | 0 | 1 | 3 |
 | <img src="../assets/icons/ios/6473753684.png" width="20" height="20" alt="Claude by Anthropic icon"> | [Anthropic PBC](anthropic-pbc.md) | 1 | 1 | 0 | 4 | 43 |
 | <img src="../assets/icons/android/com.europark.mobilparkering.png" width="20" height="20" alt="APCOA FLOW icon"> | [APCOA GmbH](apcoa-gmbh.md) | 1 | 0 | 1 | 1 | 26 |
 | <img src="../assets/icons/android/co.astra_ai.app.twa.png" width="20" height="20" alt="Astra AI icon"> | [Astra AI](astra-ai.md) | 1 | 0 | 1 | 2 | 12 |
-| <img src="../assets/icons/ios/1070715498.png" width="20" height="20" alt="다이소몰 icon"> | [ASUNGDAISO, Co.,Ltd.](asungdaiso-co-ltd.md) | 1 | 1 | 0 | 1 | 18 |
+| <img src="../assets/icons/ios/1070715498.png" width="20" height="20" alt="다이소몰 icon"> | [ASUNGDAISO, Co.,Ltd.](asungdaiso-co-ltd.md) | 1 | 1 | 0 | 2 | 18 |
 | <img src="../assets/icons/android/com.audiomack.png" width="20" height="20" alt="Audiomack icon"> | [Audiomack Music Apps](audiomack-music-apps.md) | 1 | 0 | 1 | 1 | 62 |
 | <img src="../assets/icons/ios/380897313.png" width="20" height="20" alt="Australia Post icon"> | [Australia Post](australia-post.md) | 1 | 1 | 0 | 1 | 26 |
 | <img src="../assets/icons/ios/679805463.png" width="20" height="20" alt="AXS Tickets icon"> | [AXS](axs.md) | 1 | 1 | 0 | 1 | 23 |
@@ -299,6 +299,7 @@
 | <img src="../assets/icons/ios/284862083.png" width="20" height="20" alt="NYTimes icon"> | [The New York Times Company](the-new-york-times-company.md) | 1 | 1 | 0 | 1 | 30 |
 | <img src="../assets/icons/ios/500003565.png" width="20" height="20" alt="Ticketmaster－Buy, Sell Tickets icon"> | [Ticketmaster](ticketmaster.md) | 1 | 1 | 0 | 1 | 35 |
 | <img src="../assets/icons/ios/541042137.png" width="20" height="20" alt="TicketOne icon"> | [TicketOne S.p.A.](ticketone-s-p-a.md) | 1 | 1 | 0 | 1 | 48 |
+| <img src="../assets/icons/ios/6755101229.png" width="20" height="20" alt="Muse icon"> | [TOPMUSE PTE. LTD.](topmuse-pte-ltd.md) | 1 | 1 | 0 | 1 | 20 |
 | <img src="../assets/icons/ios/524362642.png" width="20" height="20" alt="Trendyol icon"> | [trendyol.com](trendyol-com.md) | 1 | 1 | 0 | 1 | 299 |
 | <img src="../assets/icons/android/ctrip.english.png" width="20" height="20" alt="Trip.com icon"> | [Trip.com](trip-com.md) | 1 | 0 | 1 | 1 | 37 |
 | <img src="../assets/icons/ios/681752345.png" width="20" height="20" alt="Trip.com icon"> | [Trip.com Travel Singapore Pte. Ltd.](trip-com-travel-singapore-pte-ltd.md) | 1 | 1 | 0 | 1 | 71 |
