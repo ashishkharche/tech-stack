@@ -13,12 +13,12 @@
 | Company | [Microsoft Corporation](../../../../companies/microsoft-corporation.md) |
 | Store id | `com.azure.authenticator` |
 | Bundle / package id | `com.azure.authenticator` |
-| Latest version | 6.2611.7348 (analysed 2026-11-06) |
-| Versions tracked | 2 |
-| SDKs in latest version | 25 |
+| Latest version | 6.2611.7583 (analysed 2026-12-10) |
+| Versions tracked | 3 |
+| SDKs in latest version | 27 |
 | Languages | C/C++ (native), Java, Kotlin |
 | UI | Jetpack Compose, Lottie, Material Components, Picasso |
-| Build | Gradle (inferred) |
+| Build | Android Gradle Plugin 8.10.1, Gradle (inferred) |
 | Minimum OS | API 26, targets API 36 |
 | Devices / ABIs | Android |
 | Capabilities | 11 |
@@ -30,17 +30,18 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/charts/apps/android/microsoft-corporation/microsoft-authenticator-dark.svg"><img alt="SDKs by category" src="../../../../assets/charts/apps/android/microsoft-corporation/microsoft-authenticator-light.svg"></picture>
 
 - **UI and rendering** (4): Jetpack Compose, Lottie, Material Components, Picasso
+- **Analytics** (3): Firebase Analytics 18.0.2, Google App Measurement, Play Install Referrer
 - **Sign-in and auth** (3): AppAuth, Credential Manager, Google Sign-In / Auth
-- **Firebase** (3): Firebase, Google DataTransport, Google Play services
+- **Firebase** (3): Firebase, Google DataTransport 2.3.3, Google Play services
 - **Storage** (3): DataStore, Okio, Room
-- **Analytics** (2): Firebase Analytics, Google App Measurement
 - **Crash and performance** (2): App Center, OpenTelemetry
-- **Maps and location** (2): Google Location, Google Maps
-- **Networking** (2): OkHttp, Retrofit
-- **Anti-fraud and integrity** (1): Play Integrity
-- **Messaging and push** (1): Firebase Messaging
+- **Maps and location** (2): Google Location 18.0.0, Google Maps 19.2.0
+- **Networking** (2): OkHttp 4.9.3, Retrofit
+- **Anti-fraud and integrity** (1): Play Integrity 1.1.0
+- **Messaging and push** (1): Firebase Messaging 21.0.1
 - **ML and AI** (1): ONNX Runtime
 - **Reactive and async** (1): Kotlin Coroutines
+- **Serialization** (1): kotlinx.serialization
 
 <details>
 <summary>Capabilities (11)</summary>
@@ -53,11 +54,13 @@ Approximate location, Background location, Biometric auth, Camera, Draw over oth
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
+| 6.2611.7583 | 2026-12-10 |  | 27 | +2 / −0 | No | No | [6.2611.7583.json](6.2611.7583.json) |
 | 6.2611.7348 | 2026-11-06 | 2026-11-05 | 25 | +0 / −4 | No | No | [6.2611.7348.json](6.2611.7348.json) |
 | 6.2605.3042 | 2026-06-23 |  | 29 |  | No | No | [6.2605.3042.json](6.2605.3042.json) |
 
 ### SDK changes between versions
 
+- 6.2611.7348 → 6.2611.7583: added kotlinx.serialization, Play Install Referrer
 - 6.2605.3042 → 6.2611.7348: removed Google Analytics (legacy), Google Mobile Ads (AdMob), kotlinx.serialization, Play Install Referrer
 
 ---
