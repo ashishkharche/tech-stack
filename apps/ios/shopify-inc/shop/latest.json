@@ -15,13 +15,13 @@
       "unknown": false
     }
   },
-  "version": "3.23.0",
+  "version": "3.24.0",
   "public_store_build": true,
   "dates": {
-    "captured_at": "2026-12-03T20:20:45Z",
+    "captured_at": "2026-12-10T08:20:45Z",
     "store_first_seen_at": null,
     "store_updated_at": null,
-    "exported_at": "2026-12-04T21:11:22Z"
+    "exported_at": "2026-12-10T09:00:43Z"
   },
   "source": {
     "kind": "static_binary_analysis",
@@ -36,7 +36,7 @@
     "stale": false
   },
   "stack": {
-    "sdk_count": 28,
+    "sdk_count": 27,
     "languages": [
       "C/C++",
       "Metal (shaders)",
@@ -135,18 +135,6 @@
         "confidence": "observed"
       },
       {
-        "name": "GMSCore",
-        "version": "26.30.0",
-        "category": "maps",
-        "confidence": "observed"
-      },
-      {
-        "name": "GoogleMaps",
-        "version": null,
-        "category": "maps",
-        "confidence": "observed"
-      },
-      {
         "name": "SwiftProtobuf",
         "version": null,
         "category": "serialization",
@@ -197,6 +185,12 @@
       {
         "name": "Lottie",
         "version": null,
+        "category": "rendering",
+        "confidence": "observed"
+      },
+      {
+        "name": "Nuke",
+        "version": "1.0",
         "category": "rendering",
         "confidence": "observed"
       },

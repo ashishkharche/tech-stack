@@ -40,49 +40,50 @@
 <circle cx="670.0" cy="110.0" r="2.6" fill="#090A0B"/>
 <text x="684.0" y="126" font-size="13" fill="#4D5755">92 → 93 SDKs</text>
 <text x="684.0" y="142" font-size="11" fill="#4D5755">7 versions</text>
-<text x="162.34" y="172" font-size="13" text-anchor="end" fill="#090A0B">BeReal (iOS)</text>
+<text x="162.34" y="172" font-size="13" text-anchor="end" fill="#090A0B">Shop (iOS)</text>
 <line x1="174.34" y1="188.5" x2="670.0" y2="188.5" stroke="#D9E1DD"/>
-<polyline fill="none" stroke-width="2" stroke-linejoin="round" stroke="#090A0B" points="174.3,160.0 273.5,156.0 372.6,176.0 471.7,176.0 570.9,178.0 670.0,180.0"/>
-<circle cx="174.3" cy="160.0" r="2.6" fill="#090A0B"/>
-<circle cx="273.5" cy="156.0" r="2.6" fill="#090A0B"/>
-<circle cx="372.6" cy="176.0" r="2.6" fill="#090A0B"/>
-<circle cx="471.7" cy="176.0" r="2.6" fill="#090A0B"/>
-<circle cx="570.9" cy="178.0" r="2.6" fill="#090A0B"/>
+<polyline fill="none" stroke-width="2" stroke-linejoin="round" stroke="#090A0B" points="174.3,156.0 256.9,156.0 339.6,156.0 422.2,176.6 504.8,176.6 587.4,176.6 670.0,180.0"/>
+<circle cx="174.3" cy="156.0" r="2.6" fill="#090A0B"/>
+<circle cx="256.9" cy="156.0" r="2.6" fill="#090A0B"/>
+<circle cx="339.6" cy="156.0" r="2.6" fill="#090A0B"/>
+<circle cx="422.2" cy="176.6" r="2.6" fill="#090A0B"/>
+<circle cx="504.8" cy="176.6" r="2.6" fill="#090A0B"/>
+<circle cx="587.4" cy="176.6" r="2.6" fill="#090A0B"/>
 <circle cx="670.0" cy="180.0" r="2.6" fill="#090A0B"/>
-<text x="684.0" y="172" font-size="13" fill="#4D5755">132 → 122 SDKs</text>
-<text x="684.0" y="188" font-size="11" fill="#4D5755">6 versions</text>
-<text x="162.34" y="218" font-size="13" text-anchor="end" fill="#090A0B">Google Meet (iOS)</text>
+<text x="684.0" y="172" font-size="13" fill="#4D5755">34 → 27 SDKs</text>
+<text x="684.0" y="188" font-size="11" fill="#4D5755">7 versions</text>
+<text x="162.34" y="218" font-size="13" text-anchor="end" fill="#090A0B">BeReal (iOS)</text>
 <line x1="174.34" y1="234.5" x2="670.0" y2="234.5" stroke="#D9E1DD"/>
-<polyline fill="none" stroke-width="2" stroke-linejoin="round" stroke="#090A0B" points="174.3,226.0 273.5,202.0 372.6,202.0 471.7,202.0 570.9,202.0 670.0,202.0"/>
-<circle cx="174.3" cy="226.0" r="2.6" fill="#090A0B"/>
+<polyline fill="none" stroke-width="2" stroke-linejoin="round" stroke="#090A0B" points="174.3,206.0 273.5,202.0 372.6,222.0 471.7,222.0 570.9,224.0 670.0,226.0"/>
+<circle cx="174.3" cy="206.0" r="2.6" fill="#090A0B"/>
 <circle cx="273.5" cy="202.0" r="2.6" fill="#090A0B"/>
-<circle cx="372.6" cy="202.0" r="2.6" fill="#090A0B"/>
-<circle cx="471.7" cy="202.0" r="2.6" fill="#090A0B"/>
-<circle cx="570.9" cy="202.0" r="2.6" fill="#090A0B"/>
-<circle cx="670.0" cy="202.0" r="2.6" fill="#090A0B"/>
-<text x="684.0" y="218" font-size="13" fill="#4D5755">11 → 14 SDKs</text>
+<circle cx="372.6" cy="222.0" r="2.6" fill="#090A0B"/>
+<circle cx="471.7" cy="222.0" r="2.6" fill="#090A0B"/>
+<circle cx="570.9" cy="224.0" r="2.6" fill="#090A0B"/>
+<circle cx="670.0" cy="226.0" r="2.6" fill="#090A0B"/>
+<text x="684.0" y="218" font-size="13" fill="#4D5755">132 → 122 SDKs</text>
 <text x="684.0" y="234" font-size="11" fill="#4D5755">6 versions</text>
-<text x="162.34" y="264" font-size="13" text-anchor="end" fill="#090A0B">Remini (iOS)</text>
+<text x="162.34" y="264" font-size="13" text-anchor="end" fill="#090A0B">Google Meet (iOS)</text>
 <line x1="174.34" y1="280.5" x2="670.0" y2="280.5" stroke="#D9E1DD"/>
-<polyline fill="none" stroke-width="2" stroke-linejoin="round" stroke="#090A0B" points="174.3,272.0 273.5,272.0 372.6,272.0 471.7,272.0 570.9,272.0 670.0,272.0"/>
+<polyline fill="none" stroke-width="2" stroke-linejoin="round" stroke="#090A0B" points="174.3,272.0 273.5,248.0 372.6,248.0 471.7,248.0 570.9,248.0 670.0,248.0"/>
 <circle cx="174.3" cy="272.0" r="2.6" fill="#090A0B"/>
-<circle cx="273.5" cy="272.0" r="2.6" fill="#090A0B"/>
-<circle cx="372.6" cy="272.0" r="2.6" fill="#090A0B"/>
-<circle cx="471.7" cy="272.0" r="2.6" fill="#090A0B"/>
-<circle cx="570.9" cy="272.0" r="2.6" fill="#090A0B"/>
-<circle cx="670.0" cy="272.0" r="2.6" fill="#090A0B"/>
-<text x="684.0" y="264" font-size="13" fill="#4D5755">87 → 87 SDKs</text>
+<circle cx="273.5" cy="248.0" r="2.6" fill="#090A0B"/>
+<circle cx="372.6" cy="248.0" r="2.6" fill="#090A0B"/>
+<circle cx="471.7" cy="248.0" r="2.6" fill="#090A0B"/>
+<circle cx="570.9" cy="248.0" r="2.6" fill="#090A0B"/>
+<circle cx="670.0" cy="248.0" r="2.6" fill="#090A0B"/>
+<text x="684.0" y="264" font-size="13" fill="#4D5755">11 → 14 SDKs</text>
 <text x="684.0" y="280" font-size="11" fill="#4D5755">6 versions</text>
-<text x="162.34" y="310" font-size="13" text-anchor="end" fill="#090A0B">Shop (iOS)</text>
+<text x="162.34" y="310" font-size="13" text-anchor="end" fill="#090A0B">Remini (iOS)</text>
 <line x1="174.34" y1="326.5" x2="670.0" y2="326.5" stroke="#D9E1DD"/>
-<polyline fill="none" stroke-width="2" stroke-linejoin="round" stroke="#090A0B" points="174.3,294.0 273.5,294.0 372.6,294.0 471.7,318.0 570.9,318.0 670.0,318.0"/>
-<circle cx="174.3" cy="294.0" r="2.6" fill="#090A0B"/>
-<circle cx="273.5" cy="294.0" r="2.6" fill="#090A0B"/>
-<circle cx="372.6" cy="294.0" r="2.6" fill="#090A0B"/>
+<polyline fill="none" stroke-width="2" stroke-linejoin="round" stroke="#090A0B" points="174.3,318.0 273.5,318.0 372.6,318.0 471.7,318.0 570.9,318.0 670.0,318.0"/>
+<circle cx="174.3" cy="318.0" r="2.6" fill="#090A0B"/>
+<circle cx="273.5" cy="318.0" r="2.6" fill="#090A0B"/>
+<circle cx="372.6" cy="318.0" r="2.6" fill="#090A0B"/>
 <circle cx="471.7" cy="318.0" r="2.6" fill="#090A0B"/>
 <circle cx="570.9" cy="318.0" r="2.6" fill="#090A0B"/>
 <circle cx="670.0" cy="318.0" r="2.6" fill="#090A0B"/>
-<text x="684.0" y="310" font-size="13" fill="#4D5755">34 → 28 SDKs</text>
+<text x="684.0" y="310" font-size="13" fill="#4D5755">87 → 87 SDKs</text>
 <text x="684.0" y="326" font-size="11" fill="#4D5755">6 versions</text>
 <text x="162.34" y="356" font-size="13" text-anchor="end" fill="#090A0B">Uber Eats (iOS)</text>
 <line x1="174.34" y1="372.5" x2="670.0" y2="372.5" stroke="#D9E1DD"/>

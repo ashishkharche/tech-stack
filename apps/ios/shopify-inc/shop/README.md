@@ -13,9 +13,9 @@
 | Company | [Shopify Inc.](../../../../companies/shopify-inc.md) |
 | Store id | `1223471316` |
 | Bundle / package id | `com.jadedlabs.arrive` |
-| Latest version | 3.23.0 (analysed 2026-12-03) |
-| Versions tracked | 6 |
-| SDKs in latest version | 28 |
+| Latest version | 3.24.0 (analysed 2026-12-10) |
+| Versions tracked | 7 |
+| SDKs in latest version | 27 |
 | Languages | C/C++, Metal (shaders), Objective-C, Swift |
 | UI | Lottie (animations), SwiftUI, UIKit |
 | Build | Swift Package Manager (SwiftPM) |
@@ -35,9 +35,8 @@
 - **GraphQL** (4): Apollo, ApolloAPI, AtlasGraphQL 1.0, MinisGraphQL 1.0
 - **Analytics** (2): FirebaseAnalytics 12.17.0, GoogleAppMeasurement 12.17.0
 - **Crash and performance** (2): Bugsnag, MobileObservabilityAnalyticsProto
-- **Maps and location** (2): GMSCore 26.30.0, GoogleMaps
+- **UI and rendering** (2): Lottie, Nuke 1.0
 - **Ads** (1): GoogleAdsOnDeviceConversion 3.6.0
-- **UI and rendering** (1): Lottie
 - **Serialization** (1): SwiftProtobuf
 
 <details>
@@ -58,6 +57,7 @@ App Attest, App Groups, Associated Domains (Universal Links), Keychain Sharing, 
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
+| 3.24.0 | 2026-12-10 |  | 27 | +1 / −2 | Yes | Yes | [3.24.0.json](3.24.0.json) |
 | 3.23.0 | 2026-12-03 |  | 28 | +0 / −0 | Yes | Yes | [3.23.0.json](3.23.0.json) |
 | 3.22.0 | 2026-11-26 |  | 28 | +0 / −0 | Yes | Yes | [3.22.0.json](3.22.0.json) |
 | 3.21.0 | 2026-11-19 |  | 28 | +0 / −6 | Yes | Yes | [3.21.0.json](3.21.0.json) |
@@ -67,6 +67,7 @@ App Attest, App Groups, Associated Domains (Universal Links), Keychain Sharing, 
 
 ### SDK changes between versions
 
+- 3.23.0 → 3.24.0: added Nuke; removed GMSCore, GoogleMaps
 - 3.19.0 → 3.21.0: removed GoogleDataTransport, GTMSessionFetcher, MLKitCommon, MLKitNaturalLanguage, MLKitTranslate, ZipArchive
 
 ---
