@@ -15,8 +15,8 @@
 <text x="139.71999999999997" y="72" font-size="13" text-anchor="end" fill="#F1F6F3">Play Install Referrer</text>
 <rect x="202.7" y="59" width="273.1" height="16" rx="3" fill="#5F6A6C"/>
 <text x="196.7" y="72" font-size="12" text-anchor="end" fill="#A9B2BC">39</text>
-<rect x="475.9" y="59" width="14.0" height="16" rx="3" fill="#F1F6F3"/>
-<text x="495.9" y="72" font-size="12" fill="#A9B2BC">2</text>
+<rect x="475.9" y="59" width="21.0" height="16" rx="3" fill="#F1F6F3"/>
+<text x="502.9" y="72" font-size="12" fill="#A9B2BC">3</text>
 <text x="139.71999999999997" y="97" font-size="13" text-anchor="end" fill="#F1F6F3">DataStore</text>
 <rect x="440.8" y="84" width="35.0" height="16" rx="3" fill="#5F6A6C"/>
 <text x="434.8" y="97" font-size="12" text-anchor="end" fill="#A9B2BC">5</text>

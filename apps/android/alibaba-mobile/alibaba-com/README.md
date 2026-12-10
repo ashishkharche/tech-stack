@@ -13,12 +13,12 @@
 | Company | [Alibaba Mobile](../../../../companies/alibaba-mobile.md) |
 | Store id | `com.alibaba.intl.android.apps.poseidon` |
 | Bundle / package id | `com.alibaba.intl.android.apps.poseidon` |
-| Latest version | 26.38.0 (analysed 2026-11-06) |
-| Versions tracked | 2 |
-| SDKs in latest version | 30 |
+| Latest version | 26.42.1 (analysed 2026-12-10) |
+| Versions tracked | 3 |
+| SDKs in latest version | 32 |
 | Languages | C/C++ (native), Flutter / Dart, Java, Kotlin |
 | UI | Glide, Jetpack Compose, Lottie, Material Components |
-| Build | Gradle (inferred) |
+| Build | Android Gradle Plugin 8.9.1, Gradle (inferred) |
 | Minimum OS | API 24, targets API 36 |
 | Devices / ABIs | Android |
 | Capabilities | 14 |
@@ -30,15 +30,15 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/charts/apps/android/alibaba-mobile/alibaba-com-dark.svg"><img alt="SDKs by category" src="../../../../assets/charts/apps/android/alibaba-mobile/alibaba-com-light.svg"></picture>
 
 - **UI and rendering** (7): AndroidSVG, Glide, Jetpack Compose, jLaTeXMath, Lottie, Markwon, Material Components
-- **Analytics** (3): Facebook SDK, Firebase Analytics, Google App Measurement
+- **Analytics** (4): Facebook SDK, Firebase Analytics, Google App Measurement, Play Install Referrer
 - **Sign-in and auth** (3): Credential Manager, Facebook Login, Google Sign-In / Auth
-- **Firebase** (3): Firebase, Google DataTransport, Google Play services
+- **Firebase** (3): Firebase, Google DataTransport 3.1.8, Google Play services
 - **Storage** (3): greenDAO, Okio, Room
-- **Maps and location** (2): Google Location, Google Maps
-- **Networking** (2): OkHttp, Retrofit
-- **Payments** (2): Braintree, Google Play Billing
+- **Maps and location** (2): Google Location 19.0.0, Google Maps
+- **Media** (2): ijkplayer, libavif
+- **Networking** (2): OkHttp 4.9.0, Retrofit
+- **Payments** (2): Braintree, Google Play Billing 8.0.0
 - **Ads** (1): Google Mobile Ads (AdMob)
-- **Media** (1): ijkplayer
 - **Messaging and push** (1): Firebase Messaging
 - **Reactive and async** (1): Kotlin Coroutines
 - **Social** (1): Facebook Share
@@ -54,11 +54,13 @@ Advertising ID, Approximate location, Bluetooth, Bluetooth (connect), Camera, Dr
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
+| 26.42.1 | 2026-12-10 |  | 32 | +2 / −0 | No | No | [26.42.1.json](26.42.1.json) |
 | 26.38.0 | 2026-11-06 | 2026-11-03 | 30 | +4 / −5 | No | No | [26.38.0.json](26.38.0.json) |
 | 26.19.0 | 2026-06-19 |  | 31 |  | No | No | [26.19.0.json](26.19.0.json) |
 
 ### SDK changes between versions
 
+- 26.38.0 → 26.42.1: added libavif, Play Install Referrer
 - 26.19.0 → 26.38.0: added AndroidSVG, Google Play Billing, jLaTeXMath, Markwon; removed ML Kit, Play Install Referrer, SQLCipher, TensorFlow, WebRTC
 
 ---

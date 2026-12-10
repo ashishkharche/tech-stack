@@ -19,9 +19,9 @@
 <rect x="487.0" y="54.0" width="46.0" height="49.4" rx="2" fill="#1EA45A"/>
 <text x="510.0" y="48.0" font-size="12" text-anchor="middle" fill="#4D5755">298</text>
 <text x="510.0" y="218.0" font-size="12" text-anchor="middle" fill="#090A0B">2026-11</text>
-<rect x="687.0" y="165.7" width="46.0" height="34.3" rx="2" fill="#0088FF"/>
-<rect x="687.0" y="149.5" width="46.0" height="14.2" rx="2" fill="#1EA45A"/>
-<text x="710.0" y="143.5" font-size="12" text-anchor="middle" fill="#4D5755">103</text>
+<rect x="687.0" y="165.2" width="46.0" height="34.8" rx="2" fill="#0088FF"/>
+<rect x="687.0" y="148.6" width="46.0" height="14.7" rx="2" fill="#1EA45A"/>
+<text x="710.0" y="142.6" font-size="12" text-anchor="middle" fill="#4D5755">105</text>
 <text x="710.0" y="218.0" font-size="12" text-anchor="middle" fill="#090A0B">2026-12</text>
 </g>
 </svg>

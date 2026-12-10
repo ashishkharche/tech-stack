@@ -6,8 +6,8 @@
 <rect x="137.2" y="10" width="432.8" height="14" rx="3" fill="#F1F6F3"/>
 <text x="578.0" y="20" font-size="13" fill="#A9B2BC">11</text>
 <text x="125.16" y="42" font-size="13" text-anchor="end" fill="#F1F6F3">Analytics</text>
-<rect x="137.2" y="32" width="236.1" height="14" rx="3" fill="#F1F6F3"/>
-<text x="381.3" y="42" font-size="13" fill="#A9B2BC">6</text>
+<rect x="137.2" y="32" width="275.4" height="14" rx="3" fill="#F1F6F3"/>
+<text x="420.6" y="42" font-size="13" fill="#A9B2BC">7</text>
 <text x="125.16" y="64" font-size="13" text-anchor="end" fill="#F1F6F3">Sign-in and auth</text>
 <rect x="137.2" y="54" width="236.1" height="14" rx="3" fill="#F1F6F3"/>
 <text x="381.3" y="64" font-size="13" fill="#A9B2BC">6</text>
@@ -29,16 +29,16 @@
 <text x="125.16" y="196" font-size="13" text-anchor="end" fill="#F1F6F3">Reactive and async</text>
 <rect x="137.2" y="186" width="118.0" height="14" rx="3" fill="#F1F6F3"/>
 <text x="263.2" y="196" font-size="13" fill="#A9B2BC">3</text>
-<text x="125.16" y="218" font-size="13" text-anchor="end" fill="#F1F6F3">Messaging and push</text>
+<text x="125.16" y="218" font-size="13" text-anchor="end" fill="#F1F6F3">Media</text>
 <rect x="137.2" y="208" width="78.7" height="14" rx="3" fill="#F1F6F3"/>
 <text x="223.9" y="218" font-size="13" fill="#A9B2BC">2</text>
-<text x="125.16" y="240" font-size="13" text-anchor="end" fill="#F1F6F3">Social</text>
+<text x="125.16" y="240" font-size="13" text-anchor="end" fill="#F1F6F3">Messaging and push</text>
 <rect x="137.2" y="230" width="78.7" height="14" rx="3" fill="#F1F6F3"/>
 <text x="223.9" y="240" font-size="13" fill="#A9B2BC">2</text>
-<text x="125.16" y="262" font-size="13" text-anchor="end" fill="#F1F6F3">Ads</text>
-<rect x="137.2" y="252" width="39.3" height="14" rx="3" fill="#F1F6F3"/>
-<text x="184.5" y="262" font-size="13" fill="#A9B2BC">1</text>
-<text x="125.16" y="284" font-size="13" text-anchor="end" fill="#F1F6F3">Media</text>
+<text x="125.16" y="262" font-size="13" text-anchor="end" fill="#F1F6F3">Social</text>
+<rect x="137.2" y="252" width="78.7" height="14" rx="3" fill="#F1F6F3"/>
+<text x="223.9" y="262" font-size="13" fill="#A9B2BC">2</text>
+<text x="125.16" y="284" font-size="13" text-anchor="end" fill="#F1F6F3">Ads</text>
 <rect x="137.2" y="274" width="39.3" height="14" rx="3" fill="#F1F6F3"/>
 <text x="184.5" y="284" font-size="13" fill="#A9B2BC">1</text>
 </g>

@@ -15,13 +15,13 @@
       "unknown": false
     }
   },
-  "version": "26.38.0",
+  "version": "26.42.1",
   "public_store_build": true,
   "dates": {
-    "captured_at": "2026-11-06T14:01:09Z",
-    "store_first_seen_at": "2026-11-06T12:00:10Z",
-    "store_updated_at": "2026-11-03T11:21:37Z",
-    "exported_at": "2026-11-12T00:31:40Z"
+    "captured_at": "2026-12-10T04:40:16Z",
+    "store_first_seen_at": null,
+    "store_updated_at": null,
+    "exported_at": "2026-12-10T05:08:40Z"
   },
   "source": {
     "kind": "static_binary_analysis",
@@ -36,7 +36,7 @@
     "stale": false
   },
   "stack": {
-    "sdk_count": 30,
+    "sdk_count": 32,
     "languages": [
       "C/C++ (native)",
       "Flutter / Dart",
@@ -51,6 +51,7 @@
       "Material Components"
     ],
     "build_system": [
+      "Android Gradle Plugin 8.9.1",
       "Gradle (inferred)"
     ],
     "sdks": [
@@ -73,6 +74,12 @@
         "confidence": "observed"
       },
       {
+        "name": "Play Install Referrer",
+        "version": null,
+        "category": "analytics",
+        "confidence": "observed"
+      },
+      {
         "name": "Google Mobile Ads (AdMob)",
         "version": null,
         "category": "ads",
@@ -86,7 +93,7 @@
       },
       {
         "name": "Google Play Billing",
-        "version": null,
+        "version": "8.0.0",
         "category": "payments",
         "confidence": "observed"
       },
@@ -110,7 +117,7 @@
       },
       {
         "name": "OkHttp",
-        "version": null,
+        "version": "4.9.0",
         "category": "networking",
         "confidence": "observed"
       },
@@ -128,7 +135,7 @@
       },
       {
         "name": "Google Location",
-        "version": null,
+        "version": "19.0.0",
         "category": "maps",
         "confidence": "observed"
       },
@@ -140,6 +147,12 @@
       },
       {
         "name": "ijkplayer",
+        "version": null,
+        "category": "media",
+        "confidence": "observed"
+      },
+      {
+        "name": "libavif",
         "version": null,
         "category": "media",
         "confidence": "observed"
@@ -176,7 +189,7 @@
       },
       {
         "name": "Google DataTransport",
-        "version": null,
+        "version": "3.1.8",
         "category": "firebase",
         "confidence": "observed"
       },
