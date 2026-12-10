@@ -15,13 +15,13 @@
       "unknown": false
     }
   },
-  "version": "26.72.5",
+  "version": "26.102.0",
   "public_store_build": true,
   "dates": {
-    "captured_at": "2026-11-04T08:43:33Z",
+    "captured_at": "2026-12-10T20:56:55Z",
     "store_first_seen_at": null,
     "store_updated_at": null,
-    "exported_at": "2026-11-04T16:56:41Z"
+    "exported_at": "2026-12-10T21:06:25Z"
   },
   "source": {
     "kind": "static_binary_analysis",
@@ -36,11 +36,12 @@
     "stale": false
   },
   "stack": {
-    "sdk_count": 42,
+    "sdk_count": 49,
     "languages": [
       "C/C++ (native)",
       "Java",
-      "Kotlin"
+      "Kotlin",
+      "Kotlin Multiplatform"
     ],
     "frameworks": [],
     "ui_graphics": [
@@ -51,6 +52,7 @@
       "Material Components"
     ],
     "build_system": [
+      "Android Gradle Plugin 8.8.1",
       "Gradle (inferred)"
     ],
     "sdks": [
@@ -62,7 +64,7 @@
       },
       {
         "name": "Firebase Analytics",
-        "version": null,
+        "version": "21.2.2",
         "category": "analytics",
         "confidence": "observed"
       },
@@ -80,6 +82,18 @@
       },
       {
         "name": "Kochava",
+        "version": null,
+        "category": "analytics",
+        "confidence": "observed"
+      },
+      {
+        "name": "mParticle",
+        "version": null,
+        "category": "analytics",
+        "confidence": "observed"
+      },
+      {
+        "name": "Play Install Referrer",
         "version": null,
         "category": "analytics",
         "confidence": "observed"
@@ -122,7 +136,7 @@
       },
       {
         "name": "Firebase Auth",
-        "version": null,
+        "version": "22.3.1",
         "category": "auth",
         "confidence": "observed"
       },
@@ -136,6 +150,12 @@
         "name": "OneTrust",
         "version": null,
         "category": "privacy_consent",
+        "confidence": "observed"
+      },
+      {
+        "name": "Ktor",
+        "version": null,
+        "category": "networking",
         "confidence": "observed"
       },
       {
@@ -170,13 +190,13 @@
       },
       {
         "name": "Google Location",
-        "version": null,
+        "version": "21.0.1",
         "category": "maps",
         "confidence": "observed"
       },
       {
         "name": "Google Maps",
-        "version": null,
+        "version": "19.0.0",
         "category": "maps",
         "confidence": "observed"
       },
@@ -229,6 +249,12 @@
         "confidence": "observed"
       },
       {
+        "name": "kotlinx.serialization",
+        "version": null,
+        "category": "serialization",
+        "confidence": "observed"
+      },
+      {
         "name": "AWS Amplify",
         "version": null,
         "category": "aws",
@@ -254,6 +280,12 @@
       },
       {
         "name": "Coil",
+        "version": null,
+        "category": "rendering",
+        "confidence": "observed"
+      },
+      {
+        "name": "Compose Multiplatform",
         "version": null,
         "category": "rendering",
         "confidence": "observed"
@@ -289,14 +321,20 @@
         "confidence": "observed"
       },
       {
-        "name": "Play Integrity",
+        "name": "libphonenumber",
         "version": null,
+        "category": "telephony",
+        "confidence": "observed"
+      },
+      {
+        "name": "Play Integrity",
+        "version": "1.2.0",
         "category": "anti_fraud",
         "confidence": "observed"
       },
       {
         "name": "reCAPTCHA",
-        "version": null,
+        "version": "18.4.0",
         "category": "anti_fraud",
         "confidence": "observed"
       },
@@ -304,6 +342,12 @@
         "name": "Split",
         "version": null,
         "category": "feature_flags",
+        "confidence": "observed"
+      },
+      {
+        "name": "Metro",
+        "version": null,
+        "category": "architecture",
         "confidence": "observed"
       }
     ],

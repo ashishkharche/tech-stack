@@ -13,12 +13,12 @@
 | Company | [McDonalds USA, LLC](../../../../companies/mcdonalds-usa-llc.md) |
 | Store id | `com.mcdonalds.app` |
 | Bundle / package id | `com.mcdonalds.app` |
-| Latest version | 26.72.5 (analysed 2026-11-04) |
-| Versions tracked | 2 |
-| SDKs in latest version | 42 |
-| Languages | C/C++ (native), Java, Kotlin |
+| Latest version | 26.102.0 (analysed 2026-12-10) |
+| Versions tracked | 3 |
+| SDKs in latest version | 49 |
+| Languages | C/C++ (native), Java, Kotlin, Kotlin Multiplatform |
 | UI | Coil, Glide, Jetpack Compose, Lottie, Material Components |
-| Build | Gradle (inferred) |
+| Build | Android Gradle Plugin 8.8.1, Gradle (inferred) |
 | Minimum OS | API 28, targets API 36 |
 | Devices / ABIs | Android |
 | Capabilities | 13 |
@@ -29,24 +29,27 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/charts/apps/android/mcdonalds-usa-llc/mcdonald-s-dark.svg"><img alt="SDKs by category" src="../../../../assets/charts/apps/android/mcdonalds-usa-llc/mcdonald-s-light.svg"></picture>
 
-- **Analytics** (5): Facebook SDK, Firebase Analytics, Google Analytics (legacy), Google App Measurement, Kochava
-- **UI and rendering** (5): Coil, Glide, Jetpack Compose, Lottie, Material Components
-- **Sign-in and auth** (4): Credential Manager, Facebook Login, Firebase Auth, Google Sign-In / Auth
+- **Analytics** (7): Facebook SDK, Firebase Analytics 21.2.2, Google Analytics (legacy), Google App Measurement, Kochava, mParticle, Play Install Referrer
+- **UI and rendering** (6): Coil, Compose Multiplatform, Glide, Jetpack Compose, Lottie, Material Components
+- **Sign-in and auth** (4): Credential Manager, Facebook Login, Firebase Auth 22.3.1, Google Sign-In / Auth
+- **Networking** (4): Ktor, OkHttp, Retrofit, Volley
 - **Firebase** (3): Firebase, Google DataTransport, Google Play services
-- **Networking** (3): OkHttp, Retrofit, Volley
 - **Reactive and async** (3): Kotlin Coroutines, RxJava, RxJava 3
 - **Storage** (3): Okio, Realm, Room
-- **Anti-fraud and integrity** (2): Play Integrity, reCAPTCHA
-- **Maps and location** (2): Google Location, Google Maps
+- **Anti-fraud and integrity** (2): Play Integrity 1.2.0, reCAPTCHA 18.4.0
+- **Maps and location** (2): Google Location 21.0.1, Google Maps 19.0.0
 - **Messaging and push** (2): Braze, Firebase Messaging
 - **ML and AI** (2): ML Kit, Mobile Vision
 - **Payments** (2): Adyen, Braintree
 - **Ads** (1): Google Mobile Ads (AdMob)
+- **Architecture** (1): Metro
 - **AWS** (1): AWS Amplify
 - **Crash and performance** (1): New Relic
 - **Feature flags** (1): Split
 - **Privacy and consent** (1): OneTrust
+- **Serialization** (1): kotlinx.serialization
 - **Social** (1): Facebook Share
+- **Telephony** (1): libphonenumber
 
 <details>
 <summary>Capabilities (13)</summary>
@@ -59,11 +62,13 @@ Advertising ID, Approximate location, Biometric auth, Camera, Fingerprint auth, 
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
+| 26.102.0 | 2026-12-10 |  | 49 | +7 / −0 | No | No | [26.102.0.json](26.102.0.json) |
 | 26.72.5 | 2026-11-04 |  | 42 | +0 / −5 | No | No | [26.72.5.json](26.72.5.json) |
 | 26.44.2 | 2026-06-19 |  | 47 |  | No | No | [26.44.2.json](26.44.2.json) |
 
 ### SDK changes between versions
 
+- 26.72.5 → 26.102.0: added Compose Multiplatform, kotlinx.serialization, Ktor, libphonenumber, Metro, mParticle, Play Install Referrer
 - 26.44.2 → 26.72.5: removed Adobe Experience Platform, Compose Multiplatform, kotlinx.serialization, mParticle, Play Install Referrer
 
 ---

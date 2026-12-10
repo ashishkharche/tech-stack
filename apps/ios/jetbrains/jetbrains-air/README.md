@@ -13,8 +13,8 @@
 | Company | [JetBrains](../../../../companies/jetbrains.md) |
 | Store id | `6756368191` |
 | Bundle / package id | `cloud.jetbrains.air.mobile.ios` |
-| Latest version | 1.261126.1 (analysed 2026-12-02) |
-| Versions tracked | 1 |
+| Latest version | 1.261202.1 (analysed 2026-12-10) |
+| Versions tracked | 2 |
 | SDKs in latest version | 21 |
 | Languages | C/C++, Objective-C, Swift |
 | UI | SwiftUI, UIKit |
@@ -30,18 +30,18 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/charts/apps/ios/jetbrains/jetbrains-air-dark.svg"><img alt="SDKs by category" src="../../../../assets/charts/apps/ios/jetbrains/jetbrains-air-light.svg"></picture>
 
-- **Firebase** (9): FBLPromises, Firebase 1.261126.1, FirebaseCore, FirebaseCoreInternal, FirebaseInstallations, GoogleDataTransport, GoogleUtilities 1.261126.1, nanopb, Promises
-- **UI and rendering** (5): ChatEntries, CodeQueries, DesignTokens, MarkdownRuntime 1.261126.1, Runestone
+- **Firebase** (9): FBLPromises, Firebase 1.261202.1, FirebaseCore, FirebaseCoreInternal, FirebaseInstallations, GoogleDataTransport, GoogleUtilities 1.261202.1, nanopb, Promises
+- **UI and rendering** (5): ChatEntries, CodeQueries, DesignTokens, MarkdownRuntime 1.261202.1, Runestone
 - **Analytics** (2): Amplitude 1.0, FirebaseAnalytics
-- **Apple frameworks** (2): DequeModule, OrderedCollections 1.261126.1
+- **Apple frameworks** (2): DequeModule, OrderedCollections 1.261202.1
 - **Crash and performance** (1): FirebaseCrashlytics
 - **Messaging and push** (1): FirebaseMessaging
 - **Storage** (1): Realm
 
 <details>
-<summary>Frameworks (11)</summary>
+<summary>Frameworks (12)</summary>
 
-Authentication Services (Sign in with Apple / passkeys), Combine (reactive), Core Image, CryptoKit, MetricKit (diagnostics), Network.framework, PhotosUI, SafariServices, SwiftUI, UIKit, User Notifications
+Authentication Services (Sign in with Apple / passkeys), AVFoundation (audio/video), Combine (reactive), Core Image, CryptoKit, MetricKit (diagnostics), Network.framework, PhotosUI, SafariServices, SwiftUI, UIKit, User Notifications
 
 </details>
 
@@ -56,6 +56,7 @@ Background Push, Keychain Sharing, Push Notifications (APNs)
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
+| 1.261202.1 | 2026-12-10 | 2026-12-02 | 21 | +0 / −0 | Yes | Yes | [1.261202.1.json](1.261202.1.json) |
 | 1.261126.1 | 2026-12-02 |  | 21 |  | Yes | Yes | [1.261126.1.json](1.261126.1.json) |
 
 ---

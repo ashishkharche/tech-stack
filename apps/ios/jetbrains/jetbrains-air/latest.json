@@ -15,13 +15,13 @@
       "unknown": false
     }
   },
-  "version": "1.261126.1",
+  "version": "1.261202.1",
   "public_store_build": true,
   "dates": {
-    "captured_at": "2026-12-02T19:20:14Z",
-    "store_first_seen_at": null,
-    "store_updated_at": null,
-    "exported_at": "2026-12-04T21:11:22Z"
+    "captured_at": "2026-12-10T20:37:40Z",
+    "store_first_seen_at": "2026-12-03T00:00:14Z",
+    "store_updated_at": "2026-12-02T21:17:40Z",
+    "exported_at": "2026-12-10T21:06:25Z"
   },
   "source": {
     "kind": "static_binary_analysis",
@@ -44,6 +44,7 @@
     ],
     "frameworks": [
       "Authentication Services (Sign in with Apple / passkeys)",
+      "AVFoundation (audio/video)",
       "Combine (reactive)",
       "Core Image",
       "CryptoKit",
@@ -101,7 +102,7 @@
       },
       {
         "name": "Firebase",
-        "version": "1.261126.1",
+        "version": "1.261202.1",
         "category": "firebase",
         "confidence": "observed"
       },
@@ -131,7 +132,7 @@
       },
       {
         "name": "GoogleUtilities",
-        "version": "1.261126.1",
+        "version": "1.261202.1",
         "category": "firebase",
         "confidence": "observed"
       },
@@ -167,7 +168,7 @@
       },
       {
         "name": "MarkdownRuntime",
-        "version": "1.261126.1",
+        "version": "1.261202.1",
         "category": "rendering",
         "confidence": "observed"
       },
@@ -185,7 +186,7 @@
       },
       {
         "name": "OrderedCollections",
-        "version": "1.261126.1",
+        "version": "1.261202.1",
         "category": "apple_std",
         "confidence": "observed"
       }

@@ -4,10 +4,10 @@
 
 The company name is the developer name on the store listing.
 
-**1** apps (1 iOS, 0 Android) · **4** versions · **43** distinct SDKs across their latest versions
+**2** apps (2 iOS, 0 Android) · **5** versions · **46** distinct SDKs across their latest versions
 
 <table>
-<tr><td align="center" valign="top" width="16%"><a href="../apps/ios/anthropic-pbc/claude/README.md"><img src="../assets/icons/ios/6473753684.png" width="56" height="56" alt="Claude by Anthropic icon"></a><br><a href="../apps/ios/anthropic-pbc/claude/README.md"><sub><b>Claude by Anthropic</b></sub></a><br><sub>iOS · 43 SDKs</sub></td></tr>
+<tr><td align="center" valign="top" width="16%"><a href="../apps/ios/anthropic-pbc/claude/README.md"><img src="../assets/icons/ios/6473753684.png" width="56" height="56" alt="Claude by Anthropic icon"></a><br><a href="../apps/ios/anthropic-pbc/claude/README.md"><sub><b>Claude by Anthropic</b></sub></a><br><sub>iOS · 43 SDKs</sub></td><td align="center" valign="top" width="16%"><a href="../apps/ios/anthropic-pbc/claude-intune/README.md"><img src="../assets/icons/ios/6812855318.png" width="56" height="56" alt="Claude Intune icon"></a><br><a href="../apps/ios/anthropic-pbc/claude-intune/README.md"><sub><b>Claude Intune</b></sub></a><br><sub>iOS · 43 SDKs</sub></td></tr>
 </table>
 
 ## Apps
@@ -15,12 +15,38 @@ The company name is the developer name on the store listing.
 | | App | Platform | Versions | Latest | Analysed | SDKs | Tracked |
 |---|---|---|---|---|---|---|---|
 | <img src="../assets/icons/ios/6473753684.png" width="20" height="20" alt="Claude by Anthropic icon"> | [Claude by Anthropic](../apps/ios/anthropic-pbc/claude/README.md) | iOS | 4 | 1.261021.20 | 2026-10-23 | 43 | Yes |
+| <img src="../assets/icons/ios/6812855318.png" width="20" height="20" alt="Claude Intune icon"> | [Claude Intune](../apps/ios/anthropic-pbc/claude-intune/README.md) | iOS | 1 | 1.261207.19 | 2026-12-10 | 43 | Yes |
 
 ## SDKs by category
 
 Counted across the latest version of each app.
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="../assets/charts/companies/anthropic-pbc-dark.svg"><img alt="SDKs by category" src="../assets/charts/companies/anthropic-pbc-light.svg"></picture>
+
+## SDKs shared across their apps
+
+| SDK | Apps |
+|---|---|
+| abseil | 2 of 2 |
+| AppAuth | 2 of 2 |
+| AppCheck | 2 of 2 |
+| cmark-gfm | 2 of 2 |
+| Datadog | 2 of 2 |
+| DatadogCore | 2 of 2 |
+| DatadogCrashReporting | 2 of 2 |
+| DatadogRUM | 2 of 2 |
+| FBLPromises | 2 of 2 |
+| Firebase | 2 of 2 |
+| FirebaseCore | 2 of 2 |
+| FirebaseCoreInternal | 2 of 2 |
+| FirebaseInstallations | 2 of 2 |
+| FirebaseMessaging | 2 of 2 |
+| GMSCore | 2 of 2 |
+| GoogleAppMeasurement | 2 of 2 |
+| GoogleDataTransport | 2 of 2 |
+| GoogleMaps | 2 of 2 |
+| GooglePlaces | 2 of 2 |
+| GooglePlacesSwift | 2 of 2 |
 
 ---
 

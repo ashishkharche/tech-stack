@@ -4,7 +4,7 @@
 
 The company name is the developer name on the store listing.
 
-**1** apps (1 iOS, 0 Android) · **1** versions · **21** distinct SDKs across their latest versions
+**1** apps (1 iOS, 0 Android) · **2** versions · **21** distinct SDKs across their latest versions
 
 <table>
 <tr><td align="center" valign="top" width="16%"><a href="../apps/ios/jetbrains/jetbrains-air/README.md"><img src="../assets/icons/ios/6756368191.png" width="56" height="56" alt="JetBrains Air icon"></a><br><a href="../apps/ios/jetbrains/jetbrains-air/README.md"><sub><b>JetBrains Air</b></sub></a><br><sub>iOS · 21 SDKs</sub></td></tr>
@@ -14,7 +14,7 @@ The company name is the developer name on the store listing.
 
 | | App | Platform | Versions | Latest | Analysed | SDKs | Tracked |
 |---|---|---|---|---|---|---|---|
-| <img src="../assets/icons/ios/6756368191.png" width="20" height="20" alt="JetBrains Air icon"> | [JetBrains Air](../apps/ios/jetbrains/jetbrains-air/README.md) | iOS | 1 | 1.261126.1 | 2026-12-02 | 21 | Yes |
+| <img src="../assets/icons/ios/6756368191.png" width="20" height="20" alt="JetBrains Air icon"> | [JetBrains Air](../apps/ios/jetbrains/jetbrains-air/README.md) | iOS | 2 | 1.261202.1 | 2026-12-10 | 21 | Yes |
 
 ## SDKs by category
 

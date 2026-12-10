@@ -4,16 +4,18 @@
 
 The company name is the developer name on the store listing.
 
-**1** apps (1 iOS, 0 Android) · **1** versions · **26** distinct SDKs across their latest versions
+**3** apps (2 iOS, 1 Android) · **3** versions · **71** distinct SDKs across their latest versions
 
 <table>
-<tr><td align="center" valign="top" width="16%"><a href="../apps/ios/perplexity-ai-inc/perplexity/README.md"><img src="../assets/icons/ios/1668000334.png" width="56" height="56" alt="Perplexity icon"></a><br><a href="../apps/ios/perplexity-ai-inc/perplexity/README.md"><sub><b>Perplexity</b></sub></a><br><sub>iOS · 26 SDKs</sub></td></tr>
+<tr><td align="center" valign="top" width="16%"><a href="../apps/android/perplexity-ai-inc/perplexity-comet/README.md"><img src="../assets/icons/android/ai.perplexity.comet.png" width="56" height="56" alt="Comet icon"></a><br><a href="../apps/android/perplexity-ai-inc/perplexity-comet/README.md"><sub><b>Comet</b></sub></a><br><sub>Android · 46 SDKs</sub></td><td align="center" valign="top" width="16%"><a href="../apps/ios/perplexity-ai-inc/perplexity-comet/README.md"><img src="../assets/icons/ios/6748622471.png" width="56" height="56" alt="Comet icon"></a><br><a href="../apps/ios/perplexity-ai-inc/perplexity-comet/README.md"><sub><b>Comet</b></sub></a><br><sub>iOS · 23 SDKs</sub></td><td align="center" valign="top" width="16%"><a href="../apps/ios/perplexity-ai-inc/perplexity/README.md"><img src="../assets/icons/ios/1668000334.png" width="56" height="56" alt="Perplexity icon"></a><br><a href="../apps/ios/perplexity-ai-inc/perplexity/README.md"><sub><b>Perplexity</b></sub></a><br><sub>iOS · 26 SDKs</sub></td></tr>
 </table>
 
 ## Apps
 
 | | App | Platform | Versions | Latest | Analysed | SDKs | Tracked |
 |---|---|---|---|---|---|---|---|
+| <img src="../assets/icons/android/ai.perplexity.comet.png" width="20" height="20" alt="Comet icon"> | [Comet - AI Browser & Assistant](../apps/android/perplexity-ai-inc/perplexity-comet/README.md) | Android | 1 | 1.40.0 | 2026-12-10 | 46 | Yes |
+| <img src="../assets/icons/ios/6748622471.png" width="20" height="20" alt="Comet icon"> | [Comet - AI Browser & Assistant](../apps/ios/perplexity-ai-inc/perplexity-comet/README.md) | iOS | 1 | 26.46.0 | 2026-12-10 | 23 | Yes |
 | <img src="../assets/icons/ios/1668000334.png" width="20" height="20" alt="Perplexity icon"> | [Perplexity - AI Search & Chat](../apps/ios/perplexity-ai-inc/perplexity/README.md) | iOS | 1 | 26.42.0 | 2026-10-24 | 26 | Yes |
 
 ## SDKs by category
@@ -21,6 +23,31 @@ The company name is the developer name on the store listing.
 Counted across the latest version of each app.
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="../assets/charts/companies/perplexity-ai-inc-dark.svg"><img alt="SDKs by category" src="../assets/charts/companies/perplexity-ai-inc-light.svg"></picture>
+
+## SDKs shared across their apps
+
+| SDK | Apps |
+|---|---|
+| RevenueCat | 3 of 3 |
+| AppAuth | 2 of 3 |
+| AppCheck | 2 of 3 |
+| cmark-gfm | 2 of 3 |
+| DesignTokens | 2 of 3 |
+| DynamicJSON | 2 of 3 |
+| EppoFlagging | 2 of 3 |
+| FactoryKit | 2 of 3 |
+| FBLPromises | 2 of 3 |
+| GoogleSignIn | 2 of 3 |
+| GoogleUtilities | 2 of 3 |
+| GRDB | 2 of 3 |
+| GTMAppAuth | 2 of 3 |
+| GTMSessionFetcher | 2 of 3 |
+| GULUserDefaults | 2 of 3 |
+| KaTeX | 2 of 3 |
+| Nuke | 2 of 3 |
+| NukeUI | 2 of 3 |
+| PhoneNumberKit | 2 of 3 |
+| Semver | 2 of 3 |
 
 ---
 
