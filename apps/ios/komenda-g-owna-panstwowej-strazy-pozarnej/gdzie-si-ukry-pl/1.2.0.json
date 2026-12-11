@@ -1,0 +1,252 @@
+{
+  "schema_version": "1.1",
+  "app": {
+    "name": "Gdzie się ukryć PL",
+    "slug": "gdzie-si-ukry-pl",
+    "platform": "ios",
+    "store": "app_store",
+    "store_id": "6819162336",
+    "bundle_id": "pl.gdziesieukryc.app",
+    "active": false,
+    "company": {
+      "name": "Komenda Główna Państwowej Straży Pożarnej",
+      "slug": "komenda-g-owna-panstwowej-strazy-pozarnej",
+      "source": "store_listing_developer",
+      "unknown": false
+    }
+  },
+  "version": "1.2.0",
+  "public_store_build": true,
+  "dates": {
+    "captured_at": "2026-12-11T04:25:18Z",
+    "store_first_seen_at": null,
+    "store_updated_at": null,
+    "exported_at": "2026-12-11T04:54:36Z"
+  },
+  "source": {
+    "kind": "static_binary_analysis",
+    "artifact": "ipa",
+    "tool": "static-analyzer"
+  },
+  "confidence": {
+    "sdk_list_is_floor": true,
+    "binary_encrypted": true,
+    "packed": false,
+    "packers": [],
+    "stale": false
+  },
+  "stack": {
+    "sdk_count": 24,
+    "languages": [
+      "C/C++",
+      "Metal (shaders)",
+      "Objective-C",
+      "React Native / JavaScript",
+      "Swift"
+    ],
+    "frameworks": [
+      "Authentication Services (Sign in with Apple / passkeys)",
+      "AVFoundation (audio/video)",
+      "AVKit",
+      "Combine (reactive)",
+      "Core Data",
+      "Core Image",
+      "Core Location",
+      "Core Motion",
+      "CryptoKit",
+      "Media Player",
+      "MetalKit",
+      "MetricKit (diagnostics)",
+      "Network.framework",
+      "PDFKit",
+      "Photos",
+      "PhotosUI",
+      "SafariServices",
+      "StoreKit (in-app purchase)",
+      "Swift Charts",
+      "SwiftUI",
+      "UIKit",
+      "User Notifications",
+      "VisionKit (document/data scanning)"
+    ],
+    "ui_graphics": [
+      "SwiftUI",
+      "UIKit"
+    ],
+    "build_system": [
+      "Swift Package Manager (SwiftPM)"
+    ],
+    "sdks": [
+      {
+        "name": "ReachabilitySwift",
+        "version": "5.2.4",
+        "category": "networking",
+        "confidence": "observed"
+      },
+      {
+        "name": "SocketRocket",
+        "version": null,
+        "category": "networking",
+        "confidence": "observed"
+      },
+      {
+        "name": "Mapbox",
+        "version": null,
+        "category": "maps",
+        "confidence": "inferred"
+      },
+      {
+        "name": "MapLibre",
+        "version": "6.31.0",
+        "category": "maps",
+        "confidence": "observed"
+      },
+      {
+        "name": "libavif",
+        "version": "1.0",
+        "category": "media",
+        "confidence": "observed"
+      },
+      {
+        "name": "RNSVGFilters",
+        "version": "15.16.0",
+        "category": "rendering",
+        "confidence": "observed"
+      },
+      {
+        "name": "SDWebImage",
+        "version": "1.0",
+        "category": "rendering",
+        "confidence": "observed"
+      },
+      {
+        "name": "EXConstants",
+        "version": "58.0.13",
+        "category": "expo",
+        "confidence": "observed"
+      },
+      {
+        "name": "ExpoApplication_privacy",
+        "version": "58.1.2",
+        "category": "expo",
+        "confidence": "observed"
+      },
+      {
+        "name": "ExpoConstants_privacy",
+        "version": "58.0.13",
+        "category": "expo",
+        "confidence": "observed"
+      },
+      {
+        "name": "ExpoFileSystem",
+        "version": "1.0",
+        "category": "expo",
+        "confidence": "observed"
+      },
+      {
+        "name": "ExpoFileSystem_privacy",
+        "version": "58.0.11",
+        "category": "expo",
+        "confidence": "observed"
+      },
+      {
+        "name": "ExpoImage",
+        "version": "1.0",
+        "category": "expo",
+        "confidence": "observed"
+      },
+      {
+        "name": "ExpoModulesCore",
+        "version": "1.0",
+        "category": "expo",
+        "confidence": "observed"
+      },
+      {
+        "name": "ExpoModulesJSI",
+        "version": "1.0",
+        "category": "expo",
+        "confidence": "observed"
+      },
+      {
+        "name": "ExpoModulesWorklets",
+        "version": "1.0",
+        "category": "expo",
+        "confidence": "observed"
+      },
+      {
+        "name": "ExpoSystemUI_privacy",
+        "version": "58.0.6",
+        "category": "expo",
+        "confidence": "observed"
+      },
+      {
+        "name": "EXUpdates",
+        "version": "58.0.18",
+        "category": "expo",
+        "confidence": "observed"
+      },
+      {
+        "name": "boost",
+        "version": null,
+        "category": "react_native",
+        "confidence": "observed"
+      },
+      {
+        "name": "folly",
+        "version": null,
+        "category": "react_native",
+        "confidence": "observed"
+      },
+      {
+        "name": "glog",
+        "version": null,
+        "category": "react_native",
+        "confidence": "observed"
+      },
+      {
+        "name": "hermesvm",
+        "version": "1.0.0",
+        "category": "react_native",
+        "confidence": "observed"
+      },
+      {
+        "name": "React",
+        "version": "1.0",
+        "category": "react_native",
+        "confidence": "observed"
+      },
+      {
+        "name": "ReactNativeDependencies",
+        "version": "1.0",
+        "category": "react_native",
+        "confidence": "observed"
+      }
+    ],
+    "platform": {
+      "min_os": "16.4",
+      "min_sdk": null,
+      "target_sdk": null,
+      "build_sdk": "iphoneos27.1",
+      "xcode": "27.1",
+      "device_families": [
+        "iPhone"
+      ],
+      "abis": [],
+      "localization_count": 0
+    },
+    "capabilities": [],
+    "privacy": {
+      "declares_tracking": false,
+      "tracking_domain_count": 0,
+      "collected_data_types": [],
+      "required_reason_apis": [
+        "DiskSpace",
+        "FileTimestamp",
+        "SystemBootTime",
+        "UserDefaults"
+      ],
+      "android_permissions": []
+    }
+  },
+  "inferred": []
+}

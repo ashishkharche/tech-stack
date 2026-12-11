@@ -62,7 +62,7 @@ App Attest, App Groups, Associated Domains (Universal Links), Background Audio, 
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
-| 1.261207.19 | 2026-12-10 |  | 43 |  | Yes | Yes | [1.261207.19.json](1.261207.19.json) |
+| 1.261207.19 | 2026-12-10 | 2026-12-09 | 43 |  | Yes | Yes | [1.261207.19.json](1.261207.19.json) |
 
 ---
 

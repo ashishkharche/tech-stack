@@ -2,7 +2,7 @@
 
 # Companies
 
-344 companies. Each name is the developer name on the store listing.
+346 companies. Each name is the developer name on the store listing.
 
 | | Company | Apps | iOS | Android | Versions | SDKs (distinct) |
 |---|---|---|---|---|---|---|
@@ -53,7 +53,7 @@
 | <img src="../assets/icons/android/com.reddit.frontpage.png" width="20" height="20" alt="Reddit icon"> <img src="../assets/icons/ios/1064216828.png" width="20" height="20" alt="Reddit icon"> | [reddit Inc.](reddit-inc.md) | 2 | 1 | 1 | 2 | 67 |
 | <img src="../assets/icons/ios/878577184.png" width="20" height="20" alt="SHEIN icon"> <img src="../assets/icons/android/com.zzkko.png" width="20" height="20" alt="SHEIN-Shopping Online icon"> | [Roadget Business PTE. LTD.](roadget-business-pte-ltd.md) | 2 | 1 | 1 | 3 | 66 |
 | <img src="../assets/icons/ios/6752915724.png" width="20" height="20" alt="Kalo icon"> <img src="../assets/icons/ios/6813645709.png" width="20" height="20" alt="Workout Director icon"> | [Shelgaon Ltd](shelgaon-ltd.md) | 2 | 2 | 0 | 2 | 29 |
-| <img src="../assets/icons/android/com.shopify.arrive.png" width="20" height="20" alt="Shop icon"> <img src="../assets/icons/ios/1223471316.png" width="20" height="20" alt="Shop icon"> | [Shopify Inc.](shopify-inc.md) | 2 | 1 | 1 | 8 | 41 |
+| <img src="../assets/icons/android/com.shopify.arrive.png" width="20" height="20" alt="Shop icon"> <img src="../assets/icons/ios/1223471316.png" width="20" height="20" alt="Shop icon"> | [Shopify Inc.](shopify-inc.md) | 2 | 1 | 1 | 9 | 41 |
 | <img src="../assets/icons/ios/6670430706.png" width="20" height="20" alt="DramaWave icon"> <img src="../assets/icons/android/com.freereels.app.png" width="20" height="20" alt="FreeReels icon"> | [SKYWORK AI PTE.LTD.](skywork-ai-pte-ltd.md) | 2 | 1 | 1 | 3 | 124 |
 | <img src="../assets/icons/android/com.snapchat.android.png" width="20" height="20" alt="Snapchat icon"> <img src="../assets/icons/ios/447188370.png" width="20" height="20" alt="Snapchat icon"> | [Snap Inc](snap-inc.md) | 2 | 1 | 1 | 3 | 35 |
 | <img src="../assets/icons/android/com.suno.android.png" width="20" height="20" alt="Suno icon"> <img src="../assets/icons/ios/6480136315.png" width="20" height="20" alt="Suno icon"> | [Suno, Inc](suno-inc.md) | 2 | 1 | 1 | 3 | 67 |
@@ -183,6 +183,7 @@
 | <img src="../assets/icons/android/me.karmalab.talk.png" width="20" height="20" alt="KARMA Secure Messenger icon"> | [Karmalab Inc.](karmalab-inc.md) | 1 | 0 | 1 | 1 | 28 |
 | <img src="../assets/icons/ios/1484296272.png" width="20" height="20" alt="Knowunity icon"> | [Knowunity GmbH](knowunity-gmbh.md) | 1 | 1 | 0 | 2 | 60 |
 | <img src="../assets/icons/android/com.kohls.mcommerce.opal.png" width="20" height="20" alt="Kohl's icon"> | [Kohls](kohls.md) | 1 | 0 | 1 | 3 | 40 |
+| <img src="../assets/icons/ios/6819162336.png" width="20" height="20" alt="Gdzie się ukryć PL icon"> | [Komenda Główna Państwowej Straży Pożarnej](komenda-g-owna-panstwowej-strazy-pozarnej.md) | 1 | 1 | 0 | 1 | 24 |
 | <img src="../assets/icons/ios/1253773772.png" width="20" height="20" alt="세븐일레븐 icon"> | [Korea Seven Co., Ltd.](korea-seven-co-ltd.md) | 1 | 1 | 0 | 1 | 30 |
 | <img src="../assets/icons/ios/6472232952.png" width="20" height="20" alt="Koupon icon"> | [Koupon Inc.](koupon-inc.md) | 1 | 1 | 0 | 1 | 38 |
 | <img src="../assets/icons/ios/6768240254.png" width="20" height="20" alt="FreeDrama icon"> | [Kuku Technologies Limited](kuku-technologies-limited.md) | 1 | 1 | 0 | 1 | 81 |
@@ -330,6 +331,7 @@
 | <img src="../assets/icons/ios/6788947658.png" width="20" height="20" alt="Latent icon"> | [Weaive, Inc.](weaive-inc.md) | 1 | 1 | 0 | 1 | 18 |
 | <img src="../assets/icons/ios/414478124.png" width="20" height="20" alt="WeChat icon"> | [WeChat](wechat.md) | 1 | 1 | 0 | 1 | 17 |
 | <img src="../assets/icons/android/com.wendys.nutritiontool.png" width="20" height="20" alt="Wendy’s icon"> | [Wendy's Int'l., LLC](wendy-s-int-l-llc.md) | 1 | 0 | 1 | 1 | 39 |
+| <img src="../assets/icons/ios/6808156461.png" width="20" height="20" alt="Secure and Safe VPN +++ icon"> | [Wesley Perez](wesley-perez.md) | 1 | 1 | 0 | 1 | 0 |
 | <img src="../assets/icons/ios/1488269261.png" width="20" height="20" alt="Whatnot icon"> | [Whatnot Inc.](whatnot-inc.md) | 1 | 1 | 0 | 4 | 363 |
 | <img src="../assets/icons/ios/382535825.png" width="20" height="20" alt="알바몬 icon"> | [WORXPHERE LLC.](worxphere-llc.md) | 1 | 1 | 0 | 1 | 71 |
 | <img src="../assets/icons/android/cn.xender.png" width="20" height="20" alt="Xender icon"> | [Xender File Sharing Team](xender-file-sharing-team.md) | 1 | 0 | 1 | 1 | 22 |

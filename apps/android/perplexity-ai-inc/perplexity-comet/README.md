@@ -56,7 +56,7 @@ Advertising ID, Approximate location, Biometric auth, Camera, Fingerprint auth, 
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
-| 1.40.0 | 2026-12-10 |  | 46 |  | No | No | [1.40.0.json](1.40.0.json) |
+| 1.40.0 | 2026-12-10 | 2026-12-02 | 46 |  | No | No | [1.40.0.json](1.40.0.json) |
 
 ---
 

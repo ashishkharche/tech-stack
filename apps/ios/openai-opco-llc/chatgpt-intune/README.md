@@ -58,7 +58,7 @@ App Groups, Associated Domains (Universal Links), Background Audio, Background P
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
-| 1.2026.328 | 2026-12-10 |  | 31 |  | Yes | Yes | [1.2026.328.json](1.2026.328.json) |
+| 1.2026.328 | 2026-12-10 | 2026-12-04 | 31 |  | Yes | Yes | [1.2026.328.json](1.2026.328.json) |
 
 ---
 

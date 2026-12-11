@@ -1,0 +1,84 @@
+{
+  "schema_version": "1.1",
+  "app": {
+    "name": "Secure and Safe VPN +++",
+    "slug": "secure-and-safe-vpn",
+    "platform": "ios",
+    "store": "app_store",
+    "store_id": "6808156461",
+    "bundle_id": "com.bindora.001",
+    "active": false,
+    "company": {
+      "name": "Wesley Perez",
+      "slug": "wesley-perez",
+      "source": "store_listing_developer",
+      "unknown": false
+    }
+  },
+  "version": "1.0.2",
+  "public_store_build": true,
+  "dates": {
+    "captured_at": "2026-12-11T04:29:58Z",
+    "store_first_seen_at": null,
+    "store_updated_at": null,
+    "exported_at": "2026-12-11T04:54:36Z"
+  },
+  "source": {
+    "kind": "static_binary_analysis",
+    "artifact": "ipa",
+    "tool": "static-analyzer"
+  },
+  "confidence": {
+    "sdk_list_is_floor": true,
+    "binary_encrypted": true,
+    "packed": false,
+    "packers": [],
+    "stale": false
+  },
+  "stack": {
+    "sdk_count": 0,
+    "languages": [
+      "Objective-C",
+      "Swift"
+    ],
+    "frameworks": [
+      "AVFoundation (audio/video)",
+      "Combine (reactive)",
+      "Core Motion",
+      "Network.framework",
+      "StoreKit (in-app purchase)",
+      "SwiftUI",
+      "UIKit"
+    ],
+    "ui_graphics": [
+      "SwiftUI",
+      "UIKit"
+    ],
+    "build_system": [
+      "Unknown / Xcode native"
+    ],
+    "sdks": [],
+    "platform": {
+      "min_os": "18.6",
+      "min_sdk": null,
+      "target_sdk": null,
+      "build_sdk": "iphoneos26.5",
+      "xcode": "26.6",
+      "device_families": [
+        "iPhone",
+        "iPad"
+      ],
+      "abis": [],
+      "localization_count": 2
+    },
+    "capabilities": [],
+    "privacy": {
+      "declares_tracking": false,
+      "tracking_domain_count": 0,
+      "collected_data_types": [],
+      "required_reason_apis": [],
+      "android_permissions": []
+    }
+  },
+  "inferred": []
+}

@@ -56,7 +56,7 @@ App Attest, App Groups, Associated Domains (Universal Links), AutoFill Credentia
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
-| 26.46.0 | 2026-12-10 |  | 23 |  | Yes | Yes | [26.46.0.json](26.46.0.json) |
+| 26.46.0 | 2026-12-10 | 2026-11-26 | 23 |  | Yes | Yes | [26.46.0.json](26.46.0.json) |
 
 ---
 

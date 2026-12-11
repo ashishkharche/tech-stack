@@ -60,7 +60,7 @@ Associated Domains (Universal Links), Background Audio, Background Processing, B
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
-| 1.4.61 | 2026-12-02 |  | 46 |  | Yes | Yes | [1.4.61.json](1.4.61.json) |
+| 1.4.61 | 2026-12-02 | 2026-10-30 | 46 |  | Yes | Yes | [1.4.61.json](1.4.61.json) |
 
 ---
 

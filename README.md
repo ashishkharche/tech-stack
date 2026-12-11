@@ -9,7 +9,7 @@
 <!-- ts:begin intro -->
 <p align="center">The SDKs, languages and frameworks in public App Store and Google Play builds, read from the binaries. One JSON file per app version.</p>
 
-<p align="center">478 apps · 721 versions · 344 companies · 6,250 SDKs</p>
+<p align="center">480 apps · 724 versions · 346 companies · 6,254 SDKs</p>
 
 <p align="center"><a href="#how-apps-are-built">Findings</a> · <a href="#explore-the-apps">Browse the apps</a> · <a href="docs/data-notes.md">About the data</a></p>
 
@@ -19,7 +19,7 @@
 <!-- ts:begin story -->
 ## How apps are built
 
-SwiftUI is in 276 of 286 iOS apps, and Jetpack Compose is in 149 of 192 Android apps. 130 apps also use a cross-platform runtime.
+SwiftUI is in 278 of 288 iOS apps, and Jetpack Compose is in 149 of 192 Android apps. 131 apps also use a cross-platform runtime.
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/charts/languages-dark.svg"><img alt="Languages and runtimes" src="assets/charts/languages-light.svg"></picture>
 
@@ -27,7 +27,7 @@ SwiftUI is in 276 of 286 iOS apps, and Jetpack Compose is in 149 of 192 Android 
 
 ## What most apps ship
 
-Firebase is in 323 of 478 apps. 78% of apps ship at least one analytics SDK.
+Firebase is in 323 of 480 apps. 78% of apps ship at least one analytics SDK.
 
 **Most used SDKs**
 
@@ -75,7 +75,7 @@ The median app ships 38 SDKs on iOS and 31 on Android. Whatnot (iOS) has the mos
 
 ## How apps change between versions
 
-131 of 243 updates changed the SDK list. Together they added 304 SDKs and removed 562.
+131 of 244 updates changed the SDK list. Together they added 304 SDKs and removed 562.
 
 **SDKs added and removed between versions**
 
@@ -107,7 +107,7 @@ The most common minimum is iOS 15 and Android API 29. The most common Android ta
 
 ## Who makes the apps
 
-Google and Google LLC share the most apps, with 21 each. 283 of 344 companies have one app each.
+Google and Google LLC share the most apps, with 21 each. 285 of 346 companies have one app each.
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/charts/top-companies-dark.svg"><img alt="Companies with the most apps" src="assets/charts/top-companies-light.svg"></picture>
 
@@ -129,14 +129,14 @@ Google and Google LLC share the most apps, with 21 each. 283 of 344 companies ha
 ### Recently analysed
 
 <table>
-<tr><td align="center" valign="top" width="16%"><a href="apps/android/mcdonalds-usa-llc/mcdonald-s/README.md"><img src="assets/icons/android/com.mcdonalds.app.png" width="56" height="56" alt="McDonald's icon"></a><br><a href="apps/android/mcdonalds-usa-llc/mcdonald-s/README.md"><sub><b>McDonald's</b></sub></a><br><sub>Android · 2026-12-10</sub></td><td align="center" valign="top" width="16%"><a href="apps/android/duolingo/duolingo/README.md"><img src="assets/icons/android/com.duolingo.png" width="56" height="56" alt="Duolingo icon"></a><br><a href="apps/android/duolingo/duolingo/README.md"><sub><b>Duolingo</b></sub></a><br><sub>Android · 2026-12-10</sub></td><td align="center" valign="top" width="16%"><a href="apps/ios/jetbrains/jetbrains-air/README.md"><img src="assets/icons/ios/6756368191.png" width="56" height="56" alt="JetBrains Air icon"></a><br><a href="apps/ios/jetbrains/jetbrains-air/README.md"><sub><b>JetBrains Air</b></sub></a><br><sub>iOS · 2026-12-10</sub></td><td align="center" valign="top" width="16%"><a href="apps/ios/perplexity-ai-inc/perplexity-comet/README.md"><img src="assets/icons/ios/6748622471.png" width="56" height="56" alt="Comet icon"></a><br><a href="apps/ios/perplexity-ai-inc/perplexity-comet/README.md"><sub><b>Comet</b></sub></a><br><sub>iOS · 2026-12-10</sub></td><td align="center" valign="top" width="16%"><a href="apps/ios/openai-opco-llc/chatgpt-intune/README.md"><img src="assets/icons/ios/6759581694.png" width="56" height="56" alt="ChatGPT for Intune icon"></a><br><a href="apps/ios/openai-opco-llc/chatgpt-intune/README.md"><sub><b>ChatGPT for Intune</b></sub></a><br><sub>iOS · 2026-12-10</sub></td><td align="center" valign="top" width="16%"><a href="apps/ios/dopa-bora/thaid/README.md"><img src="assets/icons/ios/1533612248.png" width="56" height="56" alt="ThaID icon"></a><br><a href="apps/ios/dopa-bora/thaid/README.md"><sub><b>ThaID</b></sub></a><br><sub>iOS · 2026-12-10</sub></td></tr>
-<tr><td align="center" valign="top" width="16%"><a href="apps/ios/anthropic-pbc/claude-intune/README.md"><img src="assets/icons/ios/6812855318.png" width="56" height="56" alt="Claude Intune icon"></a><br><a href="apps/ios/anthropic-pbc/claude-intune/README.md"><sub><b>Claude Intune</b></sub></a><br><sub>iOS · 2026-12-10</sub></td><td align="center" valign="top" width="16%"><a href="apps/android/perplexity-ai-inc/perplexity-comet/README.md"><img src="assets/icons/android/ai.perplexity.comet.png" width="56" height="56" alt="Comet icon"></a><br><a href="apps/android/perplexity-ai-inc/perplexity-comet/README.md"><sub><b>Comet</b></sub></a><br><sub>Android · 2026-12-10</sub></td><td align="center" valign="top" width="16%"><a href="apps/android/gsm-green-and-smart-mobility-jsc/green-sm/README.md"><img src="assets/icons/android/com.gsm.customer.png" width="56" height="56" alt="Green SM icon"></a><br><a href="apps/android/gsm-green-and-smart-mobility-jsc/green-sm/README.md"><sub><b>Green SM</b></sub></a><br><sub>Android · 2026-12-10</sub></td><td align="center" valign="top" width="16%"><a href="apps/android/microsoft-corporation/microsoft-authenticator/README.md"><img src="assets/icons/android/com.azure.authenticator.png" width="56" height="56" alt="Microsoft Authenticator icon"></a><br><a href="apps/android/microsoft-corporation/microsoft-authenticator/README.md"><sub><b>Microsoft Authenticator</b></sub></a><br><sub>Android · 2026-12-10</sub></td><td align="center" valign="top" width="16%"><a href="apps/ios/trilbertech-limited/aish-her/README.md"><img src="assets/icons/ios/6837199691.png" width="56" height="56" alt="AISH HER icon"></a><br><a href="apps/ios/trilbertech-limited/aish-her/README.md"><sub><b>AISH HER</b></sub></a><br><sub>iOS · 2026-12-10</sub></td><td align="center" valign="top" width="16%"><a href="apps/ios/roppen-transportation-services-private-limited/rapido/README.md"><img src="assets/icons/ios/1198464606.png" width="56" height="56" alt="Rapido icon"></a><br><a href="apps/ios/roppen-transportation-services-private-limited/rapido/README.md"><sub><b>Rapido</b></sub></a><br><sub>iOS · 2026-12-10</sub></td></tr>
+<tr><td align="center" valign="top" width="16%"><a href="apps/ios/wesley-perez/secure-and-safe-vpn/README.md"><img src="assets/icons/ios/6808156461.png" width="56" height="56" alt="Secure and Safe VPN +++ icon"></a><br><a href="apps/ios/wesley-perez/secure-and-safe-vpn/README.md"><sub><b>Secure and Safe VPN +++</b></sub></a><br><sub>iOS · 2026-12-11</sub></td><td align="center" valign="top" width="16%"><a href="apps/ios/komenda-g-owna-panstwowej-strazy-pozarnej/gdzie-si-ukry-pl/README.md"><img src="assets/icons/ios/6819162336.png" width="56" height="56" alt="Gdzie się ukryć PL icon"></a><br><a href="apps/ios/komenda-g-owna-panstwowej-strazy-pozarnej/gdzie-si-ukry-pl/README.md"><sub><b>Gdzie się ukryć PL</b></sub></a><br><sub>iOS · 2026-12-11</sub></td><td align="center" valign="top" width="16%"><a href="apps/ios/shopify-inc/shop/README.md"><img src="assets/icons/ios/1223471316.png" width="56" height="56" alt="Shop icon"></a><br><a href="apps/ios/shopify-inc/shop/README.md"><sub><b>Shop</b></sub></a><br><sub>iOS · 2026-12-11</sub></td><td align="center" valign="top" width="16%"><a href="apps/android/mcdonalds-usa-llc/mcdonald-s/README.md"><img src="assets/icons/android/com.mcdonalds.app.png" width="56" height="56" alt="McDonald's icon"></a><br><a href="apps/android/mcdonalds-usa-llc/mcdonald-s/README.md"><sub><b>McDonald's</b></sub></a><br><sub>Android · 2026-12-10</sub></td><td align="center" valign="top" width="16%"><a href="apps/android/duolingo/duolingo/README.md"><img src="assets/icons/android/com.duolingo.png" width="56" height="56" alt="Duolingo icon"></a><br><a href="apps/android/duolingo/duolingo/README.md"><sub><b>Duolingo</b></sub></a><br><sub>Android · 2026-12-10</sub></td><td align="center" valign="top" width="16%"><a href="apps/ios/jetbrains/jetbrains-air/README.md"><img src="assets/icons/ios/6756368191.png" width="56" height="56" alt="JetBrains Air icon"></a><br><a href="apps/ios/jetbrains/jetbrains-air/README.md"><sub><b>JetBrains Air</b></sub></a><br><sub>iOS · 2026-12-10</sub></td></tr>
+<tr><td align="center" valign="top" width="16%"><a href="apps/ios/perplexity-ai-inc/perplexity-comet/README.md"><img src="assets/icons/ios/6748622471.png" width="56" height="56" alt="Comet icon"></a><br><a href="apps/ios/perplexity-ai-inc/perplexity-comet/README.md"><sub><b>Comet</b></sub></a><br><sub>iOS · 2026-12-10</sub></td><td align="center" valign="top" width="16%"><a href="apps/ios/openai-opco-llc/chatgpt-intune/README.md"><img src="assets/icons/ios/6759581694.png" width="56" height="56" alt="ChatGPT for Intune icon"></a><br><a href="apps/ios/openai-opco-llc/chatgpt-intune/README.md"><sub><b>ChatGPT for Intune</b></sub></a><br><sub>iOS · 2026-12-10</sub></td><td align="center" valign="top" width="16%"><a href="apps/ios/dopa-bora/thaid/README.md"><img src="assets/icons/ios/1533612248.png" width="56" height="56" alt="ThaID icon"></a><br><a href="apps/ios/dopa-bora/thaid/README.md"><sub><b>ThaID</b></sub></a><br><sub>iOS · 2026-12-10</sub></td><td align="center" valign="top" width="16%"><a href="apps/ios/anthropic-pbc/claude-intune/README.md"><img src="assets/icons/ios/6812855318.png" width="56" height="56" alt="Claude Intune icon"></a><br><a href="apps/ios/anthropic-pbc/claude-intune/README.md"><sub><b>Claude Intune</b></sub></a><br><sub>iOS · 2026-12-10</sub></td><td align="center" valign="top" width="16%"><a href="apps/android/perplexity-ai-inc/perplexity-comet/README.md"><img src="assets/icons/android/ai.perplexity.comet.png" width="56" height="56" alt="Comet icon"></a><br><a href="apps/android/perplexity-ai-inc/perplexity-comet/README.md"><sub><b>Comet</b></sub></a><br><sub>Android · 2026-12-10</sub></td><td align="center" valign="top" width="16%"><a href="apps/android/gsm-green-and-smart-mobility-jsc/green-sm/README.md"><img src="assets/icons/android/com.gsm.customer.png" width="56" height="56" alt="Green SM icon"></a><br><a href="apps/android/gsm-green-and-smart-mobility-jsc/green-sm/README.md"><sub><b>Green SM</b></sub></a><br><sub>Android · 2026-12-10</sub></td></tr>
 </table>
 
 ### All apps
 
 <details>
-<summary>iOS (286 apps)</summary>
+<summary>iOS (288 apps)</summary>
 
 | | App | Company | Latest | SDKs |
 |---|---|---|---|---|
@@ -218,6 +218,7 @@ Google and Google LLC share the most apps, with 21 each. 283 of 344 companies ha
 | <img src="assets/icons/ios/1590142959.png" width="20" height="20" alt="France Identité icon"> | [France Identité](apps/ios/gouvernement-francais/france-identit/README.md) | [Gouvernement Francais](companies/gouvernement-francais.md) | 1.3.4433 | 35 |
 | <img src="assets/icons/ios/6768240254.png" width="20" height="20" alt="FreeDrama icon"> | [FreeDrama: Watch Short Stories](apps/ios/kuku-technologies-limited/freedrama/README.md) | [Kuku Technologies Limited](companies/kuku-technologies-limited.md) | 3.8.7 | 81 |
 | <img src="assets/icons/ios/6753807741.png" width="20" height="20" alt="frenzy icon"> | [frenzy - friends only](apps/ios/fire-apps-ltd/frenzy/README.md) | [Fire Apps Ltd](companies/fire-apps-ltd.md) | 1.111.0 | 18 |
+| <img src="assets/icons/ios/6819162336.png" width="20" height="20" alt="Gdzie się ukryć PL icon"> | [Gdzie się ukryć PL](apps/ios/komenda-g-owna-panstwowej-strazy-pozarnej/gdzie-si-ukry-pl/README.md) | [Komenda Główna Państwowej Straży Pożarnej](companies/komenda-g-owna-panstwowej-strazy-pozarnej.md) | 1.2.0 | 24 |
 | <img src="assets/icons/ios/6737527615.png" width="20" height="20" alt="Gemini Notebook icon"> | [Gemini Notebook](apps/ios/google/gemini-notebook/README.md) | [Google](companies/google.md) | 1.64.1 | 14 |
 | <img src="assets/icons/ios/1010631459.png" width="20" height="20" alt="Getcontact icon"> | [Getcontact: Spam Caller ID](apps/ios/getverify-lda/getcontact/README.md) | [GETVERIFY LDA](companies/getverify-lda.md) | 8.12.0 | 123 |
 | <img src="assets/icons/ios/1477376905.png" width="20" height="20" alt="GitHub icon"> | [GitHub](apps/ios/github/github/README.md) | [GitHub](companies/github.md) | 1.285.0 | 65 |
@@ -358,11 +359,12 @@ Google and Google LLC share the most apps, with 21 each. 283 of 344 companies ha
 | <img src="assets/icons/ios/482066631.png" width="20" height="20" alt="Roku Remote (Official) icon"> | [Roku Remote (Official)](apps/ios/roku-inc/roku-remote-official/README.md) | [ROKU INC](companies/roku-inc.md) | 14.1.2 | 39 |
 | <img src="assets/icons/ios/6472413092.png" width="20" height="20" alt="Sahatna icon"> | [Sahatna - صحتنا](apps/ios/department-of-health-abu-dhabi/sahatna/README.md) | [Department of Health Abu Dhabi](companies/department-of-health-abu-dhabi.md) | 3.0.0 | 27 |
 | <img src="assets/icons/ios/1020136055.png" width="20" height="20" alt="SBS icon"> | [SBS - 온에어 제공, VOD 7만편 제공](apps/ios/sbs-i-m-co-ltd/sbs/README.md) | [SBS I&M Co., Ltd.](companies/sbs-i-m-co-ltd.md) | 3.31.0 | 47 |
+| <img src="assets/icons/ios/6808156461.png" width="20" height="20" alt="Secure and Safe VPN +++ icon"> | [Secure and Safe VPN +++](apps/ios/wesley-perez/secure-and-safe-vpn/README.md) | [Wesley Perez](companies/wesley-perez.md) | 1.0.2 | 0 |
 | <img src="assets/icons/ios/6758883667.png" width="20" height="20" alt="Setline icon"> | [Setline](apps/ios/luke-meehan/setline/README.md) | [Luke Meehan](companies/luke-meehan.md) | 3.0 | 25 |
 | <img src="assets/icons/ios/6587576438.png" width="20" height="20" alt="setlog icon"> | [setlog - friends camera](apps/ios/new-chat/setlog/README.md) | [new chat](companies/new-chat.md) | 2.7.7 | 1 |
 | <img src="assets/icons/ios/284993459.png" width="20" height="20" alt="Shazam icon"> | [Shazam: Find Music & Concerts](apps/ios/apple/shazam/README.md) | [Apple](companies/apple.md) | 26.11.0 | 1 |
 | <img src="assets/icons/ios/878577184.png" width="20" height="20" alt="SHEIN icon"> | [SHEIN - Shopping Online](apps/ios/roadget-business-pte-ltd/shein/README.md) | [ROADGET BUSINESS PTE. LTD.](companies/roadget-business-pte-ltd.md) | 15.5.6 | 41 |
-| <img src="assets/icons/ios/1223471316.png" width="20" height="20" alt="Shop icon"> | [Shop: Track, Pay, Discover](apps/ios/shopify-inc/shop/README.md) | [Shopify Inc.](companies/shopify-inc.md) | 3.24.0 | 27 |
+| <img src="assets/icons/ios/1223471316.png" width="20" height="20" alt="Shop icon"> | [Shop: Track, Pay, Discover](apps/ios/shopify-inc/shop/README.md) | [Shopify Inc.](companies/shopify-inc.md) | 3.25.0 | 27 |
 | <img src="assets/icons/ios/874139669.png" width="20" height="20" alt="Signal icon"> | [Signal - Private Messenger](apps/ios/signal-messenger-llc/signal-private-messenger/README.md) | [Signal Messenger, LLC](companies/signal-messenger-llc.md) | 8.34 | 9 |
 | <img src="assets/icons/ios/6818339091.png" width="20" height="20" alt="Skins Projeto Grau 2 icon"> | [Skins Projeto Grau 2](apps/ios/anderson-mateus-de-lima/skins-projeto-grau-2/README.md) | [Anderson Mateus de Lima](companies/anderson-mateus-de-lima.md) | 1.0.3 | 3 |
 | <img src="assets/icons/ios/447188370.png" width="20" height="20" alt="Snapchat icon"> | [Snapchat](apps/ios/snap-inc/snapchat/README.md) | [Snap, Inc.](companies/snap-inc.md) | 13.95.1 | 7 |

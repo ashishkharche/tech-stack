@@ -13,8 +13,8 @@
 | Company | [Shopify Inc.](../../../../companies/shopify-inc.md) |
 | Store id | `1223471316` |
 | Bundle / package id | `com.jadedlabs.arrive` |
-| Latest version | 3.24.0 (analysed 2026-12-10) |
-| Versions tracked | 7 |
+| Latest version | 3.25.0 (analysed 2026-12-11) |
+| Versions tracked | 8 |
 | SDKs in latest version | 27 |
 | Languages | C/C++, Metal (shaders), Objective-C, Swift |
 | UI | Lottie (animations), SwiftUI, UIKit |
@@ -57,6 +57,7 @@ App Attest, App Groups, Associated Domains (Universal Links), Keychain Sharing, 
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
+| 3.25.0 | 2026-12-11 |  | 27 | +0 / −0 | Yes | Yes | [3.25.0.json](3.25.0.json) |
 | 3.24.0 | 2026-12-10 |  | 27 | +1 / −2 | Yes | Yes | [3.24.0.json](3.24.0.json) |
 | 3.23.0 | 2026-12-03 |  | 28 | +0 / −0 | Yes | Yes | [3.23.0.json](3.23.0.json) |
 | 3.22.0 | 2026-11-26 |  | 28 | +0 / −0 | Yes | Yes | [3.22.0.json](3.22.0.json) |
