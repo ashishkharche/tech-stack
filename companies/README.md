@@ -185,7 +185,7 @@
 | <img src="../assets/icons/ios/1484296272.png" width="20" height="20" alt="Knowunity icon"> | [Knowunity GmbH](knowunity-gmbh.md) | 1 | 1 | 0 | 2 | 60 |
 | <img src="../assets/icons/android/com.kohls.mcommerce.opal.png" width="20" height="20" alt="Kohl's icon"> | [Kohls](kohls.md) | 1 | 0 | 1 | 3 | 40 |
 | <img src="../assets/icons/ios/6819162336.png" width="20" height="20" alt="Gdzie się ukryć PL icon"> | [Komenda Główna Państwowej Straży Pożarnej](komenda-g-owna-panstwowej-strazy-pozarnej.md) | 1 | 1 | 0 | 1 | 24 |
-| <img src="../assets/icons/ios/1253773772.png" width="20" height="20" alt="세븐일레븐 icon"> | [Korea Seven Co., Ltd.](korea-seven-co-ltd.md) | 1 | 1 | 0 | 1 | 30 |
+| <img src="../assets/icons/ios/1253773772.png" width="20" height="20" alt="세븐일레븐 icon"> | [Korea Seven Co., Ltd.](korea-seven-co-ltd.md) | 1 | 1 | 0 | 2 | 30 |
 | <img src="../assets/icons/ios/6472232952.png" width="20" height="20" alt="Koupon icon"> | [Koupon Inc.](koupon-inc.md) | 1 | 1 | 0 | 1 | 38 |
 | <img src="../assets/icons/ios/6768240254.png" width="20" height="20" alt="FreeDrama icon"> | [Kuku Technologies Limited](kuku-technologies-limited.md) | 1 | 1 | 0 | 1 | 81 |
 | <img src="../assets/icons/ios/1589255019.png" width="20" height="20" alt="Mon espace santé icon"> | [l'Assurance Maladie](l-assurance-maladie.md) | 1 | 1 | 0 | 1 | 50 |

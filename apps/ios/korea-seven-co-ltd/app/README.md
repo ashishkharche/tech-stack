@@ -13,8 +13,8 @@
 | Company | [Korea Seven Co., Ltd.](../../../../companies/korea-seven-co-ltd.md) |
 | Store id | `1253773772` |
 | Bundle / package id | `kr.co.koreak7app` |
-| Latest version | 4.3.6 (analysed 2026-12-08) |
-| Versions tracked | 1 |
+| Latest version | 4.3.7 (analysed 2026-12-11) |
+| Versions tracked | 2 |
 | SDKs in latest version | 30 |
 | Languages | C/C++, Objective-C, Swift |
 | UI | Lottie (animations), SwiftUI, UIKit |
@@ -58,6 +58,7 @@ App Groups, Associated Domains (Universal Links), Background App Refresh, Backgr
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
+| 4.3.7 | 2026-12-11 |  | 30 | +0 / −0 | Yes | Yes | [4.3.7.json](4.3.7.json) |
 | 4.3.6 | 2026-12-08 |  | 30 |  | Yes | Yes | [4.3.6.json](4.3.6.json) |
 
 ---

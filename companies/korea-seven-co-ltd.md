@@ -4,7 +4,7 @@
 
 The company name is the developer name on the store listing.
 
-**1** apps (1 iOS, 0 Android) · **1** versions · **30** distinct SDKs across their latest versions
+**1** apps (1 iOS, 0 Android) · **2** versions · **30** distinct SDKs across their latest versions
 
 <table>
 <tr><td align="center" valign="top" width="16%"><a href="../apps/ios/korea-seven-co-ltd/app/README.md"><img src="../assets/icons/ios/1253773772.png" width="56" height="56" alt="세븐일레븐 icon"></a><br><a href="../apps/ios/korea-seven-co-ltd/app/README.md"><sub><b>세븐일레븐</b></sub></a><br><sub>iOS · 30 SDKs</sub></td></tr>
@@ -14,7 +14,7 @@ The company name is the developer name on the store listing.
 
 | | App | Platform | Versions | Latest | Analysed | SDKs | Tracked |
 |---|---|---|---|---|---|---|---|
-| <img src="../assets/icons/ios/1253773772.png" width="20" height="20" alt="세븐일레븐 icon"> | [세븐일레븐](../apps/ios/korea-seven-co-ltd/app/README.md) | iOS | 1 | 4.3.6 | 2026-12-08 | 30 | No |
+| <img src="../assets/icons/ios/1253773772.png" width="20" height="20" alt="세븐일레븐 icon"> | [세븐일레븐](../apps/ios/korea-seven-co-ltd/app/README.md) | iOS | 2 | 4.3.7 | 2026-12-11 | 30 | No |
 
 ## SDKs by category
 
