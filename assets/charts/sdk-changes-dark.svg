@@ -15,8 +15,8 @@
 <text x="139.71999999999997" y="72" font-size="13" text-anchor="end" fill="#F1F6F3">Play Install Referrer</text>
 <rect x="202.7" y="59" width="273.1" height="16" rx="3" fill="#5F6A6C"/>
 <text x="196.7" y="72" font-size="12" text-anchor="end" fill="#A9B2BC">39</text>
-<rect x="475.9" y="59" width="42.0" height="16" rx="3" fill="#F1F6F3"/>
-<text x="523.9" y="72" font-size="12" fill="#A9B2BC">6</text>
+<rect x="475.9" y="59" width="49.0" height="16" rx="3" fill="#F1F6F3"/>
+<text x="530.9" y="72" font-size="12" fill="#A9B2BC">7</text>
 <text x="139.71999999999997" y="97" font-size="13" text-anchor="end" fill="#F1F6F3">DataStore</text>
 <rect x="440.8" y="84" width="35.0" height="16" rx="3" fill="#5F6A6C"/>
 <text x="434.8" y="97" font-size="12" text-anchor="end" fill="#A9B2BC">5</text>
@@ -51,21 +51,21 @@
 <text x="413.8" y="272" font-size="12" text-anchor="end" fill="#A9B2BC">8</text>
 <rect x="475.9" y="259" width="7.0" height="16" rx="3" fill="#F1F6F3"/>
 <text x="488.9" y="272" font-size="12" fill="#A9B2BC">1</text>
-<text x="139.71999999999997" y="297" font-size="13" text-anchor="end" fill="#F1F6F3">AndroidSVG</text>
-<rect x="461.9" y="284" width="14.0" height="16" rx="3" fill="#5F6A6C"/>
-<text x="455.9" y="297" font-size="12" text-anchor="end" fill="#A9B2BC">2</text>
-<rect x="475.9" y="284" width="35.0" height="16" rx="3" fill="#F1F6F3"/>
-<text x="516.9" y="297" font-size="12" fill="#A9B2BC">5</text>
-<text x="139.71999999999997" y="322" font-size="13" text-anchor="end" fill="#F1F6F3">Kotlin Coroutines</text>
-<rect x="426.8" y="309" width="49.0" height="16" rx="3" fill="#5F6A6C"/>
-<text x="420.8" y="322" font-size="12" text-anchor="end" fill="#A9B2BC">7</text>
-<text x="139.71999999999997" y="347" font-size="13" text-anchor="end" fill="#F1F6F3">Media3 (ExoPlayer)</text>
-<rect x="475.9" y="334" width="49.0" height="16" rx="3" fill="#F1F6F3"/>
-<text x="530.9" y="347" font-size="12" fill="#A9B2BC">7</text>
-<text x="139.71999999999997" y="372" font-size="13" text-anchor="end" fill="#F1F6F3">Play Integrity</text>
-<rect x="454.8" y="359" width="21.0" height="16" rx="3" fill="#5F6A6C"/>
-<text x="448.8" y="372" font-size="12" text-anchor="end" fill="#A9B2BC">3</text>
-<rect x="475.9" y="359" width="28.0" height="16" rx="3" fill="#F1F6F3"/>
-<text x="509.9" y="372" font-size="12" fill="#A9B2BC">4</text>
+<text x="139.71999999999997" y="297" font-size="13" text-anchor="end" fill="#F1F6F3">Play Integrity</text>
+<rect x="447.8" y="284" width="28.0" height="16" rx="3" fill="#5F6A6C"/>
+<text x="441.8" y="297" font-size="12" text-anchor="end" fill="#A9B2BC">4</text>
+<rect x="475.9" y="284" width="28.0" height="16" rx="3" fill="#F1F6F3"/>
+<text x="509.9" y="297" font-size="12" fill="#A9B2BC">4</text>
+<text x="139.71999999999997" y="322" font-size="13" text-anchor="end" fill="#F1F6F3">AndroidSVG</text>
+<rect x="461.9" y="309" width="14.0" height="16" rx="3" fill="#5F6A6C"/>
+<text x="455.9" y="322" font-size="12" text-anchor="end" fill="#A9B2BC">2</text>
+<rect x="475.9" y="309" width="35.0" height="16" rx="3" fill="#F1F6F3"/>
+<text x="516.9" y="322" font-size="12" fill="#A9B2BC">5</text>
+<text x="139.71999999999997" y="347" font-size="13" text-anchor="end" fill="#F1F6F3">Kotlin Coroutines</text>
+<rect x="426.8" y="334" width="49.0" height="16" rx="3" fill="#5F6A6C"/>
+<text x="420.8" y="347" font-size="12" text-anchor="end" fill="#A9B2BC">7</text>
+<text x="139.71999999999997" y="372" font-size="13" text-anchor="end" fill="#F1F6F3">Media3 (ExoPlayer)</text>
+<rect x="475.9" y="359" width="49.0" height="16" rx="3" fill="#F1F6F3"/>
+<text x="530.9" y="372" font-size="12" fill="#A9B2BC">7</text>
 </g>
 </svg>

@@ -13,13 +13,13 @@
 | Company | [CBS Interactive, Inc.](../../../../companies/cbs-interactive-inc.md) |
 | Store id | `com.cbs.app` |
 | Bundle / package id | `com.cbs.app` |
-| Latest version | 17.3.0 (analysed 2026-11-07) |
-| Versions tracked | 2 |
-| SDKs in latest version | 28 |
-| Languages | C/C++ (native), Java, Kotlin |
+| Latest version | 17.5.0 (analysed 2026-12-11) |
+| Versions tracked | 3 |
+| SDKs in latest version | 26 |
+| Languages | C/C++ (native), Java, Kotlin, Kotlin Multiplatform |
 | UI | Coil, Glide, Jetpack Compose, Material Components, Rive |
-| Build | Gradle (inferred) |
-| Minimum OS | API 29, targets API 36 |
+| Build | Android Gradle Plugin 9.4.1, Gradle (inferred) |
+| Minimum OS | API 32, targets API 36 |
 | Devices / ABIs | Android |
 | Capabilities | 4 |
 | Declares tracking | Yes |
@@ -30,19 +30,17 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/charts/apps/android/cbs-interactive-inc/paramount-dark.svg"><img alt="SDKs by category" src="../../../../assets/charts/apps/android/cbs-interactive-inc/paramount-light.svg"></picture>
 
 - **UI and rendering** (5): Coil, Glide, Jetpack Compose, Material Components, Rive
-- **Analytics** (3): Adobe Experience Platform, comScore, Kochava
-- **Firebase** (3): Firebase, Google DataTransport, Google Play services
-- **Media** (3): Google Cast, Media3 (ExoPlayer), Mux
-- **Networking** (3): Ktor, OkHttp, Retrofit
-- **Messaging and push** (2): Braze, Firebase Messaging
+- **Analytics** (4): Adobe Experience Platform, comScore, Kochava, Play Install Referrer
+- **Firebase** (3): Firebase, Google DataTransport 3.1.9, Google Play services
+- **Networking** (3): Ktor, OkHttp 5.5.0, Retrofit
+- **Ads** (2): Google Mobile Ads (AdMob), Interactive Media Ads
+- **Media** (2): Google Cast, Media3 (ExoPlayer)
 - **Storage** (2): Okio, Room
-- **Ads** (1): Google Mobile Ads (AdMob)
-- **Anti-fraud and integrity** (1): Play Integrity
 - **Sign-in and auth** (1): Google Sign-In / Auth
 - **Crash and performance** (1): New Relic
-- **Maps and location** (1): Google Location
-- **Payments** (1): Google Play Billing
-- **Privacy and consent** (1): OneTrust
+- **Maps and location** (1): Google Location 21.4.0
+- **Messaging and push** (1): Firebase Messaging
+- **Payments** (1): Google Play Billing 8.3.0
 
 <details>
 <summary>Capabilities (4)</summary>
@@ -55,11 +53,13 @@ Advertising ID, Approximate location, Foreground service, Notifications
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
+| 17.5.0 | 2026-12-11 |  | 26 | +2 / −4 | No | No | [17.5.0.json](17.5.0.json) |
 | 17.3.0 | 2026-11-07 | 2026-10-27 | 28 | +4 / −5 | No | No | [17.3.0.json](17.3.0.json) |
 | 16.13.0 | 2026-06-23 |  | 29 |  | No | No | [16.13.0.json](16.13.0.json) |
 
 ### SDK changes between versions
 
+- 17.3.0 → 17.5.0: added Interactive Media Ads, Play Install Referrer; removed Braze, Mux, OneTrust, Play Integrity
 - 16.13.0 → 17.3.0: added Coil, Mux, Play Integrity, Rive; removed DataStore, Interactive Media Ads, Kotlin Coroutines, kotlinx.serialization, Play Install Referrer
 
 ---

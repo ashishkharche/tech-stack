@@ -4,7 +4,7 @@
 
 The company name is the developer name on the store listing.
 
-**1** apps (1 iOS, 0 Android) · **1** versions · **108** distinct SDKs across their latest versions
+**1** apps (1 iOS, 0 Android) · **2** versions · **108** distinct SDKs across their latest versions
 
 <table>
 <tr><td align="center" valign="top" width="16%"><a href="../apps/ios/lidl-digital-international-gmbh-co-kg/lidl-plus/README.md"><img src="../assets/icons/ios/1238611143.png" width="56" height="56" alt="Lidl Plus icon"></a><br><a href="../apps/ios/lidl-digital-international-gmbh-co-kg/lidl-plus/README.md"><sub><b>Lidl Plus</b></sub></a><br><sub>iOS · 108 SDKs</sub></td></tr>
@@ -14,7 +14,7 @@ The company name is the developer name on the store listing.
 
 | | App | Platform | Versions | Latest | Analysed | SDKs | Tracked |
 |---|---|---|---|---|---|---|---|
-| <img src="../assets/icons/ios/1238611143.png" width="20" height="20" alt="Lidl Plus icon"> | [Lidl Plus](../apps/ios/lidl-digital-international-gmbh-co-kg/lidl-plus/README.md) | iOS | 1 | 17.14.19 | 2026-12-05 | 108 | No |
+| <img src="../assets/icons/ios/1238611143.png" width="20" height="20" alt="Lidl Plus icon"> | [Lidl Plus](../apps/ios/lidl-digital-international-gmbh-co-kg/lidl-plus/README.md) | iOS | 2 | 17.14.22 | 2026-12-11 | 108 | No |
 
 ## SDKs by category
 

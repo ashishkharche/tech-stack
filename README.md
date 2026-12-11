@@ -9,7 +9,7 @@
 <!-- ts:begin intro -->
 <p align="center">The SDKs, languages and frameworks in public App Store and Google Play builds, read from the binaries. One JSON file per app version.</p>
 
-<p align="center">482 apps · 727 versions · 348 companies · 6,260 SDKs</p>
+<p align="center">483 apps · 730 versions · 349 companies · 6,269 SDKs</p>
 
 <p align="center"><a href="#how-apps-are-built">Findings</a> · <a href="#explore-the-apps">Browse the apps</a> · <a href="docs/data-notes.md">About the data</a></p>
 
@@ -19,7 +19,7 @@
 <!-- ts:begin story -->
 ## How apps are built
 
-SwiftUI is in 280 of 290 iOS apps, and Jetpack Compose is in 149 of 192 Android apps. 132 apps also use a cross-platform runtime.
+SwiftUI is in 281 of 291 iOS apps, and Jetpack Compose is in 149 of 192 Android apps. 133 apps also use a cross-platform runtime.
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/charts/languages-dark.svg"><img alt="Languages and runtimes" src="assets/charts/languages-light.svg"></picture>
 
@@ -27,7 +27,7 @@ SwiftUI is in 280 of 290 iOS apps, and Jetpack Compose is in 149 of 192 Android 
 
 ## What most apps ship
 
-Firebase is in 323 of 482 apps. 78% of apps ship at least one analytics SDK.
+Firebase is in 324 of 483 apps. 78% of apps ship at least one analytics SDK.
 
 **Most used SDKs**
 
@@ -75,7 +75,7 @@ The median app ships 38 SDKs on iOS and 31 on Android. Whatnot (iOS) has the mos
 
 ## How apps change between versions
 
-131 of 245 updates changed the SDK list. Together they added 304 SDKs and removed 562.
+132 of 247 updates changed the SDK list. Together they added 306 SDKs and removed 566.
 
 **SDKs added and removed between versions**
 
@@ -107,7 +107,7 @@ The most common minimum is iOS 15 and Android API 29. The most common Android ta
 
 ## Who makes the apps
 
-Google and Google LLC share the most apps, with 21 each. 287 of 348 companies have one app each.
+Google and Google LLC share the most apps, with 21 each. 288 of 349 companies have one app each.
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/charts/top-companies-dark.svg"><img alt="Companies with the most apps" src="assets/charts/top-companies-light.svg"></picture>
 
@@ -129,14 +129,14 @@ Google and Google LLC share the most apps, with 21 each. 287 of 348 companies ha
 ### Recently analysed
 
 <table>
-<tr><td align="center" valign="top" width="16%"><a href="apps/android/camille-bouvat/saracroche/README.md"><img src="assets/icons/android/com.cbouvat.android.saracroche.png" width="56" height="56" alt="Saracroche icon"></a><br><a href="apps/android/camille-bouvat/saracroche/README.md"><sub><b>Saracroche</b></sub></a><br><sub>Android · 2026-12-11</sub></td><td align="center" valign="top" width="16%"><a href="apps/ios/mobilfox/mobilfox-app/README.md"><img src="assets/icons/ios/6479883294.png" width="56" height="56" alt="Mobilfox App icon"></a><br><a href="apps/ios/mobilfox/mobilfox-app/README.md"><sub><b>Mobilfox App</b></sub></a><br><sub>iOS · 2026-12-11</sub></td><td align="center" valign="top" width="16%"><a href="apps/ios/verkehrsverbund-tirol-gesmbh/vvt-tickets/README.md"><img src="assets/icons/ios/6790945719.png" width="56" height="56" alt="VVT Tickets icon"></a><br><a href="apps/ios/verkehrsverbund-tirol-gesmbh/vvt-tickets/README.md"><sub><b>VVT Tickets</b></sub></a><br><sub>iOS · 2026-12-11</sub></td><td align="center" valign="top" width="16%"><a href="apps/ios/wesley-perez/secure-and-safe-vpn/README.md"><img src="assets/icons/ios/6808156461.png" width="56" height="56" alt="Secure and Safe VPN +++ icon"></a><br><a href="apps/ios/wesley-perez/secure-and-safe-vpn/README.md"><sub><b>Secure and Safe VPN +++</b></sub></a><br><sub>iOS · 2026-12-11</sub></td><td align="center" valign="top" width="16%"><a href="apps/ios/komenda-g-owna-panstwowej-strazy-pozarnej/gdzie-si-ukry-pl/README.md"><img src="assets/icons/ios/6819162336.png" width="56" height="56" alt="Gdzie się ukryć PL icon"></a><br><a href="apps/ios/komenda-g-owna-panstwowej-strazy-pozarnej/gdzie-si-ukry-pl/README.md"><sub><b>Gdzie się ukryć PL</b></sub></a><br><sub>iOS · 2026-12-11</sub></td><td align="center" valign="top" width="16%"><a href="apps/ios/shopify-inc/shop/README.md"><img src="assets/icons/ios/1223471316.png" width="56" height="56" alt="Shop icon"></a><br><a href="apps/ios/shopify-inc/shop/README.md"><sub><b>Shop</b></sub></a><br><sub>iOS · 2026-12-11</sub></td></tr>
-<tr><td align="center" valign="top" width="16%"><a href="apps/android/mcdonalds-usa-llc/mcdonald-s/README.md"><img src="assets/icons/android/com.mcdonalds.app.png" width="56" height="56" alt="McDonald's icon"></a><br><a href="apps/android/mcdonalds-usa-llc/mcdonald-s/README.md"><sub><b>McDonald's</b></sub></a><br><sub>Android · 2026-12-10</sub></td><td align="center" valign="top" width="16%"><a href="apps/android/duolingo/duolingo/README.md"><img src="assets/icons/android/com.duolingo.png" width="56" height="56" alt="Duolingo icon"></a><br><a href="apps/android/duolingo/duolingo/README.md"><sub><b>Duolingo</b></sub></a><br><sub>Android · 2026-12-10</sub></td><td align="center" valign="top" width="16%"><a href="apps/ios/jetbrains/jetbrains-air/README.md"><img src="assets/icons/ios/6756368191.png" width="56" height="56" alt="JetBrains Air icon"></a><br><a href="apps/ios/jetbrains/jetbrains-air/README.md"><sub><b>JetBrains Air</b></sub></a><br><sub>iOS · 2026-12-10</sub></td><td align="center" valign="top" width="16%"><a href="apps/ios/perplexity-ai-inc/perplexity-comet/README.md"><img src="assets/icons/ios/6748622471.png" width="56" height="56" alt="Comet icon"></a><br><a href="apps/ios/perplexity-ai-inc/perplexity-comet/README.md"><sub><b>Comet</b></sub></a><br><sub>iOS · 2026-12-10</sub></td><td align="center" valign="top" width="16%"><a href="apps/ios/openai-opco-llc/chatgpt-intune/README.md"><img src="assets/icons/ios/6759581694.png" width="56" height="56" alt="ChatGPT for Intune icon"></a><br><a href="apps/ios/openai-opco-llc/chatgpt-intune/README.md"><sub><b>ChatGPT for Intune</b></sub></a><br><sub>iOS · 2026-12-10</sub></td><td align="center" valign="top" width="16%"><a href="apps/ios/dopa-bora/thaid/README.md"><img src="assets/icons/ios/1533612248.png" width="56" height="56" alt="ThaID icon"></a><br><a href="apps/ios/dopa-bora/thaid/README.md"><sub><b>ThaID</b></sub></a><br><sub>iOS · 2026-12-10</sub></td></tr>
+<tr><td align="center" valign="top" width="16%"><a href="apps/android/cbs-interactive-inc/paramount/README.md"><img src="assets/icons/android/com.cbs.app.png" width="56" height="56" alt="Paramount+ icon"></a><br><a href="apps/android/cbs-interactive-inc/paramount/README.md"><sub><b>Paramount+</b></sub></a><br><sub>Android · 2026-12-11</sub></td><td align="center" valign="top" width="16%"><a href="apps/ios/jrustonapps-b-v/my-earthquake-alerts-feed/README.md"><img src="assets/icons/ios/975709372.png" width="56" height="56" alt="My Earthquake Alerts &amp; Feed icon"></a><br><a href="apps/ios/jrustonapps-b-v/my-earthquake-alerts-feed/README.md"><sub><b>My Earthquake Alerts &amp; Feed</b></sub></a><br><sub>iOS · 2026-12-11</sub></td><td align="center" valign="top" width="16%"><a href="apps/ios/lidl-digital-international-gmbh-co-kg/lidl-plus/README.md"><img src="assets/icons/ios/1238611143.png" width="56" height="56" alt="Lidl Plus icon"></a><br><a href="apps/ios/lidl-digital-international-gmbh-co-kg/lidl-plus/README.md"><sub><b>Lidl Plus</b></sub></a><br><sub>iOS · 2026-12-11</sub></td><td align="center" valign="top" width="16%"><a href="apps/android/camille-bouvat/saracroche/README.md"><img src="assets/icons/android/com.cbouvat.android.saracroche.png" width="56" height="56" alt="Saracroche icon"></a><br><a href="apps/android/camille-bouvat/saracroche/README.md"><sub><b>Saracroche</b></sub></a><br><sub>Android · 2026-12-11</sub></td><td align="center" valign="top" width="16%"><a href="apps/ios/mobilfox/mobilfox-app/README.md"><img src="assets/icons/ios/6479883294.png" width="56" height="56" alt="Mobilfox App icon"></a><br><a href="apps/ios/mobilfox/mobilfox-app/README.md"><sub><b>Mobilfox App</b></sub></a><br><sub>iOS · 2026-12-11</sub></td><td align="center" valign="top" width="16%"><a href="apps/ios/verkehrsverbund-tirol-gesmbh/vvt-tickets/README.md"><img src="assets/icons/ios/6790945719.png" width="56" height="56" alt="VVT Tickets icon"></a><br><a href="apps/ios/verkehrsverbund-tirol-gesmbh/vvt-tickets/README.md"><sub><b>VVT Tickets</b></sub></a><br><sub>iOS · 2026-12-11</sub></td></tr>
+<tr><td align="center" valign="top" width="16%"><a href="apps/ios/wesley-perez/secure-and-safe-vpn/README.md"><img src="assets/icons/ios/6808156461.png" width="56" height="56" alt="Secure and Safe VPN +++ icon"></a><br><a href="apps/ios/wesley-perez/secure-and-safe-vpn/README.md"><sub><b>Secure and Safe VPN +++</b></sub></a><br><sub>iOS · 2026-12-11</sub></td><td align="center" valign="top" width="16%"><a href="apps/ios/komenda-g-owna-panstwowej-strazy-pozarnej/gdzie-si-ukry-pl/README.md"><img src="assets/icons/ios/6819162336.png" width="56" height="56" alt="Gdzie się ukryć PL icon"></a><br><a href="apps/ios/komenda-g-owna-panstwowej-strazy-pozarnej/gdzie-si-ukry-pl/README.md"><sub><b>Gdzie się ukryć PL</b></sub></a><br><sub>iOS · 2026-12-11</sub></td><td align="center" valign="top" width="16%"><a href="apps/ios/shopify-inc/shop/README.md"><img src="assets/icons/ios/1223471316.png" width="56" height="56" alt="Shop icon"></a><br><a href="apps/ios/shopify-inc/shop/README.md"><sub><b>Shop</b></sub></a><br><sub>iOS · 2026-12-11</sub></td><td align="center" valign="top" width="16%"><a href="apps/android/mcdonalds-usa-llc/mcdonald-s/README.md"><img src="assets/icons/android/com.mcdonalds.app.png" width="56" height="56" alt="McDonald's icon"></a><br><a href="apps/android/mcdonalds-usa-llc/mcdonald-s/README.md"><sub><b>McDonald's</b></sub></a><br><sub>Android · 2026-12-10</sub></td><td align="center" valign="top" width="16%"><a href="apps/android/duolingo/duolingo/README.md"><img src="assets/icons/android/com.duolingo.png" width="56" height="56" alt="Duolingo icon"></a><br><a href="apps/android/duolingo/duolingo/README.md"><sub><b>Duolingo</b></sub></a><br><sub>Android · 2026-12-10</sub></td><td align="center" valign="top" width="16%"><a href="apps/ios/jetbrains/jetbrains-air/README.md"><img src="assets/icons/ios/6756368191.png" width="56" height="56" alt="JetBrains Air icon"></a><br><a href="apps/ios/jetbrains/jetbrains-air/README.md"><sub><b>JetBrains Air</b></sub></a><br><sub>iOS · 2026-12-10</sub></td></tr>
 </table>
 
 ### All apps
 
 <details>
-<summary>iOS (290 apps)</summary>
+<summary>iOS (291 apps)</summary>
 
 | | App | Company | Latest | SDKs |
 |---|---|---|---|---|
@@ -278,7 +278,7 @@ Google and Google LLC share the most apps, with 21 each. 287 of 348 companies ha
 | <img src="assets/icons/ios/1436732536.png" width="20" height="20" alt="Lensa AI icon"> | [Lensa AI: Photo Editor](apps/ios/prisma-labs-inc/lensa-ai/README.md) | [Prisma labs, inc.](companies/prisma-labs-inc.md) | 9.1.0 | 73 |
 | <img src="assets/icons/ios/6466177782.png" width="20" height="20" alt="LFDY icon"> | [LFDY](apps/ios/live-fast-die-young/lfdy/README.md) | [Live Fast Die Young](companies/live-fast-die-young.md) | 1.0.60 | 60 |
 | <img src="assets/icons/ios/6462396737.png" width="20" height="20" alt="LH청약플러스 icon"> | [LH청약플러스](apps/ios/lh/lh/README.md) | [한국토지주택공사](companies/lh.md) | 1.1.0 | 40 |
-| <img src="assets/icons/ios/1238611143.png" width="20" height="20" alt="Lidl Plus icon"> | [Lidl Plus](apps/ios/lidl-digital-international-gmbh-co-kg/lidl-plus/README.md) | [Lidl Digital International GmbH & Co. KG](companies/lidl-digital-international-gmbh-co-kg.md) | 17.14.19 | 108 |
+| <img src="assets/icons/ios/1238611143.png" width="20" height="20" alt="Lidl Plus icon"> | [Lidl Plus](apps/ios/lidl-digital-international-gmbh-co-kg/lidl-plus/README.md) | [Lidl Digital International GmbH & Co. KG](companies/lidl-digital-international-gmbh-co-kg.md) | 17.14.22 | 108 |
 | <img src="assets/icons/ios/1450835575.png" width="20" height="20" alt="LIFE Pharmacy icon"> | [LIFE Pharmacy](apps/ios/life-home-health-care/life-pharmacy/README.md) | [LIFE HOME HEALTH CARE](companies/life-home-health-care.md) | 2.9.3 | 84 |
 | <img src="assets/icons/ios/384830320.png" width="20" height="20" alt="Life360 icon"> | [Life360: Family Safety & GPS](apps/ios/life360/life360/README.md) | [Life360](companies/life360.md) | 26.41.0 | 137 |
 | <img src="assets/icons/ios/288429040.png" width="20" height="20" alt="LinkedIn icon"> | [LinkedIn: Community & Network](apps/ios/linkedin-corporation/linkedin/README.md) | [LinkedIn Corporation](companies/linkedin-corporation.md) | 2026.0601.2241 | 18 |
@@ -308,6 +308,7 @@ Google and Google LLC share the most apps, with 21 each. 287 of 348 companies ha
 | <img src="assets/icons/ios/6760173601.png" width="20" height="20" alt="Muse from Meta icon"> | [Muse from Meta](apps/ios/meta-platforms-inc/muse-from-meta/README.md) | [Meta Platforms, Inc.](companies/meta-platforms-inc.md) | 19.0.0 | 2 |
 | <img src="assets/icons/ios/6755101229.png" width="20" height="20" alt="Muse icon"> | [Muse: AI Personal Assistant](apps/ios/topmuse-pte-ltd/muse/README.md) | [TOPMUSE PTE. LTD.](companies/topmuse-pte-ltd.md) | 1.3.1 | 20 |
 | <img src="assets/icons/ios/1482746718.png" width="20" height="20" alt="muvi Cinemas icon"> | [muvi Cinemas](apps/ios/next-generation-co-ltd/muvi-cinemas/README.md) | [Next Generation Co. Ltd.](companies/next-generation-co-ltd.md) | 4.10.6 | 47 |
+| <img src="assets/icons/ios/975709372.png" width="20" height="20" alt="My Earthquake Alerts &amp; Feed icon"> | [My Earthquake Alerts & Feed](apps/ios/jrustonapps-b-v/my-earthquake-alerts-feed/README.md) | [JRustonApps B.V.](companies/jrustonapps-b-v.md) | 26.6.7 | 31 |
 | <img src="assets/icons/ios/1300573997.png" width="20" height="20" alt="My Infocert icon"> | [My Infocert](apps/ios/infocert-s-p-a/my-infocert/README.md) | [InfoCert S.p.A.](companies/infocert-s-p-a.md) | 3.23.2 | 33 |
 | <img src="assets/icons/ios/382952264.png" width="20" height="20" alt="MyChart icon"> | [MyChart](apps/ios/epic/mychart/README.md) | [Epic](companies/epic.md) | 11.9.5 | 0 |
 | <img src="assets/icons/ios/1570860098.png" width="20" height="20" alt="myMTN NG icon"> | [myMTN NG](apps/ios/mtn-nigeria/mymtn-ng/README.md) | [MTN Nigeria](companies/mtn-nigeria.md) | 2.0.32 | 41 |
@@ -558,7 +559,7 @@ Google and Google LLC share the most apps, with 21 each. 287 of 348 companies ha
 | <img src="assets/icons/android/com.pandora.android.png" width="20" height="20" alt="Pandora icon"> | [Pandora - Music & Podcasts](apps/android/pandora/pandora/README.md) | [Pandora](companies/pandora.md) | 2611.3 | 35 |
 | <img src="assets/icons/android/com.pandora.android.atv.png" width="20" height="20" alt="Pandora Music for TV icon"> | [Pandora Music for TV](apps/android/pandora/pandora-music-for-tv/README.md) | [Pandora](companies/pandora.md) | 4.3.1 | 12 |
 | <img src="assets/icons/android/com.panera.bread.png" width="20" height="20" alt="Panera Bread icon"> | [Panera Bread](apps/android/panera-bread/panera-bread/README.md) | [Panera Bread](companies/panera-bread.md) | 7.5.0 | 34 |
-| <img src="assets/icons/android/com.cbs.app.png" width="20" height="20" alt="Paramount+ icon"> | [Paramount+](apps/android/cbs-interactive-inc/paramount/README.md) | [CBS Interactive, Inc.](companies/cbs-interactive-inc.md) | 17.3.0 | 28 |
+| <img src="assets/icons/android/com.cbs.app.png" width="20" height="20" alt="Paramount+ icon"> | [Paramount+](apps/android/cbs-interactive-inc/paramount/README.md) | [CBS Interactive, Inc.](companies/cbs-interactive-inc.md) | 17.5.0 | 26 |
 | <img src="assets/icons/android/com.cbs.ott.png" width="20" height="20" alt="Paramount+ icon"> | [Paramount+](apps/android/cbs-interactive-inc/paramount-com-cbs-ott/README.md) | [CBS Interactive, Inc.](companies/cbs-interactive-inc.md) | 16.12.0 | 29 |
 | <img src="assets/icons/android/com.trusted.pdfeditor.pdfreader.png" width="20" height="20" alt="PDF ProX icon"> | [PDF ProX: PDF Reader & Editor](apps/android/office-suite-pro/pdf-prox/README.md) | [Office Suite Pro](companies/office-suite-pro.md) | 2.0.2-Office | 34 |
 | <img src="assets/icons/android/com.coretoolslab.pdfreader.pdfeditor.png" width="20" height="20" alt="PDF Reader &amp; PDF Viewer icon"> | [PDF Reader & PDF Viewer](apps/android/coretools-lab/pdf-reader-pdf-viewer/README.md) | [CoreTools Lab](companies/coretools-lab.md) | 1.4.3-CoreTools | 33 |

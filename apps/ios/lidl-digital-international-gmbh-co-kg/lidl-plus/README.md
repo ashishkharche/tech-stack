@@ -13,8 +13,8 @@
 | Company | [Lidl Digital International GmbH & Co. KG](../../../../companies/lidl-digital-international-gmbh-co-kg.md) |
 | Store id | `1238611143` |
 | Bundle / package id | `com.lidl.eci.lidl.plus` |
-| Latest version | 17.14.19 (analysed 2026-12-05) |
-| Versions tracked | 1 |
+| Latest version | 17.14.22 (analysed 2026-12-11) |
+| Versions tracked | 2 |
 | SDKs in latest version | 108 |
 | Languages | C/C++, Metal (shaders), Objective-C, React Native / JavaScript, Swift |
 | UI | Lottie (animations), SwiftUI, UIKit |
@@ -33,7 +33,7 @@
 - **Other** (69): Alerts, Announcements, Badges, Banners, BannersVideo, BrandDealsAds, Brochures, BusinessModels, Campaigns, ChangeCountry, Clickandpick, CollectingModel, Connect, ContentPlus, CortexDecoder 4.19.1, Coupid, Coupon, CouponPlus, CustomerCard, DesignSystemLidlPlusCommunity 1.0, DesignSystemLidlPlusCommunityTheme 1.0, DesignSystemLidlPlusIllustrations 1.0, DigitalCard, DigitalReceipt, ECommerce, EnvironmentProvider, FeatureBeacon, FeaturedProducts, GroceryPickup, Home, HomeMessage, InviteYourFriends, kameleoonClient 4.28.0, LoyaltyProgram, Menu, MetaCart, Monolith, ODSWrapper, Offers, OpenGift, PartnersBenefits, ProductCatalog, PurchaseLottery, RecommendedProducts, RedeemCode, RelatedProducts, SchwarzEmobility, SelfScanning, SFMCSDK 2.0.1, Share, ShoppingList, ShoppingListShared 1.0, Shortcuts, StampCard, Stores, StoresAvailable, StoresPilotZone, Surveys, TipCards, TMXProfiling 1.0, TMXProfiling-companion 1.0, TMXProfilingConnections 1.0, TMXProfilingConnections-companion 1.0, Travels, TrustKit, UICore, VideoPlayerComponent, WorldOfNeeds, Wrapped
 - **Firebase** (10): FBLPromises, Firebase, FirebaseCore, FirebaseCoreInternal, FirebaseInstallations, FirebaseRemoteConfig, GoogleDataTransport, GoogleUtilities, nanopb, Promises
 - **Analytics** (7): Adjust 1.0, AdjustSdk, AppsFlyerLib 1.0, FirebaseAnalytics 12.19.2, GoogleAppMeasurement 12.19.2, GoogleAppMeasurementIdentitySupport 12.19.2, MarketingCloudSDK 9.0.3
-- **React native** (5): boost, folly, hermesvm 1.0.0, React 1.0, ReactNativeDependencies 1.0
+- **React native** (6): boost, folly, glog, hermesvm 1.0.0, React 1.0, ReactNativeDependencies 1.0
 - **Networking** (4): Alamofire, Axios, NIOPosix, NIOSSL
 - **Sign-in and auth** (2): AppAuth, SSO
 - **Privacy and consent** (2): OTPublishersHeadlessSDK 202511.1.0, TrackingConsent
@@ -41,7 +41,6 @@
 - **Storage** (2): GRDB, SQLCipher 1.0
 - **Ads** (1): GoogleAdsOnDeviceConversion 3.7.0
 - **Crash and performance** (1): FirebaseCrashlytics
-- **Logging and diagnostics** (1): glog
 - **Expo** (1): ExpoModulesJSI 1.0
 - **Serialization** (1): SwiftProtobuf
 
@@ -63,6 +62,7 @@ Associated Domains (Universal Links), Background Push, Push Notifications (APNs)
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
+| 17.14.22 | 2026-12-11 |  | 108 | +0 / −0 | Yes | Yes | [17.14.22.json](17.14.22.json) |
 | 17.14.19 | 2026-12-05 |  | 108 |  | Yes | Yes | [17.14.19.json](17.14.19.json) |
 
 ---
