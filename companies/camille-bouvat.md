@@ -4,7 +4,7 @@
 
 The company name is the developer name on the store listing.
 
-**1** apps (0 iOS, 1 Android) · **1** versions · **3** distinct SDKs across their latest versions
+**1** apps (0 iOS, 1 Android) · **2** versions · **3** distinct SDKs across their latest versions
 
 <table>
 <tr><td align="center" valign="top" width="16%"><a href="../apps/android/camille-bouvat/saracroche/README.md"><img src="../assets/icons/android/com.cbouvat.android.saracroche.png" width="56" height="56" alt="Saracroche icon"></a><br><a href="../apps/android/camille-bouvat/saracroche/README.md"><sub><b>Saracroche</b></sub></a><br><sub>Android · 3 SDKs</sub></td></tr>
@@ -14,7 +14,7 @@ The company name is the developer name on the store listing.
 
 | | App | Platform | Versions | Latest | Analysed | SDKs | Tracked |
 |---|---|---|---|---|---|---|---|
-| <img src="../assets/icons/android/com.cbouvat.android.saracroche.png" width="20" height="20" alt="Saracroche icon"> | [Saracroche : bloqueur d'appels](../apps/android/camille-bouvat/saracroche/README.md) | Android | 1 | 5.5.4 | 2026-11-05 | 3 | No |
+| <img src="../assets/icons/android/com.cbouvat.android.saracroche.png" width="20" height="20" alt="Saracroche icon"> | [Saracroche : bloqueur d'appels](../apps/android/camille-bouvat/saracroche/README.md) | Android | 2 | 5.6.0 | 2026-12-11 | 3 | No |
 
 ## SDKs by category
 

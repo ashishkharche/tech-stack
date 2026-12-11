@@ -2,7 +2,7 @@
 
 # Companies
 
-346 companies. Each name is the developer name on the store listing.
+348 companies. Each name is the developer name on the store listing.
 
 | | Company | Apps | iOS | Android | Versions | SDKs (distinct) |
 |---|---|---|---|---|---|---|
@@ -95,7 +95,7 @@
 | <img src="../assets/icons/android/com.booking.png" width="20" height="20" alt="Booking.com icon"> | [Booking.com Hotels & Vacation Rentals](booking-com-hotels-vacation-rentals.md) | 1 | 0 | 1 | 1 | 49 |
 | <img src="../assets/icons/ios/1463201795.png" width="20" height="20" alt="Bubilet icon"> | [BUBILET BILET BASIM VE DAGITIM ANONIM SIRKETI](bubilet-bilet-basim-ve-dagitim-anonim-sirketi.md) | 1 | 1 | 0 | 1 | 29 |
 | <img src="../assets/icons/android/com.emn8.mobilem8.nativeapp.bk.png" width="20" height="20" alt="BURGER KING® App icon"> | [Burger King, Inc.](burger-king-inc.md) | 1 | 0 | 1 | 3 | 29 |
-| <img src="../assets/icons/android/com.cbouvat.android.saracroche.png" width="20" height="20" alt="Saracroche icon"> | [Camille Bouvat](camille-bouvat.md) | 1 | 0 | 1 | 1 | 3 |
+| <img src="../assets/icons/android/com.cbouvat.android.saracroche.png" width="20" height="20" alt="Saracroche icon"> | [Camille Bouvat](camille-bouvat.md) | 1 | 0 | 1 | 2 | 3 |
 | <img src="../assets/icons/ios/530168168.png" width="20" height="20" alt="Paramount+ icon"> | [CBS Interactive](cbs-interactive.md) | 1 | 1 | 0 | 1 | 30 |
 | <img src="../assets/icons/ios/1671705818.png" width="20" height="20" alt="Character AI icon"> | [Character.AI](character-ai.md) | 1 | 1 | 0 | 1 | 74 |
 | <img src="../assets/icons/ios/6618119931.png" width="20" height="20" alt="FaceAlly icon"> | [Chengdu Dance Elephant Technology Co., LTD.](chengdu-dance-elephant-technology-co-ltd.md) | 1 | 1 | 0 | 1 | 36 |
@@ -210,6 +210,7 @@
 | <img src="../assets/icons/ios/6836352314.png" width="20" height="20" alt="Elecciones Generales 29N icon"> | [Ministerio del Interior](ministerio-del-interior.md) | 1 | 1 | 0 | 1 | 22 |
 | <img src="../assets/icons/ios/6469515422.png" width="20" height="20" alt="Nusuk icon"> | [Ministry of Hajj and Umrah](ministry-of-hajj-and-umrah.md) | 1 | 1 | 0 | 1 | 87 |
 | <img src="../assets/icons/ios/1370293473.png" width="20" height="20" alt="VPN icon"> | [Mobile Jump Pte Ltd](mobile-jump-pte-ltd.md) | 1 | 1 | 0 | 3 | 76 |
+| <img src="../assets/icons/ios/6479883294.png" width="20" height="20" alt="Mobilfox App icon"> | [Mobilfox](mobilfox.md) | 1 | 1 | 0 | 1 | 26 |
 | <img src="../assets/icons/ios/6754709202.png" width="20" height="20" alt="Q | كيو icon"> | [MOHAMMED BIN HALABI](mohammed-bin-halabi.md) | 1 | 1 | 0 | 1 | 36 |
 | <img src="../assets/icons/android/com.jmireports.bluesky.png" width="20" height="20" alt="BlueSkyVUE icon"> | [MorelandConnect](morelandconnect.md) | 1 | 0 | 1 | 1 | 32 |
 | <img src="../assets/icons/ios/1570860098.png" width="20" height="20" alt="myMTN NG icon"> | [MTN Nigeria](mtn-nigeria.md) | 1 | 1 | 0 | 1 | 41 |
@@ -318,6 +319,7 @@
 | <img src="../assets/icons/ios/6463031298.png" width="20" height="20" alt="Trendyol Go icon"> | [TYG TURKEY ELEKTRONIK TICARET HIZMETLERI VE YATIRIMLARI ANONIM SIRKETI](tyg-turkey-elektronik-ticaret-hizmetleri-ve-yatirimlari-anon.md) | 1 | 1 | 0 | 1 | 113 |
 | <img src="../assets/icons/ios/1343581380.png" width="20" height="20" alt="VN icon"> | [Ubiquiti Labs, LLC](ubiquiti-labs-llc.md) | 1 | 1 | 0 | 4 | 108 |
 | <img src="../assets/icons/android/com.eet.settings.launcher.png" width="20" height="20" alt="Settings Home icon"> | [Utility Apps Home](utility-apps-home.md) | 1 | 0 | 1 | 1 | 43 |
+| <img src="../assets/icons/ios/6790945719.png" width="20" height="20" alt="VVT Tickets icon"> | [Verkehrsverbund Tirol GesmbH](verkehrsverbund-tirol-gesmbh.md) | 1 | 1 | 0 | 1 | 11 |
 | <img src="../assets/icons/android/com.vevor.store.png" width="20" height="20" alt="VEVOR icon"> | [VEVOR STORE LLC](vevor-store-llc.md) | 1 | 0 | 1 | 2 | 46 |
 | <img src="../assets/icons/ios/382617920.png" width="20" height="20" alt="Rakuten Viber Messenger icon"> | [Viber Media SARL.](viber-media-sarl.md) | 1 | 1 | 0 | 1 | 26 |
 | <img src="../assets/icons/android/fr.vinted.png" width="20" height="20" alt="Vinted icon"> | [Vinted](vinted.md) | 1 | 0 | 1 | 2 | 48 |

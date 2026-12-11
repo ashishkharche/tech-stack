@@ -1,0 +1,264 @@
+{
+  "schema_version": "1.1",
+  "app": {
+    "name": "Mobilfox App",
+    "slug": "mobilfox-app",
+    "platform": "ios",
+    "store": "app_store",
+    "store_id": "6479883294",
+    "bundle_id": "com.bitraptors.mobilfox",
+    "active": false,
+    "company": {
+      "name": "Mobilfox",
+      "slug": "mobilfox",
+      "source": "store_listing_developer",
+      "unknown": false
+    }
+  },
+  "version": "2.0.2",
+  "public_store_build": true,
+  "dates": {
+    "captured_at": "2026-12-11T08:31:29Z",
+    "store_first_seen_at": null,
+    "store_updated_at": null,
+    "exported_at": "2026-12-11T08:54:46Z"
+  },
+  "source": {
+    "kind": "static_binary_analysis",
+    "artifact": "ipa",
+    "tool": "static-analyzer"
+  },
+  "confidence": {
+    "sdk_list_is_floor": true,
+    "binary_encrypted": true,
+    "packed": false,
+    "packers": [],
+    "stale": false
+  },
+  "stack": {
+    "sdk_count": 26,
+    "languages": [
+      "C/C++",
+      "Metal (shaders)",
+      "Objective-C",
+      "React Native / JavaScript",
+      "Swift"
+    ],
+    "frameworks": [
+      "Authentication Services (Sign in with Apple / passkeys)",
+      "AVFoundation (audio/video)",
+      "AVKit",
+      "Combine (reactive)",
+      "Core Image",
+      "Core Location",
+      "Core Motion",
+      "Core NFC",
+      "CryptoKit",
+      "Media Player",
+      "Network.framework",
+      "Photos",
+      "PhotosUI",
+      "SafariServices",
+      "Swift Charts",
+      "SwiftUI",
+      "UIKit",
+      "User Notifications",
+      "WidgetKit (widgets)"
+    ],
+    "ui_graphics": [
+      "SwiftUI",
+      "UIKit"
+    ],
+    "build_system": [
+      "Swift Package Manager (SwiftPM)"
+    ],
+    "sdks": [
+      {
+        "name": "Amplitude",
+        "version": null,
+        "category": "analytics",
+        "confidence": "inferred"
+      },
+      {
+        "name": "ReachabilitySwift",
+        "version": "5.2.4",
+        "category": "networking",
+        "confidence": "observed"
+      },
+      {
+        "name": "RNSVGFilters",
+        "version": "15.15.4",
+        "category": "rendering",
+        "confidence": "observed"
+      },
+      {
+        "name": "SDWebImage",
+        "version": "1.0",
+        "category": "rendering",
+        "confidence": "observed"
+      },
+      {
+        "name": "EXConstants",
+        "version": "57.0.18",
+        "category": "expo",
+        "confidence": "observed"
+      },
+      {
+        "name": "ExpoApplication_privacy",
+        "version": "57.0.3",
+        "category": "expo",
+        "confidence": "observed"
+      },
+      {
+        "name": "ExpoConstants_privacy",
+        "version": "57.0.18",
+        "category": "expo",
+        "confidence": "observed"
+      },
+      {
+        "name": "ExpoDevice_privacy",
+        "version": "57.0.2",
+        "category": "expo",
+        "confidence": "observed"
+      },
+      {
+        "name": "ExpoFileSystem",
+        "version": "1.0",
+        "category": "expo",
+        "confidence": "observed"
+      },
+      {
+        "name": "ExpoFileSystem_privacy",
+        "version": "57.0.6",
+        "category": "expo",
+        "confidence": "observed"
+      },
+      {
+        "name": "ExpoImageManipulator",
+        "version": "1.0",
+        "category": "expo",
+        "confidence": "observed"
+      },
+      {
+        "name": "ExpoLocalization_privacy",
+        "version": "57.0.1",
+        "category": "expo",
+        "confidence": "observed"
+      },
+      {
+        "name": "ExpoLocation",
+        "version": "1.0",
+        "category": "expo",
+        "confidence": "observed"
+      },
+      {
+        "name": "ExpoModulesCore",
+        "version": "1.0",
+        "category": "expo",
+        "confidence": "observed"
+      },
+      {
+        "name": "ExpoModulesJSI",
+        "version": "1.0",
+        "category": "expo",
+        "confidence": "observed"
+      },
+      {
+        "name": "ExpoModulesWorklets",
+        "version": "1.0",
+        "category": "expo",
+        "confidence": "observed"
+      },
+      {
+        "name": "ExpoNotifications_privacy",
+        "version": "57.0.19",
+        "category": "expo",
+        "confidence": "observed"
+      },
+      {
+        "name": "ExpoVideo",
+        "version": "1.0",
+        "category": "expo",
+        "confidence": "observed"
+      },
+      {
+        "name": "EXUpdates",
+        "version": "57.0.26",
+        "category": "expo",
+        "confidence": "observed"
+      },
+      {
+        "name": "boost",
+        "version": null,
+        "category": "react_native",
+        "confidence": "observed"
+      },
+      {
+        "name": "folly",
+        "version": null,
+        "category": "react_native",
+        "confidence": "observed"
+      },
+      {
+        "name": "glog",
+        "version": null,
+        "category": "react_native",
+        "confidence": "observed"
+      },
+      {
+        "name": "hermesvm",
+        "version": "1.0.0",
+        "category": "react_native",
+        "confidence": "observed"
+      },
+      {
+        "name": "React",
+        "version": "1.0",
+        "category": "react_native",
+        "confidence": "observed"
+      },
+      {
+        "name": "ReactNativeDependencies",
+        "version": "1.0",
+        "category": "react_native",
+        "confidence": "observed"
+      },
+      {
+        "name": "RNViewShotPrivacyInfo",
+        "version": "5.1.0",
+        "category": "other",
+        "confidence": "observed"
+      }
+    ],
+    "platform": {
+      "min_os": "16.4",
+      "min_sdk": null,
+      "target_sdk": null,
+      "build_sdk": "iphoneos26.5",
+      "xcode": "26.6",
+      "device_families": [
+        "iPhone",
+        "iPad"
+      ],
+      "abis": [],
+      "localization_count": 0
+    },
+    "capabilities": [
+      "Associated Domains (Universal Links)",
+      "NFC",
+      "Push Notifications (APNs)"
+    ],
+    "privacy": {
+      "declares_tracking": false,
+      "tracking_domain_count": 0,
+      "collected_data_types": [],
+      "required_reason_apis": [
+        "FileTimestamp",
+        "SystemBootTime",
+        "UserDefaults"
+      ],
+      "android_permissions": []
+    }
+  },
+  "inferred": []
+}

@@ -13,12 +13,12 @@
 | Company | [Camille Bouvat](../../../../companies/camille-bouvat.md) |
 | Store id | `com.cbouvat.android.saracroche` |
 | Bundle / package id | `com.cbouvat.android.saracroche` |
-| Latest version | 5.5.4 (analysed 2026-11-05) |
-| Versions tracked | 1 |
+| Latest version | 5.6.0 (analysed 2026-12-11) |
+| Versions tracked | 2 |
 | SDKs in latest version | 3 |
 | Languages | C/C++ (native), Java |
 | UI | Jetpack Compose, Material Components |
-| Build | Gradle (inferred), R8 / ProGuard (name obfuscation detected) |
+| Build | Android Gradle Plugin 9.4.1, Gradle (inferred), R8 / ProGuard (name obfuscation detected) |
 | Minimum OS | API 29, targets API 37 |
 | Devices / ABIs | Android |
 | Capabilities | 2 |
@@ -43,6 +43,7 @@ Foreground service, Notifications
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
+| 5.6.0 | 2026-12-11 |  | 3 | +0 / −0 | Yes | No | [5.6.0.json](5.6.0.json) |
 | 5.5.4 | 2026-11-05 | 2026-10-22 | 3 |  | Yes | No | [5.5.4.json](5.5.4.json) |
 
 ---
