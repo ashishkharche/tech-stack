@@ -15,13 +15,13 @@
       "unknown": false
     }
   },
-  "version": "26.47.74",
+  "version": "26.48.76",
   "public_store_build": true,
   "dates": {
-    "captured_at": "2026-12-05T20:20:24Z",
+    "captured_at": "2026-12-12T20:20:30Z",
     "store_first_seen_at": null,
     "store_updated_at": null,
-    "exported_at": "2026-12-05T20:54:49Z"
+    "exported_at": "2026-12-12T20:58:32Z"
   },
   "source": {
     "kind": "static_binary_analysis",
@@ -36,7 +36,7 @@
     "stale": false
   },
   "stack": {
-    "sdk_count": 7,
+    "sdk_count": 9,
     "languages": [
       "C/C++",
       "Metal (shaders)",
@@ -99,6 +99,18 @@
       "Unknown / Xcode native"
     ],
     "sdks": [
+      {
+        "name": "ExecuTorch",
+        "version": null,
+        "category": "ml_ai",
+        "confidence": "observed"
+      },
+      {
+        "name": "FoundationModels",
+        "version": null,
+        "category": "ml_ai",
+        "confidence": "inferred"
+      },
       {
         "name": "SwiftProtobuf",
         "version": null,

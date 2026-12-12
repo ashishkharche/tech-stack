@@ -4,17 +4,17 @@
 
 The company name is the developer name on the store listing.
 
-**2** apps (1 iOS, 1 Android) · **2** versions · **53** distinct SDKs across their latest versions
+**2** apps (1 iOS, 1 Android) · **3** versions · **68** distinct SDKs across their latest versions
 
 <table>
-<tr><td align="center" valign="top" width="16%"><a href="../apps/android/dealseek-llc/dealseek/README.md"><img src="../assets/icons/android/com.dealseekorg.dealseek.png" width="56" height="56" alt="DealSeek icon"></a><br><a href="../apps/android/dealseek-llc/dealseek/README.md"><sub><b>DealSeek</b></sub></a><br><sub>Android · 25 SDKs</sub></td><td align="center" valign="top" width="16%"><a href="../apps/ios/dealseek-llc/dealseek/README.md"><img src="../assets/icons/ios/6745274862.png" width="56" height="56" alt="DealSeek icon"></a><br><a href="../apps/ios/dealseek-llc/dealseek/README.md"><sub><b>DealSeek</b></sub></a><br><sub>iOS · 32 SDKs</sub></td></tr>
+<tr><td align="center" valign="top" width="16%"><a href="../apps/android/dealseek-llc/dealseek/README.md"><img src="../assets/icons/android/com.dealseekorg.dealseek.png" width="56" height="56" alt="DealSeek icon"></a><br><a href="../apps/android/dealseek-llc/dealseek/README.md"><sub><b>DealSeek</b></sub></a><br><sub>Android · 41 SDKs</sub></td><td align="center" valign="top" width="16%"><a href="../apps/ios/dealseek-llc/dealseek/README.md"><img src="../assets/icons/ios/6745274862.png" width="56" height="56" alt="DealSeek icon"></a><br><a href="../apps/ios/dealseek-llc/dealseek/README.md"><sub><b>DealSeek</b></sub></a><br><sub>iOS · 32 SDKs</sub></td></tr>
 </table>
 
 ## Apps
 
 | | App | Platform | Versions | Latest | Analysed | SDKs | Tracked |
 |---|---|---|---|---|---|---|---|
-| <img src="../assets/icons/android/com.dealseekorg.dealseek.png" width="20" height="20" alt="DealSeek icon"> | [DealSeek: Coupons & Discounts](../apps/android/dealseek-llc/dealseek/README.md) | Android | 1 | 1.64.0 | 2026-11-02 | 25 | No |
+| <img src="../assets/icons/android/com.dealseekorg.dealseek.png" width="20" height="20" alt="DealSeek icon"> | [DealSeek: Coupons & Discounts](../apps/android/dealseek-llc/dealseek/README.md) | Android | 2 | 1.68.6 | 2026-12-12 | 41 | No |
 | <img src="../assets/icons/ios/6745274862.png" width="20" height="20" alt="DealSeek icon"> | [DealSeek: Coupons & Discounts](../apps/ios/dealseek-llc/dealseek/README.md) | iOS | 1 | 1.64.0 | 2026-11-02 | 32 | No |
 
 ## SDKs by category
@@ -30,6 +30,7 @@ Counted across the latest version of each app.
 | Facebook Login | 2 of 2 |
 | Facebook SDK | 2 of 2 |
 | PostHog | 2 of 2 |
+| React Native Reanimated | 2 of 2 |
 | Sentry | 2 of 2 |
 
 ---

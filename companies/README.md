@@ -2,7 +2,7 @@
 
 # Companies
 
-353 companies. Each name is the developer name on the store listing.
+354 companies. Each name is the developer name on the store listing.
 
 | | Company | Apps | iOS | Android | Versions | SDKs (distinct) |
 |---|---|---|---|---|---|---|
@@ -30,7 +30,7 @@
 | <img src="../assets/icons/android/com.lemon.lvoverseas.png" width="20" height="20" alt="CapCut icon"> <img src="../assets/icons/ios/1500855883.png" width="20" height="20" alt="CapCut icon"> | [Bytedance Pte. Ltd.](bytedance-pte-ltd.md) | 2 | 1 | 1 | 4 | 196 |
 | <img src="../assets/icons/ios/897446215.png" width="20" height="20" alt="Canva AI Photo &amp; Video Editor icon"> <img src="../assets/icons/android/com.canva.editor.png" width="20" height="20" alt="Canva icon"> | [Canva](canva.md) | 2 | 1 | 1 | 2 | 94 |
 | <img src="../assets/icons/ios/329913454.png" width="20" height="20" alt="Crunchyroll icon"> <img src="../assets/icons/android/com.crunchyroll.manga.png" width="20" height="20" alt="Crunchyroll Manga icon"> | [Crunchyroll, LLC](crunchyroll-llc.md) | 2 | 1 | 1 | 2 | 57 |
-| <img src="../assets/icons/android/com.dealseekorg.dealseek.png" width="20" height="20" alt="DealSeek icon"> <img src="../assets/icons/ios/6745274862.png" width="20" height="20" alt="DealSeek icon"> | [DealSeek LLC](dealseek-llc.md) | 2 | 1 | 1 | 2 | 53 |
+| <img src="../assets/icons/android/com.dealseekorg.dealseek.png" width="20" height="20" alt="DealSeek icon"> <img src="../assets/icons/ios/6745274862.png" width="20" height="20" alt="DealSeek icon"> | [DealSeek LLC](dealseek-llc.md) | 2 | 1 | 1 | 3 | 68 |
 | <img src="../assets/icons/android/com.deezer.analytics.png" width="20" height="20" alt="Deezer for Creators icon"> <img src="../assets/icons/android/deezer.android.app.png" width="20" height="20" alt="Deezer icon"> | [Deezer Music](deezer-music.md) | 2 | 0 | 2 | 2 | 28 |
 | <img src="../assets/icons/android/com.deliveroo.orderapp.png" width="20" height="20" alt="Deliveroo icon"> <img src="../assets/icons/ios/1001501844.png" width="20" height="20" alt="Deliveroo icon"> | [Deliveroo](deliveroo.md) | 2 | 1 | 1 | 7 | 146 |
 | <img src="../assets/icons/android/com.discord.png" width="20" height="20" alt="Discord icon"> <img src="../assets/icons/ios/985746746.png" width="20" height="20" alt="Discord icon"> | [Discord Inc.](discord-inc.md) | 2 | 1 | 1 | 4 | 39 |
@@ -63,7 +63,7 @@
 | <img src="../assets/icons/android/de.traderepublic.app.png" width="20" height="20" alt="Trade Republic icon"> <img src="../assets/icons/ios/1410703839.png" width="20" height="20" alt="Trade Republic icon"> | [Trade Republic Bank GmbH](trade-republic-bank-gmbh.md) | 2 | 1 | 1 | 2 | 104 |
 | <img src="../assets/icons/android/tv.twitch.android.app.png" width="20" height="20" alt="Twitch icon"> <img src="../assets/icons/ios/460177396.png" width="20" height="20" alt="Twitch icon"> | [Twitch Interactive, Inc.](twitch-interactive-inc.md) | 2 | 1 | 1 | 3 | 42 |
 | <img src="../assets/icons/android/com.wayfair.wayfair.png" width="20" height="20" alt="Wayfair icon"> <img src="../assets/icons/android/com.wayfair.wayhome.png" width="20" height="20" alt="Wayfair Service Pro icon"> | [Wayfair, LLC](wayfair-llc.md) | 2 | 0 | 2 | 3 | 47 |
-| <img src="../assets/icons/ios/1386412985.png" width="20" height="20" alt="WhatsApp Business icon"> <img src="../assets/icons/ios/310633997.png" width="20" height="20" alt="WhatsApp Messenger icon"> | [WhatsApp Inc.](whatsapp-inc.md) | 2 | 2 | 0 | 10 | 7 |
+| <img src="../assets/icons/ios/1386412985.png" width="20" height="20" alt="WhatsApp Business icon"> <img src="../assets/icons/ios/310633997.png" width="20" height="20" alt="WhatsApp Messenger icon"> | [WhatsApp Inc.](whatsapp-inc.md) | 2 | 2 | 0 | 11 | 9 |
 | <img src="../assets/icons/android/com.whatsapp.w4b.png" width="20" height="20" alt="WhatsApp Business icon"> <img src="../assets/icons/android/com.whatsapp.png" width="20" height="20" alt="WhatsApp Messenger icon"> | [WhatsApp LLC](whatsapp-llc.md) | 2 | 0 | 2 | 4 | 25 |
 | <img src="../assets/icons/ios/6767085653.png" width="20" height="20" alt="Grok Build icon"> <img src="../assets/icons/ios/6804636341.png" width="20" height="20" alt="Grok for Intune icon"> | [X Corp.](x-corp.md) | 2 | 2 | 0 | 2 | 51 |
 | <img src="../assets/icons/ios/375279377.png" width="20" height="20" alt="건강보험25시 icon"> <img src="../assets/icons/ios/6444602589.png" width="20" height="20" alt="모바일 건강보험증 icon"> | [국민건강보험공단](or.md) | 2 | 2 | 0 | 2 | 13 |
@@ -296,6 +296,7 @@
 | <img src="../assets/icons/android/com.starbucks.mobilecard.png" width="20" height="20" alt="Starbucks icon"> | [Starbucks Coffee Company](starbucks-coffee-company.md) | 1 | 0 | 1 | 2 | 28 |
 | <img src="../assets/icons/ios/6786701577.png" width="20" height="20" alt="mystc SA icon"> | [STC](stc.md) | 1 | 1 | 0 | 1 | 31 |
 | <img src="../assets/icons/ios/6741806791.png" width="20" height="20" alt="Stichting Zevenheuvelenloop icon"> | [Stichting Zevenheuvelenloop](stichting-zevenheuvelenloop.md) | 1 | 1 | 0 | 1 | 15 |
+| <img src="../assets/icons/ios/6741477140.png" width="20" height="20" alt="Stockmann icon"> | [Stockmann](stockmann.md) | 1 | 1 | 0 | 1 | 34 |
 | <img src="../assets/icons/ios/426826309.png" width="20" height="20" alt="Strava icon"> | [Strava, Inc.](strava-inc.md) | 1 | 1 | 0 | 1 | 50 |
 | <img src="../assets/icons/android/com.subway.mobile.subwayapp03.png" width="20" height="20" alt="Subway® icon"> | [SUBWAY Restaurants](subway-restaurants.md) | 1 | 0 | 1 | 2 | 38 |
 | <img src="../assets/icons/ios/6813649254.png" width="20" height="20" alt="Rex by Superlogical icon"> | [Superlogical](superlogical.md) | 1 | 1 | 0 | 1 | 5 |

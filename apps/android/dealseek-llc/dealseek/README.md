@@ -13,12 +13,12 @@
 | Company | [DealSeek LLC](../../../../companies/dealseek-llc.md) |
 | Store id | `com.dealseekorg.dealseek` |
 | Bundle / package id | `com.dealseekorg.dealseek` |
-| Latest version | 1.64.0 (analysed 2026-11-02) |
-| Versions tracked | 1 |
-| SDKs in latest version | 25 |
+| Latest version | 1.68.6 (analysed 2026-12-12) |
+| Versions tracked | 2 |
+| SDKs in latest version | 41 |
 | Languages | C/C++ (native), Java, Kotlin, React Native / JavaScript |
 | UI | Fresco, Glide, Jetpack Compose, Material Components |
-| Build | Gradle (inferred), R8 / ProGuard (name obfuscation detected) |
+| Build | Android Gradle Plugin 8.12.0, Gradle (inferred), R8 / ProGuard (name obfuscation detected) |
 | Minimum OS | API 24, targets API 36 |
 | Devices / ABIs | Android |
 | Capabilities | 12 |
@@ -29,17 +29,19 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/charts/apps/android/dealseek-llc/dealseek-dark.svg"><img alt="SDKs by category" src="../../../../assets/charts/apps/android/dealseek-llc/dealseek-light.svg"></picture>
 
-- **Analytics** (5): AppsFlyer, Facebook SDK, Firebase Analytics, Google App Measurement, PostHog
-- **UI and rendering** (5): Fresco, Glide, Jetpack Compose, Markwon, Material Components
-- **Firebase** (3): Firebase, Google DataTransport, Google Play services
+- **UI and rendering** (10): FrameAnimation, Fresco, Glide, Hermes, Jetpack Compose, Markwon, Material Components, React Native Reanimated, react-native-svg, Yoga
+- **Analytics** (7): AppsFlyer, Branch, Facebook SDK, Firebase Analytics 23.0.0, Google App Measurement, Play Install Referrer, PostHog
+- **React native** (4): React Native, React Native Gesture Handler, React Native Screens, React Native Worklets
+- **Storage** (4): DataStore, React Native MMKV, Realm, Room
+- **Firebase** (3): Firebase, Google DataTransport 3.1.9, Google Play services
 - **Sign-in and auth** (2): Facebook Login, Google Sign-In / Auth
 - **Crash and performance** (2): Sentry, Sentry (native)
-- **Storage** (2): DataStore, Room
-- **Anti-fraud and integrity** (1): Play Integrity
-- **Media** (1): Media3 (ExoPlayer)
+- **Expo** (2): Expo, Expo Updates
+- **Media** (2): libavif, Media3 (ExoPlayer)
+- **Anti-fraud and integrity** (1): Play Integrity 1.3.0
 - **Messaging and push** (1): Firebase Messaging
-- **Networking** (1): OkHttp
-- **Payments** (1): Google Play Billing
+- **Networking** (1): OkHttp 4.12.0
+- **Payments** (1): Google Play Billing 8.0.0
 - **Social** (1): Facebook Share
 
 <details>
@@ -53,7 +55,12 @@ Advertising ID, Biometric auth, Camera, Contacts (read), Contacts (write), Draw 
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
+| 1.68.6 | 2026-12-12 |  | 41 | +16 / −0 | Yes | No | [1.68.6.json](1.68.6.json) |
 | 1.64.0 | 2026-11-02 | 2026-10-28 | 25 |  | Yes | No | [1.64.0.json](1.64.0.json) |
+
+### SDK changes between versions
+
+- 1.64.0 → 1.68.6: added Branch, Expo, Expo Updates, FrameAnimation, Hermes, libavif, Play Install Referrer, React Native, React Native Gesture Handler, React Native MMKV, React Native Reanimated, React Native Screens, React Native Worklets, react-native-svg, Realm, Yoga
 
 ---
 

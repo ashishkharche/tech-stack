@@ -13,9 +13,9 @@
 | Company | [WhatsApp Inc.](../../../../companies/whatsapp-inc.md) |
 | Store id | `1386412985` |
 | Bundle / package id | `net.whatsapp.WhatsAppSMB` |
-| Latest version | 26.47.74 (analysed 2026-12-05) |
-| Versions tracked | 8 |
-| SDKs in latest version | 7 |
+| Latest version | 26.48.76 (analysed 2026-12-12) |
+| Versions tracked | 9 |
+| SDKs in latest version | 9 |
 | Languages | C/C++, Metal (shaders), Objective-C, Swift |
 | UI | SwiftUI, UIKit |
 | Build | Unknown / Xcode native |
@@ -31,6 +31,7 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/charts/apps/ios/whatsapp-inc/whatsapp-business-dark.svg"><img alt="SDKs by category" src="../../../../assets/charts/apps/ios/whatsapp-inc/whatsapp-business-light.svg"></picture>
 
 - **Other** (3): CommonLibrary 2.1, PsiphonTunnel 1.0, WAExecuTorch 1.0
+- **ML and AI** (2): ExecuTorch, FoundationModels
 - **Apple frameworks** (1): OrderedCollections
 - **Firebase** (1): Promises
 - **UI and rendering** (1): Lottie
@@ -54,6 +55,7 @@ App Groups, Associated Domains (Universal Links), Background App Refresh, Backgr
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
+| 26.48.76 | 2026-12-12 |  | 9 | +2 / −0 | Yes | Yes | [26.48.76.json](26.48.76.json) |
 | 26.47.74 | 2026-12-05 |  | 7 | +1 / −0 | Yes | Yes | [26.47.74.json](26.47.74.json) |
 | 26.46.74 | 2026-11-26 |  | 6 | +0 / −0 | Yes | Yes | [26.46.74.json](26.46.74.json) |
 | 26.46.72 | 2026-11-23 |  | 6 | +0 / −0 | Yes | Yes | [26.46.72.json](26.46.72.json) |
@@ -65,6 +67,7 @@ App Groups, Associated Domains (Universal Links), Background App Refresh, Backgr
 
 ### SDK changes between versions
 
+- 26.47.74 → 26.48.76: added ExecuTorch, FoundationModels
 - 26.46.74 → 26.47.74: added WAExecuTorch
 
 ---
