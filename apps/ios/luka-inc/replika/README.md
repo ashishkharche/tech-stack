@@ -13,16 +13,16 @@
 | Company | [Luka, Inc.](../../../../companies/luka-inc.md) |
 | Store id | `1158555867` |
 | Bundle / package id | `ai.replika.app` |
-| Latest version | 12.5.3 (analysed 2026-11-25) |
-| Versions tracked | 5 |
-| SDKs in latest version | 80 |
-| Languages | C/C++, Objective-C, Swift, Unity (C# / IL2CPP) |
+| Latest version | 12.6.1 (analysed 2026-12-12) |
+| Versions tracked | 6 |
+| SDKs in latest version | 83 |
+| Languages | C/C++, Metal (shaders), Objective-C, Swift, Unity (C# / IL2CPP) |
 | UI | Lottie (animations), SwiftUI, UIKit |
 | Build | Swift Package Manager (SwiftPM) |
-| Minimum OS | iOS 17.0 (built with Xcode 27.0, SDK iphoneos27.0) |
-| Devices / ABIs | iPhone |
+| Minimum OS | iOS 17.0 (built with Xcode 27.2, SDK iphoneos27.2) |
+| Devices / ABIs | iPhone, iPad |
 | Localisations | 5 |
-| Capabilities | 10 |
+| Capabilities | 11 |
 | Declares tracking | Yes |
 | Tracked | No. Kept for history. |
 
@@ -30,7 +30,7 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/charts/apps/ios/luka-inc/replika-dark.svg"><img alt="SDKs by category" src="../../../../assets/charts/apps/ios/luka-inc/replika-light.svg"></picture>
 
-- **Other** (43): ARExperienceUI, AssistantUI, AuthUI, BezelKit, BotProfileUI, ChatUI, CommonOnboardingUI, CommonUI, ConsumablesPurchaseUI, DailyRewardsUI, DiaryUI, FeatureLimitsUI, FeaturePopupUI, Gallery, HomeScreenUI, IncdOnboarding 5.47.0, InsightsUI, Integrations, JointSelfiesUI, MainSettingsUI, Masonry 1.0, MemoryUI, MemoryV4, MemoryV5, MigrationUI, OnboardingPersonalizationUI, OnboardingPersonalizationV4UI, OnboardingUI, PaidFeaturePopupV4, PermissionsUI, PortraitFTEUI, RatingPopupUI, Store3DUI, StoreContainer, StoreFrontUI, StoreUI, ThinkingProcess, TrainingModeUI, VideoAvatars, VoiceActivityDetection, VoiceCallActivityUI, VoiceCallUI, VoiceMessagesUI
+- **Other** (46): ARExperienceUI, AssistantUI, AuthUI, BezelKit, BotProfileUI, BotProfileV4, BrandSky, ChatNotifications, ChatUI, CommonOnboardingUI, CommonUI, ConsumablesPurchaseUI, DailyRewards, DiaryUI, FeatureLimitsUI, FeaturePopupUI, Gallery, GoldenOnboarding, HomeScreenUI, IncdOnboarding 5.47.0, InsightsUI, Integrations, JointSelfiesUI, MainSettingsUI, Masonry 1.0, MemoryUI, MemoryV4, MemoryV5, MigrationUI, OnboardingPersonalizationV4UI, OnboardingUI, PaidFeaturePopupV4, PermissionsUI, PortraitFTEUI, RatingPopupUI, Store3DUI, StoreContainer, StoreFrontUI, StoreUI, ThinkingProcess, TrainingModeUI, VideoAvatars, VoiceActivityDetection, VoiceCallActivityUI, VoiceCallUI, VoiceMessagesUI
 - **Firebase** (11): FBLPromises, Firebase, FirebaseAuth, FirebaseCore, FirebaseCoreInternal, FirebaseInstallations, FirebaseRemoteConfig, GoogleDataTransport, GoogleUtilities, nanopb, Promises
 - **Payments** (7): OnboardingSubscriptionScreen, PointsWalletUI, Stripe, SubscriptionManagementUI, SubscriptionScreenV16UI, SubscriptionUI, WalletWidgetUI
 - **Analytics** (5): AppsFlyerLib 1.0, FacebookAEM, FacebookCore, FBAEMKit 1.0, FBSDKCoreKit 1.0
@@ -45,16 +45,16 @@
 - **ML and AI** (1): UnityFramework 1.0
 
 <details>
-<summary>Frameworks (37)</summary>
+<summary>Frameworks (38)</summary>
 
-ActivityKit (Live Activities), AdSupport (IDFA), App Intents, App Tracking Transparency (ATT), ARKit, Authentication Services (Sign in with Apple / passkeys), AVFoundation (audio/video), AVKit, CallKit (VoIP), Combine (reactive), Contacts, Core Data, Core Image, Core Location, Core ML, Core Motion, CryptoKit, DeviceCheck / App Attest, Local Authentication (Face ID / Touch ID), MapKit, Media Player, MessageUI (mail / SMS compose), MetricKit (diagnostics), Network.framework, PassKit (Wallet / Apple Pay), PDFKit, Photos, PhotosUI, SafariServices, SiriKit (Intents), StoreKit (in-app purchase), Swift Charts, SwiftUI, UIKit, User Notifications, Vision, WidgetKit (widgets)
+ActivityKit (Live Activities), AdSupport (IDFA), App Intents, App Tracking Transparency (ATT), ARKit, Authentication Services (Sign in with Apple / passkeys), AVFoundation (audio/video), AVKit, Background Tasks, CallKit (VoIP), Combine (reactive), Contacts, Core Data, Core Image, Core Location, Core ML, Core Motion, CryptoKit, DeviceCheck / App Attest, Local Authentication (Face ID / Touch ID), MapKit, Media Player, MessageUI (mail / SMS compose), MetalKit, MetricKit (diagnostics), Network.framework, PassKit (Wallet / Apple Pay), PDFKit, Photos, PhotosUI, SafariServices, SiriKit (Intents), StoreKit (in-app purchase), SwiftUI, UIKit, User Notifications, Vision, WidgetKit (widgets)
 
 </details>
 
 <details>
-<summary>Capabilities (10)</summary>
+<summary>Capabilities (11)</summary>
 
-App Attest, App Groups, Apple Pay, Associated Domains (Universal Links), Background Push, Communication Notifications, Push Notifications (APNs), Sign in with Apple, SiriKit, VoIP
+App Attest, App Groups, Apple Pay, Associated Domains (Universal Links), Background App Refresh, Background Push, Communication Notifications, Push Notifications (APNs), Sign in with Apple, SiriKit, VoIP
 
 </details>
 
@@ -62,6 +62,7 @@ App Attest, App Groups, Apple Pay, Associated Domains (Universal Links), Backgro
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
+| 12.6.1 | 2026-12-12 |  | 83 | +5 / −2 | Yes | Yes | [12.6.1.json](12.6.1.json) |
 | 12.5.3 | 2026-11-25 |  | 80 | +0 / −0 | Yes | Yes | [12.5.3.json](12.5.3.json) |
 | 12.5.2 | 2026-11-06 | 2026-11-05 | 80 | +0 / −0 | Yes | Yes | [12.5.2.json](12.5.2.json) |
 | 12.5.1 | 2026-11-03 | 2026-11-02 | 80 | +0 / −0 | Yes | Yes | [12.5.1.json](12.5.1.json) |
@@ -70,6 +71,7 @@ App Attest, App Groups, Apple Pay, Associated Domains (Universal Links), Backgro
 
 ### SDK changes between versions
 
+- 12.5.3 → 12.6.1: added BotProfileV4, BrandSky, ChatNotifications, DailyRewards, GoldenOnboarding; removed DailyRewardsUI, OnboardingPersonalizationUI
 - 12.4.2 → 12.5.0: removed Objection, ReactiveObjC, TransformerKit
 
 ---

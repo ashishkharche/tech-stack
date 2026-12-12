@@ -9,7 +9,7 @@
 <!-- ts:begin intro -->
 <p align="center">The SDKs, languages and frameworks in public App Store and Google Play builds, read from the binaries. One JSON file per app version.</p>
 
-<p align="center">486 apps · 737 versions · 352 companies · 6,329 SDKs</p>
+<p align="center">487 apps · 740 versions · 353 companies · 6,332 SDKs</p>
 
 <p align="center"><a href="#how-apps-are-built">Findings</a> · <a href="#explore-the-apps">Browse the apps</a> · <a href="docs/data-notes.md">About the data</a></p>
 
@@ -19,7 +19,7 @@
 <!-- ts:begin story -->
 ## How apps are built
 
-SwiftUI is in 284 of 294 iOS apps, and Jetpack Compose is in 149 of 192 Android apps. 133 apps also use a cross-platform runtime.
+SwiftUI is in 285 of 295 iOS apps, and Jetpack Compose is in 149 of 192 Android apps. 133 apps also use a cross-platform runtime.
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/charts/languages-dark.svg"><img alt="Languages and runtimes" src="assets/charts/languages-light.svg"></picture>
 
@@ -27,7 +27,7 @@ SwiftUI is in 284 of 294 iOS apps, and Jetpack Compose is in 149 of 192 Android 
 
 ## What most apps ship
 
-Firebase is in 326 of 486 apps. 78% of apps ship at least one analytics SDK.
+Firebase is in 327 of 487 apps. 78% of apps ship at least one analytics SDK.
 
 **Most used SDKs**
 
@@ -75,7 +75,7 @@ The median app ships 38 SDKs on iOS and 31 on Android. Whatnot (iOS) has the mos
 
 ## How apps change between versions
 
-135 of 251 updates changed the SDK list. Together they added 314 SDKs and removed 566.
+137 of 253 updates changed the SDK list. Together they added 324 SDKs and removed 568.
 
 **SDKs added and removed between versions**
 
@@ -107,7 +107,7 @@ The most common minimum is iOS 15 and Android API 29. The most common Android ta
 
 ## Who makes the apps
 
-Google and Google LLC share the most apps, with 21 each. 291 of 352 companies have one app each.
+Google and Google LLC share the most apps, with 21 each. 292 of 353 companies have one app each.
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/charts/top-companies-dark.svg"><img alt="Companies with the most apps" src="assets/charts/top-companies-light.svg"></picture>
 
@@ -129,14 +129,14 @@ Google and Google LLC share the most apps, with 21 each. 291 of 352 companies ha
 ### Recently analysed
 
 <table>
-<tr><td align="center" valign="top" width="16%"><a href="apps/ios/viettel-telecom/viettel-tammi/README.md"><img src="assets/icons/ios/6749427319.png" width="56" height="56" alt="Viettel Tammi icon"></a><br><a href="apps/ios/viettel-telecom/viettel-tammi/README.md"><sub><b>Viettel Tammi</b></sub></a><br><sub>iOS · 2026-12-12</sub></td><td align="center" valign="top" width="16%"><a href="apps/ios/pt-kreatif-media-karya/vidio/README.md"><img src="assets/icons/ios/1048858798.png" width="56" height="56" alt="Vidio icon"></a><br><a href="apps/ios/pt-kreatif-media-karya/vidio/README.md"><sub><b>Vidio</b></sub></a><br><sub>iOS · 2026-12-12</sub></td><td align="center" valign="top" width="16%"><a href="apps/ios/ubiquiti-labs-llc/vn/README.md"><img src="assets/icons/ios/1343581380.png" width="56" height="56" alt="VN icon"></a><br><a href="apps/ios/ubiquiti-labs-llc/vn/README.md"><sub><b>VN</b></sub></a><br><sub>iOS · 2026-12-12</sub></td><td align="center" valign="top" width="16%"><a href="apps/android/chick-fil-a-inc/chick-fil-a/README.md"><img src="assets/icons/android/com.chickfila.cfaflagship.png" width="56" height="56" alt="Chick-fil-A® icon"></a><br><a href="apps/android/chick-fil-a-inc/chick-fil-a/README.md"><sub><b>Chick-fil-A®</b></sub></a><br><sub>Android · 2026-12-12</sub></td><td align="center" valign="top" width="16%"><a href="apps/ios/falabella-retail-s-a/falabella-com/README.md"><img src="assets/icons/ios/947145705.png" width="56" height="56" alt="falabella.com icon"></a><br><a href="apps/ios/falabella-retail-s-a/falabella-com/README.md"><sub><b>falabella.com</b></sub></a><br><sub>iOS · 2026-12-12</sub></td><td align="center" valign="top" width="16%"><a href="apps/ios/noon-e-commerce/noon-shopping-food-grocery/README.md"><img src="assets/icons/ios/1269038866.png" width="56" height="56" alt="noon Shopping, Food, Grocery icon"></a><br><a href="apps/ios/noon-e-commerce/noon-shopping-food-grocery/README.md"><sub><b>noon Shopping, Food, Grocery</b></sub></a><br><sub>iOS · 2026-12-12</sub></td></tr>
-<tr><td align="center" valign="top" width="16%"><a href="apps/ios/korea-seven-co-ltd/app/README.md"><img src="assets/icons/ios/1253773772.png" width="56" height="56" alt="세븐일레븐 icon"></a><br><a href="apps/ios/korea-seven-co-ltd/app/README.md"><sub><b>세븐일레븐</b></sub></a><br><sub>iOS · 2026-12-11</sub></td><td align="center" valign="top" width="16%"><a href="apps/android/cbs-interactive-inc/paramount/README.md"><img src="assets/icons/android/com.cbs.app.png" width="56" height="56" alt="Paramount+ icon"></a><br><a href="apps/android/cbs-interactive-inc/paramount/README.md"><sub><b>Paramount+</b></sub></a><br><sub>Android · 2026-12-11</sub></td><td align="center" valign="top" width="16%"><a href="apps/ios/jrustonapps-b-v/my-earthquake-alerts-feed/README.md"><img src="assets/icons/ios/975709372.png" width="56" height="56" alt="My Earthquake Alerts &amp; Feed icon"></a><br><a href="apps/ios/jrustonapps-b-v/my-earthquake-alerts-feed/README.md"><sub><b>My Earthquake Alerts &amp; Feed</b></sub></a><br><sub>iOS · 2026-12-11</sub></td><td align="center" valign="top" width="16%"><a href="apps/ios/lidl-digital-international-gmbh-co-kg/lidl-plus/README.md"><img src="assets/icons/ios/1238611143.png" width="56" height="56" alt="Lidl Plus icon"></a><br><a href="apps/ios/lidl-digital-international-gmbh-co-kg/lidl-plus/README.md"><sub><b>Lidl Plus</b></sub></a><br><sub>iOS · 2026-12-11</sub></td><td align="center" valign="top" width="16%"><a href="apps/android/camille-bouvat/saracroche/README.md"><img src="assets/icons/android/com.cbouvat.android.saracroche.png" width="56" height="56" alt="Saracroche icon"></a><br><a href="apps/android/camille-bouvat/saracroche/README.md"><sub><b>Saracroche</b></sub></a><br><sub>Android · 2026-12-11</sub></td><td align="center" valign="top" width="16%"><a href="apps/ios/mobilfox/mobilfox-app/README.md"><img src="assets/icons/ios/6479883294.png" width="56" height="56" alt="Mobilfox App icon"></a><br><a href="apps/ios/mobilfox/mobilfox-app/README.md"><sub><b>Mobilfox App</b></sub></a><br><sub>iOS · 2026-12-11</sub></td></tr>
+<tr><td align="center" valign="top" width="16%"><a href="apps/android/alpha-exploration-co/clubhouse/README.md"><img src="assets/icons/android/com.clubhouse.app.png" width="56" height="56" alt="Clubhouse icon"></a><br><a href="apps/android/alpha-exploration-co/clubhouse/README.md"><sub><b>Clubhouse</b></sub></a><br><sub>Android · 2026-12-12</sub></td><td align="center" valign="top" width="16%"><a href="apps/ios/cts-eventim-nederland-b-v/eventim-nl-be/README.md"><img src="assets/icons/ios/881910771.png" width="56" height="56" alt="EVENTIM NL/BE icon"></a><br><a href="apps/ios/cts-eventim-nederland-b-v/eventim-nl-be/README.md"><sub><b>EVENTIM NL/BE</b></sub></a><br><sub>iOS · 2026-12-12</sub></td><td align="center" valign="top" width="16%"><a href="apps/ios/luka-inc/replika/README.md"><img src="assets/icons/ios/1158555867.png" width="56" height="56" alt="Replika icon"></a><br><a href="apps/ios/luka-inc/replika/README.md"><sub><b>Replika</b></sub></a><br><sub>iOS · 2026-12-12</sub></td><td align="center" valign="top" width="16%"><a href="apps/ios/viettel-telecom/viettel-tammi/README.md"><img src="assets/icons/ios/6749427319.png" width="56" height="56" alt="Viettel Tammi icon"></a><br><a href="apps/ios/viettel-telecom/viettel-tammi/README.md"><sub><b>Viettel Tammi</b></sub></a><br><sub>iOS · 2026-12-12</sub></td><td align="center" valign="top" width="16%"><a href="apps/ios/pt-kreatif-media-karya/vidio/README.md"><img src="assets/icons/ios/1048858798.png" width="56" height="56" alt="Vidio icon"></a><br><a href="apps/ios/pt-kreatif-media-karya/vidio/README.md"><sub><b>Vidio</b></sub></a><br><sub>iOS · 2026-12-12</sub></td><td align="center" valign="top" width="16%"><a href="apps/ios/ubiquiti-labs-llc/vn/README.md"><img src="assets/icons/ios/1343581380.png" width="56" height="56" alt="VN icon"></a><br><a href="apps/ios/ubiquiti-labs-llc/vn/README.md"><sub><b>VN</b></sub></a><br><sub>iOS · 2026-12-12</sub></td></tr>
+<tr><td align="center" valign="top" width="16%"><a href="apps/android/chick-fil-a-inc/chick-fil-a/README.md"><img src="assets/icons/android/com.chickfila.cfaflagship.png" width="56" height="56" alt="Chick-fil-A® icon"></a><br><a href="apps/android/chick-fil-a-inc/chick-fil-a/README.md"><sub><b>Chick-fil-A®</b></sub></a><br><sub>Android · 2026-12-12</sub></td><td align="center" valign="top" width="16%"><a href="apps/ios/falabella-retail-s-a/falabella-com/README.md"><img src="assets/icons/ios/947145705.png" width="56" height="56" alt="falabella.com icon"></a><br><a href="apps/ios/falabella-retail-s-a/falabella-com/README.md"><sub><b>falabella.com</b></sub></a><br><sub>iOS · 2026-12-12</sub></td><td align="center" valign="top" width="16%"><a href="apps/ios/noon-e-commerce/noon-shopping-food-grocery/README.md"><img src="assets/icons/ios/1269038866.png" width="56" height="56" alt="noon Shopping, Food, Grocery icon"></a><br><a href="apps/ios/noon-e-commerce/noon-shopping-food-grocery/README.md"><sub><b>noon Shopping, Food, Grocery</b></sub></a><br><sub>iOS · 2026-12-12</sub></td><td align="center" valign="top" width="16%"><a href="apps/ios/korea-seven-co-ltd/app/README.md"><img src="assets/icons/ios/1253773772.png" width="56" height="56" alt="세븐일레븐 icon"></a><br><a href="apps/ios/korea-seven-co-ltd/app/README.md"><sub><b>세븐일레븐</b></sub></a><br><sub>iOS · 2026-12-11</sub></td><td align="center" valign="top" width="16%"><a href="apps/android/cbs-interactive-inc/paramount/README.md"><img src="assets/icons/android/com.cbs.app.png" width="56" height="56" alt="Paramount+ icon"></a><br><a href="apps/android/cbs-interactive-inc/paramount/README.md"><sub><b>Paramount+</b></sub></a><br><sub>Android · 2026-12-11</sub></td><td align="center" valign="top" width="16%"><a href="apps/ios/jrustonapps-b-v/my-earthquake-alerts-feed/README.md"><img src="assets/icons/ios/975709372.png" width="56" height="56" alt="My Earthquake Alerts &amp; Feed icon"></a><br><a href="apps/ios/jrustonapps-b-v/my-earthquake-alerts-feed/README.md"><sub><b>My Earthquake Alerts &amp; Feed</b></sub></a><br><sub>iOS · 2026-12-11</sub></td></tr>
 </table>
 
 ### All apps
 
 <details>
-<summary>iOS (294 apps)</summary>
+<summary>iOS (295 apps)</summary>
 
 | | App | Company | Latest | SDKs |
 |---|---|---|---|---|
@@ -205,6 +205,7 @@ Google and Google LLC share the most apps, with 21 each. 291 of 352 companies ha
 | <img src="assets/icons/ios/317469184.png" width="20" height="20" alt="ESPN icon"> | [ESPN: Live Sports & Scores](apps/ios/disney/espn/README.md) | [Disney](companies/disney.md) | 8.19.0 | 54 |
 | <img src="assets/icons/ios/1563181003.png" width="20" height="20" alt="Espressolab icon"> | [Espressolab](apps/ios/eslab-kahve-gida-sanayi-ve-ticaret-anonim-sirketi/espressolab/README.md) | [ESLAB KAHVE GIDA SANAYI VE TICARET ANONIM SIRKETI](companies/eslab-kahve-gida-sanayi-ve-ticaret-anonim-sirketi.md) | 3.7.10 | 39 |
 | <img src="assets/icons/ios/866147547.png" width="20" height="20" alt="etisalat UAE icon"> | [etisalat UAE](apps/ios/emirates-telecommunications-corporation/etisalat-uae/README.md) | [Emirates Telecommunications Corporation](companies/emirates-telecommunications-corporation.md) | 10.7.6 | 61 |
+| <img src="assets/icons/ios/881910771.png" width="20" height="20" alt="EVENTIM NL/BE icon"> | [EVENTIM NL/BE](apps/ios/cts-eventim-nederland-b-v/eventim-nl-be/README.md) | [CTS Eventim Nederland B.V.](companies/cts-eventim-nederland-b-v.md) | 6.20.0 | 42 |
 | <img src="assets/icons/ios/396584034.png" width="20" height="20" alt="Everland icon"> | [Everland](apps/ios/samsung-everland-co-ltd/everland/README.md) | [Samsung Everland Co. Ltd.](companies/samsung-everland-co-ltd.md) | 5.0.31 | 52 |
 | <img src="assets/icons/ios/6618119931.png" width="20" height="20" alt="FaceAlly icon"> | [FaceAlly: AI Baby & Age Editor](apps/ios/chengdu-dance-elephant-technology-co-ltd/faceally/README.md) | [Chengdu Dance Elephant Technology Co., LTD.](companies/chengdu-dance-elephant-technology-co-ltd.md) | 2.0.1 | 36 |
 | <img src="assets/icons/ios/284882215.png" width="20" height="20" alt="Facebook icon"> | [Facebook](apps/ios/meta-platforms-inc/facebook/README.md) | [Meta Platforms, Inc.](companies/meta-platforms-inc.md) | 564.0.0 | 11 |
@@ -357,7 +358,7 @@ Google and Google LLC share the most apps, with 21 each. 291 of 352 companies ha
 | <img src="assets/icons/ios/741292507.png" width="20" height="20" alt="rednote icon"> | [rednote](apps/ios/xingin/rednote/README.md) | [Xingin](companies/xingin.md) | 9.51.1 | 139 |
 | <img src="assets/icons/ios/1636235979.png" width="20" height="20" alt="ReelShort icon"> | [ReelShort - Stream Drama & TV](apps/ios/newleaf-publishing/reelshort/README.md) | [NewLeaf Publishing](companies/newleaf-publishing.md) | 4.2.00 | 84 |
 | <img src="assets/icons/ios/1470373330.png" width="20" height="20" alt="Remini icon"> | [Remini - AI Photo Enhancer](apps/ios/bending-spoons-operations-spa/remini/README.md) | [BENDING SPOONS OPERATIONS SPA](companies/bending-spoons-operations-spa.md) | 2.10.231 | 87 |
-| <img src="assets/icons/ios/1158555867.png" width="20" height="20" alt="Replika icon"> | [Replika - AI Companion Chat](apps/ios/luka-inc/replika/README.md) | [Luka, Inc.](companies/luka-inc.md) | 12.5.3 | 80 |
+| <img src="assets/icons/ios/1158555867.png" width="20" height="20" alt="Replika icon"> | [Replika - AI Companion Chat](apps/ios/luka-inc/replika/README.md) | [Luka, Inc.](companies/luka-inc.md) | 12.6.1 | 83 |
 | <img src="assets/icons/ios/6813649254.png" width="20" height="20" alt="Rex by Superlogical icon"> | [Rex by Superlogical](apps/ios/superlogical/rex/README.md) | [Superlogical](companies/superlogical.md) | 1.0.0 | 5 |
 | <img src="assets/icons/ios/482066631.png" width="20" height="20" alt="Roku Remote (Official) icon"> | [Roku Remote (Official)](apps/ios/roku-inc/roku-remote-official/README.md) | [ROKU INC](companies/roku-inc.md) | 14.1.2 | 39 |
 | <img src="assets/icons/ios/6472413092.png" width="20" height="20" alt="Sahatna icon"> | [Sahatna - صحتنا](apps/ios/department-of-health-abu-dhabi/sahatna/README.md) | [Department of Health Abu Dhabi](companies/department-of-health-abu-dhabi.md) | 3.0.0 | 27 |
@@ -466,7 +467,7 @@ Google and Google LLC share the most apps, with 21 each. 291 of 352 companies ha
 | <img src="assets/icons/android/com.chickfila.cfaflagship.png" width="20" height="20" alt="Chick-fil-A® icon"> | [Chick-fil-A®](apps/android/chick-fil-a-inc/chick-fil-a/README.md) | [Chick-fil-A, Inc.](companies/chick-fil-a-inc.md) | 2026.24.0 | 35 |
 | <img src="assets/icons/android/com.advitaortho.chime.png" width="20" height="20" alt="Chime icon"> | [Chime](apps/android/advita-ortho-llc/chime/README.md) | [Advita Ortho, LLC](companies/advita-ortho-llc.md) | 1.0.810 | 25 |
 | <img src="assets/icons/android/com.classdojo.android.png" width="20" height="20" alt="ClassDojo icon"> | [ClassDojo](apps/android/classdojo/classdojo/README.md) | [ClassDojo](companies/classdojo.md) | 8.59.0 | 51 |
-| <img src="assets/icons/android/com.clubhouse.app.png" width="20" height="20" alt="Clubhouse icon"> | [Clubhouse](apps/android/alpha-exploration-co/clubhouse/README.md) | [Alpha Exploration Co.](companies/alpha-exploration-co.md) | 26.06.04 | 38 |
+| <img src="assets/icons/android/com.clubhouse.app.png" width="20" height="20" alt="Clubhouse icon"> | [Clubhouse](apps/android/alpha-exploration-co/clubhouse/README.md) | [Alpha Exploration Co.](companies/alpha-exploration-co.md) | 26.12.08 | 43 |
 | <img src="assets/icons/android/ai.perplexity.comet.png" width="20" height="20" alt="Comet icon"> | [Comet - AI Browser & Assistant](apps/android/perplexity-ai-inc/perplexity-comet/README.md) | [Perplexity AI, Inc.](companies/perplexity-ai-inc.md) | 1.40.0 | 46 |
 | <img src="assets/icons/android/com.crunchyroll.manga.png" width="20" height="20" alt="Crunchyroll Manga icon"> | [Crunchyroll Manga](apps/android/crunchyroll-llc/crunchyroll-manga/README.md) | [Crunchyroll, LLC](companies/crunchyroll-llc.md) | 1.1.3 | 27 |
 | <img src="assets/icons/android/com.cvshealth.specialtyrx.png" width="20" height="20" alt="CVS Specialty icon"> | [CVS Specialty](apps/android/cvs-pharmacy/cvs-specialty/README.md) | [CVS Pharmacy](companies/cvs-pharmacy.md) | 2.82 | 26 |

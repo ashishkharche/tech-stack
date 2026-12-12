@@ -4,17 +4,17 @@
 
 The company name is the developer name on the store listing.
 
-**1** apps (1 iOS, 0 Android) · **5** versions · **80** distinct SDKs across their latest versions
+**1** apps (1 iOS, 0 Android) · **6** versions · **83** distinct SDKs across their latest versions
 
 <table>
-<tr><td align="center" valign="top" width="16%"><a href="../apps/ios/luka-inc/replika/README.md"><img src="../assets/icons/ios/1158555867.png" width="56" height="56" alt="Replika icon"></a><br><a href="../apps/ios/luka-inc/replika/README.md"><sub><b>Replika</b></sub></a><br><sub>iOS · 80 SDKs</sub></td></tr>
+<tr><td align="center" valign="top" width="16%"><a href="../apps/ios/luka-inc/replika/README.md"><img src="../assets/icons/ios/1158555867.png" width="56" height="56" alt="Replika icon"></a><br><a href="../apps/ios/luka-inc/replika/README.md"><sub><b>Replika</b></sub></a><br><sub>iOS · 83 SDKs</sub></td></tr>
 </table>
 
 ## Apps
 
 | | App | Platform | Versions | Latest | Analysed | SDKs | Tracked |
 |---|---|---|---|---|---|---|---|
-| <img src="../assets/icons/ios/1158555867.png" width="20" height="20" alt="Replika icon"> | [Replika - AI Companion Chat](../apps/ios/luka-inc/replika/README.md) | iOS | 5 | 12.5.3 | 2026-11-25 | 80 | No |
+| <img src="../assets/icons/ios/1158555867.png" width="20" height="20" alt="Replika icon"> | [Replika - AI Companion Chat](../apps/ios/luka-inc/replika/README.md) | iOS | 6 | 12.6.1 | 2026-12-12 | 83 | No |
 
 ## SDKs by category
 

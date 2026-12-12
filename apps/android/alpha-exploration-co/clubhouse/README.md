@@ -13,15 +13,15 @@
 | Company | [Alpha Exploration Co.](../../../../companies/alpha-exploration-co.md) |
 | Store id | `com.clubhouse.app` |
 | Bundle / package id | `com.clubhouse.app` |
-| Latest version | 26.06.04 (analysed 2026-06-19) |
-| Versions tracked | 1 |
-| SDKs in latest version | 38 |
-| Languages | C/C++ (native), Java, Kotlin, React Native / JavaScript |
-| UI | Coil, Fresco, Jetpack Compose, Lottie, Material Components, Picasso |
-| Build | Android Gradle Plugin 8.13.2, Gradle (inferred), R8 / ProGuard (name obfuscation detected) |
-| Minimum OS | API 26, targets API 35 |
+| Latest version | 26.12.08 (analysed 2026-12-12) |
+| Versions tracked | 2 |
+| SDKs in latest version | 43 |
+| Languages | C/C++ (native), Java, Kotlin, Kotlin Multiplatform, React Native / JavaScript |
+| UI | Coil, Fresco, Jetpack Compose, Lottie, Material Components, Picasso, Rive |
+| Build | Android Gradle Plugin 9.1.1, Gradle (inferred), Packer/hardening: Google Play (pairip) anti-tamper |
+| Minimum OS | API 29, targets API 37 |
 | Devices / ABIs | Android |
-| Capabilities | 15 |
+| Capabilities | 14 |
 | Declares tracking | Yes |
 | Tracked | No. Kept for history. |
 
@@ -29,29 +29,30 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/charts/apps/android/alpha-exploration-co/clubhouse-dark.svg"><img alt="SDKs by category" src="../../../../assets/charts/apps/android/alpha-exploration-co/clubhouse-light.svg"></picture>
 
-- **UI and rendering** (7): Coil, Fresco, Jetpack Compose, Lottie, Material Components, Picasso, Yoga
+- **UI and rendering** (9): Coil, Fresco, Hermes, Jetpack Compose, Lottie, Material Components, Picasso, Rive, Yoga
+- **Networking** (4): Cronet, OkHttp 5.3.2, Retrofit, Volley
 - **Storage** (4): Okio, Realm, Room, SQLDelight
 - **Crash and performance** (3): Instabug, Sentry, Sentry (native)
 - **Firebase** (3): Firebase, Google DataTransport 3.1.8, Google Play services
 - **Payments** (3): Google Play Billing 8.0.0, RevenueCat, Stripe
-- **Anti-fraud and integrity** (2): Play Integrity 1.4.0, reCAPTCHA 18.8.0
+- **Anti-fraud and integrity** (2): Play Integrity 1.4.0, reCAPTCHA 18.9.3
 - **Sign-in and auth** (2): AppAuth, Google Sign-In / Auth
 - **Messaging and push** (2): Firebase Messaging, PubNub
 - **ML and AI** (2): ML Kit, Mobile Vision
-- **Networking** (2): OkHttp 4.11.0, Retrofit
 - **Ads** (1): Google Mobile Ads (AdMob)
 - **Analytics** (1): Branch
 - **Maps and location** (1): Google Location 19.0.0
 - **Media** (1): Media3 (ExoPlayer)
+- **React native** (1): React Native
 - **Reactive and async** (1): Kotlin Coroutines
 - **Serialization** (1): kotlinx.serialization
 - **Telephony** (1): libphonenumber
 - **Voice** (1): Agora
 
 <details>
-<summary>Capabilities (15)</summary>
+<summary>Capabilities (14)</summary>
 
-Advertising ID, Bluetooth, Bluetooth (connect), Camera, Contacts (read), Foreground service, Foreground service: media playback, Foreground service: microphone, Media: images, Media: video, Microphone, Notifications, Phone / carrier info, Storage (read), Storage (write)
+Advertising ID, Bluetooth, Bluetooth (connect), Camera, Contacts (read), Foreground service, Foreground service: media playback, Foreground service: microphone, Media: images, Media: video, Microphone, Notifications, Phone / carrier info, Storage (read)
 
 </details>
 
@@ -59,13 +60,12 @@ Advertising ID, Bluetooth, Bluetooth (connect), Camera, Contacts (read), Foregro
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
+| 26.12.08 | 2026-12-12 |  | 43 | +5 / −0 | Yes | No | [26.12.08.json](26.12.08.json) |
 | 26.06.04 | 2026-06-19 |  | 38 |  | Yes | No | [26.06.04.json](26.06.04.json) |
 
-## Model-written summary
+### SDK changes between versions
 
-> Hybrid Android React Native app with Agora voice AI extensions, on-device face ML models, Jetpack Compose UI, and multi-SDK analytics
-
-<sub>Written by a language model from the detected signals (`inferred[]`). It is commentary, not measurement.</sub>
+- 26.06.04 → 26.12.08: added Cronet, Hermes, React Native, Rive, Volley
 
 ---
 
