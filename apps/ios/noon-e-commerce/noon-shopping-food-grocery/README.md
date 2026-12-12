@@ -13,9 +13,9 @@
 | Company | [noon E Commerce](../../../../companies/noon-e-commerce.md) |
 | Store id | `1269038866` |
 | Bundle / package id | `com.noon.buyerapp` |
-| Latest version | 5.261130 (analysed 2026-12-01) |
-| Versions tracked | 2 |
-| SDKs in latest version | 79 |
+| Latest version | 5.261207 (analysed 2026-12-12) |
+| Versions tracked | 3 |
+| SDKs in latest version | 81 |
 | Languages | C/C++, Metal (shaders), Objective-C, React Native / JavaScript, Swift |
 | UI | Lottie (animations), SwiftUI, UIKit |
 | Build | Swift Package Manager (SwiftPM) |
@@ -30,18 +30,18 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/charts/apps/ios/noon-e-commerce/noon-shopping-food-grocery-dark.svg"><img alt="SDKs by category" src="../../../../assets/charts/apps/ios/noon-e-commerce/noon-shopping-food-grocery-light.svg"></picture>
 
-- **Other** (43): AVCallKitBridge 1.0, Bites, boost, Cart, CartUI, CMSSections, dayjs, EVODesignSystem, Explore, Favorite, folly, FreshchatSDK 1.0, Grocery, hermesvm 1.0.0, ItemDetails, Jahez, JahezMapCore 1.0, LocationPicker, LocationTracker, Loyalty, Mobilisten 10.4.5, MobilistenCallsCore 1.0, MobilistenCore 1.0, Mute 0.6.1, MyOrders, OpenSSL 3.6.2000, Prime, Profile, Rating, ReactNativeBlobUtilPrivacyInfo 0.24.7, ReactNativeDependencies 1.0, Registration, Restaurant, RestaurantList, RestaurantMenu, RNDeviceInfoPrivacyInfo 15.0.2, RNImagePickerPrivacyInfo 8.2.1, RNPermissionsPrivacyInfo 5.5.1, RNViewShotPrivacyInfo 5.1.1, SharedClient, TrackOrder, WgpuNative 29.0.1, xcprivacy 1.20240722.0
+- **Other** (39): AVCallKitBridge 1.0, Bites, Cart, CartUI, CMSSections, dayjs, EVODesignSystem, Explore, Favorite, FreshchatSDK 1.0, Grocery, ItemDetails, Jahez, JahezMapCore 1.0, LocationPicker, LocationTracker, Loyalty, Mobilisten 10.4.5, MobilistenCallsCore 1.0, MobilistenCore 1.0, Mute 0.6.1, MyOrders, OpenSSL 3.6.2000, Prime, Profile, Rating, ReactNativeBlobUtilPrivacyInfo 0.24.7, Registration, Restaurant, RestaurantList, RestaurantMenu, RNDeviceInfoPrivacyInfo 15.0.2, RNImagePickerPrivacyInfo 8.2.1, RNPermissionsPrivacyInfo 5.5.1, RNViewShotPrivacyInfo 5.1.1, SharedClient, TrackOrder, WgpuNative 29.0.1, xcprivacy 1.20240722.0
 - **Firebase** (11): FBLPromises 2.4.1, FirebaseAuth 12.19.0, FirebaseCore 12.19.3, FirebaseCoreInternal 12.19.0, FirebaseFirestore 12.19.3, FirebaseInstallations 12.19.0, GoogleDataTransport 10.1.1, GoogleUtilities 8.1.4, gRPC, leveldb 1.22.6, nanopb 3.30910.0
+- **React native** (6): boost, folly, glog, hermesvm 1.0.0, React 0.87.1, ReactNativeDependencies 1.0
 - **UI and rendering** (6): DotLottiePlayer 0.1.58, Kingfisher, Lottie 4.6.0, MaterialDialogs, RNSVGFilters 15.15.3, SDWebImage 5.21.3
+- **Networking** (3): Alamofire, Axios, SocketRocket
 - **Ads** (2): Google Mobile Ads (AdMob), GoogleMobileAds 12.2.0
 - **Analytics** (2): Adjust 1.0, Amplitude
 - **Maps and location** (2): GMSCore 25.0.0, GoogleMaps 1.29.0
 - **Media** (2): GoogleCast 4.8.4, GoogleInteractiveMediaAds 3.22.1
-- **Networking** (2): Alamofire, SocketRocket
 - **Payments** (2): Payments, RechargeWallet
 - **Anti-fraud and integrity** (1): RecaptchaEnterprise 18.9.1
 - **Sign-in and auth** (1): GTMSessionFetcher 5.3.1
-- **Logging and diagnostics** (1): glog
 - **Messaging and push** (1): FirebaseMessaging 12.19.0
 - **Privacy and consent** (1): UserMessagingPlatform 3.1.0
 - **Telephony** (1): PhoneNumberKit
@@ -65,11 +65,13 @@ App Groups, Apple Pay, Associated Domains (Universal Links), Background App Refr
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
+| 5.261207 | 2026-12-12 |  | 81 | +2 / −0 | Yes | Yes | [5.261207.json](5.261207.json) |
 | 5.261130 | 2026-12-01 |  | 79 | +0 / −1 | Yes | Yes | [5.261130.json](5.261130.json) |
 | 5.261125 | 2026-11-29 |  | 80 |  | Yes | Yes | [5.261125.json](5.261125.json) |
 
 ### SDK changes between versions
 
+- 5.261130 → 5.261207: added Axios, React
 - 5.261125 → 5.261130: removed React Native
 
 ---

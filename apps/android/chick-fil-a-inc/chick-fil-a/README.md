@@ -13,12 +13,12 @@
 | Company | [Chick-fil-A, Inc.](../../../../companies/chick-fil-a-inc.md) |
 | Store id | `com.chickfila.cfaflagship` |
 | Bundle / package id | `com.chickfila.cfaflagship` |
-| Latest version | 2026.21.0 (analysed 2026-11-08) |
-| Versions tracked | 2 |
-| SDKs in latest version | 30 |
+| Latest version | 2026.24.0 (analysed 2026-12-12) |
+| Versions tracked | 3 |
+| SDKs in latest version | 35 |
 | Languages | C/C++ (native), Java, Kotlin |
 | UI | Coil, Jetpack Compose, Lottie, Material Components |
-| Build | Gradle (inferred) |
+| Build | Android Gradle Plugin 9.5.2, Gradle (inferred) |
 | Minimum OS | API 29, targets API 36 |
 | Devices / ABIs | Android |
 | Capabilities | 11 |
@@ -29,20 +29,22 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/charts/apps/android/chick-fil-a-inc/chick-fil-a-dark.svg"><img alt="SDKs by category" src="../../../../assets/charts/apps/android/chick-fil-a-inc/chick-fil-a-light.svg"></picture>
 
+- **Analytics** (4): Facebook SDK, Firebase Analytics, Kochava, Play Install Referrer
 - **UI and rendering** (4): Coil, Jetpack Compose, Lottie, Material Components
 - **Storage** (4): DataStore, Okio, Room, SQLCipher
-- **Analytics** (3): Facebook SDK, Firebase Analytics, Kochava
-- **Firebase** (3): Firebase, Google DataTransport, Google Play services
-- **Networking** (3): Ktor, OkHttp, Retrofit
-- **Sign-in and auth** (2): Auth0, Google Sign-In / Auth
+- **Sign-in and auth** (3): Auth0, Google Sign-In / Auth, Okta
+- **Firebase** (3): Firebase, Google DataTransport 5.0.0, Google Play services
+- **Networking** (3): Ktor, OkHttp 5.5.1, Retrofit
 - **Crash and performance** (2): Bugsnag, Datadog
-- **Maps and location** (2): Google Location, Google Maps
+- **Maps and location** (2): Google Location 21.4.0, Google Maps 20.1.0
+- **Messaging and push** (2): Firebase Messaging, MoEngage
 - **Reactive and async** (2): Kotlin Coroutines, RxJava
 - **Ads** (1): Google Mobile Ads (AdMob)
+- **Architecture** (1): Metro
 - **Feature flags** (1): LaunchDarkly
 - **Media** (1): Media3 (ExoPlayer)
-- **Messaging and push** (1): Firebase Messaging
 - **Payments** (1): Braintree
+- **Serialization** (1): kotlinx.serialization
 
 <details>
 <summary>Capabilities (11)</summary>
@@ -55,11 +57,13 @@ Advertising ID, Approximate location, Background location, Biometric auth, Camer
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
+| 2026.24.0 | 2026-12-12 |  | 35 | +5 / −0 | No | No | [2026.24.0.json](2026.24.0.json) |
 | 2026.21.0 | 2026-11-08 | 2026-10-27 | 30 | +0 / −5 | No | No | [2026.21.0.json](2026.21.0.json) |
 | 2026.11.1 | 2026-06-23 |  | 35 |  | No | No | [2026.11.1.json](2026.11.1.json) |
 
 ### SDK changes between versions
 
+- 2026.21.0 → 2026.24.0: added kotlinx.serialization, Metro, MoEngage, Okta, Play Install Referrer
 - 2026.11.1 → 2026.21.0: removed kotlinx.serialization, MoEngage, mParticle, Okta, Play Install Referrer
 
 ---

@@ -15,13 +15,13 @@
       "unknown": false
     }
   },
-  "version": "5.261130",
+  "version": "5.261207",
   "public_store_build": true,
   "dates": {
-    "captured_at": "2026-12-01T08:21:50Z",
+    "captured_at": "2026-12-12T04:19:59Z",
     "store_first_seen_at": null,
     "store_updated_at": null,
-    "exported_at": "2026-12-04T21:11:22Z"
+    "exported_at": "2026-12-12T04:54:09Z"
   },
   "source": {
     "kind": "static_binary_analysis",
@@ -36,7 +36,7 @@
     "stale": false
   },
   "stack": {
-    "sdk_count": 79,
+    "sdk_count": 81,
     "languages": [
       "C/C++",
       "Metal (shaders)",
@@ -148,6 +148,12 @@
         "version": null,
         "category": "networking",
         "confidence": "observed"
+      },
+      {
+        "name": "Axios",
+        "version": null,
+        "category": "networking",
+        "confidence": "inferred"
       },
       {
         "name": "SocketRocket",
@@ -306,9 +312,39 @@
         "confidence": "observed"
       },
       {
+        "name": "boost",
+        "version": null,
+        "category": "react_native",
+        "confidence": "observed"
+      },
+      {
+        "name": "folly",
+        "version": null,
+        "category": "react_native",
+        "confidence": "observed"
+      },
+      {
         "name": "glog",
         "version": null,
-        "category": "debugging",
+        "category": "react_native",
+        "confidence": "observed"
+      },
+      {
+        "name": "hermesvm",
+        "version": "1.0.0",
+        "category": "react_native",
+        "confidence": "observed"
+      },
+      {
+        "name": "React",
+        "version": "0.87.1",
+        "category": "react_native",
+        "confidence": "observed"
+      },
+      {
+        "name": "ReactNativeDependencies",
+        "version": "1.0",
+        "category": "react_native",
         "confidence": "observed"
       },
       {
@@ -319,12 +355,6 @@
       },
       {
         "name": "Bites",
-        "version": null,
-        "category": "other",
-        "confidence": "observed"
-      },
-      {
-        "name": "boost",
         "version": null,
         "category": "other",
         "confidence": "observed"
@@ -372,12 +402,6 @@
         "confidence": "observed"
       },
       {
-        "name": "folly",
-        "version": null,
-        "category": "other",
-        "confidence": "observed"
-      },
-      {
         "name": "FreshchatSDK",
         "version": "1.0",
         "category": "other",
@@ -386,12 +410,6 @@
       {
         "name": "Grocery",
         "version": null,
-        "category": "other",
-        "confidence": "observed"
-      },
-      {
-        "name": "hermesvm",
-        "version": "1.0.0",
         "category": "other",
         "confidence": "observed"
       },
@@ -488,12 +506,6 @@
       {
         "name": "ReactNativeBlobUtilPrivacyInfo",
         "version": "0.24.7",
-        "category": "other",
-        "confidence": "observed"
-      },
-      {
-        "name": "ReactNativeDependencies",
-        "version": "1.0",
         "category": "other",
         "confidence": "observed"
       },

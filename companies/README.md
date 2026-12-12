@@ -2,7 +2,7 @@
 
 # Companies
 
-349 companies. Each name is the developer name on the store listing.
+350 companies. Each name is the developer name on the store listing.
 
 | | Company | Apps | iOS | Android | Versions | SDKs (distinct) |
 |---|---|---|---|---|---|---|
@@ -47,7 +47,7 @@
 | <img src="../assets/icons/android/ai.mistral.chat.png" width="20" height="20" alt="Le Chat by Mistral AI icon"> <img src="../assets/icons/ios/6740410176.png" width="20" height="20" alt="Le Chat by Mistral AI icon"> | [Mistral AI](mistral-ai.md) | 2 | 1 | 1 | 3 | 46 |
 | <img src="../assets/icons/android/com.moonshot.kimichat.png" width="20" height="20" alt="Kimi icon"> <img src="../assets/icons/ios/6474233312.png" width="20" height="20" alt="Kimi icon"> | [Moonshot AI](moonshot-ai.md) | 2 | 1 | 1 | 4 | 108 |
 | <img src="../assets/icons/android/com.navercorp.navershopping.jpg" width="20" height="20" alt="네이버플러스 스토어 icon"> <img src="../assets/icons/ios/6738063154.png" width="20" height="20" alt="네이버플러스 스토어 icon"> | [NAVER Corp.](naver-corp.md) | 2 | 1 | 1 | 3 | 75 |
-| <img src="../assets/icons/ios/6759314623.png" width="20" height="20" alt="Dubai Mall Online icon"> <img src="../assets/icons/ios/1269038866.png" width="20" height="20" alt="noon Shopping, Food, Grocery icon"> | [noon E Commerce](noon-e-commerce.md) | 2 | 2 | 0 | 3 | 92 |
+| <img src="../assets/icons/ios/6759314623.png" width="20" height="20" alt="Dubai Mall Online icon"> <img src="../assets/icons/ios/1269038866.png" width="20" height="20" alt="noon Shopping, Food, Grocery icon"> | [noon E Commerce](noon-e-commerce.md) | 2 | 2 | 0 | 4 | 93 |
 | <img src="../assets/icons/ios/6448311069.png" width="20" height="20" alt="ChatGPT icon"> <img src="../assets/icons/ios/6759581694.png" width="20" height="20" alt="ChatGPT for Intune icon"> | [OpenAI OpCo, LLC](openai-opco-llc.md) | 2 | 2 | 0 | 4 | 39 |
 | <img src="../assets/icons/android/com.pandora.android.png" width="20" height="20" alt="Pandora icon"> <img src="../assets/icons/android/com.pandora.android.atv.png" width="20" height="20" alt="Pandora Music for TV icon"> | [Pandora](pandora.md) | 2 | 0 | 2 | 3 | 36 |
 | <img src="../assets/icons/android/com.reddit.frontpage.png" width="20" height="20" alt="Reddit icon"> <img src="../assets/icons/ios/1064216828.png" width="20" height="20" alt="Reddit icon"> | [reddit Inc.](reddit-inc.md) | 2 | 1 | 1 | 2 | 67 |
@@ -99,7 +99,7 @@
 | <img src="../assets/icons/ios/530168168.png" width="20" height="20" alt="Paramount+ icon"> | [CBS Interactive](cbs-interactive.md) | 1 | 1 | 0 | 1 | 30 |
 | <img src="../assets/icons/ios/1671705818.png" width="20" height="20" alt="Character AI icon"> | [Character.AI](character-ai.md) | 1 | 1 | 0 | 1 | 74 |
 | <img src="../assets/icons/ios/6618119931.png" width="20" height="20" alt="FaceAlly icon"> | [Chengdu Dance Elephant Technology Co., LTD.](chengdu-dance-elephant-technology-co-ltd.md) | 1 | 1 | 0 | 1 | 36 |
-| <img src="../assets/icons/android/com.chickfila.cfaflagship.png" width="20" height="20" alt="Chick-fil-A® icon"> | [Chick-fil-A, Inc.](chick-fil-a-inc.md) | 1 | 0 | 1 | 2 | 30 |
+| <img src="../assets/icons/android/com.chickfila.cfaflagship.png" width="20" height="20" alt="Chick-fil-A® icon"> | [Chick-fil-A, Inc.](chick-fil-a-inc.md) | 1 | 0 | 1 | 3 | 35 |
 | <img src="../assets/icons/ios/873779010.png" width="20" height="20" alt="올리브영 icon"> | [CJ Olive Young Corporation](cj-olive-young-corporation.md) | 1 | 1 | 0 | 1 | 42 |
 | <img src="../assets/icons/android/com.classdojo.android.png" width="20" height="20" alt="ClassDojo icon"> | [ClassDojo](classdojo.md) | 1 | 0 | 1 | 1 | 51 |
 | <img src="../assets/icons/android/com.coretoolslab.pdfreader.pdfeditor.png" width="20" height="20" alt="PDF Reader &amp; PDF Viewer icon"> | [CoreTools Lab](coretools-lab.md) | 1 | 0 | 1 | 1 | 33 |
@@ -135,6 +135,7 @@
 | <img src="../assets/icons/ios/6502826391.png" width="20" height="20" alt="Abu Dhabi GP icon"> | [Ethara](ethara.md) | 1 | 1 | 0 | 1 | 44 |
 | <img src="../assets/icons/android/com.Etisalat.ETIDA.png" width="20" height="20" alt="etisalat UAE icon"> | [etisalat UAE](etisalat-uae.md) | 1 | 0 | 1 | 1 | 42 |
 | <img src="../assets/icons/ios/6449721772.png" width="20" height="20" alt="Certificado digital FNMT icon"> | [FABRICA NACIONAL DE MONEDA Y TIMBRE](fabrica-nacional-de-moneda-y-timbre.md) | 1 | 1 | 0 | 1 | 15 |
+| <img src="../assets/icons/ios/947145705.png" width="20" height="20" alt="falabella.com icon"> | [Falabella Retail S.A.](falabella-retail-s-a.md) | 1 | 1 | 0 | 1 | 60 |
 | <img src="../assets/icons/ios/497702817.png" width="20" height="20" alt="Fever icon"> | [Fever Labs, Inc.](fever-labs-inc.md) | 1 | 1 | 0 | 1 | 90 |
 | <img src="../assets/icons/ios/6476561442.png" width="20" height="20" alt="FIFA World Cup 2026™ icon"> | [FIFA](fifa.md) | 1 | 1 | 0 | 1 | 69 |
 | <img src="../assets/icons/ios/6753807741.png" width="20" height="20" alt="frenzy icon"> | [Fire Apps Ltd](fire-apps-ltd.md) | 1 | 1 | 0 | 1 | 18 |
