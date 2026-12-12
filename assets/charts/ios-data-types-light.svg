@@ -4,48 +4,48 @@
 <g transform="translate(20 20)">
 <text x="135.03999999999996" y="24" font-size="13" text-anchor="end" fill="#090A0B">DeviceID</text>
 <rect x="147.0" y="10" width="603.0" height="18" rx="3" fill="#0088FF"/>
-<text x="758.0" y="24" font-size="13" fill="#4D5755">243</text>
+<text x="758.0" y="24" font-size="13" fill="#4D5755">245</text>
 <text x="135.03999999999996" y="52" font-size="13" text-anchor="end" fill="#090A0B">OtherDiagnosticData</text>
 <rect x="147.0" y="38" width="598.0" height="18" rx="3" fill="#0088FF"/>
-<text x="753.0" y="52" font-size="13" fill="#4D5755">241</text>
+<text x="753.1" y="52" font-size="13" fill="#4D5755">243</text>
 <text x="135.03999999999996" y="80" font-size="13" text-anchor="end" fill="#090A0B">CrashData</text>
-<rect x="147.0" y="66" width="578.1" height="18" rx="3" fill="#0088FF"/>
-<text x="733.2" y="80" font-size="13" fill="#4D5755">233</text>
+<rect x="147.0" y="66" width="578.3" height="18" rx="3" fill="#0088FF"/>
+<text x="733.4" y="80" font-size="13" fill="#4D5755">235</text>
 <text x="135.03999999999996" y="108" font-size="13" text-anchor="end" fill="#090A0B">ProductInteraction</text>
-<rect x="147.0" y="94" width="538.4" height="18" rx="3" fill="#0088FF"/>
-<text x="693.5" y="108" font-size="13" fill="#4D5755">217</text>
+<rect x="147.0" y="94" width="539.0" height="18" rx="3" fill="#0088FF"/>
+<text x="694.0" y="108" font-size="13" fill="#4D5755">219</text>
 <text x="135.03999999999996" y="136" font-size="13" text-anchor="end" fill="#090A0B">UserID</text>
-<rect x="147.0" y="122" width="523.6" height="18" rx="3" fill="#0088FF"/>
-<text x="678.6" y="136" font-size="13" fill="#4D5755">211</text>
+<rect x="147.0" y="122" width="524.2" height="18" rx="3" fill="#0088FF"/>
+<text x="679.2" y="136" font-size="13" fill="#4D5755">213</text>
 <text x="135.03999999999996" y="164" font-size="13" text-anchor="end" fill="#090A0B">OtherDataTypes</text>
-<rect x="147.0" y="150" width="508.7" height="18" rx="3" fill="#0088FF"/>
-<text x="663.7" y="164" font-size="13" fill="#4D5755">205</text>
+<rect x="147.0" y="150" width="509.4" height="18" rx="3" fill="#0088FF"/>
+<text x="664.5" y="164" font-size="13" fill="#4D5755">207</text>
 <text x="135.03999999999996" y="192" font-size="13" text-anchor="end" fill="#090A0B">PerformanceData</text>
-<rect x="147.0" y="178" width="486.3" height="18" rx="3" fill="#0088FF"/>
-<text x="641.4" y="192" font-size="13" fill="#4D5755">196</text>
+<rect x="147.0" y="178" width="487.3" height="18" rx="3" fill="#0088FF"/>
+<text x="642.3" y="192" font-size="13" fill="#4D5755">198</text>
 <text x="135.03999999999996" y="220" font-size="13" text-anchor="end" fill="#090A0B">CoarseLocation</text>
-<rect x="147.0" y="206" width="464.0" height="18" rx="3" fill="#0088FF"/>
-<text x="619.0" y="220" font-size="13" fill="#4D5755">187</text>
+<rect x="147.0" y="206" width="462.7" height="18" rx="3" fill="#0088FF"/>
+<text x="617.7" y="220" font-size="13" fill="#4D5755">188</text>
 <text x="135.03999999999996" y="248" font-size="13" text-anchor="end" fill="#090A0B">EmailAddress</text>
-<rect x="147.0" y="234" width="379.6" height="18" rx="3" fill="#0088FF"/>
-<text x="534.7" y="248" font-size="13" fill="#4D5755">153</text>
+<rect x="147.0" y="234" width="379.0" height="18" rx="3" fill="#0088FF"/>
+<text x="534.0" y="248" font-size="13" fill="#4D5755">154</text>
 <text x="135.03999999999996" y="276" font-size="13" text-anchor="end" fill="#090A0B">Name</text>
-<rect x="147.0" y="262" width="369.7" height="18" rx="3" fill="#0088FF"/>
-<text x="524.8" y="276" font-size="13" fill="#4D5755">149</text>
+<rect x="147.0" y="262" width="369.2" height="18" rx="3" fill="#0088FF"/>
+<text x="524.2" y="276" font-size="13" fill="#4D5755">150</text>
 <text x="135.03999999999996" y="304" font-size="13" text-anchor="end" fill="#090A0B">PhoneNumber</text>
-<rect x="147.0" y="290" width="359.8" height="18" rx="3" fill="#0088FF"/>
-<text x="514.8" y="304" font-size="13" fill="#4D5755">145</text>
+<rect x="147.0" y="290" width="359.3" height="18" rx="3" fill="#0088FF"/>
+<text x="514.4" y="304" font-size="13" fill="#4D5755">146</text>
 <text x="135.03999999999996" y="332" font-size="13" text-anchor="end" fill="#090A0B">OtherUsageData</text>
-<rect x="147.0" y="318" width="342.4" height="18" rx="3" fill="#0088FF"/>
-<text x="497.5" y="332" font-size="13" fill="#4D5755">138</text>
+<rect x="147.0" y="318" width="344.5" height="18" rx="3" fill="#0088FF"/>
+<text x="499.6" y="332" font-size="13" fill="#4D5755">140</text>
 <text x="135.03999999999996" y="360" font-size="13" text-anchor="end" fill="#090A0B">AdvertisingData</text>
-<rect x="147.0" y="346" width="260.5" height="18" rx="3" fill="#0088FF"/>
-<text x="415.6" y="360" font-size="13" fill="#4D5755">105</text>
+<rect x="147.0" y="346" width="260.9" height="18" rx="3" fill="#0088FF"/>
+<text x="415.9" y="360" font-size="13" fill="#4D5755">106</text>
 <text x="135.03999999999996" y="388" font-size="13" text-anchor="end" fill="#090A0B">PreciseLocation</text>
-<rect x="147.0" y="374" width="243.2" height="18" rx="3" fill="#0088FF"/>
-<text x="398.2" y="388" font-size="13" fill="#4D5755">98</text>
+<rect x="147.0" y="374" width="243.6" height="18" rx="3" fill="#0088FF"/>
+<text x="398.7" y="388" font-size="13" fill="#4D5755">99</text>
 <text x="135.03999999999996" y="416" font-size="13" text-anchor="end" fill="#090A0B">PhotosorVideos</text>
-<rect x="147.0" y="402" width="218.4" height="18" rx="3" fill="#0088FF"/>
-<text x="373.4" y="416" font-size="13" fill="#4D5755">88</text>
+<rect x="147.0" y="402" width="216.6" height="18" rx="3" fill="#0088FF"/>
+<text x="371.6" y="416" font-size="13" fill="#4D5755">88</text>
 </g>
 </svg>

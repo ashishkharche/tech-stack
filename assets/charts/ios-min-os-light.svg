@@ -6,26 +6,26 @@
 <rect x="37.0" y="188.2" width="46.0" height="1.8" rx="2" fill="#0088FF"/>
 <text x="60.0" y="182.2" font-size="12" text-anchor="middle" fill="#4D5755">1</text>
 <text x="60.0" y="208.0" font-size="12" text-anchor="middle" fill="#090A0B">iOS 11</text>
-<rect x="137.0" y="171.8" width="46.0" height="18.2" rx="2" fill="#0088FF"/>
-<text x="160.0" y="165.8" font-size="12" text-anchor="middle" fill="#4D5755">10</text>
+<rect x="137.0" y="172.0" width="46.0" height="18.0" rx="2" fill="#0088FF"/>
+<text x="160.0" y="166.0" font-size="12" text-anchor="middle" fill="#4D5755">10</text>
 <text x="160.0" y="208.0" font-size="12" text-anchor="middle" fill="#090A0B">iOS 13</text>
-<rect x="237.0" y="180.9" width="46.0" height="9.1" rx="2" fill="#0088FF"/>
-<text x="260.0" y="174.9" font-size="12" text-anchor="middle" fill="#4D5755">5</text>
+<rect x="237.0" y="181.0" width="46.0" height="9.0" rx="2" fill="#0088FF"/>
+<text x="260.0" y="175.0" font-size="12" text-anchor="middle" fill="#4D5755">5</text>
 <text x="260.0" y="208.0" font-size="12" text-anchor="middle" fill="#090A0B">iOS 14</text>
 <rect x="337.0" y="24.0" width="46.0" height="166.0" rx="2" fill="#0088FF"/>
-<text x="360.0" y="18.0" font-size="12" text-anchor="middle" fill="#4D5755">91</text>
+<text x="360.0" y="18.0" font-size="12" text-anchor="middle" fill="#4D5755">92</text>
 <text x="360.0" y="208.0" font-size="12" text-anchor="middle" fill="#090A0B">iOS 15</text>
-<rect x="437.0" y="58.7" width="46.0" height="131.3" rx="2" fill="#0088FF"/>
-<text x="460.0" y="52.7" font-size="12" text-anchor="middle" fill="#4D5755">72</text>
+<rect x="437.0" y="58.3" width="46.0" height="131.7" rx="2" fill="#0088FF"/>
+<text x="460.0" y="52.3" font-size="12" text-anchor="middle" fill="#4D5755">73</text>
 <text x="460.0" y="208.0" font-size="12" text-anchor="middle" fill="#090A0B">iOS 16</text>
-<rect x="537.0" y="84.2" width="46.0" height="105.8" rx="2" fill="#0088FF"/>
-<text x="560.0" y="78.2" font-size="12" text-anchor="middle" fill="#4D5755">58</text>
+<rect x="537.0" y="85.3" width="46.0" height="104.7" rx="2" fill="#0088FF"/>
+<text x="560.0" y="79.3" font-size="12" text-anchor="middle" fill="#4D5755">58</text>
 <text x="560.0" y="208.0" font-size="12" text-anchor="middle" fill="#090A0B">iOS 17</text>
-<rect x="637.0" y="104.3" width="46.0" height="85.7" rx="2" fill="#0088FF"/>
-<text x="660.0" y="98.3" font-size="12" text-anchor="middle" fill="#4D5755">47</text>
+<rect x="637.0" y="105.2" width="46.0" height="84.8" rx="2" fill="#0088FF"/>
+<text x="660.0" y="99.2" font-size="12" text-anchor="middle" fill="#4D5755">47</text>
 <text x="660.0" y="208.0" font-size="12" text-anchor="middle" fill="#090A0B">iOS 18</text>
-<rect x="737.0" y="175.4" width="46.0" height="14.6" rx="2" fill="#0088FF"/>
-<text x="760.0" y="169.4" font-size="12" text-anchor="middle" fill="#4D5755">8</text>
+<rect x="737.0" y="175.6" width="46.0" height="14.4" rx="2" fill="#0088FF"/>
+<text x="760.0" y="169.6" font-size="12" text-anchor="middle" fill="#4D5755">8</text>
 <text x="760.0" y="208.0" font-size="12" text-anchor="middle" fill="#090A0B">iOS 26</text>
 </g>
 </svg>

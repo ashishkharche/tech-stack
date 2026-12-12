@@ -15,13 +15,13 @@
       "unknown": false
     }
   },
-  "version": "2.26.1",
+  "version": "2.27.0",
   "public_store_build": true,
   "dates": {
-    "captured_at": "2026-11-26T08:23:24Z",
+    "captured_at": "2026-12-12T08:21:30Z",
     "store_first_seen_at": null,
     "store_updated_at": null,
-    "exported_at": "2026-11-26T08:51:00Z"
+    "exported_at": "2026-12-12T08:59:43Z"
   },
   "source": {
     "kind": "static_binary_analysis",
@@ -36,7 +36,7 @@
     "stale": false
   },
   "stack": {
-    "sdk_count": 108,
+    "sdk_count": 109,
     "languages": [
       "C/C++",
       "Metal (shaders)",
@@ -143,7 +143,7 @@
       },
       {
         "name": "GoogleMobileAds",
-        "version": "13.11.0",
+        "version": "13.13.0",
         "category": "ads",
         "confidence": "observed"
       },
@@ -365,13 +365,13 @@
       },
       {
         "name": "CollageEditor",
-        "version": "0.2.5",
+        "version": "0.4.7",
         "category": "other",
         "confidence": "observed"
       },
       {
         "name": "DeviceKit",
-        "version": "5.9.0",
+        "version": "5.10.0",
         "category": "other",
         "confidence": "observed"
       },
@@ -395,7 +395,7 @@
       },
       {
         "name": "FlowAILibraryShaders",
-        "version": "0.62.1",
+        "version": "0.70.3",
         "category": "other",
         "confidence": "observed"
       },
@@ -413,7 +413,7 @@
       },
       {
         "name": "FlowCIFilterShaders",
-        "version": "2.4.4",
+        "version": "2.5.0",
         "category": "other",
         "confidence": "observed"
       },
@@ -497,7 +497,7 @@
       },
       {
         "name": "FRImageStrokeShaders",
-        "version": "0.3.14",
+        "version": "0.4.0",
         "category": "other",
         "confidence": "observed"
       },
@@ -544,6 +544,12 @@
         "confidence": "observed"
       },
       {
+        "name": "FRTextEffect",
+        "version": "0.6.5",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
         "name": "FRVE2LoadingView",
         "version": null,
         "category": "other",
@@ -551,19 +557,19 @@
       },
       {
         "name": "FRVideoEffectCatalog",
-        "version": "0.5.11",
+        "version": "0.5.20",
         "category": "other",
         "confidence": "observed"
       },
       {
         "name": "FRVideoEffectFaceModel",
-        "version": "0.5.11",
+        "version": "0.5.20",
         "category": "other",
         "confidence": "observed"
       },
       {
         "name": "FRVideoEffectShaders",
-        "version": "0.5.11",
+        "version": "0.5.20",
         "category": "other",
         "confidence": "observed"
       },
@@ -689,7 +695,7 @@
       },
       {
         "name": "Qiniu.privacy",
-        "version": "8.9.2",
+        "version": "8.9.3",
         "category": "other",
         "confidence": "observed"
       },

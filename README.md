@@ -9,7 +9,7 @@
 <!-- ts:begin intro -->
 <p align="center">The SDKs, languages and frameworks in public App Store and Google Play builds, read from the binaries. One JSON file per app version.</p>
 
-<p align="center">484 apps · 734 versions · 350 companies · 6,287 SDKs</p>
+<p align="center">486 apps · 737 versions · 352 companies · 6,329 SDKs</p>
 
 <p align="center"><a href="#how-apps-are-built">Findings</a> · <a href="#explore-the-apps">Browse the apps</a> · <a href="docs/data-notes.md">About the data</a></p>
 
@@ -19,7 +19,7 @@
 <!-- ts:begin story -->
 ## How apps are built
 
-SwiftUI is in 282 of 292 iOS apps, and Jetpack Compose is in 149 of 192 Android apps. 133 apps also use a cross-platform runtime.
+SwiftUI is in 284 of 294 iOS apps, and Jetpack Compose is in 149 of 192 Android apps. 133 apps also use a cross-platform runtime.
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/charts/languages-dark.svg"><img alt="Languages and runtimes" src="assets/charts/languages-light.svg"></picture>
 
@@ -27,7 +27,7 @@ SwiftUI is in 282 of 292 iOS apps, and Jetpack Compose is in 149 of 192 Android 
 
 ## What most apps ship
 
-Firebase is in 325 of 484 apps. 78% of apps ship at least one analytics SDK.
+Firebase is in 326 of 486 apps. 78% of apps ship at least one analytics SDK.
 
 **Most used SDKs**
 
@@ -59,7 +59,7 @@ The median app ships 38 SDKs on iOS and 31 on Android. Whatnot (iOS) has the mos
 
 ## Privacy and permissions
 
-51% of iOS apps declare tracking. The median Android app asks for 31 permissions.
+52% of iOS apps declare tracking. The median Android app asks for 31 permissions.
 
 **Most declared iOS collected data types**
 
@@ -75,7 +75,7 @@ The median app ships 38 SDKs on iOS and 31 on Android. Whatnot (iOS) has the mos
 
 ## How apps change between versions
 
-134 of 250 updates changed the SDK list. Together they added 313 SDKs and removed 566.
+135 of 251 updates changed the SDK list. Together they added 314 SDKs and removed 566.
 
 **SDKs added and removed between versions**
 
@@ -107,7 +107,7 @@ The most common minimum is iOS 15 and Android API 29. The most common Android ta
 
 ## Who makes the apps
 
-Google and Google LLC share the most apps, with 21 each. 289 of 350 companies have one app each.
+Google and Google LLC share the most apps, with 21 each. 291 of 352 companies have one app each.
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/charts/top-companies-dark.svg"><img alt="Companies with the most apps" src="assets/charts/top-companies-light.svg"></picture>
 
@@ -129,14 +129,14 @@ Google and Google LLC share the most apps, with 21 each. 289 of 350 companies ha
 ### Recently analysed
 
 <table>
-<tr><td align="center" valign="top" width="16%"><a href="apps/android/chick-fil-a-inc/chick-fil-a/README.md"><img src="assets/icons/android/com.chickfila.cfaflagship.png" width="56" height="56" alt="Chick-fil-A® icon"></a><br><a href="apps/android/chick-fil-a-inc/chick-fil-a/README.md"><sub><b>Chick-fil-A®</b></sub></a><br><sub>Android · 2026-12-12</sub></td><td align="center" valign="top" width="16%"><a href="apps/ios/falabella-retail-s-a/falabella-com/README.md"><img src="assets/icons/ios/947145705.png" width="56" height="56" alt="falabella.com icon"></a><br><a href="apps/ios/falabella-retail-s-a/falabella-com/README.md"><sub><b>falabella.com</b></sub></a><br><sub>iOS · 2026-12-12</sub></td><td align="center" valign="top" width="16%"><a href="apps/ios/noon-e-commerce/noon-shopping-food-grocery/README.md"><img src="assets/icons/ios/1269038866.png" width="56" height="56" alt="noon Shopping, Food, Grocery icon"></a><br><a href="apps/ios/noon-e-commerce/noon-shopping-food-grocery/README.md"><sub><b>noon Shopping, Food, Grocery</b></sub></a><br><sub>iOS · 2026-12-12</sub></td><td align="center" valign="top" width="16%"><a href="apps/ios/korea-seven-co-ltd/app/README.md"><img src="assets/icons/ios/1253773772.png" width="56" height="56" alt="세븐일레븐 icon"></a><br><a href="apps/ios/korea-seven-co-ltd/app/README.md"><sub><b>세븐일레븐</b></sub></a><br><sub>iOS · 2026-12-11</sub></td><td align="center" valign="top" width="16%"><a href="apps/android/cbs-interactive-inc/paramount/README.md"><img src="assets/icons/android/com.cbs.app.png" width="56" height="56" alt="Paramount+ icon"></a><br><a href="apps/android/cbs-interactive-inc/paramount/README.md"><sub><b>Paramount+</b></sub></a><br><sub>Android · 2026-12-11</sub></td><td align="center" valign="top" width="16%"><a href="apps/ios/jrustonapps-b-v/my-earthquake-alerts-feed/README.md"><img src="assets/icons/ios/975709372.png" width="56" height="56" alt="My Earthquake Alerts &amp; Feed icon"></a><br><a href="apps/ios/jrustonapps-b-v/my-earthquake-alerts-feed/README.md"><sub><b>My Earthquake Alerts &amp; Feed</b></sub></a><br><sub>iOS · 2026-12-11</sub></td></tr>
-<tr><td align="center" valign="top" width="16%"><a href="apps/ios/lidl-digital-international-gmbh-co-kg/lidl-plus/README.md"><img src="assets/icons/ios/1238611143.png" width="56" height="56" alt="Lidl Plus icon"></a><br><a href="apps/ios/lidl-digital-international-gmbh-co-kg/lidl-plus/README.md"><sub><b>Lidl Plus</b></sub></a><br><sub>iOS · 2026-12-11</sub></td><td align="center" valign="top" width="16%"><a href="apps/android/camille-bouvat/saracroche/README.md"><img src="assets/icons/android/com.cbouvat.android.saracroche.png" width="56" height="56" alt="Saracroche icon"></a><br><a href="apps/android/camille-bouvat/saracroche/README.md"><sub><b>Saracroche</b></sub></a><br><sub>Android · 2026-12-11</sub></td><td align="center" valign="top" width="16%"><a href="apps/ios/mobilfox/mobilfox-app/README.md"><img src="assets/icons/ios/6479883294.png" width="56" height="56" alt="Mobilfox App icon"></a><br><a href="apps/ios/mobilfox/mobilfox-app/README.md"><sub><b>Mobilfox App</b></sub></a><br><sub>iOS · 2026-12-11</sub></td><td align="center" valign="top" width="16%"><a href="apps/ios/verkehrsverbund-tirol-gesmbh/vvt-tickets/README.md"><img src="assets/icons/ios/6790945719.png" width="56" height="56" alt="VVT Tickets icon"></a><br><a href="apps/ios/verkehrsverbund-tirol-gesmbh/vvt-tickets/README.md"><sub><b>VVT Tickets</b></sub></a><br><sub>iOS · 2026-12-11</sub></td><td align="center" valign="top" width="16%"><a href="apps/ios/wesley-perez/secure-and-safe-vpn/README.md"><img src="assets/icons/ios/6808156461.png" width="56" height="56" alt="Secure and Safe VPN +++ icon"></a><br><a href="apps/ios/wesley-perez/secure-and-safe-vpn/README.md"><sub><b>Secure and Safe VPN +++</b></sub></a><br><sub>iOS · 2026-12-11</sub></td><td align="center" valign="top" width="16%"><a href="apps/ios/komenda-g-owna-panstwowej-strazy-pozarnej/gdzie-si-ukry-pl/README.md"><img src="assets/icons/ios/6819162336.png" width="56" height="56" alt="Gdzie się ukryć PL icon"></a><br><a href="apps/ios/komenda-g-owna-panstwowej-strazy-pozarnej/gdzie-si-ukry-pl/README.md"><sub><b>Gdzie się ukryć PL</b></sub></a><br><sub>iOS · 2026-12-11</sub></td></tr>
+<tr><td align="center" valign="top" width="16%"><a href="apps/ios/viettel-telecom/viettel-tammi/README.md"><img src="assets/icons/ios/6749427319.png" width="56" height="56" alt="Viettel Tammi icon"></a><br><a href="apps/ios/viettel-telecom/viettel-tammi/README.md"><sub><b>Viettel Tammi</b></sub></a><br><sub>iOS · 2026-12-12</sub></td><td align="center" valign="top" width="16%"><a href="apps/ios/pt-kreatif-media-karya/vidio/README.md"><img src="assets/icons/ios/1048858798.png" width="56" height="56" alt="Vidio icon"></a><br><a href="apps/ios/pt-kreatif-media-karya/vidio/README.md"><sub><b>Vidio</b></sub></a><br><sub>iOS · 2026-12-12</sub></td><td align="center" valign="top" width="16%"><a href="apps/ios/ubiquiti-labs-llc/vn/README.md"><img src="assets/icons/ios/1343581380.png" width="56" height="56" alt="VN icon"></a><br><a href="apps/ios/ubiquiti-labs-llc/vn/README.md"><sub><b>VN</b></sub></a><br><sub>iOS · 2026-12-12</sub></td><td align="center" valign="top" width="16%"><a href="apps/android/chick-fil-a-inc/chick-fil-a/README.md"><img src="assets/icons/android/com.chickfila.cfaflagship.png" width="56" height="56" alt="Chick-fil-A® icon"></a><br><a href="apps/android/chick-fil-a-inc/chick-fil-a/README.md"><sub><b>Chick-fil-A®</b></sub></a><br><sub>Android · 2026-12-12</sub></td><td align="center" valign="top" width="16%"><a href="apps/ios/falabella-retail-s-a/falabella-com/README.md"><img src="assets/icons/ios/947145705.png" width="56" height="56" alt="falabella.com icon"></a><br><a href="apps/ios/falabella-retail-s-a/falabella-com/README.md"><sub><b>falabella.com</b></sub></a><br><sub>iOS · 2026-12-12</sub></td><td align="center" valign="top" width="16%"><a href="apps/ios/noon-e-commerce/noon-shopping-food-grocery/README.md"><img src="assets/icons/ios/1269038866.png" width="56" height="56" alt="noon Shopping, Food, Grocery icon"></a><br><a href="apps/ios/noon-e-commerce/noon-shopping-food-grocery/README.md"><sub><b>noon Shopping, Food, Grocery</b></sub></a><br><sub>iOS · 2026-12-12</sub></td></tr>
+<tr><td align="center" valign="top" width="16%"><a href="apps/ios/korea-seven-co-ltd/app/README.md"><img src="assets/icons/ios/1253773772.png" width="56" height="56" alt="세븐일레븐 icon"></a><br><a href="apps/ios/korea-seven-co-ltd/app/README.md"><sub><b>세븐일레븐</b></sub></a><br><sub>iOS · 2026-12-11</sub></td><td align="center" valign="top" width="16%"><a href="apps/android/cbs-interactive-inc/paramount/README.md"><img src="assets/icons/android/com.cbs.app.png" width="56" height="56" alt="Paramount+ icon"></a><br><a href="apps/android/cbs-interactive-inc/paramount/README.md"><sub><b>Paramount+</b></sub></a><br><sub>Android · 2026-12-11</sub></td><td align="center" valign="top" width="16%"><a href="apps/ios/jrustonapps-b-v/my-earthquake-alerts-feed/README.md"><img src="assets/icons/ios/975709372.png" width="56" height="56" alt="My Earthquake Alerts &amp; Feed icon"></a><br><a href="apps/ios/jrustonapps-b-v/my-earthquake-alerts-feed/README.md"><sub><b>My Earthquake Alerts &amp; Feed</b></sub></a><br><sub>iOS · 2026-12-11</sub></td><td align="center" valign="top" width="16%"><a href="apps/ios/lidl-digital-international-gmbh-co-kg/lidl-plus/README.md"><img src="assets/icons/ios/1238611143.png" width="56" height="56" alt="Lidl Plus icon"></a><br><a href="apps/ios/lidl-digital-international-gmbh-co-kg/lidl-plus/README.md"><sub><b>Lidl Plus</b></sub></a><br><sub>iOS · 2026-12-11</sub></td><td align="center" valign="top" width="16%"><a href="apps/android/camille-bouvat/saracroche/README.md"><img src="assets/icons/android/com.cbouvat.android.saracroche.png" width="56" height="56" alt="Saracroche icon"></a><br><a href="apps/android/camille-bouvat/saracroche/README.md"><sub><b>Saracroche</b></sub></a><br><sub>Android · 2026-12-11</sub></td><td align="center" valign="top" width="16%"><a href="apps/ios/mobilfox/mobilfox-app/README.md"><img src="assets/icons/ios/6479883294.png" width="56" height="56" alt="Mobilfox App icon"></a><br><a href="apps/ios/mobilfox/mobilfox-app/README.md"><sub><b>Mobilfox App</b></sub></a><br><sub>iOS · 2026-12-11</sub></td></tr>
 </table>
 
 ### All apps
 
 <details>
-<summary>iOS (292 apps)</summary>
+<summary>iOS (294 apps)</summary>
 
 | | App | Company | Latest | SDKs |
 |---|---|---|---|---|
@@ -397,8 +397,10 @@ Google and Google LLC share the most apps, with 21 each. 289 of 350 companies ha
 | <img src="assets/icons/ios/460177396.png" width="20" height="20" alt="Twitch icon"> | [Twitch: Live Streaming](apps/ios/twitch-interactive-inc/twitch/README.md) | [Twitch Interactive, Inc.](companies/twitch-interactive-inc.md) | 29.7 | 38 |
 | <img src="assets/icons/ios/368677368.png" width="20" height="20" alt="Uber icon"> | [Uber - Rides, Eats, Hotels](apps/ios/uber-technologies-inc/uber/README.md) | [Uber Technologies, Inc.](companies/uber-technologies-inc.md) | 3.744.10001 | 96 |
 | <img src="assets/icons/ios/1058959277.png" width="20" height="20" alt="Uber Eats icon"> | [Uber Eats: Food & Groceries](apps/ios/uber-technologies-inc/uber-eats/README.md) | [Uber Technologies, Inc.](companies/uber-technologies-inc.md) | 6.352.10000 | 63 |
+| <img src="assets/icons/ios/1048858798.png" width="20" height="20" alt="Vidio icon"> | [Vidio: Sports, Movies, Series](apps/ios/pt-kreatif-media-karya/vidio/README.md) | [PT Kreatif Media Karya](companies/pt-kreatif-media-karya.md) | 2612.1.0 | 64 |
+| <img src="assets/icons/ios/6749427319.png" width="20" height="20" alt="Viettel Tammi icon"> | [Viettel Tammi](apps/ios/viettel-telecom/viettel-tammi/README.md) | [Viettel Telecom](companies/viettel-telecom.md) | 1.1.53 | 63 |
 | <img src="assets/icons/ios/632064380.png" width="20" height="20" alt="Vinted icon"> | [Vinted: Pre-loved marketplace](apps/ios/vinted-limited/vinted/README.md) | [Vinted Limited](companies/vinted-limited.md) | 26.41.1 | 82 |
-| <img src="assets/icons/ios/1343581380.png" width="20" height="20" alt="VN icon"> | [VN: Photo & Video Editor](apps/ios/ubiquiti-labs-llc/vn/README.md) | [Ubiquiti Labs, LLC](companies/ubiquiti-labs-llc.md) | 2.26.1 | 108 |
+| <img src="assets/icons/ios/1343581380.png" width="20" height="20" alt="VN icon"> | [VN: Photo & Video Editor](apps/ios/ubiquiti-labs-llc/vn/README.md) | [Ubiquiti Labs, LLC](companies/ubiquiti-labs-llc.md) | 2.27.0 | 109 |
 | <img src="assets/icons/ios/1370293473.png" width="20" height="20" alt="VPN icon"> | [VPN - Super Unlimited Proxy ™](apps/ios/mobile-jump-pte-ltd/vpn/README.md) | [Mobile Jump Pte Ltd](companies/mobile-jump-pte-ltd.md) | 2.65.0 | 76 |
 | <img src="assets/icons/ios/6790945719.png" width="20" height="20" alt="VVT Tickets icon"> | [VVT Tickets](apps/ios/verkehrsverbund-tirol-gesmbh/vvt-tickets/README.md) | [Verkehrsverbund Tirol GesmbH](companies/verkehrsverbund-tirol-gesmbh.md) | 5.2647.0 | 11 |
 | <img src="assets/icons/ios/6749303003.png" width="20" height="20" alt="WayShot icon"> | [WayShot:Aesthetic Photo Editor](apps/ios/romangic-lab-llc/wayshot-aesthetic-photo-editor/README.md) | [Romangic Lab LLC](companies/romangic-lab-llc.md) | 2.14.0 | 59 |

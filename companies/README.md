@@ -2,7 +2,7 @@
 
 # Companies
 
-350 companies. Each name is the developer name on the store listing.
+352 companies. Each name is the developer name on the store listing.
 
 | | Company | Apps | iOS | Android | Versions | SDKs (distinct) |
 |---|---|---|---|---|---|---|
@@ -257,6 +257,7 @@
 | <img src="../assets/icons/android/com.bring.sporing.controller.png" width="20" height="20" alt="Bring icon"> | [Posten & Bring](posten-bring.md) | 1 | 0 | 1 | 1 | 25 |
 | <img src="../assets/icons/ios/396871673.png" width="20" height="20" alt="PostNord icon"> | [PostNord Group AB](postnord-group-ab.md) | 1 | 1 | 0 | 1 | 38 |
 | <img src="../assets/icons/ios/1436732536.png" width="20" height="20" alt="Lensa AI icon"> | [Prisma labs, inc.](prisma-labs-inc.md) | 1 | 1 | 0 | 3 | 73 |
+| <img src="../assets/icons/ios/1048858798.png" width="20" height="20" alt="Vidio icon"> | [PT Kreatif Media Karya](pt-kreatif-media-karya.md) | 1 | 1 | 0 | 1 | 64 |
 | <img src="../assets/icons/ios/1362497752.png" width="20" height="20" alt="TIX ID icon"> | [PT. NES](pt-nes.md) | 1 | 1 | 0 | 1 | 78 |
 | <img src="../assets/icons/ios/6752485055.png" width="20" height="20" alt="DARB icon"> | [Q Mobility](q-mobility.md) | 1 | 1 | 0 | 1 | 43 |
 | <img src="../assets/icons/android/com.qobuz.music.png" width="20" height="20" alt="Qobuz icon"> | [Qobuz](qobuz.md) | 1 | 0 | 1 | 1 | 28 |
@@ -319,11 +320,12 @@
 | <img src="../assets/icons/ios/305343404.png" width="20" height="20" alt="Tumblr icon"> | [Tumblr, Inc.](tumblr-inc.md) | 1 | 1 | 0 | 1 | 60 |
 | <img src="../assets/icons/android/com.keylesspalace.tusky.png" width="20" height="20" alt="Tusky for Mastodon icon"> | [Tusky Team](tusky-team.md) | 1 | 0 | 1 | 1 | 9 |
 | <img src="../assets/icons/ios/6463031298.png" width="20" height="20" alt="Trendyol Go icon"> | [TYG TURKEY ELEKTRONIK TICARET HIZMETLERI VE YATIRIMLARI ANONIM SIRKETI](tyg-turkey-elektronik-ticaret-hizmetleri-ve-yatirimlari-anon.md) | 1 | 1 | 0 | 1 | 113 |
-| <img src="../assets/icons/ios/1343581380.png" width="20" height="20" alt="VN icon"> | [Ubiquiti Labs, LLC](ubiquiti-labs-llc.md) | 1 | 1 | 0 | 4 | 108 |
+| <img src="../assets/icons/ios/1343581380.png" width="20" height="20" alt="VN icon"> | [Ubiquiti Labs, LLC](ubiquiti-labs-llc.md) | 1 | 1 | 0 | 5 | 109 |
 | <img src="../assets/icons/android/com.eet.settings.launcher.png" width="20" height="20" alt="Settings Home icon"> | [Utility Apps Home](utility-apps-home.md) | 1 | 0 | 1 | 1 | 43 |
 | <img src="../assets/icons/ios/6790945719.png" width="20" height="20" alt="VVT Tickets icon"> | [Verkehrsverbund Tirol GesmbH](verkehrsverbund-tirol-gesmbh.md) | 1 | 1 | 0 | 1 | 11 |
 | <img src="../assets/icons/android/com.vevor.store.png" width="20" height="20" alt="VEVOR icon"> | [VEVOR STORE LLC](vevor-store-llc.md) | 1 | 0 | 1 | 2 | 46 |
 | <img src="../assets/icons/ios/382617920.png" width="20" height="20" alt="Rakuten Viber Messenger icon"> | [Viber Media SARL.](viber-media-sarl.md) | 1 | 1 | 0 | 1 | 26 |
+| <img src="../assets/icons/ios/6749427319.png" width="20" height="20" alt="Viettel Tammi icon"> | [Viettel Telecom](viettel-telecom.md) | 1 | 1 | 0 | 1 | 62 |
 | <img src="../assets/icons/android/fr.vinted.png" width="20" height="20" alt="Vinted icon"> | [Vinted](vinted.md) | 1 | 0 | 1 | 2 | 48 |
 | <img src="../assets/icons/ios/632064380.png" width="20" height="20" alt="Vinted icon"> | [Vinted Limited](vinted-limited.md) | 1 | 1 | 0 | 1 | 82 |
 | <img src="../assets/icons/ios/6465872138.png" width="20" height="20" alt="쿠우쿠우 멤버십 icon"> | [Waldlust Co., Ltd.](waldlust-co-ltd.md) | 1 | 1 | 0 | 1 | 5 |
