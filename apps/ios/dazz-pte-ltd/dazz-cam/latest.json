@@ -15,13 +15,13 @@
       "unknown": false
     }
   },
-  "version": "2.18",
+  "version": "2.18.2",
   "public_store_build": true,
   "dates": {
-    "captured_at": "2026-11-15T04:20:28Z",
+    "captured_at": "2026-12-13T04:19:48Z",
     "store_first_seen_at": null,
     "store_updated_at": null,
-    "exported_at": "2026-11-15T04:57:45Z"
+    "exported_at": "2026-12-13T04:53:40Z"
   },
   "source": {
     "kind": "static_binary_analysis",
@@ -179,7 +179,7 @@
       },
       {
         "name": "DZImageFilter",
-        "version": "1.9.6",
+        "version": "1.9.7",
         "category": "other",
         "confidence": "observed"
       },

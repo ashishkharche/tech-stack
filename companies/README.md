@@ -2,7 +2,7 @@
 
 # Companies
 
-354 companies. Each name is the developer name on the store listing.
+355 companies. Each name is the developer name on the store listing.
 
 | | Company | Apps | iOS | Android | Versions | SDKs (distinct) |
 |---|---|---|---|---|---|---|
@@ -110,7 +110,7 @@
 | <img src="../assets/icons/ios/881910771.png" width="20" height="20" alt="EVENTIM NL/BE icon"> | [CTS Eventim Nederland B.V.](cts-eventim-nederland-b-v.md) | 1 | 1 | 0 | 1 | 42 |
 | <img src="../assets/icons/android/com.curebase.walgreens.png" width="20" height="20" alt="Walgreens Clinical Trials icon"> | [Curebase](curebase.md) | 1 | 0 | 1 | 2 | 21 |
 | <img src="../assets/icons/android/com.cvshealth.specialtyrx.png" width="20" height="20" alt="CVS Specialty icon"> | [CVS Pharmacy](cvs-pharmacy.md) | 1 | 0 | 1 | 1 | 26 |
-| <img src="../assets/icons/ios/1422471180.png" width="20" height="20" alt="Dazz Cam icon"> | [DAZZ PTE. LTD.](dazz-pte-ltd.md) | 1 | 1 | 0 | 2 | 19 |
+| <img src="../assets/icons/ios/1422471180.png" width="20" height="20" alt="Dazz Cam icon"> | [DAZZ PTE. LTD.](dazz-pte-ltd.md) | 1 | 1 | 0 | 3 | 19 |
 | <img src="../assets/icons/ios/1510944943.png" width="20" height="20" alt="Cleanup icon"> | [DEEP FLOW SOFTWARE SERVICES](deep-flow-software-services.md) | 1 | 1 | 0 | 1 | 42 |
 | <img src="../assets/icons/android/com.deepseek.chat.png" width="20" height="20" alt="DeepSeek icon"> | [DeepSeek](deepseek.md) | 1 | 0 | 1 | 1 | 11 |
 | <img src="../assets/icons/ios/6472413092.png" width="20" height="20" alt="Sahatna icon"> | [Department of Health Abu Dhabi](department-of-health-abu-dhabi.md) | 1 | 1 | 0 | 1 | 27 |
@@ -143,6 +143,7 @@
 | <img src="../assets/icons/ios/6744020056.png" width="20" height="20" alt="Flex HRM icon"> | [Flex Applications AB](flex-applications-ab.md) | 1 | 1 | 0 | 1 | 18 |
 | <img src="../assets/icons/ios/742044692.png" width="20" height="20" alt="Flipkart icon"> | [Flipkart Internet Private Limited](flipkart-internet-private-limited.md) | 1 | 1 | 0 | 1 | 46 |
 | <img src="../assets/icons/ios/1643523286.png" width="20" height="20" alt="FNAC SPECTACLES icon"> | [Fnac](fnac.md) | 1 | 1 | 0 | 1 | 48 |
+| <img src="../assets/icons/ios/6808060141.png" width="20" height="20" alt="Vox Translate icon"> | [Fuzhou Qingyue Network Technology Co., Ltd.](fuzhou-qingyue-network-technology-co-ltd.md) | 1 | 1 | 0 | 1 | 45 |
 | <img src="../assets/icons/ios/6810115234.png" width="20" height="20" alt="Cam Translate icon"> | [Fuzhou Tufei Technology Co., Ltd.](fuzhou-tufei-technology-co-ltd.md) | 1 | 1 | 0 | 1 | 45 |
 | <img src="../assets/icons/ios/1010631459.png" width="20" height="20" alt="Getcontact icon"> | [GETVERIFY LDA](getverify-lda.md) | 1 | 1 | 0 | 1 | 123 |
 | <img src="../assets/icons/ios/1458351041.png" width="20" height="20" alt="Carte Vitale icon"> | [GIE SESAM Vitale](gie-sesam-vitale.md) | 1 | 1 | 0 | 2 | 23 |

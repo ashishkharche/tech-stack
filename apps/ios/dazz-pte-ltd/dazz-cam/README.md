@@ -13,8 +13,8 @@
 | Company | [DAZZ PTE. LTD.](../../../../companies/dazz-pte-ltd.md) |
 | Store id | `1422471180` |
 | Bundle / package id | `dazz.camera.vintagecamera` |
-| Latest version | 2.18 (analysed 2026-11-15) |
-| Versions tracked | 2 |
+| Latest version | 2.18.2 (analysed 2026-12-13) |
+| Versions tracked | 3 |
 | SDKs in latest version | 19 |
 | Languages | C/C++, Metal (shaders), Objective-C, Swift |
 | UI | SwiftUI, UIKit |
@@ -31,7 +31,7 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/charts/apps/ios/dazz-pte-ltd/dazz-cam-dark.svg"><img alt="SDKs by category" src="../../../../assets/charts/apps/ios/dazz-pte-ltd/dazz-cam-light.svg"></picture>
 
 - **Firebase** (9): FBLPromises, Firebase, FirebaseCore, FirebaseCoreInternal, FirebaseInstallations, FirebaseRemoteConfig, GoogleDataTransport, GoogleUtilities, nanopb
-- **Other** (3): DeviceGuru, DZImageFilter 1.9.6, ZZCircleProgress
+- **Other** (3): DeviceGuru, DZImageFilter 1.9.7, ZZCircleProgress
 - **Analytics** (2): FirebaseAnalytics 13.0.1, GoogleAppMeasurement 13.0.1
 - **Ads** (1): Google Mobile Ads (AdMob)
 - **Crash and performance** (1): FirebaseCrashlytics
@@ -57,6 +57,7 @@ App Groups
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
+| 2.18.2 | 2026-12-13 |  | 19 | +0 / −0 | Yes | Yes | [2.18.2.json](2.18.2.json) |
 | 2.18 | 2026-11-15 |  | 19 | +0 / −1 | Yes | Yes | [2.18.json](2.18.json) |
 | 2.17.7 | 2026-11-08 |  | 20 |  | Yes | Yes | [2.17.7.json](2.17.7.json) |
 
