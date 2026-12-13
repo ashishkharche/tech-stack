@@ -1,0 +1,362 @@
+{
+  "schema_version": "1.1",
+  "app": {
+    "name": "The Rhyme Game",
+    "slug": "the-rhyme-game",
+    "platform": "ios",
+    "store": "app_store",
+    "store_id": "6466677376",
+    "bundle_id": "com.rhymegame",
+    "active": false,
+    "company": {
+      "name": "Create Rhythm",
+      "slug": "create-rhythm",
+      "source": "store_listing_developer",
+      "unknown": false
+    }
+  },
+  "version": "3.9.1",
+  "public_store_build": true,
+  "dates": {
+    "captured_at": "2026-12-13T16:31:22Z",
+    "store_first_seen_at": null,
+    "store_updated_at": null,
+    "exported_at": "2026-12-13T16:58:12Z"
+  },
+  "source": {
+    "kind": "static_binary_analysis",
+    "artifact": "ipa",
+    "tool": "static-analyzer"
+  },
+  "confidence": {
+    "sdk_list_is_floor": true,
+    "binary_encrypted": true,
+    "packed": false,
+    "packers": [],
+    "stale": false
+  },
+  "stack": {
+    "sdk_count": 41,
+    "languages": [
+      "C/C++",
+      "Metal (shaders)",
+      "Objective-C",
+      "React Native / JavaScript",
+      "Swift"
+    ],
+    "frameworks": [
+      "AdServices (Apple Search Ads attribution)",
+      "AVFoundation (audio/video)",
+      "AVKit",
+      "Combine (reactive)",
+      "Core Image",
+      "Core Location",
+      "Core Motion",
+      "CryptoKit",
+      "Media Player",
+      "MetalKit",
+      "MetricKit (diagnostics)",
+      "Network.framework",
+      "Photos",
+      "PhotosUI",
+      "SafariServices",
+      "StoreKit (in-app purchase)",
+      "SwiftUI",
+      "UIKit",
+      "User Notifications",
+      "Vision",
+      "VisionKit (document/data scanning)"
+    ],
+    "ui_graphics": [
+      "SwiftUI",
+      "UIKit"
+    ],
+    "build_system": [
+      "Swift Package Manager (SwiftPM)"
+    ],
+    "sdks": [
+      {
+        "name": "Amplitude",
+        "version": null,
+        "category": "analytics",
+        "confidence": "inferred"
+      },
+      {
+        "name": "AppsFlyer",
+        "version": null,
+        "category": "analytics",
+        "confidence": "inferred"
+      },
+      {
+        "name": "Mixpanel",
+        "version": null,
+        "category": "analytics",
+        "confidence": "inferred"
+      },
+      {
+        "name": "FirebaseCrashlytics",
+        "version": "12.10.0",
+        "category": "crash_perf",
+        "confidence": "observed"
+      },
+      {
+        "name": "RevenueCat",
+        "version": "5.99.0",
+        "category": "payments",
+        "confidence": "observed"
+      },
+      {
+        "name": "RevenueCatUI",
+        "version": null,
+        "category": "payments",
+        "confidence": "observed"
+      },
+      {
+        "name": "FirebaseMessaging",
+        "version": "12.10.0",
+        "category": "messaging",
+        "confidence": "observed"
+      },
+      {
+        "name": "libavcodec",
+        "version": "7.0.2",
+        "category": "media",
+        "confidence": "observed"
+      },
+      {
+        "name": "libavformat",
+        "version": "7.0.2",
+        "category": "media",
+        "confidence": "observed"
+      },
+      {
+        "name": "libavutil",
+        "version": "7.0.2",
+        "category": "media",
+        "confidence": "observed"
+      },
+      {
+        "name": "libswresample",
+        "version": "7.0.2",
+        "category": "media",
+        "confidence": "observed"
+      },
+      {
+        "name": "FBLPromises",
+        "version": "2.4.1",
+        "category": "firebase",
+        "confidence": "observed"
+      },
+      {
+        "name": "Firebase",
+        "version": "12.10.0",
+        "category": "firebase",
+        "confidence": "observed"
+      },
+      {
+        "name": "FirebaseCore",
+        "version": "12.10.0",
+        "category": "firebase",
+        "confidence": "observed"
+      },
+      {
+        "name": "FirebaseCoreInternal",
+        "version": "12.10.0",
+        "category": "firebase",
+        "confidence": "observed"
+      },
+      {
+        "name": "FirebaseInstallations",
+        "version": "12.10.0",
+        "category": "firebase",
+        "confidence": "observed"
+      },
+      {
+        "name": "FirebaseRemoteConfig",
+        "version": "12.10.0",
+        "category": "firebase",
+        "confidence": "observed"
+      },
+      {
+        "name": "GoogleDataTransport",
+        "version": "10.1.1",
+        "category": "firebase",
+        "confidence": "observed"
+      },
+      {
+        "name": "GoogleUtilities",
+        "version": "8.1.5",
+        "category": "firebase",
+        "confidence": "observed"
+      },
+      {
+        "name": "nanopb",
+        "version": "3.30910.0",
+        "category": "firebase",
+        "confidence": "observed"
+      },
+      {
+        "name": "Promises",
+        "version": "2.4.1",
+        "category": "firebase",
+        "confidence": "observed"
+      },
+      {
+        "name": "hermes",
+        "version": "0.12.0",
+        "category": "rendering",
+        "confidence": "observed"
+      },
+      {
+        "name": "React Native",
+        "version": null,
+        "category": "rendering",
+        "confidence": "inferred"
+      },
+      {
+        "name": "React Native Reanimated",
+        "version": null,
+        "category": "rendering",
+        "confidence": "inferred"
+      },
+      {
+        "name": "react-native-svg",
+        "version": null,
+        "category": "rendering",
+        "confidence": "inferred"
+      },
+      {
+        "name": "RNSVGFilters",
+        "version": "15.12.1",
+        "category": "rendering",
+        "confidence": "observed"
+      },
+      {
+        "name": "SDWebImage",
+        "version": "5.21.7",
+        "category": "rendering",
+        "confidence": "observed"
+      },
+      {
+        "name": "React Navigation",
+        "version": null,
+        "category": "architecture",
+        "confidence": "inferred"
+      },
+      {
+        "name": "EXConstants",
+        "version": "18.0.13",
+        "category": "expo",
+        "confidence": "observed"
+      },
+      {
+        "name": "ExpoApplication_privacy",
+        "version": "7.0.8",
+        "category": "expo",
+        "confidence": "observed"
+      },
+      {
+        "name": "ExpoConstants_privacy",
+        "version": "18.0.13",
+        "category": "expo",
+        "confidence": "observed"
+      },
+      {
+        "name": "ExpoFileSystem_privacy",
+        "version": "19.0.23",
+        "category": "expo",
+        "confidence": "observed"
+      },
+      {
+        "name": "ExpoMediaLibrary_privacy",
+        "version": "18.2.1",
+        "category": "expo",
+        "confidence": "observed"
+      },
+      {
+        "name": "ExpoNotifications_privacy",
+        "version": "0.32.17",
+        "category": "expo",
+        "confidence": "observed"
+      },
+      {
+        "name": "ExpoSystemUI_privacy",
+        "version": "6.0.9",
+        "category": "expo",
+        "confidence": "observed"
+      },
+      {
+        "name": "boost",
+        "version": null,
+        "category": "react_native",
+        "confidence": "observed"
+      },
+      {
+        "name": "folly",
+        "version": null,
+        "category": "react_native",
+        "confidence": "observed"
+      },
+      {
+        "name": "glog",
+        "version": null,
+        "category": "react_native",
+        "confidence": "observed"
+      },
+      {
+        "name": "React",
+        "version": "1.0",
+        "category": "react_native",
+        "confidence": "observed"
+      },
+      {
+        "name": "ReactNativeDependencies",
+        "version": "1.0",
+        "category": "react_native",
+        "confidence": "observed"
+      },
+      {
+        "name": "PurchasesHybridCommon",
+        "version": "19.17.0",
+        "category": "other",
+        "confidence": "observed"
+      }
+    ],
+    "platform": {
+      "min_os": "15.1",
+      "min_sdk": null,
+      "target_sdk": null,
+      "build_sdk": "iphoneos26.0",
+      "xcode": "26.0",
+      "device_families": [
+        "iPhone",
+        "iPad"
+      ],
+      "abis": [],
+      "localization_count": 0
+    },
+    "capabilities": [
+      "Background Audio",
+      "Push Notifications (APNs)"
+    ],
+    "privacy": {
+      "declares_tracking": false,
+      "tracking_domain_count": 0,
+      "collected_data_types": [
+        "CrashData",
+        "DeviceID",
+        "OtherDataTypes",
+        "OtherDiagnosticData",
+        "PurchaseHistory"
+      ],
+      "required_reason_apis": [
+        "DiskSpace",
+        "FileTimestamp",
+        "SystemBootTime",
+        "UserDefaults"
+      ],
+      "android_permissions": []
+    }
+  },
+  "inferred": []
+}

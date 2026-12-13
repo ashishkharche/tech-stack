@@ -4,7 +4,7 @@
 
 The company name is the developer name on the store listing.
 
-**2** apps (2 iOS, 0 Android) · **2** versions · **95** distinct SDKs across their latest versions
+**2** apps (2 iOS, 0 Android) · **3** versions · **95** distinct SDKs across their latest versions
 
 <table>
 <tr><td align="center" valign="top" width="16%"><a href="../apps/ios/fsn-e-commerce-ventures-private-limited/nykaa-fashion/README.md"><img src="../assets/icons/ios/1439872423.png" width="56" height="56" alt="Nykaa Fashion icon"></a><br><a href="../apps/ios/fsn-e-commerce-ventures-private-limited/nykaa-fashion/README.md"><sub><b>Nykaa Fashion</b></sub></a><br><sub>iOS · 51 SDKs</sub></td><td align="center" valign="top" width="16%"><a href="../apps/ios/fsn-e-commerce-ventures-private-limited/nykaa-man-men-s-shopping-app/README.md"><img src="../assets/icons/ios/1423089781.png" width="56" height="56" alt="Nykaa Man-Men's Shopping App icon"></a><br><a href="../apps/ios/fsn-e-commerce-ventures-private-limited/nykaa-man-men-s-shopping-app/README.md"><sub><b>Nykaa Man-Men's Shopping App</b></sub></a><br><sub>iOS · 78 SDKs</sub></td></tr>
@@ -15,7 +15,7 @@ The company name is the developer name on the store listing.
 | | App | Platform | Versions | Latest | Analysed | SDKs | Tracked |
 |---|---|---|---|---|---|---|---|
 | <img src="../assets/icons/ios/1439872423.png" width="20" height="20" alt="Nykaa Fashion icon"> | [Nykaa Fashion - Shopping App](../apps/ios/fsn-e-commerce-ventures-private-limited/nykaa-fashion/README.md) | iOS | 1 | 4.2.2 | 2026-12-02 | 51 | No |
-| <img src="../assets/icons/ios/1423089781.png" width="20" height="20" alt="Nykaa Man-Men's Shopping App icon"> | [Nykaa Man-Men's Shopping App](../apps/ios/fsn-e-commerce-ventures-private-limited/nykaa-man-men-s-shopping-app/README.md) | iOS | 1 | 5.3.9 | 2026-11-28 | 78 | No |
+| <img src="../assets/icons/ios/1423089781.png" width="20" height="20" alt="Nykaa Man-Men's Shopping App icon"> | [Nykaa Man-Men's Shopping App](../apps/ios/fsn-e-commerce-ventures-private-limited/nykaa-man-men-s-shopping-app/README.md) | iOS | 2 | 5.4.0 | 2026-12-13 | 78 | No |
 
 ## SDKs by category
 

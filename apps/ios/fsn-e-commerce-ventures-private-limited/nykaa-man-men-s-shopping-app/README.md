@@ -13,8 +13,8 @@
 | Company | [FSN E-COMMERCE VENTURES PRIVATE LIMITED](../../../../companies/fsn-e-commerce-ventures-private-limited.md) |
 | Store id | `1423089781` |
 | Bundle / package id | `com.nykaa.man.ios` |
-| Latest version | 5.3.9 (analysed 2026-11-28) |
-| Versions tracked | 1 |
+| Latest version | 5.4.0 (analysed 2026-12-13) |
+| Versions tracked | 2 |
 | SDKs in latest version | 78 |
 | Languages | C/C++, Metal (shaders), Objective-C, Swift |
 | UI | Lottie (animations), SwiftUI, UIKit |
@@ -64,6 +64,7 @@ App Groups, Apple Pay, Associated Domains (Universal Links), AutoFill Credential
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
+| 5.4.0 | 2026-12-13 |  | 78 | +0 / −0 | Yes | Yes | [5.4.0.json](5.4.0.json) |
 | 5.3.9 | 2026-11-28 |  | 78 |  | Yes | Yes | [5.3.9.json](5.3.9.json) |
 
 ---

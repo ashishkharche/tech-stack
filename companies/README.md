@@ -2,7 +2,7 @@
 
 # Companies
 
-355 companies. Each name is the developer name on the store listing.
+357 companies. Each name is the developer name on the store listing.
 
 | | Company | Apps | iOS | Android | Versions | SDKs (distinct) |
 |---|---|---|---|---|---|---|
@@ -32,11 +32,11 @@
 | <img src="../assets/icons/ios/329913454.png" width="20" height="20" alt="Crunchyroll icon"> <img src="../assets/icons/android/com.crunchyroll.manga.png" width="20" height="20" alt="Crunchyroll Manga icon"> | [Crunchyroll, LLC](crunchyroll-llc.md) | 2 | 1 | 1 | 2 | 57 |
 | <img src="../assets/icons/android/com.dealseekorg.dealseek.png" width="20" height="20" alt="DealSeek icon"> <img src="../assets/icons/ios/6745274862.png" width="20" height="20" alt="DealSeek icon"> | [DealSeek LLC](dealseek-llc.md) | 2 | 1 | 1 | 3 | 68 |
 | <img src="../assets/icons/android/com.deezer.analytics.png" width="20" height="20" alt="Deezer for Creators icon"> <img src="../assets/icons/android/deezer.android.app.png" width="20" height="20" alt="Deezer icon"> | [Deezer Music](deezer-music.md) | 2 | 0 | 2 | 2 | 28 |
-| <img src="../assets/icons/android/com.deliveroo.orderapp.png" width="20" height="20" alt="Deliveroo icon"> <img src="../assets/icons/ios/1001501844.png" width="20" height="20" alt="Deliveroo icon"> | [Deliveroo](deliveroo.md) | 2 | 1 | 1 | 7 | 146 |
+| <img src="../assets/icons/android/com.deliveroo.orderapp.png" width="20" height="20" alt="Deliveroo icon"> <img src="../assets/icons/ios/1001501844.png" width="20" height="20" alt="Deliveroo icon"> | [Deliveroo](deliveroo.md) | 2 | 1 | 1 | 8 | 151 |
 | <img src="../assets/icons/android/com.discord.png" width="20" height="20" alt="Discord icon"> <img src="../assets/icons/ios/985746746.png" width="20" height="20" alt="Discord icon"> | [Discord Inc.](discord-inc.md) | 2 | 1 | 1 | 4 | 39 |
 | <img src="../assets/icons/android/com.duolingo.png" width="20" height="20" alt="Duolingo icon"> <img src="../assets/icons/ios/570060128.png" width="20" height="20" alt="Duolingo icon"> | [Duolingo](duolingo.md) | 2 | 1 | 1 | 4 | 135 |
 | <img src="../assets/icons/android/duleaf.duapp.splash.png" width="20" height="20" alt="du icon"> <img src="../assets/icons/ios/521545878.png" width="20" height="20" alt="du icon"> | [EITC, du telecom UAE](eitc-du-telecom-uae.md) | 2 | 1 | 1 | 2 | 206 |
-| <img src="../assets/icons/ios/1439872423.png" width="20" height="20" alt="Nykaa Fashion icon"> <img src="../assets/icons/ios/1423089781.png" width="20" height="20" alt="Nykaa Man-Men's Shopping App icon"> | [FSN E-COMMERCE VENTURES PRIVATE LIMITED](fsn-e-commerce-ventures-private-limited.md) | 2 | 2 | 0 | 2 | 95 |
+| <img src="../assets/icons/ios/1439872423.png" width="20" height="20" alt="Nykaa Fashion icon"> <img src="../assets/icons/ios/1423089781.png" width="20" height="20" alt="Nykaa Man-Men's Shopping App icon"> | [FSN E-COMMERCE VENTURES PRIVATE LIMITED](fsn-e-commerce-ventures-private-limited.md) | 2 | 2 | 0 | 3 | 95 |
 | <img src="../assets/icons/android/com.clearchannel.iheartradio.controller.png" width="20" height="20" alt="iHeart icon"> <img src="../assets/icons/android/com.clearchannel.iheartradio.tv.png" width="20" height="20" alt="iHeartRadio for Google TV icon"> | [iHeartMedia, Inc.](iheartmedia-inc.md) | 2 | 0 | 2 | 2 | 52 |
 | <img src="../assets/icons/ios/6755483070.png" width="20" height="20" alt="Legalmail Mobile icon"> <img src="../assets/icons/ios/1300573997.png" width="20" height="20" alt="My Infocert icon"> | [InfoCert S.p.A.](infocert-s-p-a.md) | 2 | 2 | 0 | 3 | 60 |
 | <img src="../assets/icons/ios/1452164827.png" width="20" height="20" alt="IKEA icon"> <img src="../assets/icons/android/com.ikea.inter.homesmart.system2.png" width="20" height="20" alt="IKEA Home smart icon"> | [Inter IKEA Systems B.V](inter-ikea-systems-b-v.md) | 2 | 1 | 1 | 4 | 73 |
@@ -107,9 +107,11 @@
 | <img src="../assets/icons/android/com.ms.costco.png" width="20" height="20" alt="MyCostco Employee Portal icon"> | [Costco Wholesale](costco-wholesale.md) | 1 | 0 | 1 | 1 | 36 |
 | <img src="../assets/icons/ios/1463753771.png" width="20" height="20" alt="쿠펀치 icon"> | [Coupang Corp.](coupang-corp.md) | 1 | 1 | 0 | 2 | 29 |
 | <img src="../assets/icons/ios/1625279562.png" width="20" height="20" alt="CouponBirds icon"> | [CouponBirds Inc](couponbirds-inc.md) | 1 | 1 | 0 | 1 | 38 |
+| <img src="../assets/icons/ios/6466677376.png" width="20" height="20" alt="The Rhyme Game icon"> | [Create Rhythm](create-rhythm.md) | 1 | 1 | 0 | 1 | 41 |
 | <img src="../assets/icons/ios/881910771.png" width="20" height="20" alt="EVENTIM NL/BE icon"> | [CTS Eventim Nederland B.V.](cts-eventim-nederland-b-v.md) | 1 | 1 | 0 | 1 | 42 |
 | <img src="../assets/icons/android/com.curebase.walgreens.png" width="20" height="20" alt="Walgreens Clinical Trials icon"> | [Curebase](curebase.md) | 1 | 0 | 1 | 2 | 21 |
 | <img src="../assets/icons/android/com.cvshealth.specialtyrx.png" width="20" height="20" alt="CVS Specialty icon"> | [CVS Pharmacy](cvs-pharmacy.md) | 1 | 0 | 1 | 1 | 26 |
+| <img src="../assets/icons/ios/1129523589.png" width="20" height="20" alt="DAZN icon"> | [DAZN Limited](dazn-limited.md) | 1 | 1 | 0 | 1 | 61 |
 | <img src="../assets/icons/ios/1422471180.png" width="20" height="20" alt="Dazz Cam icon"> | [DAZZ PTE. LTD.](dazz-pte-ltd.md) | 1 | 1 | 0 | 3 | 19 |
 | <img src="../assets/icons/ios/1510944943.png" width="20" height="20" alt="Cleanup icon"> | [DEEP FLOW SOFTWARE SERVICES](deep-flow-software-services.md) | 1 | 1 | 0 | 1 | 42 |
 | <img src="../assets/icons/android/com.deepseek.chat.png" width="20" height="20" alt="DeepSeek icon"> | [DeepSeek](deepseek.md) | 1 | 0 | 1 | 1 | 11 |

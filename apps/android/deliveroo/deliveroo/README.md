@@ -13,12 +13,12 @@
 | Company | [Deliveroo](../../../../companies/deliveroo.md) |
 | Store id | `com.deliveroo.orderapp` |
 | Bundle / package id | `com.deliveroo.orderapp` |
-| Latest version | 3.297.2 (analysed 2026-11-09) |
-| Versions tracked | 2 |
-| SDKs in latest version | 54 |
+| Latest version | 3.302.0 (analysed 2026-12-13) |
+| Versions tracked | 3 |
+| SDKs in latest version | 59 |
 | Languages | C/C++ (native), Java, Kotlin |
 | UI | Coil, Fresco, Glide, Jetpack Compose, Lottie, Material Components |
-| Build | Gradle (inferred) |
+| Build | Android Gradle Plugin 9.1.0, Gradle (inferred) |
 | Minimum OS | API 24, targets API 36 |
 | Devices / ABIs | Android |
 | Capabilities | 8 |
@@ -29,25 +29,27 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/charts/apps/android/deliveroo/deliveroo-dark.svg"><img alt="SDKs by category" src="../../../../assets/charts/apps/android/deliveroo/deliveroo-light.svg"></picture>
 
-- **UI and rendering** (8): AndroidSVG, Coil, Fresco, Glide, Jetpack Compose, Lottie, Markwon, Material Components
+- **UI and rendering** (10): AndroidSVG, Coil, Fresco, Glide, Jetpack Compose, Litho, Lottie, Markwon, Material Components, Yoga
+- **Analytics** (6): AppsFlyer, Facebook SDK, Firebase Analytics 23.2.0, Google App Measurement, mParticle, Play Install Referrer
 - **Crash and performance** (6): Datadog, Firebase Crashlytics, Firebase Performance, OpenTelemetry, Sentry, Sentry (native)
-- **Analytics** (5): AppsFlyer, Facebook SDK, Firebase Analytics, Google App Measurement, Segment
 - **Sign-in and auth** (3): Credential Manager, Facebook Login, Google Sign-In / Auth
 - **Firebase** (3): Firebase, Google DataTransport, Google Play services
-- **Maps and location** (3): Google Location, Google Maps, Mapbox
+- **Maps and location** (3): Google Location 21.1.0, Google Maps 20.0.0, Mapbox
 - **Networking** (3): OkHttp, Retrofit, Volley
 - **Payments** (3): Adyen, Braintree, Stripe
 - **Storage** (3): DataStore, Okio, Room
-- **Anti-fraud and integrity** (2): Play Integrity, reCAPTCHA
+- **Anti-fraud and integrity** (2): Play Integrity 1.4.0, reCAPTCHA 18.7.0
 - **Feature flags** (2): Firebase Remote Config, LaunchDarkly
 - **Messaging and push** (2): Braze, Firebase Messaging
 - **Reactive and async** (2): Kotlin Coroutines, RxJava
 - **Ads** (1): Google Mobile Ads (AdMob)
+- **Architecture** (1): kotlin-inject
 - **Logging and diagnostics** (1): Chucker
 - **GraphQL** (1): Apollo GraphQL
 - **Media** (1): Media3 (ExoPlayer)
 - **ML and AI** (1): ML Kit
 - **Privacy and consent** (1): OneTrust
+- **Serialization** (1): kotlinx.serialization
 - **Social** (1): Facebook Share
 - **Telephony** (1): libphonenumber
 - **Voice** (1): Twilio
@@ -63,8 +65,13 @@ Advertising ID, Approximate location, Camera, Foreground service, Foreground ser
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
+| 3.302.0 | 2026-12-13 |  | 59 | +6 / −1 | No | No | [3.302.0.json](3.302.0.json) |
 | 3.297.2 | 2026-11-09 |  | 54 | +0 / −0 | No | No | [3.297.2.json](3.297.2.json) |
 | 3.295.0 | 2026-10-24 | 2026-10-19 | 54 |  | No | No | [3.295.0.json](3.295.0.json) |
+
+### SDK changes between versions
+
+- 3.297.2 → 3.302.0: added kotlin-inject, kotlinx.serialization, Litho, mParticle, Play Install Referrer, Yoga; removed Segment
 
 ---
 
