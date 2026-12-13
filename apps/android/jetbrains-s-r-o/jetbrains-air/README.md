@@ -15,8 +15,8 @@
 | Bundle / package id | `cloud.jetbrains.air.mobile` |
 | Latest version | 1.261116.2 (analysed 2026-12-02) |
 | Versions tracked | 1 |
-| SDKs in latest version | 19 |
-| Languages | C/C++ (native), Java, Kotlin |
+| SDKs in latest version | 18 |
+| Languages | C/C++ (native), Java, Kotlin, Kotlin Multiplatform |
 | UI | Jetpack Compose |
 | Build | Android Gradle Plugin 9.2.1, Gradle (inferred) |
 | Minimum OS | API 26, targets API 36 |
@@ -29,16 +29,16 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/charts/apps/android/jetbrains-s-r-o/jetbrains-air-dark.svg"><img alt="SDKs by category" src="../../../../assets/charts/apps/android/jetbrains-s-r-o/jetbrains-air-light.svg"></picture>
 
-- **UI and rendering** (4): Compose Multiplatform, intellij-markdown, Jetpack Compose 1.11.1, Navigation 3 1.1.1
 - **Firebase** (3): Firebase, Google DataTransport 3.3.0, Google Play services
+- **UI and rendering** (3): Compose Multiplatform, intellij-markdown, Jetpack Compose
 - **Sign-in and auth** (2): AppAuth, Google Sign-In / Auth
 - **Networking** (2): Ktor, OkHttp 5.3.2
-- **Storage** (2): DataStore 1.1.7, Room 2.6.1
+- **Storage** (2): DataStore, Room
 - **Analytics** (1): Amplitude 1.30.1
 - **Architecture** (1): Koin
 - **Crash and performance** (1): Firebase Crashlytics 20.0.6
 - **Messaging and push** (1): Firebase Messaging
-- **Reactive and async** (1): Kotlin Coroutines 1.11.0
+- **Reactive and async** (1): Kotlin Coroutines
 - **Serialization** (1): kotlinx.serialization
 
 <details>
@@ -52,7 +52,7 @@ Foreground service, Microphone, Notifications
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
-| 1.261116.2 | 2026-12-02 |  | 19 |  | No | No | [1.261116.2.json](1.261116.2.json) |
+| 1.261116.2 | 2026-12-02 |  | 18 |  | No | No | [1.261116.2.json](1.261116.2.json) |
 
 ---
 

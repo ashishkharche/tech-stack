@@ -4,17 +4,17 @@
 
 The company name is the developer name on the store listing.
 
-**2** apps (2 iOS, 0 Android) · **4** versions · **39** distinct SDKs across their latest versions
+**2** apps (2 iOS, 0 Android) · **5** versions · **38** distinct SDKs across their latest versions
 
 <table>
-<tr><td align="center" valign="top" width="16%"><a href="../apps/ios/openai-opco-llc/chatgpt/README.md"><img src="../assets/icons/ios/6448311069.png" width="56" height="56" alt="ChatGPT icon"></a><br><a href="../apps/ios/openai-opco-llc/chatgpt/README.md"><sub><b>ChatGPT</b></sub></a><br><sub>iOS · 28 SDKs</sub></td><td align="center" valign="top" width="16%"><a href="../apps/ios/openai-opco-llc/chatgpt-intune/README.md"><img src="../assets/icons/ios/6759581694.png" width="56" height="56" alt="ChatGPT for Intune icon"></a><br><a href="../apps/ios/openai-opco-llc/chatgpt-intune/README.md"><sub><b>ChatGPT for Intune</b></sub></a><br><sub>iOS · 31 SDKs</sub></td></tr>
+<tr><td align="center" valign="top" width="16%"><a href="../apps/ios/openai-opco-llc/chatgpt/README.md"><img src="../assets/icons/ios/6448311069.png" width="56" height="56" alt="ChatGPT icon"></a><br><a href="../apps/ios/openai-opco-llc/chatgpt/README.md"><sub><b>ChatGPT</b></sub></a><br><sub>iOS · 29 SDKs</sub></td><td align="center" valign="top" width="16%"><a href="../apps/ios/openai-opco-llc/chatgpt-intune/README.md"><img src="../assets/icons/ios/6759581694.png" width="56" height="56" alt="ChatGPT for Intune icon"></a><br><a href="../apps/ios/openai-opco-llc/chatgpt-intune/README.md"><sub><b>ChatGPT for Intune</b></sub></a><br><sub>iOS · 31 SDKs</sub></td></tr>
 </table>
 
 ## Apps
 
 | | App | Platform | Versions | Latest | Analysed | SDKs | Tracked |
 |---|---|---|---|---|---|---|---|
-| <img src="../assets/icons/ios/6448311069.png" width="20" height="20" alt="ChatGPT icon"> | [ChatGPT](../apps/ios/openai-opco-llc/chatgpt/README.md) | iOS | 3 | 1.2026.286 | 2026-10-23 | 28 | Yes |
+| <img src="../assets/icons/ios/6448311069.png" width="20" height="20" alt="ChatGPT icon"> | [ChatGPT](../apps/ios/openai-opco-llc/chatgpt/README.md) | iOS | 4 | 1.2026.328 | 2026-12-13 | 29 | Yes |
 | <img src="../assets/icons/ios/6759581694.png" width="20" height="20" alt="ChatGPT for Intune icon"> | [ChatGPT for Intune](../apps/ios/openai-opco-llc/chatgpt-intune/README.md) | iOS | 1 | 1.2026.328 | 2026-12-10 | 31 | Yes |
 
 ## SDKs by category
@@ -32,9 +32,7 @@ Counted across the latest version of each app.
 | DeviceHaptics | 2 of 2 |
 | DotBall | 2 of 2 |
 | EmojiKit | 2 of 2 |
-| Highlight.js | 2 of 2 |
 | Highlightr | 2 of 2 |
-| KaTeX | 2 of 2 |
 | Kingfisher | 2 of 2 |
 | LiveKit | 2 of 2 |
 | Lottie | 2 of 2 |
@@ -45,7 +43,9 @@ Counted across the latest version of each app.
 | Segment | 2 of 2 |
 | Stripe | 2 of 2 |
 | SwiftCSV | 2 of 2 |
+| SwiftUIStyleguide | 2 of 2 |
 | TibroCore | 2 of 2 |
+| TibroCoreInterface | 2 of 2 |
 | TibroVoiceBackground | 2 of 2 |
 
 ---

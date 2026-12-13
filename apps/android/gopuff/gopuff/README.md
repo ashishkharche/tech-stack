@@ -15,7 +15,7 @@
 | Bundle / package id | `com.main.gopuff` |
 | Latest version | 12.12.0 (analysed 2026-06-30) |
 | Versions tracked | 1 |
-| SDKs in latest version | 51 |
+| SDKs in latest version | 66 |
 | Languages | C/C++ (native), Java, Kotlin, React Native / JavaScript |
 | UI | Fresco, Glide, Jetpack Compose, Lottie, Material Components |
 | Build | Android Gradle Plugin 8.13.0, Gradle (inferred), R8 / ProGuard (name obfuscation detected) |
@@ -29,22 +29,25 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/charts/apps/android/gopuff/gopuff-dark.svg"><img alt="SDKs by category" src="../../../../assets/charts/apps/android/gopuff/gopuff-light.svg"></picture>
 
-- **UI and rendering** (11): AndroidSVG, FlashList, FrameAnimation, Fresco, Glide, Jetpack Compose, Lottie, Material Components, React Native Reanimated, react-native-svg, Yoga
-- **Analytics** (7): Amplitude, AppsFlyer, Branch, Facebook SDK, Firebase Analytics 23.0.0, Google App Measurement, Play Install Referrer
+- **UI and rendering** (13): AndroidSVG, FlashList, FrameAnimation, Fresco, Glide, Hermes, Jetpack Compose, Lottie, Material Components, React Native Reanimated, React Native Skia, react-native-svg, Yoga
+- **Analytics** (8): Amplitude, AppsFlyer, Branch, Facebook SDK, Firebase Analytics 23.0.0, Google App Measurement, Google Play In-App Review 2.0.2, Play Install Referrer
+- **React native** (5): React Native, React Native Gesture Handler, React Native Safe Area Context, React Native Screens, React Native Worklets
+- **Sign-in and auth** (4): Credential Manager, Facebook Login, Google FIDO2 / Passkeys 21.0.0, Google Sign-In / Auth
 - **Crash and performance** (4): Datadog, Datadog (native), Firebase Crashlytics, Firebase Performance
-- **Sign-in and auth** (3): Credential Manager, Facebook Login, Google Sign-In / Auth
+- **ML and AI** (4): Google Code Scanner 16.1.0, ML Kit, TensorFlow, TensorFlow Lite
 - **Firebase** (3): Firebase, Google DataTransport, Google Play services
-- **ML and AI** (3): ML Kit, TensorFlow, TensorFlow Lite
-- **Payments** (3): Braintree, Google Play Billing, Stripe
+- **Media** (3): CameraX, libavif, Media3 (ExoPlayer)
+- **Storage** (3): DataStore, React Native MMKV, Room
+- **Expo** (2): Expo, Expo Updates
 - **Feature flags** (2): Firebase Remote Config, Split
 - **Maps and location** (2): Google Location 21.3.0, Google Maps 19.1.0
 - **Messaging and push** (2): Braze, Firebase Messaging
 - **Networking** (2): axios, OkHttp 4.12.0
+- **Payments** (2): Braintree, Stripe
 - **Reactive and async** (2): Kotlin Coroutines, RxJava
-- **Storage** (2): DataStore, Room
 - **Ads** (1): Google Mobile Ads (AdMob)
 - **Anti-fraud and integrity** (1): Play Integrity 1.6.0
-- **Media** (1): Media3 (ExoPlayer)
+- **Architecture** (1): Google Play In-App Updates 2.1.0
 - **Serialization** (1): kotlinx.serialization
 - **Social** (1): Facebook Share
 
@@ -59,13 +62,7 @@ Advertising ID, Approximate location, Biometric auth, Bluetooth, Bluetooth (conn
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
-| 12.12.0 | 2026-06-30 |  | 51 |  | Yes | No | [12.12.0.json](12.12.0.json) |
-
-## Model-written summary
-
-> React Native (Hermes) Android grocery app with Jetpack Compose, TensorFlow Lite models, native Datadog, and Braintree/Stripe
-
-<sub>Written by a language model from the detected signals (`inferred[]`). It is commentary, not measurement.</sub>
+| 12.12.0 | 2026-06-30 |  | 66 |  | Yes | No | [12.12.0.json](12.12.0.json) |
 
 ---
 

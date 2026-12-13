@@ -21,7 +21,7 @@
     "captured_at": "2026-12-02T19:29:15Z",
     "store_first_seen_at": null,
     "store_updated_at": null,
-    "exported_at": "2026-12-04T21:11:22Z"
+    "exported_at": "2026-12-13T20:59:38Z"
   },
   "source": {
     "kind": "static_binary_analysis",
@@ -36,7 +36,7 @@
     "stale": false
   },
   "stack": {
-    "sdk_count": 38,
+    "sdk_count": 44,
     "languages": [
       "C/C++ (native)",
       "Java",
@@ -121,6 +121,12 @@
         "confidence": "observed"
       },
       {
+        "name": "Google FIDO2 / Passkeys",
+        "version": "21.0.0",
+        "category": "auth",
+        "confidence": "inferred"
+      },
+      {
         "name": "Google Sign-In / Auth",
         "version": null,
         "category": "auth",
@@ -157,15 +163,33 @@
         "confidence": "observed"
       },
       {
+        "name": "Ably",
+        "version": null,
+        "category": "messaging",
+        "confidence": "observed"
+      },
+      {
         "name": "Firebase Messaging",
         "version": null,
         "category": "messaging",
         "confidence": "observed"
       },
       {
+        "name": "Google Play Engage",
+        "version": "1.5.1",
+        "category": "messaging",
+        "confidence": "inferred"
+      },
+      {
         "name": "Google Maps",
         "version": "18.1.0",
         "category": "maps",
+        "confidence": "observed"
+      },
+      {
+        "name": "CameraX",
+        "version": null,
+        "category": "media",
         "confidence": "observed"
       },
       {
@@ -179,6 +203,12 @@
         "version": null,
         "category": "media",
         "confidence": "observed"
+      },
+      {
+        "name": "Wear OS SDK",
+        "version": "20.0.1",
+        "category": "media",
+        "confidence": "inferred"
       },
       {
         "name": "ML Kit",
@@ -279,6 +309,12 @@
       {
         "name": "reCAPTCHA",
         "version": "18.9.3",
+        "category": "anti_fraud",
+        "confidence": "observed"
+      },
+      {
+        "name": "RootChecker",
+        "version": null,
         "category": "anti_fraud",
         "confidence": "observed"
       }
@@ -382,30 +418,5 @@
       ]
     }
   },
-  "inferred": [
-    {
-      "kind": "analysis",
-      "method": "model_written_summary_of_detected_signals",
-      "note": "Written by a language model from the analysis; treat as unverified.",
-      "generated_at": "2026-06-23T03:59:46Z",
-      "headline": "Kotlin/Java Android Spotify client with Jetpack Compose, native TensorFlow Lite, 10 JNI libs, Firebase, and 35 third-party SDKs",
-      "insights": [
-        {
-          "theme": "notable",
-          "title": "Queries other installed apps",
-          "detail": "Declares queries for 25+ packages including com.openai.chatgpt, com.anthropic.claude, and social/music apps."
-        },
-        {
-          "theme": "ui",
-          "title": "Jetpack Compose UI stack",
-          "detail": "Uses Jetpack Compose with Material Components, Coil image loading, and Lottie animations."
-        },
-        {
-          "theme": "architecture",
-          "title": "Large component surface",
-          "detail": "Declares 86 activities, 39 services, 35 receivers, and 10 providers for complex media and account flows."
-        }
-      ]
-    }
-  ]
+  "inferred": []
 }

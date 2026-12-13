@@ -15,13 +15,13 @@
       "unknown": false
     }
   },
-  "version": "352.17 - Stable",
+  "version": "357.17 - Stable",
   "public_store_build": true,
   "dates": {
-    "captured_at": "2026-11-10T04:47:17Z",
-    "store_first_seen_at": "2026-11-05T00:00:16Z",
-    "store_updated_at": "2026-11-02T22:23:43Z",
-    "exported_at": "2026-11-12T00:31:40Z"
+    "captured_at": "2026-12-13T20:37:45Z",
+    "store_first_seen_at": null,
+    "store_updated_at": null,
+    "exported_at": "2026-12-13T20:59:38Z"
   },
   "source": {
     "kind": "static_binary_analysis",
@@ -36,7 +36,7 @@
     "stale": false
   },
   "stack": {
-    "sdk_count": 27,
+    "sdk_count": 38,
     "languages": [
       "C/C++ (native)",
       "Java",
@@ -50,16 +50,11 @@
       "Rive"
     ],
     "build_system": [
+      "Android Gradle Plugin 8.13.0",
       "Gradle (inferred)",
       "R8 / ProGuard (name obfuscation detected)"
     ],
     "sdks": [
-      {
-        "name": "Amplitude",
-        "version": null,
-        "category": "analytics",
-        "confidence": "inferred"
-      },
       {
         "name": "AppsFlyer",
         "version": null,
@@ -79,6 +74,18 @@
         "confidence": "observed"
       },
       {
+        "name": "Google Play In-App Review",
+        "version": "2.0.1",
+        "category": "analytics",
+        "confidence": "inferred"
+      },
+      {
+        "name": "Play Install Referrer",
+        "version": null,
+        "category": "analytics",
+        "confidence": "observed"
+      },
+      {
         "name": "Sentry",
         "version": null,
         "category": "crash_perf",
@@ -92,21 +99,21 @@
       },
       {
         "name": "Google Play Billing",
-        "version": null,
+        "version": "9.1.0",
         "category": "payments",
         "confidence": "observed"
-      },
-      {
-        "name": "Stripe",
-        "version": null,
-        "category": "payments",
-        "confidence": "inferred"
       },
       {
         "name": "Credential Manager",
         "version": null,
         "category": "auth",
         "confidence": "observed"
+      },
+      {
+        "name": "Google FIDO2 / Passkeys",
+        "version": "21.3.1",
+        "category": "auth",
+        "confidence": "inferred"
       },
       {
         "name": "Google Sign-In / Auth",
@@ -121,12 +128,6 @@
         "confidence": "observed"
       },
       {
-        "name": "Cronet (Chromium net)",
-        "version": null,
-        "category": "networking",
-        "confidence": "observed"
-      },
-      {
         "name": "Cronet (Google)",
         "version": null,
         "category": "networking",
@@ -134,7 +135,7 @@
       },
       {
         "name": "OkHttp",
-        "version": null,
+        "version": "4.12.0",
         "category": "networking",
         "confidence": "observed"
       },
@@ -148,6 +149,18 @@
         "name": "ExoPlayer",
         "version": null,
         "category": "media",
+        "confidence": "observed"
+      },
+      {
+        "name": "Media3 (ExoPlayer)",
+        "version": null,
+        "category": "media",
+        "confidence": "observed"
+      },
+      {
+        "name": "Kotlin Coroutines",
+        "version": null,
+        "category": "reactive",
         "confidence": "observed"
       },
       {
@@ -169,6 +182,12 @@
         "confidence": "observed"
       },
       {
+        "name": "kotlinx.serialization",
+        "version": null,
+        "category": "serialization",
+        "confidence": "observed"
+      },
+      {
         "name": "Firebase",
         "version": null,
         "category": "firebase",
@@ -176,7 +195,7 @@
       },
       {
         "name": "Google DataTransport",
-        "version": null,
+        "version": "3.1.9",
         "category": "firebase",
         "confidence": "observed"
       },
@@ -193,6 +212,12 @@
         "confidence": "observed"
       },
       {
+        "name": "Hermes",
+        "version": null,
+        "category": "rendering",
+        "confidence": "observed"
+      },
+      {
         "name": "Material Components",
         "version": null,
         "category": "rendering",
@@ -202,7 +227,7 @@
         "name": "React Native Reanimated",
         "version": null,
         "category": "rendering",
-        "confidence": "inferred"
+        "confidence": "observed"
       },
       {
         "name": "Rive",
@@ -211,9 +236,51 @@
         "confidence": "observed"
       },
       {
+        "name": "Yoga",
+        "version": null,
+        "category": "rendering",
+        "confidence": "observed"
+      },
+      {
         "name": "WebRTC",
         "version": null,
         "category": "voice",
+        "confidence": "observed"
+      },
+      {
+        "name": "Nitro Modules",
+        "version": null,
+        "category": "react_native",
+        "confidence": "observed"
+      },
+      {
+        "name": "React Native",
+        "version": null,
+        "category": "react_native",
+        "confidence": "observed"
+      },
+      {
+        "name": "React Native Gesture Handler",
+        "version": null,
+        "category": "react_native",
+        "confidence": "observed"
+      },
+      {
+        "name": "React Native Safe Area Context",
+        "version": null,
+        "category": "react_native",
+        "confidence": "observed"
+      },
+      {
+        "name": "React Native Screens",
+        "version": null,
+        "category": "react_native",
+        "confidence": "observed"
+      },
+      {
+        "name": "React Native Worklets",
+        "version": null,
+        "category": "react_native",
         "confidence": "observed"
       }
     ],
@@ -227,12 +294,13 @@
         "Android"
       ],
       "abis": [
-        "armeabi-v7a"
+        "arm64-v8a"
       ],
       "localization_count": null
     },
     "capabilities": [
       "Advertising ID",
+      "Bluetooth (connect)",
       "Camera",
       "Contacts (read)",
       "Draw over other apps",
@@ -248,15 +316,17 @@
     ],
     "privacy": {
       "declares_tracking": true,
-      "tracking_domain_count": 3,
+      "tracking_domain_count": 4,
       "collected_data_types": [],
       "required_reason_apis": [],
       "android_permissions": [
         "android.permission.ACCESS_ADSERVICES_ATTRIBUTION",
         "android.permission.ACCESS_NETWORK_STATE",
         "android.permission.ACCESS_WIFI_STATE",
+        "android.permission.BLUETOOTH_CONNECT",
         "android.permission.BROADCAST_STICKY",
         "android.permission.CAMERA",
+        "android.permission.DETECT_SCREEN_CAPTURE",
         "android.permission.FOREGROUND_SERVICE",
         "android.permission.FOREGROUND_SERVICE_CAMERA",
         "android.permission.FOREGROUND_SERVICE_DATA_SYNC",

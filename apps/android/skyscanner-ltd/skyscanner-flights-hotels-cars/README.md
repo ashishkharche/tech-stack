@@ -55,12 +55,12 @@ Advertising ID, Approximate location, Biometric auth, Fingerprint auth, Foregrou
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
-| 7.220 | 2026-12-06 |  | 35 | +2 / −3 | No | No | [7.220.json](7.220.json) |
-| 7.197 | 2026-06-25 |  | 36 |  | No | No | [7.197.json](7.197.json) |
+| 7.220 | 2026-12-06 |  | 35 | +2 / −5 | No | No | [7.220.json](7.220.json) |
+| 7.197 | 2026-06-25 |  | 38 |  | No | No | [7.197.json](7.197.json) |
 
 ### SDK changes between versions
 
-- 7.197 → 7.220: added Coil, Media3 (ExoPlayer); removed kotlinx.serialization, Okta, RxJava
+- 7.197 → 7.220: added Coil, Media3 (ExoPlayer); removed Google Play In-App Review, kotlinx.serialization, ML Kit GenAI (Gemini Nano), Okta, RxJava
 
 ---
 

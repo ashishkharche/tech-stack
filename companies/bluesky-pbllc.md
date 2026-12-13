@@ -4,7 +4,7 @@
 
 The company name is the developer name on the store listing.
 
-**2** apps (1 iOS, 1 Android) · **4** versions · **36** distinct SDKs across their latest versions
+**2** apps (1 iOS, 1 Android) · **5** versions · **36** distinct SDKs across their latest versions
 
 <table>
 <tr><td align="center" valign="top" width="16%"><a href="../apps/android/bluesky-pbllc/bluesky/README.md"><img src="../assets/icons/android/xyz.blueskyweb.app.png" width="56" height="56" alt="Bluesky icon"></a><br><a href="../apps/android/bluesky-pbllc/bluesky/README.md"><sub><b>Bluesky</b></sub></a><br><sub>Android · 24 SDKs</sub></td><td align="center" valign="top" width="16%"><a href="../apps/ios/bluesky-pbllc/bluesky/README.md"><img src="../assets/icons/ios/6444370199.png" width="56" height="56" alt="Bluesky Social icon"></a><br><a href="../apps/ios/bluesky-pbllc/bluesky/README.md"><sub><b>Bluesky Social</b></sub></a><br><sub>iOS · 13 SDKs</sub></td></tr>
@@ -14,7 +14,7 @@ The company name is the developer name on the store listing.
 
 | | App | Platform | Versions | Latest | Analysed | SDKs | Tracked |
 |---|---|---|---|---|---|---|---|
-| <img src="../assets/icons/android/xyz.blueskyweb.app.png" width="20" height="20" alt="Bluesky icon"> | [Bluesky](../apps/android/bluesky-pbllc/bluesky/README.md) | Android | 2 | 1.136.0 | 2026-10-23 | 24 | No |
+| <img src="../assets/icons/android/xyz.blueskyweb.app.png" width="20" height="20" alt="Bluesky icon"> | [Bluesky](../apps/android/bluesky-pbllc/bluesky/README.md) | Android | 3 | 1.136.0 | 2026-10-23 | 24 | No |
 | <img src="../assets/icons/ios/6444370199.png" width="20" height="20" alt="Bluesky Social icon"> | [Bluesky Social](../apps/ios/bluesky-pbllc/bluesky/README.md) | iOS | 2 | 1.136.0 | 2026-10-23 | 13 | No |
 
 ## SDKs by category

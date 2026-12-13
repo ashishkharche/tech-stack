@@ -15,13 +15,13 @@
       "unknown": false
     }
   },
-  "version": "1.2026.286",
+  "version": "1.2026.328",
   "public_store_build": true,
   "dates": {
-    "captured_at": "2026-10-23T15:27:15Z",
-    "store_first_seen_at": "2026-10-23T00:09:41Z",
-    "store_updated_at": "2026-10-22T21:45:35Z",
-    "exported_at": "2026-11-01T19:16:22Z"
+    "captured_at": "2026-12-13T20:24:52Z",
+    "store_first_seen_at": "2026-12-01T12:00:08Z",
+    "store_updated_at": "2026-12-01T01:58:28Z",
+    "exported_at": "2026-12-13T20:59:38Z"
   },
   "source": {
     "kind": "static_binary_analysis",
@@ -36,7 +36,7 @@
     "stale": false
   },
   "stack": {
-    "sdk_count": 28,
+    "sdk_count": 29,
     "languages": [
       "C/C++",
       "Metal (shaders)",
@@ -64,6 +64,7 @@
       "DeviceCheck / App Attest",
       "EventKit (Calendar / Reminders)",
       "HealthKit",
+      "HomeKit",
       "Local Authentication (Face ID / Touch ID)",
       "MapKit",
       "Media Player",
@@ -108,7 +109,13 @@
       },
       {
         "name": "LinkKit",
-        "version": "6.5.2",
+        "version": "6.5.8",
+        "category": "payments",
+        "confidence": "observed"
+      },
+      {
+        "name": "RevenueCat",
+        "version": "1.0",
         "category": "payments",
         "confidence": "observed"
       },
@@ -119,28 +126,34 @@
         "confidence": "observed"
       },
       {
-        "name": "Reachability",
+        "name": "VGSCollectSDK",
         "version": null,
+        "category": "payments",
+        "confidence": "observed"
+      },
+      {
+        "name": "NIOPosix",
+        "version": "1.0",
         "category": "networking",
         "confidence": "observed"
       },
       {
-        "name": "Highlight.js",
-        "version": "11.11.1",
-        "category": "rendering",
-        "confidence": "inferred"
+        "name": "GoogleUtilities",
+        "version": null,
+        "category": "firebase",
+        "confidence": "observed"
+      },
+      {
+        "name": "nanopb",
+        "version": null,
+        "category": "firebase",
+        "confidence": "observed"
       },
       {
         "name": "Highlightr",
         "version": null,
         "category": "rendering",
         "confidence": "observed"
-      },
-      {
-        "name": "KaTeX",
-        "version": null,
-        "category": "rendering",
-        "confidence": "inferred"
       },
       {
         "name": "Kingfisher",
@@ -173,15 +186,9 @@
         "confidence": "observed"
       },
       {
-        "name": "Logger",
-        "version": null,
-        "category": "debugging",
-        "confidence": "observed"
-      },
-      {
-        "name": "CalpicoCoreUI",
-        "version": null,
-        "category": "other",
+        "name": "ExperianIDVerifySDK",
+        "version": "0.1.1",
+        "category": "anti_fraud",
         "confidence": "observed"
       },
       {
@@ -215,24 +222,6 @@
         "confidence": "observed"
       },
       {
-        "name": "Environment",
-        "version": null,
-        "category": "other",
-        "confidence": "observed"
-      },
-      {
-        "name": "ExperianIDVerifySDK",
-        "version": "0.1.1",
-        "category": "other",
-        "confidence": "observed"
-      },
-      {
-        "name": "Network",
-        "version": null,
-        "category": "other",
-        "confidence": "observed"
-      },
-      {
         "name": "OAIEmojiPicker",
         "version": null,
         "category": "other",
@@ -251,6 +240,12 @@
         "confidence": "observed"
       },
       {
+        "name": "SwiftUIStyleguide",
+        "version": null,
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
         "name": "Threads",
         "version": null,
         "category": "other",
@@ -263,7 +258,19 @@
         "confidence": "observed"
       },
       {
+        "name": "TibroCoreInterface",
+        "version": null,
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
         "name": "TibroVoiceBackground",
+        "version": null,
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "TibroWorkBrowserUI",
         "version": null,
         "category": "other",
         "confidence": "observed"
@@ -273,8 +280,8 @@
       "min_os": "18.0",
       "min_sdk": null,
       "target_sdk": null,
-      "build_sdk": "iphoneos27.1",
-      "xcode": "27.1",
+      "build_sdk": "iphoneos27.2",
+      "xcode": "27.2",
       "device_families": [
         "iPhone",
         "iPad"
@@ -291,6 +298,7 @@
       "CarPlay",
       "Communication Notifications",
       "HealthKit",
+      "HomeKit",
       "Keychain Sharing",
       "Push Notifications (APNs)",
       "Sign in with Apple",

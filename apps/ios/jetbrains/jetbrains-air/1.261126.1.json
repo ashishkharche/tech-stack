@@ -21,7 +21,7 @@
     "captured_at": "2026-12-02T19:20:14Z",
     "store_first_seen_at": null,
     "store_updated_at": null,
-    "exported_at": "2026-12-04T21:11:22Z"
+    "exported_at": "2026-12-13T20:59:38Z"
   },
   "source": {
     "kind": "static_binary_analysis",
@@ -39,6 +39,7 @@
     "sdk_count": 21,
     "languages": [
       "C/C++",
+      "Kotlin Multiplatform",
       "Objective-C",
       "Swift"
     ],

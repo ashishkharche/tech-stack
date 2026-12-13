@@ -4,17 +4,17 @@
 
 The company name is the developer name on the store listing.
 
-**1** apps (0 iOS, 1 Android) · **1** versions · **19** distinct SDKs across their latest versions
+**1** apps (0 iOS, 1 Android) · **1** versions · **18** distinct SDKs across their latest versions
 
 <table>
-<tr><td align="center" valign="top" width="16%"><a href="../apps/android/jetbrains-s-r-o/jetbrains-air/README.md"><img src="../assets/icons/android/cloud.jetbrains.air.mobile.png" width="56" height="56" alt="JetBrains Air icon"></a><br><a href="../apps/android/jetbrains-s-r-o/jetbrains-air/README.md"><sub><b>JetBrains Air</b></sub></a><br><sub>Android · 19 SDKs</sub></td></tr>
+<tr><td align="center" valign="top" width="16%"><a href="../apps/android/jetbrains-s-r-o/jetbrains-air/README.md"><img src="../assets/icons/android/cloud.jetbrains.air.mobile.png" width="56" height="56" alt="JetBrains Air icon"></a><br><a href="../apps/android/jetbrains-s-r-o/jetbrains-air/README.md"><sub><b>JetBrains Air</b></sub></a><br><sub>Android · 18 SDKs</sub></td></tr>
 </table>
 
 ## Apps
 
 | | App | Platform | Versions | Latest | Analysed | SDKs | Tracked |
 |---|---|---|---|---|---|---|---|
-| <img src="../assets/icons/android/cloud.jetbrains.air.mobile.png" width="20" height="20" alt="JetBrains Air icon"> | [JetBrains Air](../apps/android/jetbrains-s-r-o/jetbrains-air/README.md) | Android | 1 | 1.261116.2 | 2026-12-02 | 19 | Yes |
+| <img src="../assets/icons/android/cloud.jetbrains.air.mobile.png" width="20" height="20" alt="JetBrains Air icon"> | [JetBrains Air](../apps/android/jetbrains-s-r-o/jetbrains-air/README.md) | Android | 1 | 1.261116.2 | 2026-12-02 | 18 | Yes |
 
 ## SDKs by category
 

@@ -21,7 +21,7 @@
     "captured_at": "2026-12-02T19:15:59Z",
     "store_first_seen_at": null,
     "store_updated_at": null,
-    "exported_at": "2026-12-04T21:11:22Z"
+    "exported_at": "2026-12-13T20:59:38Z"
   },
   "source": {
     "kind": "static_binary_analysis",
@@ -36,11 +36,12 @@
     "stale": false
   },
   "stack": {
-    "sdk_count": 19,
+    "sdk_count": 18,
     "languages": [
       "C/C++ (native)",
       "Java",
-      "Kotlin"
+      "Kotlin",
+      "Kotlin Multiplatform"
     ],
     "frameworks": [],
     "ui_graphics": [
@@ -95,19 +96,19 @@
       },
       {
         "name": "Kotlin Coroutines",
-        "version": "1.11.0",
+        "version": null,
         "category": "reactive",
         "confidence": "observed"
       },
       {
         "name": "DataStore",
-        "version": "1.1.7",
+        "version": null,
         "category": "storage",
         "confidence": "observed"
       },
       {
         "name": "Room",
-        "version": "2.6.1",
+        "version": null,
         "category": "storage",
         "confidence": "observed"
       },
@@ -149,13 +150,7 @@
       },
       {
         "name": "Jetpack Compose",
-        "version": "1.11.1",
-        "category": "rendering",
-        "confidence": "observed"
-      },
-      {
-        "name": "Navigation 3",
-        "version": "1.1.1",
+        "version": null,
         "category": "rendering",
         "confidence": "observed"
       },

@@ -13,15 +13,15 @@
 | Company | [Discord Inc.](../../../../companies/discord-inc.md) |
 | Store id | `com.discord` |
 | Bundle / package id | `com.discord` |
-| Latest version | 352.17 - Stable (analysed 2026-11-10) |
-| Versions tracked | 2 |
-| SDKs in latest version | 27 |
+| Latest version | 357.17 - Stable (analysed 2026-12-13) |
+| Versions tracked | 3 |
+| SDKs in latest version | 38 |
 | Languages | C/C++ (native), Java, Kotlin, React Native / JavaScript |
 | UI | Fresco, Material Components, Rive |
-| Build | Gradle (inferred), R8 / ProGuard (name obfuscation detected) |
+| Build | Android Gradle Plugin 8.13.0, Gradle (inferred), R8 / ProGuard (name obfuscation detected) |
 | Minimum OS | API 24, targets API 36 |
 | Devices / ABIs | Android |
-| Capabilities | 13 |
+| Capabilities | 14 |
 | Declares tracking | Yes |
 | Tracked | No. Kept for history. |
 
@@ -29,22 +29,25 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/charts/apps/android/discord-inc/discord-dark.svg"><img alt="SDKs by category" src="../../../../assets/charts/apps/android/discord-inc/discord-light.svg"></picture>
 
-- **Analytics** (4): Amplitude, AppsFlyer, Branch, Google Analytics (legacy)
-- **Networking** (4): Cronet, Cronet (Chromium net), Cronet (Google), OkHttp
-- **UI and rendering** (4): Fresco, Material Components, React Native Reanimated, Rive
-- **Firebase** (3): Firebase, Google DataTransport, Google Play services
+- **React native** (6): Nitro Modules, React Native, React Native Gesture Handler, React Native Safe Area Context, React Native Screens, React Native Worklets
+- **UI and rendering** (6): Fresco, Hermes, Material Components, React Native Reanimated, Rive, Yoga
+- **Analytics** (5): AppsFlyer, Branch, Google Analytics (legacy), Google Play In-App Review 2.0.1, Play Install Referrer
+- **Sign-in and auth** (3): Credential Manager, Google FIDO2 / Passkeys 21.3.1, Google Sign-In / Auth
+- **Firebase** (3): Firebase, Google DataTransport 3.1.9, Google Play services
+- **Networking** (3): Cronet, Cronet (Google), OkHttp 4.12.0
 - **Storage** (3): DataStore, MMKV, Room
-- **Sign-in and auth** (2): Credential Manager, Google Sign-In / Auth
 - **Crash and performance** (2): Sentry, Sentry (native)
-- **Payments** (2): Google Play Billing, Stripe
-- **Media** (1): ExoPlayer
+- **Media** (2): ExoPlayer, Media3 (ExoPlayer)
 - **Messaging and push** (1): Firebase Messaging
+- **Payments** (1): Google Play Billing 9.1.0
+- **Reactive and async** (1): Kotlin Coroutines
+- **Serialization** (1): kotlinx.serialization
 - **Voice** (1): WebRTC
 
 <details>
-<summary>Capabilities (13)</summary>
+<summary>Capabilities (14)</summary>
 
-Advertising ID, Camera, Contacts (read), Draw over other apps, Foreground service, Foreground service: camera, Foreground service: microphone, Media: images, Media: video, Microphone, Notifications, Storage (read), Storage (write)
+Advertising ID, Bluetooth (connect), Camera, Contacts (read), Draw over other apps, Foreground service, Foreground service: camera, Foreground service: microphone, Media: images, Media: video, Microphone, Notifications, Storage (read), Storage (write)
 
 </details>
 
@@ -52,11 +55,13 @@ Advertising ID, Camera, Contacts (read), Draw over other apps, Foreground servic
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
+| 357.17 - Stable | 2026-12-13 |  | 38 | +14 / −3 | Yes | No | [357.17_-_Stable.json](357.17_-_Stable.json) |
 | 352.17 - Stable | 2026-11-10 | 2026-11-02 | 27 | +3 / −6 | Yes | No | [352.17_-_Stable.json](352.17_-_Stable.json) |
 | 350.8 - Stable | 2026-10-24 | 2026-10-23 | 30 |  | Yes | No | [350.8_-_Stable.json](350.8_-_Stable.json) |
 
 ### SDK changes between versions
 
+- 352.17 - Stable → 357.17 - Stable: added Google FIDO2 / Passkeys, Google Play In-App Review, Hermes, Kotlin Coroutines, kotlinx.serialization, Media3 (ExoPlayer), Nitro Modules, Play Install Referrer, React Native, React Native Gesture Handler, React Native Safe Area Context, React Native Screens, React Native Worklets, Yoga; removed Amplitude, Cronet (Chromium net), Stripe
 - 350.8 - Stable → 352.17 - Stable: added Branch, Cronet (Chromium net), Stripe; removed Google Mobile Ads (AdMob), Jetpack Compose, Kotlin Coroutines, Okio, Play Integrity, react-native-svg
 
 ---

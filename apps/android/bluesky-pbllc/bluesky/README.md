@@ -14,7 +14,7 @@
 | Store id | `xyz.blueskyweb.app` |
 | Bundle / package id | `xyz.blueskyweb.app` |
 | Latest version | 1.136.0 (analysed 2026-10-23) |
-| Versions tracked | 2 |
+| Versions tracked | 3 |
 | SDKs in latest version | 24 |
 | Languages | C/C++ (native), Java, Kotlin, React Native / JavaScript |
 | UI | Fresco, Glide, Jetpack Compose, Material Components |
@@ -55,12 +55,14 @@ Approximate location, Camera, Contacts (read), Contacts (write), Draw over other
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
-| 1.136.0 | 2026-10-23 | 2026-10-22 | 24 | +1 / −13 | Yes | No | [1.136.0.json](1.136.0.json) |
+| 1.136.0 | 2026-10-23 | 2026-10-22 | 24 | +1 / −26 | Yes | No | [1.136.0.json](1.136.0.json) |
+| 1.125.0 | 2026-12-13 |  | 49 | +13 / −0 | No | No | [1.125.0.json](1.125.0.json) |
 | 1.123.0 | 2026-06-19 |  | 36 |  | No | No | [1.123.0.json](1.123.0.json) |
 
 ### SDK changes between versions
 
-- 1.123.0 → 1.136.0: added DataStore; removed Apollo GraphQL, Branch, Firebase Analytics, FrameAnimation, Koin, kotlinx.serialization, Okio, Play Install Referrer, React Native Reanimated, react-native-svg, Realm, Redux, Yoga
+- 1.125.0 → 1.136.0: added DataStore; removed Apollo GraphQL, Branch, CameraX, Compose Unstyled, Expo, Expo Updates, Firebase Analytics, FrameAnimation, Google Code Scanner, Hermes, Koin, kotlinx.serialization, libavif, Okio, Play Install Referrer, React Native, React Native Gesture Handler, React Native MMKV, React Native Reanimated, React Native Screens, React Native Worklets, react-native-svg, Realm, Redux, Stately, Yoga
+- 1.123.0 → 1.125.0: added CameraX, Compose Unstyled, Expo, Expo Updates, Google Code Scanner, Hermes, libavif, React Native, React Native Gesture Handler, React Native MMKV, React Native Screens, React Native Worklets, Stately
 
 ---
 

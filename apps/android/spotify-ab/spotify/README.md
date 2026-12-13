@@ -15,7 +15,7 @@
 | Bundle / package id | `com.spotify.music` |
 | Latest version | 9.2.4.2659 (analysed 2026-12-02) |
 | Versions tracked | 2 |
-| SDKs in latest version | 38 |
+| SDKs in latest version | 44 |
 | Languages | C/C++ (native), Java, Kotlin |
 | UI | Coil, Jetpack Compose, Lottie, Material Components, Rive |
 | Build | Gradle (inferred) |
@@ -32,16 +32,16 @@
 - **Analytics** (6): Branch, comScore, Facebook SDK, Firebase Analytics, Google App Measurement, Play Install Referrer
 - **Networking** (5): Cronet, Cronet (Google), OkHttp 5.5.1, Retrofit, Volley
 - **UI and rendering** (5): Coil, Jetpack Compose, Lottie, Material Components, Rive
+- **Media** (4): CameraX, Google Cast, Media3 (ExoPlayer), Wear OS SDK 20.0.1
+- **Anti-fraud and integrity** (3): Play Integrity 1.4.0, reCAPTCHA 18.9.3, RootChecker
+- **Sign-in and auth** (3): Credential Manager, Google FIDO2 / Passkeys 21.0.0, Google Sign-In / Auth
 - **Firebase** (3): Firebase, Google DataTransport 3.3.0, Google Play services
+- **Messaging and push** (3): Ably, Firebase Messaging, Google Play Engage 1.5.1
 - **Reactive and async** (3): Kotlin Coroutines, RxJava, RxJava 3
-- **Anti-fraud and integrity** (2): Play Integrity 1.4.0, reCAPTCHA 18.9.3
-- **Sign-in and auth** (2): Credential Manager, Google Sign-In / Auth
 - **Crash and performance** (2): Crashlytics, Firebase Crashlytics 19.3.0
-- **Media** (2): Google Cast, Media3 (ExoPlayer)
 - **Storage** (2): DataStore, Room
 - **Ads** (1): Google Mobile Ads (AdMob)
 - **Maps and location** (1): Google Maps 18.1.0
-- **Messaging and push** (1): Firebase Messaging
 - **ML and AI** (1): ML Kit
 - **Payments** (1): Google Play Billing 8.3.0
 - **Serialization** (1): kotlinx.serialization
@@ -57,18 +57,12 @@ Advertising ID, Approximate location, Bluetooth, Bluetooth (connect), Bluetooth 
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
-| 9.2.4.2659 | 2026-12-02 |  | 38 | +5 / −2 | No | No | [9.2.4.2659.json](9.2.4.2659.json) |
+| 9.2.4.2659 | 2026-12-02 |  | 44 | +11 / −2 | No | No | [9.2.4.2659.json](9.2.4.2659.json) |
 | 9.1.52.1394 | 2026-06-23 |  | 35 |  | No | No | [9.1.52.1394.json](9.1.52.1394.json) |
 
 ### SDK changes between versions
 
-- 9.1.52.1394 → 9.2.4.2659: added Google App Measurement, kotlinx.serialization, Play Install Referrer, Rive, Volley; removed TensorFlow, TensorFlow Lite
-
-## Model-written summary
-
-> Kotlin/Java Android Spotify client with Jetpack Compose, native TensorFlow Lite, 10 JNI libs, Firebase, and 35 third-party SDKs
-
-<sub>Written by a language model from the detected signals (`inferred[]`). It is commentary, not measurement.</sub>
+- 9.1.52.1394 → 9.2.4.2659: added Ably, CameraX, Google App Measurement, Google FIDO2 / Passkeys, Google Play Engage, kotlinx.serialization, Play Install Referrer, Rive, RootChecker, Volley, Wear OS SDK; removed TensorFlow, TensorFlow Lite
 
 ---
 
