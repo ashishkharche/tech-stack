@@ -13,16 +13,16 @@
 | Company | [DuckDuckGo](../../../../companies/duckduckgo.md) |
 | Store id | `com.duckduckgo.mobile.android` |
 | Bundle / package id | `com.duckduckgo.mobile.android` |
-| Latest version | 5.301.1 (analysed 2026-11-10) |
-| Versions tracked | 4 |
-| SDKs in latest version | 18 |
+| Latest version | 5.307.0 (analysed 2026-12-14) |
+| Versions tracked | 5 |
+| SDKs in latest version | 21 |
 | Languages | C/C++ (native), Java, Kotlin |
 | UI | Glide, Jetpack Compose, Lottie, Material Components |
-| Build | Gradle (inferred) |
+| Build | Android Gradle Plugin 9.4.1, Gradle (inferred) |
 | Minimum OS | API 28, targets API 36 |
 | Devices / ABIs | Android |
 | Capabilities | 13 |
-| Declares tracking | No |
+| Declares tracking | Yes |
 | Tracked | Yes |
 
 ## SDKs by category
@@ -31,11 +31,14 @@
 
 - **UI and rendering** (4): Glide, Jetpack Compose, Lottie, Material Components
 - **Storage** (4): DataStore, Okio, Room, SQLCipher
-- **Firebase** (3): Firebase, Google DataTransport, Google Play services
+- **Firebase** (3): Firebase, Google DataTransport 3.1.8, Google Play services
 - **Sign-in and auth** (2): Credential Manager, Google Sign-In / Auth
-- **Networking** (2): OkHttp, Retrofit
+- **Networking** (2): OkHttp 4.12.1, Retrofit
 - **Reactive and async** (2): Kotlin Coroutines, RxJava
-- **Payments** (1): Google Play Billing
+- **Analytics** (1): Play Install Referrer
+- **Architecture** (1): Metro
+- **Payments** (1): Google Play Billing 8.3.0
+- **Serialization** (1): kotlinx.serialization
 
 <details>
 <summary>Capabilities (13)</summary>
@@ -48,6 +51,7 @@ Approximate location, Biometric auth, Camera, Fingerprint auth, Foreground servi
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
+| 5.307.0 | 2026-12-14 | 2026-12-07 | 21 | +3 / −0 | No | No | [5.307.0.json](5.307.0.json) |
 | 5.301.1 | 2026-11-10 | 2026-11-02 | 18 | +0 / −0 | No | No | [5.301.1.json](5.301.1.json) |
 | 5.299.0 | 2026-10-23 | 2026-10-19 | 18 | +1 / −4 | No | No | [5.299.0.json](5.299.0.json) |
 | 5.283.1 | 2026-06-19 |  | 21 | +2 / −0 | No | No | [5.283.1.json](5.283.1.json) |
@@ -55,6 +59,7 @@ Approximate location, Biometric auth, Camera, Fingerprint auth, Foreground servi
 
 ### SDK changes between versions
 
+- 5.301.1 → 5.307.0: added kotlinx.serialization, Metro, Play Install Referrer
 - 5.283.1 → 5.299.0: added Credential Manager; removed Coil, Google Location, kotlinx.serialization, Play Install Referrer
 - 5.282.0 → 5.283.1: added kotlinx.serialization, Play Install Referrer
 

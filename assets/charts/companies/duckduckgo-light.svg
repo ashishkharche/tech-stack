@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 210" width="680" height="210" role="img" aria-label="DuckDuckGo SDKs by category" font-family="Geist, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 276" width="680" height="276" role="img" aria-label="DuckDuckGo SDKs by category" font-family="Geist, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
 <title>DuckDuckGo SDKs by category</title>
-<rect x="0.5" y="0.5" width="679" height="209" rx="12" fill="#FAF8F3" stroke="#D9E1DD"/>
+<rect x="0.5" y="0.5" width="679" height="275" rx="12" fill="#FAF8F3" stroke="#D9E1DD"/>
 <g transform="translate(20 20)">
 <text x="122.29999999999995" y="20" font-size="13" text-anchor="end" fill="#090A0B">UI and rendering</text>
 <rect x="134.3" y="10" width="435.7" height="14" rx="3" fill="#090A0B"/>
@@ -20,8 +20,17 @@
 <text x="122.29999999999995" y="130" font-size="13" text-anchor="end" fill="#090A0B">Reactive and async</text>
 <rect x="134.3" y="120" width="217.9" height="14" rx="3" fill="#090A0B"/>
 <text x="360.1" y="130" font-size="13" fill="#4D5755">2</text>
-<text x="122.29999999999995" y="152" font-size="13" text-anchor="end" fill="#090A0B">Payments</text>
+<text x="122.29999999999995" y="152" font-size="13" text-anchor="end" fill="#090A0B">Analytics</text>
 <rect x="134.3" y="142" width="108.9" height="14" rx="3" fill="#090A0B"/>
 <text x="251.2" y="152" font-size="13" fill="#4D5755">1</text>
+<text x="122.29999999999995" y="174" font-size="13" text-anchor="end" fill="#090A0B">Architecture</text>
+<rect x="134.3" y="164" width="108.9" height="14" rx="3" fill="#090A0B"/>
+<text x="251.2" y="174" font-size="13" fill="#4D5755">1</text>
+<text x="122.29999999999995" y="196" font-size="13" text-anchor="end" fill="#090A0B">Payments</text>
+<rect x="134.3" y="186" width="108.9" height="14" rx="3" fill="#090A0B"/>
+<text x="251.2" y="196" font-size="13" fill="#4D5755">1</text>
+<text x="122.29999999999995" y="218" font-size="13" text-anchor="end" fill="#090A0B">Serialization</text>
+<rect x="134.3" y="208" width="108.9" height="14" rx="3" fill="#090A0B"/>
+<text x="251.2" y="218" font-size="13" fill="#4D5755">1</text>
 </g>
 </svg>

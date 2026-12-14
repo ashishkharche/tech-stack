@@ -23,10 +23,10 @@
 <text x="158.17999999999995" y="152" font-size="13" text-anchor="end" fill="#090A0B">Networking</text>
 <rect x="170.2" y="142" width="32.2" height="14" rx="3" fill="#090A0B"/>
 <text x="210.4" y="152" font-size="13" fill="#4D5755">5</text>
-<text x="158.17999999999995" y="174" font-size="13" text-anchor="end" fill="#090A0B">Messaging and push</text>
-<rect x="170.2" y="164" width="19.3" height="14" rx="3" fill="#090A0B"/>
-<text x="197.5" y="174" font-size="13" fill="#4D5755">3</text>
-<text x="158.17999999999995" y="196" font-size="13" text-anchor="end" fill="#090A0B">Serialization</text>
+<text x="158.17999999999995" y="174" font-size="13" text-anchor="end" fill="#090A0B">Serialization</text>
+<rect x="170.2" y="164" width="25.8" height="14" rx="3" fill="#090A0B"/>
+<text x="204.0" y="174" font-size="13" fill="#4D5755">4</text>
+<text x="158.17999999999995" y="196" font-size="13" text-anchor="end" fill="#090A0B">Messaging and push</text>
 <rect x="170.2" y="186" width="19.3" height="14" rx="3" fill="#090A0B"/>
 <text x="197.5" y="196" font-size="13" fill="#4D5755">3</text>
 <text x="158.17999999999995" y="218" font-size="13" text-anchor="end" fill="#090A0B">Anti-fraud and integrity</text>

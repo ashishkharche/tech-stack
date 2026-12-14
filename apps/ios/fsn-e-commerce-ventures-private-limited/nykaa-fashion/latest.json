@@ -15,13 +15,13 @@
       "unknown": false
     }
   },
-  "version": "4.2.2",
+  "version": "4.2.3",
   "public_store_build": true,
   "dates": {
-    "captured_at": "2026-12-02T16:25:32Z",
+    "captured_at": "2026-12-14T08:18:05Z",
     "store_first_seen_at": null,
     "store_updated_at": null,
-    "exported_at": "2026-12-04T21:11:22Z"
+    "exported_at": "2026-12-14T08:51:24Z"
   },
   "source": {
     "kind": "static_binary_analysis",
@@ -36,7 +36,7 @@
     "stale": false
   },
   "stack": {
-    "sdk_count": 51,
+    "sdk_count": 52,
     "languages": [
       "C/C++",
       "Objective-C",
@@ -152,6 +152,12 @@
       {
         "name": "CSSwiftProtobuf",
         "version": null,
+        "category": "serialization",
+        "confidence": "observed"
+      },
+      {
+        "name": "SwiftProtobuf",
+        "version": "1.33.3",
         "category": "serialization",
         "confidence": "observed"
       },

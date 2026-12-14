@@ -13,9 +13,9 @@
 | Company | [FSN E-COMMERCE VENTURES PRIVATE LIMITED](../../../../companies/fsn-e-commerce-ventures-private-limited.md) |
 | Store id | `1439872423` |
 | Bundle / package id | `com.nds.ios` |
-| Latest version | 4.2.2 (analysed 2026-12-02) |
-| Versions tracked | 1 |
-| SDKs in latest version | 51 |
+| Latest version | 4.2.3 (analysed 2026-12-14) |
+| Versions tracked | 2 |
+| SDKs in latest version | 52 |
 | Languages | C/C++, Objective-C, Swift |
 | UI | Lottie (animations), SwiftUI, UIKit |
 | Build | Swift Package Manager (SwiftPM) |
@@ -35,9 +35,9 @@
 - **Payments** (3): CardPayments-Fashion, payments, Payments-Fashion
 - **UI and rendering** (3): Lottie, SDWebImage, SDWebImageSwiftUI
 - **Networking** (2): Alamofire, PayUNetworkReachability 2.1.1
+- **Serialization** (2): CSSwiftProtobuf, SwiftProtobuf 1.33.3
 - **Logging and diagnostics** (1): RoutableLogger
 - **Messaging and push** (1): CleverTap 1.0
-- **Serialization** (1): CSSwiftProtobuf
 
 <details>
 <summary>Frameworks (24)</summary>
@@ -57,7 +57,12 @@ App Groups, Apple Pay, Associated Domains (Universal Links), Background App Refr
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
+| 4.2.3 | 2026-12-14 |  | 52 | +1 / −0 | Yes | Yes | [4.2.3.json](4.2.3.json) |
 | 4.2.2 | 2026-12-02 |  | 51 |  | Yes | Yes | [4.2.2.json](4.2.2.json) |
+
+### SDK changes between versions
+
+- 4.2.2 → 4.2.3: added SwiftProtobuf
 
 ---
 

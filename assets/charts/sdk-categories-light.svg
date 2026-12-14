@@ -16,8 +16,8 @@
 <text x="736.0" y="76" font-size="13" fill="#4D5755">405</text>
 <text x="158.17999999999995" y="104" font-size="13" text-anchor="end" fill="#090A0B">Analytics</text>
 <rect x="170.2" y="90" width="309.9" height="18" rx="3" fill="#0088FF"/>
-<rect x="482.1" y="90" width="218.4" height="18" rx="3" fill="#1EA45A"/>
-<text x="708.4" y="104" font-size="13" fill="#4D5755">385</text>
+<rect x="482.1" y="90" width="219.7" height="18" rx="3" fill="#1EA45A"/>
+<text x="709.8" y="104" font-size="13" fill="#4D5755">386</text>
 <text x="158.17999999999995" y="132" font-size="13" text-anchor="end" fill="#090A0B">Sign-in and auth</text>
 <rect x="170.2" y="118" width="231.4" height="18" rx="3" fill="#0088FF"/>
 <rect x="403.6" y="118" width="252.8" height="18" rx="3" fill="#1EA45A"/>
@@ -64,8 +64,8 @@
 <text x="383.4" y="412" font-size="13" fill="#4D5755">149</text>
 <text x="158.17999999999995" y="440" font-size="13" text-anchor="end" fill="#090A0B">Serialization</text>
 <rect x="170.2" y="426" width="112.9" height="18" rx="3" fill="#0088FF"/>
-<rect x="285.1" y="426" width="75.1" height="18" rx="3" fill="#1EA45A"/>
-<text x="368.2" y="440" font-size="13" fill="#4D5755">138</text>
+<rect x="285.1" y="426" width="76.5" height="18" rx="3" fill="#1EA45A"/>
+<text x="369.6" y="440" font-size="13" fill="#4D5755">139</text>
 <text x="158.17999999999995" y="468" font-size="13" text-anchor="end" fill="#090A0B">Feature flags</text>
 <rect x="170.2" y="454" width="19.3" height="18" rx="3" fill="#0088FF"/>
 <rect x="191.5" y="454" width="124.7" height="18" rx="3" fill="#1EA45A"/>
@@ -96,8 +96,8 @@
 <text x="280.1" y="636" font-size="13" fill="#4D5755">74</text>
 <text x="158.17999999999995" y="664" font-size="13" text-anchor="end" fill="#090A0B">Architecture</text>
 <rect x="170.2" y="650" width="53.7" height="18" rx="3" fill="#0088FF"/>
-<rect x="225.9" y="650" width="43.4" height="18" rx="3" fill="#1EA45A"/>
-<text x="277.3" y="664" font-size="13" fill="#4D5755">72</text>
+<rect x="225.9" y="650" width="44.8" height="18" rx="3" fill="#1EA45A"/>
+<text x="278.7" y="664" font-size="13" fill="#4D5755">73</text>
 <text x="158.17999999999995" y="692" font-size="13" text-anchor="end" fill="#090A0B">GraphQL</text>
 <rect x="170.2" y="678" width="28.9" height="18" rx="3" fill="#0088FF"/>
 <rect x="201.1" y="678" width="47.6" height="18" rx="3" fill="#1EA45A"/>
