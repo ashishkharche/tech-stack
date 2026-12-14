@@ -13,12 +13,12 @@
 | Company | [Domino's Pizza LLC](../../../../companies/domino-s-pizza-llc.md) |
 | Store id | `com.dominospizza` |
 | Bundle / package id | `com.dominospizza` |
-| Latest version | 13.12.0 (analysed 2026-11-10) |
-| Versions tracked | 2 |
-| SDKs in latest version | 23 |
+| Latest version | 13.13.0 (analysed 2026-12-14) |
+| Versions tracked | 3 |
+| SDKs in latest version | 25 |
 | Languages | C/C++ (native), Java, Kotlin |
 | UI | Glide, Jetpack Compose, Material Components |
-| Build | Gradle (inferred) |
+| Build | Android Gradle Plugin 9.4.0, Gradle (inferred) |
 | Minimum OS | API 28, targets API 36 |
 | Devices / ABIs | Android |
 | Capabilities | 5 |
@@ -29,18 +29,19 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/charts/apps/android/domino-s-pizza-llc/domino-s-pizza-usa-dark.svg"><img alt="SDKs by category" src="../../../../assets/charts/apps/android/domino-s-pizza-llc/domino-s-pizza-usa-light.svg"></picture>
 
-- **Analytics** (3): Branch, Firebase Analytics, Google App Measurement
-- **Firebase** (3): Firebase, Google DataTransport, Google Play services
+- **Analytics** (4): Branch, Firebase Analytics 23.2.0, Google App Measurement, Google Play In-App Review 2.0.2
+- **Firebase** (3): Firebase, Google DataTransport 3.3.0, Google Play services
 - **UI and rendering** (3): Glide, Jetpack Compose, Material Components
-- **Crash and performance** (2): Firebase Crashlytics, Firebase Performance
+- **Crash and performance** (2): Firebase Crashlytics 20.1.1, Firebase Performance
 - **Feature flags** (2): Firebase Remote Config, LaunchDarkly
-- **Maps and location** (2): Google Location, Google Maps
+- **Maps and location** (2): Google Location 21.3.0, Google Maps 19.2.0
 - **Networking** (2): Cronet, OkHttp
 - **Storage** (2): DataStore, Room
 - **Sign-in and auth** (1): Google Sign-In / Auth
 - **Media** (1): Media3 (ExoPlayer)
 - **Messaging and push** (1): Firebase Messaging
 - **Payments** (1): Braintree
+- **Serialization** (1): kotlinx.serialization
 
 <details>
 <summary>Capabilities (5)</summary>
@@ -53,11 +54,13 @@ Advertising ID, Approximate location, Foreground service, Notifications, Precise
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
+| 13.13.0 | 2026-12-14 |  | 25 | +2 / −0 | No | No | [13.13.0.json](13.13.0.json) |
 | 13.12.0 | 2026-11-10 |  | 23 | +1 / −16 | No | No | [13.12.0.json](13.12.0.json) |
 | 13.6.0 | 2026-06-19 |  | 38 |  | No | No | [13.6.0.json](13.6.0.json) |
 
 ### SDK changes between versions
 
+- 13.12.0 → 13.13.0: added Google Play In-App Review, kotlinx.serialization
 - 13.6.0 → 13.12.0: added Cronet; removed AndroidSVG, Apollo GraphQL, Chucker, Coil, Facebook SDK, Google Mobile Ads (AdMob), Koin, Kotlin Coroutines, kotlinx.serialization, Markwon, Okio, Play Install Referrer, Play Integrity, reCAPTCHA, Retrofit, Volley
 
 ---

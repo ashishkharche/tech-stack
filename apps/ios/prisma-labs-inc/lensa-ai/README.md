@@ -13,9 +13,9 @@
 | Company | [Prisma labs, inc.](../../../../companies/prisma-labs-inc.md) |
 | Store id | `1436732536` |
 | Bundle / package id | `com.prisma-ai.lensa-app` |
-| Latest version | 9.1.0 (analysed 2026-11-27) |
-| Versions tracked | 3 |
-| SDKs in latest version | 73 |
+| Latest version | 9.1.1 (analysed 2026-12-14) |
+| Versions tracked | 4 |
+| SDKs in latest version | 75 |
 | Languages | C/C++, Metal (shaders), Objective-C, Swift |
 | UI | Lottie (animations), SwiftUI, UIKit |
 | Build | Swift Package Manager (SwiftPM) |
@@ -31,8 +31,8 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/charts/apps/ios/prisma-labs-inc/lensa-ai-dark.svg"><img alt="SDKs by category" src="../../../../assets/charts/apps/ios/prisma-labs-inc/lensa-ai-light.svg"></picture>
 
 - **Other** (46): AIBokeh, Authorization, AutoAdjuster, BackgroundHarmonisation, Beautifier, BodySkinRetouch, Bokeh, Brains, ColorGrader, CustomPicker, DepthMate, DeviceKit, EduardAI, FaceGeometryCalculator 1.0, FaceMesh, FiltersStore, FXEffects, Gallery, GenAI, Inpainter, LookUpTable, MaskAdjustment, MetalCore, MusicLibrary, Palette, Paywalls, PhotoEditingPackage, PhotoEditingSceneCore, PhotoEditingSceneMetal, PhotoPreprocessing, PhotoProcessing, RealEngine, Reshape, ScreenshotGuard, SelectiveColor, SettingsModule, TextureStatistics, Tokens, UserSurvey, VideoEditorNew, VideoEngine, VideoRetouch, VideoTimeline, Vignette, Vortex, Warper
-- **Firebase** (8): FBLPromises, Firebase, FirebaseCore, FirebaseCoreInternal, FirebaseInstallations, FirebaseRemoteConfig, GoogleDataTransport, nanopb
-- **Analytics** (6): Adjust, Amplitude, FacebookAEM, FacebookCore, FBAEMKit 1.0, FBSDKCoreKit 1.0
+- **Firebase** (9): FBLPromises, Firebase, FirebaseCore, FirebaseCoreInternal, FirebaseInstallations, FirebaseRemoteConfig, GoogleDataTransport, GoogleUtilities, nanopb
+- **Analytics** (7): Adjust, Amplitude, AppsFlyerLib, FacebookAEM, FacebookCore, FBAEMKit 1.0, FBSDKCoreKit 1.0
 - **Sign-in and auth** (4): AppAuth, GoogleSignIn, GTMAppAuth, GTMSessionFetcher
 - **UI and rendering** (2): Lottie, SnapKit
 - **Social** (2): FacebookShare, FBSDKShareKit 1.0
@@ -59,12 +59,14 @@ App Groups, Associated Domains (Universal Links), Keychain Sharing, Push Notific
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
+| 9.1.1 | 2026-12-14 | 2026-12-08 | 75 | +2 / −0 | Yes | Yes | [9.1.1.json](9.1.1.json) |
 | 9.1.0 | 2026-11-27 | 2026-11-24 | 73 | +0 / −0 | Yes | Yes | [9.1.0.json](9.1.0.json) |
 | 9.0.0 | 2026-11-15 | 2026-11-12 | 73 | +8 / −3 | Yes | Yes | [9.0.0.json](9.0.0.json) |
 | 8.13.0 | 2026-10-24 | 2026-09-29 | 68 |  | Yes | Yes | [8.13.0.json](8.13.0.json) |
 
 ### SDK changes between versions
 
+- 9.1.0 → 9.1.1: added AppsFlyerLib, GoogleUtilities
 - 8.13.0 → 9.0.0: added FacebookAEM, FacebookCore, FacebookShare, FBAEMKit, FBSDKCoreKit, FBSDKShareKit, PhotoEditingSceneCore, PhotoEditingSceneMetal; removed Facebook SDK, PhotoEditingScene, Promises
 
 ---

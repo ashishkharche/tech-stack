@@ -15,13 +15,13 @@
       "unknown": false
     }
   },
-  "version": "9.1.0",
+  "version": "9.1.1",
   "public_store_build": true,
   "dates": {
-    "captured_at": "2026-11-27T04:20:40Z",
-    "store_first_seen_at": "2026-11-24T12:00:06Z",
-    "store_updated_at": "2026-11-24T08:04:18Z",
-    "exported_at": "2026-11-27T04:57:50Z"
+    "captured_at": "2026-12-14T04:18:49Z",
+    "store_first_seen_at": "2026-12-08T12:00:07Z",
+    "store_updated_at": "2026-12-08T10:31:58Z",
+    "exported_at": "2026-12-14T04:53:05Z"
   },
   "source": {
     "kind": "static_binary_analysis",
@@ -36,7 +36,7 @@
     "stale": false
   },
   "stack": {
-    "sdk_count": 73,
+    "sdk_count": 75,
     "languages": [
       "C/C++",
       "Metal (shaders)",
@@ -92,6 +92,12 @@
       },
       {
         "name": "Amplitude",
+        "version": null,
+        "category": "analytics",
+        "confidence": "observed"
+      },
+      {
+        "name": "AppsFlyerLib",
         "version": null,
         "category": "analytics",
         "confidence": "observed"
@@ -212,6 +218,12 @@
       },
       {
         "name": "GoogleDataTransport",
+        "version": null,
+        "category": "firebase",
+        "confidence": "observed"
+      },
+      {
+        "name": "GoogleUtilities",
         "version": null,
         "category": "firebase",
         "confidence": "observed"

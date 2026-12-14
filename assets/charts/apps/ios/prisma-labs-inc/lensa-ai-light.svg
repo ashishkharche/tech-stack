@@ -6,11 +6,11 @@
 <rect x="162.6" y="10" width="407.4" height="14" rx="3" fill="#0088FF"/>
 <text x="578.0" y="20" font-size="13" fill="#4D5755">46</text>
 <text x="150.63999999999996" y="42" font-size="13" text-anchor="end" fill="#090A0B">Firebase</text>
-<rect x="162.6" y="32" width="70.8" height="14" rx="3" fill="#0088FF"/>
-<text x="241.5" y="42" font-size="13" fill="#4D5755">8</text>
+<rect x="162.6" y="32" width="79.7" height="14" rx="3" fill="#0088FF"/>
+<text x="250.3" y="42" font-size="13" fill="#4D5755">9</text>
 <text x="150.63999999999996" y="64" font-size="13" text-anchor="end" fill="#090A0B">Analytics</text>
-<rect x="162.6" y="54" width="53.1" height="14" rx="3" fill="#0088FF"/>
-<text x="223.8" y="64" font-size="13" fill="#4D5755">6</text>
+<rect x="162.6" y="54" width="62.0" height="14" rx="3" fill="#0088FF"/>
+<text x="232.6" y="64" font-size="13" fill="#4D5755">7</text>
 <text x="150.63999999999996" y="86" font-size="13" text-anchor="end" fill="#090A0B">Sign-in and auth</text>
 <rect x="162.6" y="76" width="35.4" height="14" rx="3" fill="#0088FF"/>
 <text x="206.1" y="86" font-size="13" fill="#4D5755">4</text>

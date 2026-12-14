@@ -15,13 +15,13 @@
       "unknown": false
     }
   },
-  "version": "13.12.0",
+  "version": "13.13.0",
   "public_store_build": true,
   "dates": {
-    "captured_at": "2026-11-10T08:39:24Z",
+    "captured_at": "2026-12-14T04:32:11Z",
     "store_first_seen_at": null,
     "store_updated_at": null,
-    "exported_at": "2026-11-12T00:31:40Z"
+    "exported_at": "2026-12-14T04:53:05Z"
   },
   "source": {
     "kind": "static_binary_analysis",
@@ -36,7 +36,7 @@
     "stale": false
   },
   "stack": {
-    "sdk_count": 23,
+    "sdk_count": 25,
     "languages": [
       "C/C++ (native)",
       "Java",
@@ -49,6 +49,7 @@
       "Material Components"
     ],
     "build_system": [
+      "Android Gradle Plugin 9.4.0",
       "Gradle (inferred)"
     ],
     "sdks": [
@@ -60,7 +61,7 @@
       },
       {
         "name": "Firebase Analytics",
-        "version": null,
+        "version": "23.2.0",
         "category": "analytics",
         "confidence": "observed"
       },
@@ -71,8 +72,14 @@
         "confidence": "observed"
       },
       {
+        "name": "Google Play In-App Review",
+        "version": "2.0.2",
+        "category": "analytics",
+        "confidence": "inferred"
+      },
+      {
         "name": "Firebase Crashlytics",
-        "version": null,
+        "version": "20.1.1",
         "category": "crash_perf",
         "confidence": "observed"
       },
@@ -114,13 +121,13 @@
       },
       {
         "name": "Google Location",
-        "version": null,
+        "version": "21.3.0",
         "category": "maps",
         "confidence": "observed"
       },
       {
         "name": "Google Maps",
-        "version": null,
+        "version": "19.2.0",
         "category": "maps",
         "confidence": "observed"
       },
@@ -143,6 +150,12 @@
         "confidence": "observed"
       },
       {
+        "name": "kotlinx.serialization",
+        "version": null,
+        "category": "serialization",
+        "confidence": "observed"
+      },
+      {
         "name": "Firebase",
         "version": null,
         "category": "firebase",
@@ -150,7 +163,7 @@
       },
       {
         "name": "Google DataTransport",
-        "version": null,
+        "version": "3.3.0",
         "category": "firebase",
         "confidence": "observed"
       },

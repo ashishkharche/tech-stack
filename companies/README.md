@@ -122,7 +122,7 @@
 | <img src="../assets/icons/ios/6477598076.png" width="20" height="20" alt="MiDNI icon"> | [Dirección General de la Policía](direccion-general-de-la-policia.md) | 1 | 1 | 0 | 1 | 15 |
 | <img src="../assets/icons/ios/1148204349.png" width="20" height="20" alt="Liverpool icon"> | [Distribuidora Liverpool S.A. De C.V.](distribuidora-liverpool-s-a-de-c-v.md) | 1 | 1 | 0 | 3 | 93 |
 | <img src="../assets/icons/ios/925339063.png" width="20" height="20" alt="Doctolib icon"> | [Doctolib](doctolib.md) | 1 | 1 | 0 | 1 | 38 |
-| <img src="../assets/icons/android/com.dominospizza.png" width="20" height="20" alt="Domino's Pizza USA icon"> | [Domino's Pizza LLC](domino-s-pizza-llc.md) | 1 | 0 | 1 | 2 | 23 |
+| <img src="../assets/icons/android/com.dominospizza.png" width="20" height="20" alt="Domino's Pizza USA icon"> | [Domino's Pizza LLC](domino-s-pizza-llc.md) | 1 | 0 | 1 | 3 | 25 |
 | <img src="../assets/icons/ios/719972451.png" width="20" height="20" alt="DoorDash icon"> | [DoorDash, Inc.](doordash-inc.md) | 1 | 1 | 0 | 1 | 98 |
 | <img src="../assets/icons/ios/1533612248.png" width="20" height="20" alt="ThaID icon"> | [dopa-bora](dopa-bora.md) | 1 | 1 | 0 | 1 | 49 |
 | <img src="../assets/icons/android/com.meetrixonline.drawnames.png" width="20" height="20" alt="drawnames icon"> | [drawnames](drawnames.md) | 1 | 0 | 1 | 2 | 15 |
@@ -260,7 +260,7 @@
 | <img src="../assets/icons/ios/6468981790.png" width="20" height="20" alt="Bring Tracking icon"> | [Posten](posten.md) | 1 | 1 | 0 | 1 | 24 |
 | <img src="../assets/icons/android/com.bring.sporing.controller.png" width="20" height="20" alt="Bring icon"> | [Posten & Bring](posten-bring.md) | 1 | 0 | 1 | 1 | 25 |
 | <img src="../assets/icons/ios/396871673.png" width="20" height="20" alt="PostNord icon"> | [PostNord Group AB](postnord-group-ab.md) | 1 | 1 | 0 | 1 | 38 |
-| <img src="../assets/icons/ios/1436732536.png" width="20" height="20" alt="Lensa AI icon"> | [Prisma labs, inc.](prisma-labs-inc.md) | 1 | 1 | 0 | 3 | 73 |
+| <img src="../assets/icons/ios/1436732536.png" width="20" height="20" alt="Lensa AI icon"> | [Prisma labs, inc.](prisma-labs-inc.md) | 1 | 1 | 0 | 4 | 75 |
 | <img src="../assets/icons/ios/1048858798.png" width="20" height="20" alt="Vidio icon"> | [PT Kreatif Media Karya](pt-kreatif-media-karya.md) | 1 | 1 | 0 | 1 | 64 |
 | <img src="../assets/icons/ios/1362497752.png" width="20" height="20" alt="TIX ID icon"> | [PT. NES](pt-nes.md) | 1 | 1 | 0 | 1 | 78 |
 | <img src="../assets/icons/ios/6752485055.png" width="20" height="20" alt="DARB icon"> | [Q Mobility](q-mobility.md) | 1 | 1 | 0 | 1 | 43 |
