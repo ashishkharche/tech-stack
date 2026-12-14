@@ -13,10 +13,10 @@
 | Company | [Inter IKEA Systems B.V.](../../../../companies/inter-ikea-systems-b-v.md) |
 | Store id | `1452164827` |
 | Bundle / package id | `com.ingka.ikea.app` |
-| Latest version | 5.15.0 (analysed 2026-12-06) |
-| Versions tracked | 1 |
+| Latest version | 5.16.0 (analysed 2026-12-14) |
+| Versions tracked | 2 |
 | SDKs in latest version | 57 |
-| Languages | C/C++, Metal (shaders), Objective-C, Swift |
+| Languages | C/C++, Kotlin Multiplatform, Metal (shaders), Objective-C, Swift |
 | UI | SwiftUI, UIKit |
 | Build | Swift Package Manager (SwiftPM) |
 | Minimum OS | iOS 16.0 (built with Xcode 27.2, SDK iphoneos27.2) |
@@ -30,13 +30,13 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/charts/apps/ios/inter-ikea-systems-b-v/ikea-dark.svg"><img alt="SDKs by category" src="../../../../assets/charts/apps/ios/inter-ikea-systems-b-v/ikea-light.svg"></picture>
 
-- **Other** (36): Afterpay 5.5.0, AIHomeFurnishing, Approov 3.5.3, BambuserCommerceSDK 1.0, Browse, DataPrivacy, decorate-engine 0.8.0, Discover, EngageComponents, FamilyBenefits, FoodMobile, HomeProjects, Inbox, IndoorAtlas 3.7.1, Inspire, MapLibre 6.27.0, MCom, MembershipSpace, NotoIKEALatin, opencv2 4.10.0, OPPWAMobile 8.1.4, Optimizely, RemoteInbox, ShopAndGo, SkapaIcons, SkapaUI, SkapaUIFoundation, StoreMode, StorePage, SugarcubeCapture, SugarcubeDataModels, SugarcubeLibrary, SugarcubePlace, v2, VantarUI, Wayfinding
+- **Other** (35): Afterpay 5.5.0, AIHomeFurnishing, Approov 3.5.3, BambuserCommerceSDK 1.0, Browse, DataPrivacy, decorate-engine 0.8.0, Discover, EngageComponents, FamilyBenefits, FoodMobile, HomeProjects, Inbox, IndoorAtlas 3.7.1, Inspire, MCom, MembershipSpace, NotoIKEALatin, opencv2 4.10.0, OPPWAMobile 8.1.4, Optimizely, RemoteInbox, ShopAndGo, SkapaIcons, SkapaUI, SkapaUIFoundation, StoreMode, StorePage, SugarcubeCapture, SugarcubeDataModels, SugarcubeLibrary, SugarcubePlace, v2, VantarUI, Wayfinding
 - **Firebase** (9): FBLPromises, Firebase, FirebaseCore, FirebaseCoreInternal, FirebaseInstallations, GoogleDataTransport, GoogleUtilities, nanopb, Promises
 - **Analytics** (3): FirebaseAnalytics 12.10.0, GoogleAppMeasurement 12.10.0, GoogleAppMeasurementIdentitySupport 12.10.0
 - **Sign-in and auth** (2): Auth0, HomeAccessories
+- **Maps and location** (2): Mapbox, MapLibre 6.27.0
 - **Ads** (1): GoogleAdsOnDeviceConversion 3.3.0
 - **Crash and performance** (1): FirebaseCrashlytics
-- **Maps and location** (1): Mapbox
 - **Messaging and push** (1): FirebaseMessaging
 - **Privacy and consent** (1): NotificationConsent
 - **UI and rendering** (1): Kingfisher
@@ -60,6 +60,7 @@ Apple Pay, Associated Domains (Universal Links), Background Audio, Background Pr
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
+| 5.16.0 | 2026-12-14 |  | 57 | +0 / −0 | Yes | Yes | [5.16.0.json](5.16.0.json) |
 | 5.15.0 | 2026-12-06 |  | 57 |  | Yes | Yes | [5.15.0.json](5.15.0.json) |
 
 ---

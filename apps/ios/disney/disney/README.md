@@ -13,8 +13,8 @@
 | Company | [Disney](../../../../companies/disney.md) |
 | Store id | `1446075923` |
 | Bundle / package id | `com.disney.disneyplus` |
-| Latest version | 5.23.0 (analysed 2026-12-06) |
-| Versions tracked | 5 |
+| Latest version | 5.23.5 (analysed 2026-12-14) |
+| Versions tracked | 6 |
 | SDKs in latest version | 56 |
 | Languages | C/C++, Objective-C, Swift |
 | UI | Lottie (animations), SwiftUI, UIKit |
@@ -30,13 +30,13 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/charts/apps/ios/disney/disney-dark.svg"><img alt="SDKs by category" src="../../../../assets/charts/apps/ios/disney/disney-light.svg"></picture>
 
-- **Other** (34): AsyncPublisher 1.0, Cast 1.0, ClientSDK, ContentCollectionsFeature 1.0, ContentDetailsFeature 1.0, ConvivaAVFoundation 4.4.1, CoreGraph 1.0, CrashReporter, DMX, DominguezCore, DominguezCoreExtensionSafe 1.0, DominguezFoundation 1.0, DominguezKit 1.0, DominguezServices 1.0, DominguezUI, DominguezWidgetKit 1.0, DSSKitBase 1.0, EdgeSDK 1.0, Environment, EventsSDK, ExploreFeature 1.0, FactoryKit, GCIX 1.0, IdentitySDK, Nest 1.0, OnboardingFeature 1.0, OrchestrationSDK 1.0, ProfileFeature 1.0, RipleyCore, RipleyUI, SettingsFeature 1.0, UMPSDK 1.0, VideoPlayerFeature 1.0, VX 1.0
+- **Other** (33): AsyncPublisher 1.0, Cast 1.0, ClientSDK, ContentCollectionsFeature 1.0, ContentDetailsFeature 1.0, ConvivaAVFoundation 4.4.1, CoreGraph 1.0, CrashReporter, DMX, DominguezCore, DominguezCoreExtensionSafe 1.0, DominguezFoundation 1.0, DominguezKit 1.0, DominguezServices 1.0, DominguezUI, DominguezWidgetKit 1.0, DSSKitBase 1.0, EdgeSDK 1.0, EventsSDK, ExploreFeature 1.0, FactoryKit, GCIX 1.0, IdentitySDK, Nest 1.0, OnboardingFeature 1.0, OrchestrationSDK 1.0, ProfileFeature 1.0, RipleyCore, RipleyUI, SettingsFeature 1.0, UMPSDK 1.0, VideoPlayerFeature 1.0, VX 1.0
 - **Crash and performance** (6): Datadog 1.0, DatadogCore, DatadogCrashReporting, DatadogRUM, KSCrash, PLCrashReporter
 - **Analytics** (3): BrazeKit 11.4.0, ConvivaSDK 4.4.1, NielsenAppApi 10.1.0
 - **Apple frameworks** (3): DequeModule 1.0, InternalCollectionsUtilities 1.0, OrderedCollections 1.0
 - **Reactive and async** (3): RxCocoa 1.0, RxRelay 1.0, RxSwift 1.0
+- **UI and rendering** (3): Lottie 1.0, MaterialDialogs, RiveRuntime 6.28.0
 - **Anti-fraud and integrity** (2): RecaptchaEnterprise 1.0, RecaptchaInterop 1.0
-- **UI and rendering** (2): Lottie 1.0, RiveRuntime 6.28.0
 - **Media** (1): GoogleCast 4.8.3
 - **Messaging and push** (1): BrazeUI 11.4.0
 - **Privacy and consent** (1): OTPublishersHeadlessSDK 202604.2.0
@@ -59,6 +59,7 @@ App Groups, Associated Domains (Universal Links), Background App Refresh, Backgr
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
+| 5.23.5 | 2026-12-14 |  | 56 | +1 / −1 | Yes | Yes | [5.23.5.json](5.23.5.json) |
 | 5.23.0 | 2026-12-06 |  | 56 | +0 / −0 | Yes | Yes | [5.23.0.json](5.23.0.json) |
 | 5.22.1 | 2026-11-20 |  | 56 | +1 / −0 | Yes | Yes | [5.22.1.json](5.22.1.json) |
 | 5.21.0 | 2026-11-15 |  | 55 | +2 / −0 | Yes | Yes | [5.21.0.json](5.21.0.json) |
@@ -67,6 +68,7 @@ App Groups, Associated Domains (Universal Links), Background App Refresh, Backgr
 
 ### SDK changes between versions
 
+- 5.23.0 → 5.23.5: added MaterialDialogs; removed Environment
 - 5.21.0 → 5.22.1: added EventsSDK
 - 5.20.5 → 5.21.0: added ConvivaAVFoundation, ConvivaSDK
 - 5.10.0 → 5.20.5: added AsyncPublisher, DominguezKit, DominguezWidgetKit, GCIX, OrchestrationSDK; removed Chromecast, DSSKitADK

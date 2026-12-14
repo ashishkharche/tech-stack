@@ -15,13 +15,13 @@
       "unknown": false
     }
   },
-  "version": "5.23.0",
+  "version": "5.23.5",
   "public_store_build": true,
   "dates": {
-    "captured_at": "2026-12-06T04:23:10Z",
+    "captured_at": "2026-12-14T16:19:48Z",
     "store_first_seen_at": null,
     "store_updated_at": null,
-    "exported_at": "2026-12-06T04:55:28Z"
+    "exported_at": "2026-12-14T20:54:29Z"
   },
   "source": {
     "kind": "static_binary_analysis",
@@ -177,6 +177,12 @@
         "confidence": "observed"
       },
       {
+        "name": "MaterialDialogs",
+        "version": null,
+        "category": "rendering",
+        "confidence": "observed"
+      },
+      {
         "name": "RiveRuntime",
         "version": "6.28.0",
         "category": "rendering",
@@ -317,12 +323,6 @@
       {
         "name": "EdgeSDK",
         "version": "1.0",
-        "category": "other",
-        "confidence": "observed"
-      },
-      {
-        "name": "Environment",
-        "version": null,
         "category": "other",
         "confidence": "observed"
       },

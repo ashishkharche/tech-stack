@@ -15,13 +15,13 @@
       "unknown": false
     }
   },
-  "version": "5.15.0",
+  "version": "5.16.0",
   "public_store_build": true,
   "dates": {
-    "captured_at": "2026-12-06T20:26:28Z",
+    "captured_at": "2026-12-14T20:19:19Z",
     "store_first_seen_at": null,
     "store_updated_at": null,
-    "exported_at": "2026-12-06T20:59:43Z"
+    "exported_at": "2026-12-14T20:54:29Z"
   },
   "source": {
     "kind": "static_binary_analysis",
@@ -39,6 +39,7 @@
     "sdk_count": 57,
     "languages": [
       "C/C++",
+      "Kotlin Multiplatform",
       "Metal (shaders)",
       "Objective-C",
       "Swift"
@@ -152,6 +153,12 @@
         "version": null,
         "category": "maps",
         "confidence": "inferred"
+      },
+      {
+        "name": "MapLibre",
+        "version": "6.27.0",
+        "category": "maps",
+        "confidence": "observed"
       },
       {
         "name": "Room",
@@ -306,12 +313,6 @@
       {
         "name": "Inspire",
         "version": null,
-        "category": "other",
-        "confidence": "observed"
-      },
-      {
-        "name": "MapLibre",
-        "version": "6.27.0",
         "category": "other",
         "confidence": "observed"
       },
