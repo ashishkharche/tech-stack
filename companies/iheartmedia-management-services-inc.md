@@ -4,17 +4,17 @@
 
 The company name is the developer name on the store listing.
 
-**1** apps (1 iOS, 0 Android) · **1** versions · **88** distinct SDKs across their latest versions
+**1** apps (1 iOS, 0 Android) · **1** versions · **90** distinct SDKs across their latest versions
 
 <table>
-<tr><td align="center" valign="top" width="16%"><a href="../apps/ios/iheartmedia-management-services-inc/iheart/README.md"><img src="../assets/icons/ios/290638154.png" width="56" height="56" alt="iHeart icon"></a><br><a href="../apps/ios/iheartmedia-management-services-inc/iheart/README.md"><sub><b>iHeart</b></sub></a><br><sub>iOS · 88 SDKs</sub></td></tr>
+<tr><td align="center" valign="top" width="16%"><a href="../apps/ios/iheartmedia-management-services-inc/iheart/README.md"><img src="../assets/icons/ios/290638154.png" width="56" height="56" alt="iHeart icon"></a><br><a href="../apps/ios/iheartmedia-management-services-inc/iheart/README.md"><sub><b>iHeart</b></sub></a><br><sub>iOS · 90 SDKs</sub></td></tr>
 </table>
 
 ## Apps
 
 | | App | Platform | Versions | Latest | Analysed | SDKs | Tracked |
 |---|---|---|---|---|---|---|---|
-| <img src="../assets/icons/ios/290638154.png" width="20" height="20" alt="iHeart icon"> | [iHeart: Radio, Music, Podcasts](../apps/ios/iheartmedia-management-services-inc/iheart/README.md) | iOS | 1 | 10.64.0 | 2026-06-23 | 88 | No |
+| <img src="../assets/icons/ios/290638154.png" width="20" height="20" alt="iHeart icon"> | [iHeart: Radio, Music, Podcasts](../apps/ios/iheartmedia-management-services-inc/iheart/README.md) | iOS | 1 | 10.64.0 | 2026-06-23 | 90 | No |
 
 ## SDKs by category
 

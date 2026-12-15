@@ -4,17 +4,17 @@
 
 The company name is the developer name on the store listing.
 
-**1** apps (1 iOS, 0 Android) · **1** versions · **30** distinct SDKs across their latest versions
+**1** apps (1 iOS, 0 Android) · **1** versions · **31** distinct SDKs across their latest versions
 
 <table>
-<tr><td align="center" valign="top" width="16%"><a href="../apps/ios/cbs-interactive/paramount/README.md"><img src="../assets/icons/ios/530168168.png" width="56" height="56" alt="Paramount+ icon"></a><br><a href="../apps/ios/cbs-interactive/paramount/README.md"><sub><b>Paramount+</b></sub></a><br><sub>iOS · 30 SDKs</sub></td></tr>
+<tr><td align="center" valign="top" width="16%"><a href="../apps/ios/cbs-interactive/paramount/README.md"><img src="../assets/icons/ios/530168168.png" width="56" height="56" alt="Paramount+ icon"></a><br><a href="../apps/ios/cbs-interactive/paramount/README.md"><sub><b>Paramount+</b></sub></a><br><sub>iOS · 31 SDKs</sub></td></tr>
 </table>
 
 ## Apps
 
 | | App | Platform | Versions | Latest | Analysed | SDKs | Tracked |
 |---|---|---|---|---|---|---|---|
-| <img src="../assets/icons/ios/530168168.png" width="20" height="20" alt="Paramount+ icon"> | [Paramount+](../apps/ios/cbs-interactive/paramount/README.md) | iOS | 1 | 15.18.2 | 2026-06-23 | 30 | No |
+| <img src="../assets/icons/ios/530168168.png" width="20" height="20" alt="Paramount+ icon"> | [Paramount+](../apps/ios/cbs-interactive/paramount/README.md) | iOS | 1 | 15.18.2 | 2026-06-23 | 31 | No |
 
 ## SDKs by category
 

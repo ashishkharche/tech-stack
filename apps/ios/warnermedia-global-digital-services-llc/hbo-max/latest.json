@@ -21,7 +21,7 @@
     "captured_at": "2026-06-19T04:29:39Z",
     "store_first_seen_at": null,
     "store_updated_at": null,
-    "exported_at": "2026-11-12T00:31:40Z"
+    "exported_at": "2026-12-15T20:52:25Z"
   },
   "source": {
     "kind": "static_binary_analysis",
@@ -36,7 +36,7 @@
     "stale": false
   },
   "stack": {
-    "sdk_count": 107,
+    "sdk_count": 109,
     "languages": [
       "C/C++",
       "Objective-C",
@@ -180,6 +180,12 @@
         "confidence": "observed"
       },
       {
+        "name": "braze",
+        "version": null,
+        "category": "messaging",
+        "confidence": "observed"
+      },
+      {
         "name": "BrazeNotificationService",
         "version": "11.9.0",
         "category": "messaging",
@@ -213,6 +219,12 @@
         "name": "PlaybackInfoResolver",
         "version": "1.0",
         "category": "media",
+        "confidence": "observed"
+      },
+      {
+        "name": "ApptentiveKit",
+        "version": null,
+        "category": "storage",
         "confidence": "observed"
       },
       {
@@ -264,6 +276,18 @@
         "confidence": "observed"
       },
       {
+        "name": "MaterialDialogs",
+        "version": null,
+        "category": "rendering",
+        "confidence": "observed"
+      },
+      {
+        "name": "Nuke",
+        "version": null,
+        "category": "rendering",
+        "confidence": "inferred"
+      },
+      {
         "name": "ActivitySessionKit",
         "version": "1.0",
         "category": "other",
@@ -296,12 +320,6 @@
       {
         "name": "AppStoreKit",
         "version": "1.0",
-        "category": "other",
-        "confidence": "observed"
-      },
-      {
-        "name": "ApptentiveKit",
-        "version": null,
         "category": "other",
         "confidence": "observed"
       },
@@ -624,12 +642,6 @@
         "confidence": "observed"
       },
       {
-        "name": "SharingKit",
-        "version": "1.0",
-        "category": "other",
-        "confidence": "observed"
-      },
-      {
         "name": "ShowcaseFeature",
         "version": "1.0",
         "category": "other",
@@ -774,30 +786,5 @@
       "android_permissions": []
     }
   },
-  "inferred": [
-    {
-      "kind": "analysis",
-      "method": "model_written_summary_of_detected_signals",
-      "note": "Written by a language model from the analysis; treat as unverified.",
-      "generated_at": "2026-06-10T16:55:53Z",
-      "headline": null,
-      "insights": [
-        {
-          "theme": "platform",
-          "title": "Live Activities and SharePlay support",
-          "detail": "Declares ActivityKit and Group Activities frameworks, ships MaxNotificationContentExtension and MaxNotificationServiceExtension, and targets iOS 16.4 minimum on iPhone and iPad."
-        },
-        {
-          "theme": "ui",
-          "title": "SwiftUI and UIKit hybrid interface",
-          "detail": "Links both SwiftUI and UIKit frameworks with Lottie animations and an asset catalog containing 426 vector assets built under Xcode 26.3."
-        },
-        {
-          "theme": "privacy",
-          "title": "Broad data collection declared",
-          "detail": "Privacy manifest lists collection of AdvertisingData, DeviceID, PurchaseHistory, SearchHistory, and other types, with permission purposes for location, microphone, and Bluetooth for Cast devices."
-        }
-      ]
-    }
-  ]
+  "inferred": []
 }

@@ -4,17 +4,17 @@
 
 The company name is the developer name on the store listing.
 
-**2** apps (2 iOS, 0 Android) · **5** versions · **46** distinct SDKs across their latest versions
+**2** apps (2 iOS, 0 Android) · **6** versions · **44** distinct SDKs across their latest versions
 
 <table>
-<tr><td align="center" valign="top" width="16%"><a href="../apps/ios/anthropic-pbc/claude/README.md"><img src="../assets/icons/ios/6473753684.png" width="56" height="56" alt="Claude by Anthropic icon"></a><br><a href="../apps/ios/anthropic-pbc/claude/README.md"><sub><b>Claude by Anthropic</b></sub></a><br><sub>iOS · 43 SDKs</sub></td><td align="center" valign="top" width="16%"><a href="../apps/ios/anthropic-pbc/claude-intune/README.md"><img src="../assets/icons/ios/6812855318.png" width="56" height="56" alt="Claude Intune icon"></a><br><a href="../apps/ios/anthropic-pbc/claude-intune/README.md"><sub><b>Claude Intune</b></sub></a><br><sub>iOS · 43 SDKs</sub></td></tr>
+<tr><td align="center" valign="top" width="16%"><a href="../apps/ios/anthropic-pbc/claude/README.md"><img src="../assets/icons/ios/6473753684.png" width="56" height="56" alt="Claude by Anthropic icon"></a><br><a href="../apps/ios/anthropic-pbc/claude/README.md"><sub><b>Claude by Anthropic</b></sub></a><br><sub>iOS · 41 SDKs</sub></td><td align="center" valign="top" width="16%"><a href="../apps/ios/anthropic-pbc/claude-intune/README.md"><img src="../assets/icons/ios/6812855318.png" width="56" height="56" alt="Claude Intune icon"></a><br><a href="../apps/ios/anthropic-pbc/claude-intune/README.md"><sub><b>Claude Intune</b></sub></a><br><sub>iOS · 43 SDKs</sub></td></tr>
 </table>
 
 ## Apps
 
 | | App | Platform | Versions | Latest | Analysed | SDKs | Tracked |
 |---|---|---|---|---|---|---|---|
-| <img src="../assets/icons/ios/6473753684.png" width="20" height="20" alt="Claude by Anthropic icon"> | [Claude by Anthropic](../apps/ios/anthropic-pbc/claude/README.md) | iOS | 4 | 1.261021.20 | 2026-10-23 | 43 | Yes |
+| <img src="../assets/icons/ios/6473753684.png" width="20" height="20" alt="Claude by Anthropic icon"> | [Claude by Anthropic](../apps/ios/anthropic-pbc/claude/README.md) | iOS | 5 | 1.261130.19 | 2026-12-14 | 41 | Yes |
 | <img src="../assets/icons/ios/6812855318.png" width="20" height="20" alt="Claude Intune icon"> | [Claude Intune](../apps/ios/anthropic-pbc/claude-intune/README.md) | iOS | 1 | 1.261207.19 | 2026-12-10 | 43 | Yes |
 
 ## SDKs by category

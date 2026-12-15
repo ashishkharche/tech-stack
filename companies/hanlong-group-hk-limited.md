@@ -4,17 +4,17 @@
 
 The company name is the developer name on the store listing.
 
-**1** apps (0 iOS, 1 Android) · **1** versions · **15** distinct SDKs across their latest versions
+**1** apps (0 iOS, 1 Android) · **2** versions · **23** distinct SDKs across their latest versions
 
 <table>
-<tr><td align="center" valign="top" width="16%"><a href="../apps/android/hanlong-group-hk-limited/pdf-reader-annotate-on-pdf/README.md"><img src="../assets/icons/android/com.ebookpdf.pdfreaderpro.allpdfviewer.png" width="56" height="56" alt="PDF Reader, Annotate on PDF icon"></a><br><a href="../apps/android/hanlong-group-hk-limited/pdf-reader-annotate-on-pdf/README.md"><sub><b>PDF Reader, Annotate on PDF</b></sub></a><br><sub>Android · 15 SDKs</sub></td></tr>
+<tr><td align="center" valign="top" width="16%"><a href="../apps/android/hanlong-group-hk-limited/pdf-reader-annotate-on-pdf/README.md"><img src="../assets/icons/android/com.ebookpdf.pdfreaderpro.allpdfviewer.png" width="56" height="56" alt="PDF Reader, Annotate on PDF icon"></a><br><a href="../apps/android/hanlong-group-hk-limited/pdf-reader-annotate-on-pdf/README.md"><sub><b>PDF Reader, Annotate on PDF</b></sub></a><br><sub>Android · 23 SDKs</sub></td></tr>
 </table>
 
 ## Apps
 
 | | App | Platform | Versions | Latest | Analysed | SDKs | Tracked |
 |---|---|---|---|---|---|---|---|
-| <img src="../assets/icons/android/com.ebookpdf.pdfreaderpro.allpdfviewer.png" width="20" height="20" alt="PDF Reader, Annotate on PDF icon"> | [PDF Reader, Annotate on PDF](../apps/android/hanlong-group-hk-limited/pdf-reader-annotate-on-pdf/README.md) | Android | 1 | 3.2.2 | 2026-11-11 | 15 | No |
+| <img src="../assets/icons/android/com.ebookpdf.pdfreaderpro.allpdfviewer.png" width="20" height="20" alt="PDF Reader, Annotate on PDF icon"> | [PDF Reader, Annotate on PDF](../apps/android/hanlong-group-hk-limited/pdf-reader-annotate-on-pdf/README.md) | Android | 2 | 3.3.0 | 2026-12-15 | 23 | No |
 
 ## SDKs by category
 

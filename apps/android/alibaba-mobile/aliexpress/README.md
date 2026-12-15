@@ -52,12 +52,12 @@ Advertising ID, Approximate location, Calendar (write), Camera, Draw over other 
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
-| 8.180.1 | 2026-11-01 | 2026-10-25 | 24 | +0 / −2 | No | No | [8.180.1.json](8.180.1.json) |
-| 8.163.1 | 2026-06-19 |  | 26 |  | No | No | [8.163.1.json](8.163.1.json) |
+| 8.180.1 | 2026-11-01 | 2026-10-25 | 24 | +0 / −4 | No | No | [8.180.1.json](8.180.1.json) |
+| 8.163.1 | 2026-06-19 |  | 28 |  | No | No | [8.163.1.json](8.163.1.json) |
 
 ### SDK changes between versions
 
-- 8.163.1 → 8.180.1: removed AppAuth, Play Install Referrer
+- 8.163.1 → 8.180.1: removed Google FIDO2 / Passkeys, Google Play In-App Updates, libavif, Play Install Referrer
 
 ---
 

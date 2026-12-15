@@ -21,7 +21,7 @@
     "captured_at": "2026-06-23T04:40:15Z",
     "store_first_seen_at": null,
     "store_updated_at": null,
-    "exported_at": "2026-11-12T00:31:40Z"
+    "exported_at": "2026-12-15T20:52:25Z"
   },
   "source": {
     "kind": "static_binary_analysis",
@@ -36,7 +36,7 @@
     "stale": false
   },
   "stack": {
-    "sdk_count": 1,
+    "sdk_count": 2,
     "languages": [
       "C/C++",
       "Metal (shaders)",
@@ -101,6 +101,12 @@
         "name": "Facebook SDK",
         "version": null,
         "category": "analytics",
+        "confidence": "observed"
+      },
+      {
+        "name": "libPhoneNumber",
+        "version": null,
+        "category": "telephony",
         "confidence": "observed"
       }
     ],
@@ -184,35 +190,5 @@
       "android_permissions": []
     }
   },
-  "inferred": [
-    {
-      "kind": "analysis",
-      "method": "model_written_summary_of_detected_signals",
-      "note": "Written by a language model from the analysis; treat as unverified.",
-      "generated_at": "2026-06-23T04:23:09Z",
-      "headline": "Hybrid SwiftUI/UIKit iOS Messenger with 7 app extensions, 4 App Intents, 27 Metal shaders, and LightSpeed/RTC modules",
-      "insights": [
-        {
-          "theme": "architecture",
-          "title": "Custom LightSpeed and RTC engines",
-          "detail": "Bundles likely first-party modules LightSpeedCore, LightSpeedEngine, and RTCAndSpark (13 total recovered modules), revealing a custom architecture for messaging and real-time comms instead of external SDKs."
-        },
-        {
-          "theme": "platform",
-          "title": "Deep OS integration via extensions",
-          "detail": "Ships seven app extensions (Siri, broadcast upload, live activities, notifications, share, widget) plus App Intents with actions including mute/unmute microphone and disconnect."
-        },
-        {
-          "theme": "languages",
-          "title": "Swift, Obj-C, C++ plus Metal shaders",
-          "detail": "Implements in Swift, Objective-C, C/C++ with 27 Metal shader functions and detected Metal GPU compute usage for performance-critical graphics."
-        },
-        {
-          "theme": "ui",
-          "title": "SwiftUI and UIKit hybrid",
-          "detail": "Declares both SwiftUI and UIKit plus WidgetKit and ActivityKit, indicating mixed declarative and imperative UI with support for widgets and live activities."
-        }
-      ]
-    }
-  ]
+  "inferred": []
 }

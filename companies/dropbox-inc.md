@@ -4,17 +4,17 @@
 
 The company name is the developer name on the store listing.
 
-**1** apps (1 iOS, 0 Android) · **2** versions · **19** distinct SDKs across their latest versions
+**1** apps (1 iOS, 0 Android) · **2** versions · **21** distinct SDKs across their latest versions
 
 <table>
-<tr><td align="center" valign="top" width="16%"><a href="../apps/ios/dropbox-inc/dropbox/README.md"><img src="../assets/icons/ios/327630330.png" width="56" height="56" alt="Dropbox icon"></a><br><a href="../apps/ios/dropbox-inc/dropbox/README.md"><sub><b>Dropbox</b></sub></a><br><sub>iOS · 19 SDKs</sub></td></tr>
+<tr><td align="center" valign="top" width="16%"><a href="../apps/ios/dropbox-inc/dropbox/README.md"><img src="../assets/icons/ios/327630330.png" width="56" height="56" alt="Dropbox icon"></a><br><a href="../apps/ios/dropbox-inc/dropbox/README.md"><sub><b>Dropbox</b></sub></a><br><sub>iOS · 21 SDKs</sub></td></tr>
 </table>
 
 ## Apps
 
 | | App | Platform | Versions | Latest | Analysed | SDKs | Tracked |
 |---|---|---|---|---|---|---|---|
-| <img src="../assets/icons/ios/327630330.png" width="20" height="20" alt="Dropbox icon"> | [Dropbox: Cloud Storage Backup](../apps/ios/dropbox-inc/dropbox/README.md) | iOS | 2 | 476.2 | 2026-06-23 | 19 | No |
+| <img src="../assets/icons/ios/327630330.png" width="20" height="20" alt="Dropbox icon"> | [Dropbox: Cloud Storage Backup](../apps/ios/dropbox-inc/dropbox/README.md) | iOS | 2 | 476.2 | 2026-06-23 | 21 | No |
 
 ## SDKs by category
 

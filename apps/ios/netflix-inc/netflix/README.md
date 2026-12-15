@@ -15,7 +15,7 @@
 | Bundle / package id | `com.netflix.Netflix` |
 | Latest version | 18.34.0 (analysed 2026-06-19) |
 | Versions tracked | 1 |
-| SDKs in latest version | 74 |
+| SDKs in latest version | 76 |
 | Languages | C/C++, Objective-C, Swift |
 | UI | Lottie (animations), SwiftUI, UIKit |
 | Build | Swift Package Manager (SwiftPM) |
@@ -40,6 +40,8 @@
 - **Anti-fraud and integrity** (1): RecaptchaEnterprise 1.0
 - **Apple frameworks** (1): OrderedCollections 1.0
 - **Crash and performance** (1): Bugsnag
+- **Media** (1): GoogleCast
+- **ML and AI** (1): FoundationModels
 - **Privacy and consent** (1): PushConsentFlow
 - **Voice** (1): TwilioVoice 6.11.2
 
@@ -61,7 +63,7 @@ App Groups, Associated Domains (Universal Links), Background App Refresh, Backgr
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
-| 18.34.0 | 2026-06-19 |  | 74 |  | Yes | Yes | [18.34.0.json](18.34.0.json) |
+| 18.34.0 | 2026-06-19 |  | 76 |  | Yes | Yes | [18.34.0.json](18.34.0.json) |
 
 ---
 

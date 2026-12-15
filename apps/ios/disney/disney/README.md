@@ -63,15 +63,15 @@ App Groups, Associated Domains (Universal Links), Background App Refresh, Backgr
 | 5.23.0 | 2026-12-06 |  | 56 | +0 / −0 | Yes | Yes | [5.23.0.json](5.23.0.json) |
 | 5.22.1 | 2026-11-20 |  | 56 | +1 / −0 | Yes | Yes | [5.22.1.json](5.22.1.json) |
 | 5.21.0 | 2026-11-15 |  | 55 | +2 / −0 | Yes | Yes | [5.21.0.json](5.21.0.json) |
-| 5.20.5 | 2026-11-02 | 2026-11-01 | 53 | +5 / −2 | Yes | Yes | [5.20.5.json](5.20.5.json) |
-| 5.10.0 | 2026-06-23 |  | 50 |  | Yes | Yes | [5.10.0.json](5.10.0.json) |
+| 5.20.5 | 2026-11-02 | 2026-11-01 | 53 | +6 / −4 | Yes | Yes | [5.20.5.json](5.20.5.json) |
+| 5.10.0 | 2026-06-23 |  | 51 |  | Yes | Yes | [5.10.0.json](5.10.0.json) |
 
 ### SDK changes between versions
 
 - 5.23.0 → 5.23.5: added MaterialDialogs; removed Environment
 - 5.21.0 → 5.22.1: added EventsSDK
 - 5.20.5 → 5.21.0: added ConvivaAVFoundation, ConvivaSDK
-- 5.10.0 → 5.20.5: added AsyncPublisher, DominguezKit, DominguezWidgetKit, GCIX, OrchestrationSDK; removed Chromecast, DSSKitADK
+- 5.10.0 → 5.20.5: added AsyncPublisher, DominguezKit, DominguezWidgetKit, Environment, GCIX, OrchestrationSDK; removed Chromecast, DSSKitADK, MaterialDialogs, opentelemetry
 
 ---
 

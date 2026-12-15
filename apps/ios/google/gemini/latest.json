@@ -15,13 +15,13 @@
       "unknown": false
     }
   },
-  "version": "1.2026.4171302",
+  "version": "1.2026.4570305",
   "public_store_build": true,
   "dates": {
-    "captured_at": "2026-10-23T15:54:38Z",
-    "store_first_seen_at": "2026-10-21T12:08:35Z",
-    "store_updated_at": "2026-10-21T03:58:08Z",
-    "exported_at": "2026-11-01T19:16:22Z"
+    "captured_at": "2026-12-14T23:20:46Z",
+    "store_first_seen_at": "2026-11-20T12:00:06Z",
+    "store_updated_at": "2026-11-20T01:06:08Z",
+    "exported_at": "2026-12-15T20:52:25Z"
   },
   "source": {
     "kind": "static_binary_analysis",
@@ -36,7 +36,7 @@
     "stale": false
   },
   "stack": {
-    "sdk_count": 10,
+    "sdk_count": 13,
     "languages": [
       "C/C++",
       "Metal (shaders)",
@@ -59,6 +59,7 @@
       "Core Motion",
       "CryptoKit",
       "DeviceCheck / App Attest",
+      "HealthKit",
       "Local Authentication (Face ID / Touch ID)",
       "MapKit",
       "Media Player",
@@ -67,7 +68,6 @@
       "MetricKit (diagnostics)",
       "Network.framework",
       "PDFKit",
-      "PencilKit",
       "Photos",
       "PhotosUI",
       "SafariServices",
@@ -106,6 +106,30 @@
         "confidence": "observed"
       },
       {
+        "name": "GoogleKitCore",
+        "version": null,
+        "category": "networking",
+        "confidence": "observed"
+      },
+      {
+        "name": "GMSCore",
+        "version": "26.41.0",
+        "category": "maps",
+        "confidence": "observed"
+      },
+      {
+        "name": "GoogleMaps",
+        "version": "11.3.0",
+        "category": "maps",
+        "confidence": "observed"
+      },
+      {
+        "name": "GooglePlaces",
+        "version": "11.3.0",
+        "category": "maps",
+        "confidence": "observed"
+      },
+      {
         "name": "SpotifyiOS",
         "version": "5.0.1",
         "category": "media",
@@ -140,12 +164,6 @@
         "version": null,
         "category": "other",
         "confidence": "observed"
-      },
-      {
-        "name": "SpotlightCardCarousel",
-        "version": null,
-        "category": "other",
-        "confidence": "observed"
       }
     ],
     "platform": {
@@ -168,6 +186,8 @@
       "Background Audio",
       "Background Processing",
       "Background Push",
+      "CarPlay",
+      "HealthKit",
       "Keychain Sharing",
       "Push Notifications (APNs)"
     ],
@@ -175,11 +195,14 @@
       "declares_tracking": false,
       "tracking_domain_count": 0,
       "collected_data_types": [
+        "CoarseLocation",
         "CrashData",
         "DeviceID",
         "OtherDataTypes",
         "PerformanceData",
-        "ProductInteraction"
+        "PreciseLocation",
+        "ProductInteraction",
+        "SearchHistory"
       ],
       "required_reason_apis": [
         "DiskSpace",

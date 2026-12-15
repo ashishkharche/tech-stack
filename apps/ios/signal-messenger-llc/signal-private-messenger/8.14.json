@@ -21,7 +21,7 @@
     "captured_at": "2026-06-19T04:30:20Z",
     "store_first_seen_at": null,
     "store_updated_at": null,
-    "exported_at": "2026-11-12T00:31:40Z"
+    "exported_at": "2026-12-15T20:52:25Z"
   },
   "source": {
     "kind": "static_binary_analysis",
@@ -183,30 +183,5 @@
       "android_permissions": []
     }
   },
-  "inferred": [
-    {
-      "kind": "analysis",
-      "method": "model_written_summary_of_detected_signals",
-      "note": "Written by a language model from the analysis; treat as unverified.",
-      "generated_at": "2026-06-10T18:09:31Z",
-      "headline": null,
-      "insights": [
-        {
-          "theme": "architecture",
-          "title": "First-party Signal modules",
-          "detail": "Ships with observed likely first-party modules signal-crypto, SignalServiceKit, SignalRingRTC, SignalUI, and signal-media, indicating modular in-house implementation of the core protocol and UI."
-        },
-        {
-          "theme": "sdks",
-          "title": "Voice and storage SDKs",
-          "detail": "Bundles WebRTC under voice, GRDB under storage, plus Protobuf and Lottie as observed third-party components in a 9-SDK footprint."
-        },
-        {
-          "theme": "languages",
-          "title": "Mixed languages with shaders",
-          "detail": "Built with Swift, Objective-C, C/C++, and Metal (2 shader functions); targets iPhone/iPad from iOS 15.0 with 47 localizations."
-        }
-      ]
-    }
-  ]
+  "inferred": []
 }

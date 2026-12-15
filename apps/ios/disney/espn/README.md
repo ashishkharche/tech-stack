@@ -15,7 +15,7 @@
 | Bundle / package id | `com.espn.ScoreCenter` |
 | Latest version | 8.19.0 (analysed 2026-06-23) |
 | Versions tracked | 1 |
-| SDKs in latest version | 54 |
+| SDKs in latest version | 59 |
 | Languages | C/C++, Objective-C, Swift |
 | UI | Lottie (animations), SwiftUI, UIKit |
 | Build | Swift Package Manager (SwiftPM) |
@@ -32,9 +32,10 @@
 
 - **Other** (32): AccessEnabler 3.9.2, AccessibilityIdentifiers 1.0, BaseFoundationSwift 1.0, ClientSDK, ConvivaAVFoundation 4.3.1, CryptoSwift, DebugSettings, Disney 1.4.11, DisneyMediaPlayer, DMX, DSSKitADK, DSSKitBase, DTCITVEAccessKit 1.0, FeaturesKit, InsightsKit, LifecycleKit, NetworkTrafficCapture, OneID, Paywall, PrismKitCore, RipleyCore, RipleyUI, SportscenterForYou, StateKit, StorageKit, StreamCenterMocks, StreamCenterUI, TournamentChallenge, UnifiedInterface, VisionCore, WebAppKit, WhereToWatch
 - **Analytics** (9): AEPCore, AEPServices, BrazeKit 12.0.0, BrazeLocation 12.0.0, ComScore 1.0, ConvivaSDK 4.3.1, Facebook SDK, Kochava 8.4.1, NielsenAppApi 9.1.0
+- **UI and rendering** (6): Lottie, MaterialDialogs, Nuke, NukeUI, RiveRuntime 6.7.5, SDWebImage
 - **Media** (3): GoogleCast 4.8.3, GoogleInteractiveMediaAds 3.19.1, MediaPlayback
-- **UI and rendering** (3): Lottie, RiveRuntime 6.7.5, SDWebImage
-- **Ads** (1): ProgrammaticAccessLibrary 2.5.3
+- **Ads** (2): Google Mobile Ads (AdMob), ProgrammaticAccessLibrary 2.5.3
+- **Apple frameworks** (1): DequeModule
 - **Crash and performance** (1): NewRelic 7.6.0
 - **Messaging and push** (1): BrazeUI
 - **Networking** (1): Alamofire
@@ -60,7 +61,7 @@ App Groups, Associated Domains (Universal Links), Background App Refresh, Backgr
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
-| 8.19.0 | 2026-06-23 |  | 54 |  | Yes | Yes | [8.19.0.json](8.19.0.json) |
+| 8.19.0 | 2026-06-23 |  | 59 |  | Yes | Yes | [8.19.0.json](8.19.0.json) |
 
 ---
 

@@ -21,7 +21,7 @@
     "captured_at": "2026-06-23T04:39:35Z",
     "store_first_seen_at": null,
     "store_updated_at": null,
-    "exported_at": "2026-11-12T00:31:40Z"
+    "exported_at": "2026-12-15T20:52:25Z"
   },
   "source": {
     "kind": "static_binary_analysis",
@@ -36,7 +36,7 @@
     "stale": false
   },
   "stack": {
-    "sdk_count": 54,
+    "sdk_count": 59,
     "languages": [
       "C/C++",
       "Objective-C",
@@ -136,6 +136,12 @@
         "confidence": "observed"
       },
       {
+        "name": "Google Mobile Ads (AdMob)",
+        "version": null,
+        "category": "ads",
+        "confidence": "observed"
+      },
+      {
         "name": "ProgrammaticAccessLibrary",
         "version": "2.5.3",
         "category": "ads",
@@ -202,6 +208,24 @@
         "confidence": "observed"
       },
       {
+        "name": "MaterialDialogs",
+        "version": null,
+        "category": "rendering",
+        "confidence": "observed"
+      },
+      {
+        "name": "Nuke",
+        "version": null,
+        "category": "rendering",
+        "confidence": "inferred"
+      },
+      {
+        "name": "NukeUI",
+        "version": null,
+        "category": "rendering",
+        "confidence": "inferred"
+      },
+      {
         "name": "RiveRuntime",
         "version": "6.7.5",
         "category": "rendering",
@@ -212,6 +236,12 @@
         "version": null,
         "category": "rendering",
         "confidence": "observed"
+      },
+      {
+        "name": "DequeModule",
+        "version": null,
+        "category": "apple_std",
+        "confidence": "inferred"
       },
       {
         "name": "AccessEnabler",
@@ -454,30 +484,5 @@
       "android_permissions": []
     }
   },
-  "inferred": [
-    {
-      "kind": "analysis",
-      "method": "model_written_summary_of_detected_signals",
-      "note": "Written by a language model from the analysis; treat as unverified.",
-      "generated_at": "2026-06-23T04:21:16Z",
-      "headline": null,
-      "insights": [
-        {
-          "theme": "platform",
-          "title": "Widgets and Live Activities",
-          "detail": "Declares WidgetKit and ActivityKit plus dedicated widget and scores extensions, enabling live sports updates on home and lock screens."
-        },
-        {
-          "theme": "architecture",
-          "title": "Hybrid SwiftUI and UIKit",
-          "detail": "Ships both SwiftUI and UIKit frameworks with Combine, indicating a mixed UI layer for complex sports content."
-        },
-        {
-          "theme": "sdks",
-          "title": "ESPN first-party modules",
-          "detail": "Bundles numerous ESPN-prefixed modules including ESPNContentUI, ESPNDesignSystem, ESPNMediaToolkit, and ESPNUI."
-        }
-      ]
-    }
-  ]
+  "inferred": []
 }

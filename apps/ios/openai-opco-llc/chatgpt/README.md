@@ -15,7 +15,7 @@
 | Bundle / package id | `com.openai.chat` |
 | Latest version | 1.2026.328 (analysed 2026-12-13) |
 | Versions tracked | 4 |
-| SDKs in latest version | 29 |
+| SDKs in latest version | 36 |
 | Languages | C/C++, Metal (shaders), Objective-C, Swift |
 | UI | Lottie (animations), SwiftUI, UIKit |
 | Build | Swift Package Manager (SwiftPM) |
@@ -31,12 +31,14 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/charts/apps/ios/openai-opco-llc/chatgpt-dark.svg"><img alt="SDKs by category" src="../../../../assets/charts/apps/ios/openai-opco-llc/chatgpt-light.svg"></picture>
 
 - **Other** (14): CodexRemoteCore, CodexRemoteThread, DeviceHaptics, DotBall, EmojiKit, OAIEmojiPicker, OrbitCharacters, SwiftCSV, SwiftUIStyleguide, Threads, TibroCore, TibroCoreInterface, TibroVoiceBackground, TibroWorkBrowserUI
+- **UI and rendering** (6): Highlight.js 11.11.1, Highlightr, KaTeX, Kingfisher, Lottie 4.6.1, OAIMarkdown
 - **Payments** (4): LinkKit 6.5.8, RevenueCat 1.0, Stripe, VGSCollectSDK
-- **UI and rendering** (4): Highlightr, Kingfisher, Lottie 4.6.1, OAIMarkdown
+- **Networking** (3): APIClient, APICore, NIOPosix 1.0
+- **Sign-in and auth** (2): Auth0, SimpleKeychain
 - **Firebase** (2): GoogleUtilities, nanopb
 - **Analytics** (1): Segment
 - **Anti-fraud and integrity** (1): ExperianIDVerifySDK 0.1.1
-- **Networking** (1): NIOPosix 1.0
+- **Messaging and push** (1): Conversations
 - **Telephony** (1): PhoneNumberKit
 - **Voice** (1): LiveKit 1.0
 
@@ -58,14 +60,14 @@ App Groups, Apple Pay, Associated Domains (Universal Links), Background Audio, B
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
-| 1.2026.328 | 2026-12-13 | 2026-12-01 | 29 | +8 / −7 | Yes | Yes | [1.2026.328.json](1.2026.328.json) |
+| 1.2026.328 | 2026-12-13 | 2026-12-01 | 36 | +13 / −5 | Yes | Yes | [1.2026.328.json](1.2026.328.json) |
 | 1.2026.286 | 2026-10-23 | 2026-10-22 | 28 | +10 / −24 | Yes | Yes | [1.2026.286.json](1.2026.286.json) |
 | 1.2026.146 | 2026-06-19 |  | 42 | +3 / −3 | Yes | Yes | [1.2026.146.json](1.2026.146.json) |
 | 1.2026.139 | 2026-06-01 |  | 42 |  | Yes | Yes | [1.2026.139.json](1.2026.139.json) |
 
 ### SDK changes between versions
 
-- 1.2026.286 → 1.2026.328: added GoogleUtilities, nanopb, NIOPosix, RevenueCat, SwiftUIStyleguide, TibroCoreInterface, TibroWorkBrowserUI, VGSCollectSDK; removed CalpicoCoreUI, Environment, Highlight.js, KaTeX, Logger, Network, Reachability
+- 1.2026.286 → 1.2026.328: added APIClient, APICore, Auth0, Conversations, GoogleUtilities, nanopb, NIOPosix, RevenueCat, SimpleKeychain, SwiftUIStyleguide, TibroCoreInterface, TibroWorkBrowserUI, VGSCollectSDK; removed CalpicoCoreUI, Environment, Logger, Network, Reachability
 - 1.2026.146 → 1.2026.286: added DotBall, Environment, ExperianIDVerifySDK, Logger, Network, OAIEmojiPicker, OrbitCharacters, Reachability, TibroCore, TibroVoiceBackground; removed Account, APIClient, APICore, Auth0, CalpicoCore, CodexAppServer, CodexRemote, CodexRemoteHost, CodexRemoteModels, Conversations, ConversationsCore, DatadogCore, DevicePhotos, Factory, Files, FileUploadService, OAIDiff, OAIStatsig, PhoneNumberUI, PhoneVerification, SharedSettings, SwiftUIStyleguide, Transceiver, Users
 - 1.2026.139 → 1.2026.146: added CodexAppServer, Highlight.js, KaTeX; removed Assets, Localization, Onboarding
 

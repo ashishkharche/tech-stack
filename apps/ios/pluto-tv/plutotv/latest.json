@@ -21,7 +21,7 @@
     "captured_at": "2026-06-19T04:31:02Z",
     "store_first_seen_at": null,
     "store_updated_at": null,
-    "exported_at": "2026-11-12T00:31:40Z"
+    "exported_at": "2026-12-15T20:52:25Z"
   },
   "source": {
     "kind": "static_binary_analysis",
@@ -356,30 +356,5 @@
       "android_permissions": []
     }
   },
-  "inferred": [
-    {
-      "kind": "analysis",
-      "method": "model_written_summary_of_detected_signals",
-      "note": "Written by a language model from the analysis; treat as unverified.",
-      "generated_at": "2026-06-10T18:06:15Z",
-      "headline": "SwiftUI/UIKit iOS free-streaming app with Firebase backend, multi-vendor analytics (Braze, Datadog, ComScore), Google Cast, and widget/notification extensions",
-      "insights": [
-        {
-          "theme": "analytics",
-          "title": "Multi-vendor analytics and crash stack",
-          "detail": "Bundles Braze, ComScore, FirebaseAnalytics, Kochava, NielsenAppApi for analytics plus DatadogRUM, DatadogCrashReporting, FirebaseCrashlytics and YouboraLib for media measurement; this implies substantial integration work to reconcile viewership and ad data across providers in a free service."
-        },
-        {
-          "theme": "ui",
-          "title": "Hybrid SwiftUI and UIKit",
-          "detail": "Declares both SwiftUI and UIKit frameworks with dedicated PTVSwiftUI and PTVUIKit modules plus Lottie and Kingfisher; points to incremental SwiftUI adoption in a mature app that retains UIKit for complex or legacy views."
-        },
-        {
-          "theme": "platform",
-          "title": "Widget and notification extensions",
-          "detail": "Includes PTVWidgetExtension.appex and PlutoTV-NotificationService.appex with WidgetKit and ActivityKit; enables home-screen widgets, live activities and custom push handling on top of background audio and push capabilities."
-        }
-      ]
-    }
-  ]
+  "inferred": []
 }

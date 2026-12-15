@@ -15,7 +15,7 @@
 | Bundle / package id | `com.getdropbox.Dropbox` |
 | Latest version | 476.2 (analysed 2026-06-23) |
 | Versions tracked | 2 |
-| SDKs in latest version | 19 |
+| SDKs in latest version | 21 |
 | Languages | C/C++, Metal (shaders), Objective-C, Swift |
 | UI | SwiftUI, UIKit |
 | Build | Swift Package Manager (SwiftPM) |
@@ -31,11 +31,12 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/charts/apps/ios/dropbox-inc/dropbox-dark.svg"><img alt="SDKs by category" src="../../../../assets/charts/apps/ios/dropbox-inc/dropbox-light.svg"></picture>
 
 - **Other** (9): TreeSitterBashQueries, TreeSitterCQueries, TreeSitterCSSQueries, TreeSitterHTMLQueries, TreeSitterJavaQueries, TreeSitterJavaScriptQueries, TreeSitterJSONQueries, TreeSitterPythonQueries, TreeSitterTOMLQueries
+- **Analytics** (4): Adjust 1.0, MUXSDKStats 4.8.2, Sprig, UserLeapKit 4.8.5
 - **UI and rendering** (4): PSPDFKit 26.4.0, PSPDFKitUI 0, TreeSitterMarkdownInlineQueries, TreeSitterMarkdownQueries
-- **Analytics** (3): Adjust 1.0, MUXSDKStats 4.8.2, UserLeapKit 4.8.5
 - **Sign-in and auth** (1): GoogleSignIn 6.0.2
 - **Crash and performance** (1): Sentry 9.8.0
 - **Media** (1): MuxCore 5.6.0
+- **Reactive and async** (1): RxSwift
 
 <details>
 <summary>Frameworks (38)</summary>
@@ -55,14 +56,12 @@ App Groups, Associated Domains (Universal Links), Background App Refresh, Backgr
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
-| 476.2 | 2026-06-23 |  | 19 | +0 / −0 | Yes | Yes | [476.2.json](476.2.json) |
+| 476.2 | 2026-06-23 |  | 21 | +2 / −0 | Yes | Yes | [476.2.json](476.2.json) |
 | 474.4 | 2026-06-09 |  | 19 |  | Yes | Yes | [474.4.json](474.4.json) |
 
-## Model-written summary
+### SDK changes between versions
 
-> Hybrid SwiftUI/UIKit Dropbox iOS client with FileProvider/Widgets extensions, PSPDFKit, TreeSitter parsers, 2 Metal shaders, Amplitude and Firebase
-
-<sub>Written by a language model from the detected signals (`inferred[]`). It is commentary, not measurement.</sub>
+- 474.4 → 476.2: added RxSwift, Sprig
 
 ---
 

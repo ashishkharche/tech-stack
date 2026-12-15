@@ -70,16 +70,16 @@ App Groups, Associated Domains (Universal Links), Background App Refresh, Backgr
 | 4.144.0 | 2026-12-06 |  | 122 | +0 / −1 | Yes | Yes | [4.144.0.json](4.144.0.json) |
 | 4.143.0 | 2026-11-28 |  | 123 | +0 / −1 | Yes | Yes | [4.143.0.json](4.143.0.json) |
 | 4.100.0 | 2026-11-16 |  | 124 | +0 / −0 | Yes | Yes | [4.100.0.json](4.100.0.json) |
-| 4.99.0 | 2026-11-02 | 2026-11-02 | 124 | +16 / −26 | Yes | Yes | [4.99.0.json](4.99.0.json) |
-| 4.79.1 | 2026-06-23 |  | 134 | +4 / −2 | Yes | Yes | [4.79.1.json](4.79.1.json) |
+| 4.99.0 | 2026-11-02 | 2026-11-02 | 124 | +16 / −27 | Yes | Yes | [4.99.0.json](4.99.0.json) |
+| 4.79.1 | 2026-06-23 |  | 135 | +5 / −2 | Yes | Yes | [4.79.1.json](4.79.1.json) |
 | 4.77.2 | 2026-06-19 |  | 132 |  | Yes | Yes | [4.77.2.json](4.77.2.json) |
 
 ### SDK changes between versions
 
 - 4.143.0 → 4.144.0: removed VungleAdsSDK
 - 4.100.0 → 4.143.0: removed Proxyman
-- 4.79.1 → 4.99.0: added ADNSwiftProtobuf, BRPushKit, CoreChatData, CoreExtension, Diagnostics, FactoryKit, FeatureChatPresentation, FeatureMusicPresentation, FeatureSharingPresentation, FirebaseAnalytics, GoogleAppMeasurement, GoogleAppMeasurementIdentitySupport, LocalisationKit, PreludeKit, Pubnativenet, VideoGenerationKitDomain; removed AdsGlobalPackage, BRGoogleAdsOnDeviceConversion, BRLogKit, BRPreludeKit, BRVideoKit, ChatData, ChatPresentation, CoreSharingDomain, Datadog, DiagnosticsData, DiagnosticsDomain, Factory, FeaturePOVPresentation, FeatureReactionsPresentation, KeychainAccess, Localisation, MusicPresentation, PAGAdSDK, PushNotificationDomain, RxCocoa, RxRelay, RxSwift, Sentry, UnityAds, WorldCup26Data, WorldCup26Presentation
-- 4.77.2 → 4.79.1: added DiagnosticsData, DiagnosticsDomain, WorldCup26Data, WorldCup26Presentation; removed adapter, BigoADS
+- 4.79.1 → 4.99.0: added ADNSwiftProtobuf, BRPushKit, CoreChatData, CoreExtension, Diagnostics, FactoryKit, FeatureChatPresentation, FeatureMusicPresentation, FeatureSharingPresentation, FirebaseAnalytics, GoogleAppMeasurement, GoogleAppMeasurementIdentitySupport, LocalisationKit, PreludeKit, Pubnativenet, VideoGenerationKitDomain; removed AdsGlobalPackage, AnalyticsConnector, BRGoogleAdsOnDeviceConversion, BRLogKit, BRPreludeKit, BRVideoKit, ChatData, ChatPresentation, CoreSharingDomain, Datadog, DiagnosticsData, DiagnosticsDomain, Factory, FeaturePOVPresentation, FeatureReactionsPresentation, KeychainAccess, Localisation, MusicPresentation, PAGAdSDK, PushNotificationDomain, RxCocoa, RxRelay, RxSwift, Sentry, UnityAds, WorldCup26Data, WorldCup26Presentation
+- 4.77.2 → 4.79.1: added AnalyticsConnector, DiagnosticsData, DiagnosticsDomain, WorldCup26Data, WorldCup26Presentation; removed adapter, BigoADS
 
 ---
 

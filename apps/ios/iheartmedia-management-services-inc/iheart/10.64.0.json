@@ -21,7 +21,7 @@
     "captured_at": "2026-06-23T04:36:45Z",
     "store_first_seen_at": null,
     "store_updated_at": null,
-    "exported_at": "2026-11-12T00:31:40Z"
+    "exported_at": "2026-12-15T20:52:25Z"
   },
   "source": {
     "kind": "static_binary_analysis",
@@ -36,9 +36,10 @@
     "stale": false
   },
   "stack": {
-    "sdk_count": 88,
+    "sdk_count": 90,
     "languages": [
       "C/C++",
+      "Kotlin Multiplatform",
       "Objective-C",
       "Swift"
     ],
@@ -125,6 +126,12 @@
       {
         "name": "FBSDKCoreKit",
         "version": "1.0",
+        "category": "analytics",
+        "confidence": "observed"
+      },
+      {
+        "name": "FirebaseAnalytics",
+        "version": null,
         "category": "analytics",
         "confidence": "observed"
       },
@@ -371,6 +378,12 @@
       {
         "name": "MaterialComponents",
         "version": "124.2.0",
+        "category": "rendering",
+        "confidence": "observed"
+      },
+      {
+        "name": "MaterialDialogs",
+        "version": null,
         "category": "rendering",
         "confidence": "observed"
       },
@@ -674,35 +687,5 @@
       "android_permissions": []
     }
   },
-  "inferred": [
-    {
-      "kind": "analysis",
-      "method": "model_written_summary_of_detected_signals",
-      "note": "Written by a language model from the analysis; treat as unverified.",
-      "generated_at": "2026-06-23T04:16:46Z",
-      "headline": null,
-      "insights": [
-        {
-          "theme": "monetization",
-          "title": "Ad-supported via AppLovin and AdMob",
-          "detail": "Asset catalog SDK markers and third-party SDK list show AppLovin and Google Mobile Ads integration for advertising."
-        },
-        {
-          "theme": "platform",
-          "title": "WidgetKit, SiriKit and extensions",
-          "detail": "Ships WidgetKitExtension, SiriKitExtension, NotificationServiceExtension and iMessage extension plus CarPlay and background audio capabilities."
-        },
-        {
-          "theme": "ui",
-          "title": "SwiftUI and UIKit hybrid",
-          "detail": "Declares both SwiftUI and UIKit frameworks, plus Lottie animations and SnapKit for layout."
-        },
-        {
-          "theme": "sdks",
-          "title": "Heavy Firebase usage",
-          "detail": "Bundles FirebaseCore, FirebaseCrashlytics, FirebaseRemoteConfig, FirebasePerformance and related modules."
-        }
-      ]
-    }
-  ]
+  "inferred": []
 }

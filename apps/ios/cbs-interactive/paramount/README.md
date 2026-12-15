@@ -15,8 +15,8 @@
 | Bundle / package id | `com.cbsvideo.app` |
 | Latest version | 15.18.2 (analysed 2026-06-23) |
 | Versions tracked | 1 |
-| SDKs in latest version | 30 |
-| Languages | C/C++, Objective-C, Swift |
+| SDKs in latest version | 31 |
+| Languages | C/C++, Kotlin Multiplatform, Objective-C, Swift |
 | UI | SwiftUI, UIKit |
 | Build | Swift Package Manager (SwiftPM) |
 | Minimum OS | iOS 18.0 (built with Xcode 26.3, SDK iphoneos26.2) |
@@ -33,11 +33,11 @@
 - **Other** (14): AccessEnabler 3.8.0, Avia 16.5.8, AviaTrackingCore 4.7.9, AviaTrackingKantarBarb 4.1.2, AviaTrackingMUXIMA 4.2.0, CBSiBFFE, CBSiLocalization, CBSiProfiles-iOS, ConvivaAVFoundation 4.0.51, MaestroCore 1.0, MaestroKitParamount 1.0, SAMDPDownloadEngine, VDS, Voyager
 - **Analytics** (8): AEPCore, AEPServices, BrazeKit 11.2.0, ComScore 1.0, ConvivaSDK 4.0.47, Kochava 9.1.0, MUXSDKStats 4.4.0, NielsenAppApi 9.3.0
 - **Media** (3): GoogleCast 4.8.1, GoogleInteractiveMediaAds 3.28.10, MuxCore 5.3.1
+- **UI and rendering** (2): MaterialDialogs, RiveRuntime 6.18.1
 - **Crash and performance** (1): NewRelic 7.7.1
 - **Messaging and push** (1): BrazeUI
 - **Networking** (1): Alamofire
 - **Privacy and consent** (1): OTPublishersHeadlessSDK 202407.2.0
-- **UI and rendering** (1): RiveRuntime 6.18.1
 
 <details>
 <summary>Frameworks (32)</summary>
@@ -57,13 +57,7 @@ App Groups, Associated Domains (Universal Links), Background App Refresh, Backgr
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
-| 15.18.2 | 2026-06-23 |  | 30 |  | Yes | Yes | [15.18.2.json](15.18.2.json) |
-
-## Model-written summary
-
-> Native iOS 18+ Paramount+ app with SwiftUI, AVFoundation, Adobe AEPCore, Conviva analytics, GoogleCast, and RiveRuntime
-
-<sub>Written by a language model from the detected signals (`inferred[]`). It is commentary, not measurement.</sub>
+| 15.18.2 | 2026-06-23 |  | 31 |  | Yes | Yes | [15.18.2.json](15.18.2.json) |
 
 ---
 

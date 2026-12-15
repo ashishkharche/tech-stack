@@ -21,7 +21,7 @@
     "captured_at": "2026-06-19T04:29:13Z",
     "store_first_seen_at": null,
     "store_updated_at": null,
-    "exported_at": "2026-11-12T00:31:40Z"
+    "exported_at": "2026-12-15T20:52:25Z"
   },
   "source": {
     "kind": "static_binary_analysis",
@@ -36,7 +36,7 @@
     "stale": false
   },
   "stack": {
-    "sdk_count": 17,
+    "sdk_count": 18,
     "languages": [
       "C/C++",
       "Metal (shaders)",
@@ -97,6 +97,12 @@
         "version": null,
         "category": "analytics",
         "confidence": "observed"
+      },
+      {
+        "name": "Protobuf",
+        "version": null,
+        "category": "serialization",
+        "confidence": "inferred"
       },
       {
         "name": "Lottie",
@@ -265,30 +271,5 @@
       "android_permissions": []
     }
   },
-  "inferred": [
-    {
-      "kind": "analysis",
-      "method": "model_written_summary_of_detected_signals",
-      "note": "Written by a language model from the analysis; treat as unverified.",
-      "generated_at": "2026-06-10T17:20:50Z",
-      "headline": "Hybrid SwiftUI/UIKit iOS app for WeChat with 6 extensions (WidgetKit, Siri, ScreenCapture), 10 Metal shaders, first-party modules (TPFFmpeg, cronet_wrapper), and 29 localizations",
-      "insights": [
-        {
-          "theme": "notable",
-          "title": "Six app extensions for system integration",
-          "detail": "Static analysis shows the app ships six extensions: WeChatWidgetExtension.appex, WeChatSiriExtension.appex, WeChatScreenCapture.appex, WeChatShareExtensionNew.appex, WeChatNotificationServiceExtension.appex, and WeChatSiriExtensionUI.appex, plus capabilities for VoIP, SiriKit, and background modes."
-        },
-        {
-          "theme": "sdks",
-          "title": "In-house modules for core features",
-          "detail": "The app references likely first-party modules including cronet_wrapper, TPFFmpeg, ProtobufLite, SoundTouch, matrixreport, and owl, indicating custom implementations for networking, media, serialization, and reporting."
-        },
-        {
-          "theme": "languages",
-          "title": "Swift, Objective-C, C/C++ and Metal",
-          "detail": "Languages and runtimes observed are C/C++, Metal (shaders), Objective-C, and Swift, with 10 metal shader functions, suggesting low-level code for graphics, media, or AR alongside higher-level layers."
-        }
-      ]
-    }
-  ]
+  "inferred": []
 }

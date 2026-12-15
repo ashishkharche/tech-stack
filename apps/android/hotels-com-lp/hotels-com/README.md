@@ -60,12 +60,12 @@ Advertising ID, Approximate location, Biometric auth, Calendar (read), Calendar 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
 | 2026.45.0 | 2026-11-18 |  | 43 | +0 / −0 | No | No | [2026.45.0.json](2026.45.0.json) |
-| 2026.43.0 | 2026-11-02 | 2026-10-30 | 43 | +0 / −5 | No | No | [2026.43.0.json](2026.43.0.json) |
-| 2026.25.0 | 2026-06-25 |  | 48 |  | No | No | [2026.25.0.json](2026.25.0.json) |
+| 2026.43.0 | 2026-11-02 | 2026-10-30 | 43 | +1 / −10 | No | No | [2026.43.0.json](2026.43.0.json) |
+| 2026.25.0 | 2026-06-25 |  | 52 |  | No | No | [2026.25.0.json](2026.25.0.json) |
 
 ### SDK changes between versions
 
-- 2026.25.0 → 2026.43.0: removed Adobe Experience Platform, Google Play Billing, kotlinx.serialization, Play Install Referrer, Quantum Metric
+- 2026.25.0 → 2026.43.0: added Mapbox; removed Ably, CameraX, Google FIDO2 / Passkeys, Google Play Engage, Google Play In-App Review, Google Play In-App Updates, Kermit, kotlinx.serialization, Play Install Referrer, Quantum Metric
 
 ---
 

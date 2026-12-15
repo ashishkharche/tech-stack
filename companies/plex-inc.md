@@ -4,17 +4,17 @@
 
 The company name is the developer name on the store listing.
 
-**1** apps (1 iOS, 0 Android) · **1** versions · **38** distinct SDKs across their latest versions
+**1** apps (1 iOS, 0 Android) · **1** versions · **43** distinct SDKs across their latest versions
 
 <table>
-<tr><td align="center" valign="top" width="16%"><a href="../apps/ios/plex-inc/plex/README.md"><img src="../assets/icons/ios/383457673.png" width="56" height="56" alt="Plex icon"></a><br><a href="../apps/ios/plex-inc/plex/README.md"><sub><b>Plex</b></sub></a><br><sub>iOS · 38 SDKs</sub></td></tr>
+<tr><td align="center" valign="top" width="16%"><a href="../apps/ios/plex-inc/plex/README.md"><img src="../assets/icons/ios/383457673.png" width="56" height="56" alt="Plex icon"></a><br><a href="../apps/ios/plex-inc/plex/README.md"><sub><b>Plex</b></sub></a><br><sub>iOS · 43 SDKs</sub></td></tr>
 </table>
 
 ## Apps
 
 | | App | Platform | Versions | Latest | Analysed | SDKs | Tracked |
 |---|---|---|---|---|---|---|---|
-| <img src="../assets/icons/ios/383457673.png" width="20" height="20" alt="Plex icon"> | [Plex: Find Movies and TV Shows](../apps/ios/plex-inc/plex/README.md) | iOS | 1 | 2026.11.0 | 2026-06-19 | 38 | No |
+| <img src="../assets/icons/ios/383457673.png" width="20" height="20" alt="Plex icon"> | [Plex: Find Movies and TV Shows](../apps/ios/plex-inc/plex/README.md) | iOS | 1 | 2026.11.0 | 2026-06-19 | 43 | No |
 
 ## SDKs by category
 

@@ -29,16 +29,16 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/charts/apps/android/marriott-international/marriott-bonvoy-dark.svg"><img alt="SDKs by category" src="../../../../assets/charts/apps/android/marriott-international/marriott-bonvoy-light.svg"></picture>
 
-- **Analytics** (6): Adobe Experience Platform, Branch, Firebase Analytics, Google App Measurement, Mixpanel, Qualtrics
+- **Analytics** (5): Branch, Firebase Analytics, Google App Measurement, Google Play In-App Review 2.0.1, Mixpanel
 - **UI and rendering** (4): Glide, Jetpack Compose, Lottie, Material Components
 - **Firebase** (3): Firebase, Google DataTransport 3.1.9, Google Play services
 - **Storage** (3): Okio, Room, SQLCipher
-- **Crash and performance** (2): Embrace, OpenTelemetry
+- **Sign-in and auth** (2): Google FIDO2 / Passkeys 20.0.1, Google Sign-In / Auth
 - **Maps and location** (2): Google Location 21.3.0, Google Maps 19.1.0
+- **Media** (2): CameraX, Media3 (ExoPlayer)
 - **Networking** (2): OkHttp 4.12.0, Retrofit
 - **Ads** (1): Google Mobile Ads (AdMob) 24.1.0
-- **Sign-in and auth** (1): Google Sign-In / Auth
-- **Media** (1): Media3 (ExoPlayer)
+- **Crash and performance** (1): Embrace
 - **Messaging and push** (1): Firebase Messaging
 - **ML and AI** (1): ML Kit
 - **Reactive and async** (1): Kotlin Coroutines

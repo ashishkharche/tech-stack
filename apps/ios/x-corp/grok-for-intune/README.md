@@ -15,7 +15,7 @@
 | Bundle / package id | `ai.x.GrokApp.intune` |
 | Latest version | 1.4.61 (analysed 2026-12-02) |
 | Versions tracked | 1 |
-| SDKs in latest version | 46 |
+| SDKs in latest version | 50 |
 | Languages | C/C++, Metal (shaders), Objective-C, Swift |
 | UI | Intercom UI, Lottie (animations), SwiftUI, UIKit |
 | Build | Swift Package Manager (SwiftPM) |
@@ -30,17 +30,20 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/charts/apps/ios/x-corp/grok-for-intune-dark.svg"><img alt="SDKs by category" src="../../../../assets/charts/apps/ios/x-corp/grok-for-intune-light.svg"></picture>
 
-- **Other** (16): beautiful-mermaid-swift, CastleSDK 4.3.2, elk-swift, Files, IntuneMAMSwift 22.1.1, IntuneMAMSwiftStub 22.1.1, ios-sdk, SimpleKeychain, swift-atomics, swift-cmark, swift-nio, swift-nio-http2, swift-nio-ssl, swift-secp256k1, swift-system, swiftui-introspect
-- **UI and rendering** (9): Highlight.js 11.9.0, Highlighter, Lottie 4.6.0, Markdownosaur, MarkdownView, MathJax, MathJaxSwift, Nuke, swift-markdown
-- **Sign-in and auth** (5): AppAuth, GoogleSignIn, GTMAppAuth, GTMSessionFetcher, MSAL 2.14.1
-- **Analytics** (4): BrazeKit 14.1.0, Mixpanel, TikTokOpenSDK, TikTokOpenShareSDK
-- **Networking** (4): connect-swift, NIOPosix 1.4.61, NIOSSL 1.4.61, Starscream
+- **UI and rendering** (11): Highlight.js 11.9.0, Highlighter, Lottie 4.6.0, Markdownosaur, MarkdownView, MathJax, MathJaxSwift, Nuke, PINRemoteImage 3.0.4, swift-markdown, swiftui-introspect
+- **Sign-in and auth** (7): AppAuth, GoogleSignIn, GTMAppAuth, GTMSessionFetcher, MSAL 2.14.1, SimpleKeychain, swift-secp256k1
+- **Networking** (7): connect-swift, NIOPosix 1.4.61, NIOSSL 1.4.61, Starscream, swift-nio, swift-nio-http2, swift-nio-ssl
+- **Other** (7): beautiful-mermaid-swift, elk-swift, Files, IntuneMAMSwift 22.1.1, IntuneMAMSwiftStub 22.1.1, ios-sdk, swift-cmark
+- **Analytics** (5): BrazeKit 14.1.0, Mixpanel, MixpanelSessionReplay 1.0, TikTokOpenSDK, TikTokOpenShareSDK
+- **Apple frameworks** (3): swift-atomics, swift-collections, swift-system
 - **Firebase** (2): FBLPromises, GoogleUtilities 1.4.61
 - **Serialization** (2): swift-protobuf, SwiftProtobuf
-- **Apple frameworks** (1): swift-collections
+- **Anti-fraud and integrity** (1): CastleSDK 4.3.2
 - **Crash and performance** (1): Sentry 8.49.1
 - **Messaging and push** (1): Intercom 19.6.3
 - **Payments** (1): LinkKit
+- **Reactive and async** (1): PINOperation 1.2.3
+- **Storage** (1): PINCache 3.0.4
 
 <details>
 <summary>Frameworks (35)</summary>
@@ -60,7 +63,7 @@ Associated Domains (Universal Links), Background Audio, Background Processing, B
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
-| 1.4.61 | 2026-12-02 | 2026-10-30 | 46 |  | Yes | Yes | [1.4.61.json](1.4.61.json) |
+| 1.4.61 | 2026-12-02 | 2026-10-30 | 50 |  | Yes | Yes | [1.4.61.json](1.4.61.json) |
 
 ---
 

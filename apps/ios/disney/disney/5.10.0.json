@@ -21,7 +21,7 @@
     "captured_at": "2026-06-23T04:38:00Z",
     "store_first_seen_at": null,
     "store_updated_at": null,
-    "exported_at": "2026-11-12T00:31:40Z"
+    "exported_at": "2026-12-15T20:52:25Z"
   },
   "source": {
     "kind": "static_binary_analysis",
@@ -36,7 +36,7 @@
     "stale": false
   },
   "stack": {
-    "sdk_count": 50,
+    "sdk_count": 51,
     "languages": [
       "C/C++",
       "Objective-C",
@@ -122,6 +122,12 @@
         "confidence": "observed"
       },
       {
+        "name": "opentelemetry",
+        "version": null,
+        "category": "crash_perf",
+        "confidence": "inferred"
+      },
+      {
         "name": "PLCrashReporter",
         "version": null,
         "category": "crash_perf",
@@ -166,6 +172,12 @@
       {
         "name": "Lottie",
         "version": "1.0",
+        "category": "rendering",
+        "confidence": "observed"
+      },
+      {
+        "name": "MaterialDialogs",
+        "version": null,
         "category": "rendering",
         "confidence": "observed"
       },
@@ -302,12 +314,6 @@
         "confidence": "observed"
       },
       {
-        "name": "Environment",
-        "version": null,
-        "category": "other",
-        "confidence": "observed"
-      },
-      {
         "name": "ExploreFeature",
         "version": "1.0",
         "category": "other",
@@ -424,35 +430,5 @@
       "android_permissions": []
     }
   },
-  "inferred": [
-    {
-      "kind": "analysis",
-      "method": "model_written_summary_of_detected_signals",
-      "note": "Written by a language model from the analysis; treat as unverified.",
-      "generated_at": "2026-06-23T04:19:09Z",
-      "headline": "SwiftUI/UIKit iOS app with WidgetKit extensions, first-party Disney modules, Datadog analytics, Braze, and GoogleCast",
-      "insights": [
-        {
-          "theme": "architecture",
-          "title": "SwiftUI/UIKit hybrid with extensions",
-          "detail": "Declares SwiftUI, UIKit, WidgetKit and ActivityKit; ships WidgetExtension.appex, WidgetIntentExtension.appex and notification extensions for widgets and live activities."
-        },
-        {
-          "theme": "analytics",
-          "title": "Datadog and Braze stack",
-          "detail": "Bundles DatadogCore, DatadogRUM, DatadogCrashReporting for observability and BrazeKit, BrazeUI for analytics and messaging."
-        },
-        {
-          "theme": "notable",
-          "title": "Google Cast integration",
-          "detail": "Includes GoogleCast SDK, registers disneyjarvis and dmgzjarvis schemes, and declares Bluetooth, microphone and location permissions for Chromecast."
-        },
-        {
-          "theme": "privacy",
-          "title": "Declared tracking and collection",
-          "detail": "Declares tracking via App Tracking Transparency and lists collected data types including AdvertisingData, DeviceID and PerformanceData."
-        }
-      ]
-    }
-  ]
+  "inferred": []
 }

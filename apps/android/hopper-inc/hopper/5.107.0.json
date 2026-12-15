@@ -21,7 +21,7 @@
     "captured_at": "2026-06-25T02:20:12Z",
     "store_first_seen_at": null,
     "store_updated_at": null,
-    "exported_at": "2026-12-04T21:11:22Z"
+    "exported_at": "2026-12-15T20:52:25Z"
   },
   "source": {
     "kind": "static_binary_analysis",
@@ -36,7 +36,7 @@
     "stale": false
   },
   "stack": {
-    "sdk_count": 40,
+    "sdk_count": 41,
     "languages": [
       "C/C++ (native)",
       "Java",
@@ -78,6 +78,12 @@
         "version": null,
         "category": "analytics",
         "confidence": "observed"
+      },
+      {
+        "name": "Google Play In-App Review",
+        "version": "2.0.1",
+        "category": "analytics",
+        "confidence": "inferred"
       },
       {
         "name": "Mixpanel",
@@ -342,30 +348,5 @@
       ]
     }
   },
-  "inferred": [
-    {
-      "kind": "analysis",
-      "method": "model_written_summary_of_detected_signals",
-      "note": "Written by a language model from the analysis; treat as unverified.",
-      "generated_at": "2026-06-25T02:20:12Z",
-      "headline": null,
-      "insights": [
-        {
-          "theme": "sdks",
-          "title": "Dual crash and performance monitoring",
-          "detail": "Bundles both Datadog and Firebase Crashlytics with Firebase Performance, suggesting layered observability or a provider transition."
-        },
-        {
-          "theme": "monetization",
-          "title": "Adyen payments integration",
-          "detail": "Bundles the Adyen SDK for payment processing, indicating reliance on this gateway for transactions."
-        },
-        {
-          "theme": "ui",
-          "title": "Jetpack Compose UI with extras",
-          "detail": "Uses Jetpack Compose and Material Components for UI, supplemented by Glide, Coil and Lottie."
-        }
-      ]
-    }
-  ]
+  "inferred": []
 }

@@ -4,17 +4,17 @@
 
 The company name is the developer name on the store listing.
 
-**1** apps (1 iOS, 0 Android) · **1** versions · **107** distinct SDKs across their latest versions
+**1** apps (1 iOS, 0 Android) · **1** versions · **109** distinct SDKs across their latest versions
 
 <table>
-<tr><td align="center" valign="top" width="16%"><a href="../apps/ios/warnermedia-global-digital-services-llc/hbo-max/README.md"><img src="../assets/icons/ios/1666653815.png" width="56" height="56" alt="HBO Max icon"></a><br><a href="../apps/ios/warnermedia-global-digital-services-llc/hbo-max/README.md"><sub><b>HBO Max</b></sub></a><br><sub>iOS · 107 SDKs</sub></td></tr>
+<tr><td align="center" valign="top" width="16%"><a href="../apps/ios/warnermedia-global-digital-services-llc/hbo-max/README.md"><img src="../assets/icons/ios/1666653815.png" width="56" height="56" alt="HBO Max icon"></a><br><a href="../apps/ios/warnermedia-global-digital-services-llc/hbo-max/README.md"><sub><b>HBO Max</b></sub></a><br><sub>iOS · 109 SDKs</sub></td></tr>
 </table>
 
 ## Apps
 
 | | App | Platform | Versions | Latest | Analysed | SDKs | Tracked |
 |---|---|---|---|---|---|---|---|
-| <img src="../assets/icons/ios/1666653815.png" width="20" height="20" alt="HBO Max icon"> | [HBO Max: Stream Movies & TV](../apps/ios/warnermedia-global-digital-services-llc/hbo-max/README.md) | iOS | 1 | 7.4.0 | 2026-06-19 | 107 | No |
+| <img src="../assets/icons/ios/1666653815.png" width="20" height="20" alt="HBO Max icon"> | [HBO Max: Stream Movies & TV](../apps/ios/warnermedia-global-digital-services-llc/hbo-max/README.md) | iOS | 1 | 7.4.0 | 2026-06-19 | 109 | No |
 
 ## SDKs by category
 

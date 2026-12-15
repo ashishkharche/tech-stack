@@ -21,7 +21,7 @@
     "captured_at": "2026-06-23T04:31:03Z",
     "store_first_seen_at": null,
     "store_updated_at": null,
-    "exported_at": "2026-11-12T00:31:40Z"
+    "exported_at": "2026-12-15T20:52:25Z"
   },
   "source": {
     "kind": "static_binary_analysis",
@@ -36,7 +36,7 @@
     "stale": false
   },
   "stack": {
-    "sdk_count": 40,
+    "sdk_count": 41,
     "languages": [
       "C/C++",
       "Objective-C",
@@ -291,6 +291,12 @@
         "confidence": "observed"
       },
       {
+        "name": "MaterialDialogs",
+        "version": null,
+        "category": "rendering",
+        "confidence": "observed"
+      },
+      {
         "name": "confett",
         "version": null,
         "category": "other",
@@ -369,35 +375,5 @@
       "android_permissions": []
     }
   },
-  "inferred": [
-    {
-      "kind": "analysis",
-      "method": "model_written_summary_of_detected_signals",
-      "note": "Written by a language model from the analysis; treat as unverified.",
-      "generated_at": "2026-06-23T04:06:34Z",
-      "headline": "SwiftUI/UIKit iOS streaming app with Firebase, Braze, Google Cast, 40+ third-party SDKs, encrypted binary, and broad tracking permissions",
-      "insights": [
-        {
-          "theme": "privacy",
-          "title": "Declares tracking with broad permissions",
-          "detail": "Privacy manifest declares tracking and collects AdvertisingData, DeviceID, CrashData; requests Bluetooth for Cast, speech recognition, camera for issue capture, and local network."
-        },
-        {
-          "theme": "sdks",
-          "title": "Google Cast and media playback",
-          "detail": "Integrates GoogleCast and MatterTvCastingBridge SDKs alongside AVFoundation, AVKit, and MUX for streaming; Bluetooth permissions support device discovery."
-        },
-        {
-          "theme": "ui",
-          "title": "Hybrid SwiftUI and UIKit",
-          "detail": "Uses both SwiftUI and UIKit frameworks plus Lottie animations; asset catalog built with Xcode 26.2 and marked with Braze."
-        },
-        {
-          "theme": "architecture",
-          "title": "Notification and service extensions",
-          "detail": "Bundles NotificationContentTubiExtension and ServiceTubiExtension for custom notifications and background services."
-        }
-      ]
-    }
-  ]
+  "inferred": []
 }

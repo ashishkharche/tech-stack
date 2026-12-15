@@ -30,11 +30,11 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/charts/apps/ios/peacock-tv-llc/peacock-tv-dark.svg"><img alt="SDKs by category" src="../../../../assets/charts/apps/ios/peacock-tv-llc/peacock-tv-light.svg"></picture>
 
-- **Analytics** (13): AEPCore, AEPServices, Branch, BrazeKit 9.3.0, BrazeLocation 9.3.0, ComScore 1.0, ConvivaSDK 4.2.4, FirebaseAnalytics 10.28.0, GoogleAppMeasurement 10.28.0, GoogleAppMeasurementIdentitySupport 10.28.0, mParticle, mParticle-Appboy, NielsenAppApi 9.4.0
+- **Analytics** (12): AEPCore, AEPServices, Branch, BrazeKit 9.3.0, BrazeLocation 9.3.0, ComScore 1.0, ConvivaSDK 4.2.4, FirebaseAnalytics 10.28.0, GoogleAppMeasurement 10.28.0, GoogleAppMeasurementIdentitySupport 10.28.0, mParticle 8.30.3, NielsenAppApi 9.4.0
 - **Other** (12): APIGuard 4.7.2, CVCommon 1.0, CVOpenMeasurement, CVUtility 1.0, CVWatermarking 1.0, DesignSystemCore, Impl, Nbcuni1 1.4.2, NBCUOTT-Settings, PlayerUi, SPSLib 1.0, SPSLib-companion 1.0
 - **Firebase** (6): FBLPromises, FirebaseCore, FirebaseCoreInternal, FirebaseInstallations, GoogleUtilities, nanopb
+- **UI and rendering** (3): Kingfisher, Lottie 4.5.0, MaterialDialogs
 - **Media** (2): GoogleCast 4.8.3, mamba
-- **UI and rendering** (2): Kingfisher, Lottie 4.5.0
 - **Storage** (2): GRDB, SAMKeychain
 - **Crash and performance** (1): NewRelic 7.5.5
 - **Messaging and push** (1): BrazeUI

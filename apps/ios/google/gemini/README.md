@@ -13,16 +13,16 @@
 | Company | [Google](../../../../companies/google.md) |
 | Store id | `6477489729` |
 | Bundle / package id | `com.google.gemini` |
-| Latest version | 1.2026.4171302 (analysed 2026-10-23) |
-| Versions tracked | 3 |
-| SDKs in latest version | 10 |
+| Latest version | 1.2026.4570305 (analysed 2026-12-14) |
+| Versions tracked | 4 |
+| SDKs in latest version | 13 |
 | Languages | C/C++, Metal (shaders), Objective-C, Swift |
 | UI | SwiftUI, UIKit |
 | Build | Unknown / Xcode native |
 | Minimum OS | iOS 18.2 (built with Xcode 27.1, SDK iphoneos27.1) |
 | Devices / ABIs | iPhone, iPad |
 | Localisations | 85 |
-| Capabilities | 8 |
+| Capabilities | 10 |
 | Declares tracking | No |
 | Tracked | Yes |
 
@@ -30,25 +30,27 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/charts/apps/ios/google/gemini-dark.svg"><img alt="SDKs by category" src="../../../../assets/charts/apps/ios/google/gemini-light.svg"></picture>
 
+- **Maps and location** (3): GMSCore 26.41.0, GoogleMaps 11.3.0, GooglePlaces 11.3.0
 - **UI and rendering** (3): MaterialDialogs, MaterialPullToRefresh, MaterialSearch
-- **Other** (2): MaterialM3CTextField, SpotlightCardCarousel
 - **Ads** (1): OneGoogle
 - **Analytics** (1): GIPPseudonymousID
 - **Sign-in and auth** (1): SSOAuth
 - **Firebase** (1): gRPC
 - **Media** (1): SpotifyiOS 5.0.1
+- **Networking** (1): GoogleKitCore
+- **Other** (1): MaterialM3CTextField
 
 <details>
 <summary>Frameworks (34)</summary>
 
-ActivityKit (Live Activities), AdServices (Apple Search Ads attribution), App Intents, Authentication Services (Sign in with Apple / passkeys), AVFoundation (audio/video), AVKit, Background Tasks, Combine (reactive), Contacts, Core Data, Core Image, Core Location, Core Motion, CryptoKit, DeviceCheck / App Attest, Local Authentication (Face ID / Touch ID), MapKit, Media Player, MessageUI (mail / SMS compose), MetalKit, MetricKit (diagnostics), Network.framework, PDFKit, PencilKit, Photos, PhotosUI, SafariServices, SiriKit (Intents), StoreKit (in-app purchase), Swift Charts, SwiftUI, UIKit, User Notifications, WidgetKit (widgets)
+ActivityKit (Live Activities), AdServices (Apple Search Ads attribution), App Intents, Authentication Services (Sign in with Apple / passkeys), AVFoundation (audio/video), AVKit, Background Tasks, Combine (reactive), Contacts, Core Data, Core Image, Core Location, Core Motion, CryptoKit, DeviceCheck / App Attest, HealthKit, Local Authentication (Face ID / Touch ID), MapKit, Media Player, MessageUI (mail / SMS compose), MetalKit, MetricKit (diagnostics), Network.framework, PDFKit, Photos, PhotosUI, SafariServices, SiriKit (Intents), StoreKit (in-app purchase), Swift Charts, SwiftUI, UIKit, User Notifications, WidgetKit (widgets)
 
 </details>
 
 <details>
-<summary>Capabilities (8)</summary>
+<summary>Capabilities (10)</summary>
 
-App Groups, Associated Domains (Universal Links), Background App Refresh, Background Audio, Background Processing, Background Push, Keychain Sharing, Push Notifications (APNs)
+App Groups, Associated Domains (Universal Links), Background App Refresh, Background Audio, Background Processing, Background Push, CarPlay, HealthKit, Keychain Sharing, Push Notifications (APNs)
 
 </details>
 
@@ -56,12 +58,14 @@ App Groups, Associated Domains (Universal Links), Background App Refresh, Backgr
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
+| 1.2026.4570305 | 2026-12-14 | 2026-11-20 | 13 | +4 / −1 | Yes | Yes | [1.2026.4570305.json](1.2026.4570305.json) |
 | 1.2026.4171302 | 2026-10-23 | 2026-10-21 | 10 | +2 / −0 | Yes | Yes | [1.2026.4171302.json](1.2026.4171302.json) |
 | 1.2026.2171803 | 2026-06-19 |  | 8 | +0 / −0 | Yes | Yes | [1.2026.2171803.json](1.2026.2171803.json) |
 | 1.2026.2070601 | 2026-06-09 |  | 8 |  | Yes | Yes | [1.2026.2070601.json](1.2026.2070601.json) |
 
 ### SDK changes between versions
 
+- 1.2026.4171302 → 1.2026.4570305: added GMSCore, GoogleKitCore, GoogleMaps, GooglePlaces; removed SpotlightCardCarousel
 - 1.2026.2171803 → 1.2026.4171302: added MaterialM3CTextField, SpotlightCardCarousel
 
 ---

@@ -21,7 +21,7 @@
     "captured_at": "2026-06-19T04:29:16Z",
     "store_first_seen_at": null,
     "store_updated_at": null,
-    "exported_at": "2026-11-12T00:31:40Z"
+    "exported_at": "2026-12-15T20:52:25Z"
   },
   "source": {
     "kind": "static_binary_analysis",
@@ -187,30 +187,5 @@
       "android_permissions": []
     }
   },
-  "inferred": [
-    {
-      "kind": "analysis",
-      "method": "model_written_summary_of_detected_signals",
-      "note": "Written by a language model from the analysis; treat as unverified.",
-      "generated_at": "2026-06-10T17:28:48Z",
-      "headline": "iOS Snapchat app with Swift/Objective-C, 163 Metal shaders, 9 app extensions, App Intents, and first-party backends",
-      "insights": [
-        {
-          "theme": "ui",
-          "title": "Heavy custom Metal rendering",
-          "detail": "163 Metal shader functions and MetalKit usage indicate extensive custom GPU compute for camera, lenses, and AR effects."
-        },
-        {
-          "theme": "architecture",
-          "title": "Nine app extensions for integration",
-          "detail": "Bundles extensions for messaging, screen capture, notifications, keyboard, widgets, and intents with camera shortcuts."
-        },
-        {
-          "theme": "privacy",
-          "title": "Tracking not declared",
-          "detail": "Privacy section declares tracking false despite App Tracking Transparency and AdSupport frameworks."
-        }
-      ]
-    }
-  ]
+  "inferred": []
 }

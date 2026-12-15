@@ -21,7 +21,7 @@
     "captured_at": "2026-06-19T04:28:27Z",
     "store_first_seen_at": null,
     "store_updated_at": null,
-    "exported_at": "2026-11-12T00:31:40Z"
+    "exported_at": "2026-12-15T20:52:25Z"
   },
   "source": {
     "kind": "static_binary_analysis",
@@ -36,7 +36,7 @@
     "stale": false
   },
   "stack": {
-    "sdk_count": 51,
+    "sdk_count": 53,
     "languages": [
       "C/C++",
       "Kotlin Multiplatform",
@@ -113,6 +113,12 @@
         "confidence": "observed"
       },
       {
+        "name": "FirebaseAnalytics",
+        "version": null,
+        "category": "analytics",
+        "confidence": "observed"
+      },
+      {
         "name": "SCSDKCoreKit",
         "version": "2.5.0",
         "category": "analytics",
@@ -150,6 +156,12 @@
       },
       {
         "name": "FirebaseCrashlytics",
+        "version": null,
+        "category": "crash_perf",
+        "confidence": "observed"
+      },
+      {
+        "name": "Sentry",
         "version": null,
         "category": "crash_perf",
         "confidence": "observed"
@@ -317,13 +329,13 @@
         "confidence": "observed"
       },
       {
-        "name": "Atomics",
+        "name": "swift-crypto",
         "version": "1.0",
-        "category": "other",
+        "category": "apple_std",
         "confidence": "observed"
       },
       {
-        "name": "Crypto",
+        "name": "Atomics",
         "version": "1.0",
         "category": "other",
         "confidence": "observed"
@@ -452,35 +464,5 @@
       "android_permissions": []
     }
   },
-  "inferred": [
-    {
-      "kind": "analysis",
-      "method": "model_written_summary_of_detected_signals",
-      "note": "Written by a language model from the analysis; treat as unverified.",
-      "generated_at": "2026-06-10T17:09:43Z",
-      "headline": "SwiftUI/UIKit iOS music app with App Intents, 8 Metal shaders, Kotlin Multiplatform, 52 third-party SDKs and Firebase",
-      "insights": [
-        {
-          "theme": "languages",
-          "title": "Hybrid native and cross-platform runtimes",
-          "detail": "References Swift, Objective-C, C/C++, Kotlin Multiplatform, React Native/JavaScript and Metal shaders, indicating a mixed native-plus-cross-platform implementation."
-        },
-        {
-          "theme": "ui",
-          "title": "Hybrid UI with custom rendering",
-          "detail": "Combines SwiftUI and UIKit with Lottie, RiveRuntime, Kingfisher and MetalKit plus 8 Metal shader functions for animations and graphics."
-        },
-        {
-          "theme": "privacy",
-          "title": "Broad data collection declarations",
-          "detail": "Privacy manifest declares tracking and lists 18 collected data types including AudioData, PreciseLocation, PaymentInfo and UserID, plus ATT and multiple permission purposes."
-        },
-        {
-          "theme": "platform",
-          "title": "Audio and background capabilities",
-          "detail": "Declares Background Audio, CarPlay, AVFoundation, Media Player and Watch Connectivity alongside registered schemes and universal links for streaming features."
-        }
-      ]
-    }
-  ]
+  "inferred": []
 }

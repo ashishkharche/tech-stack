@@ -21,7 +21,7 @@
     "captured_at": "2026-12-02T19:28:52Z",
     "store_first_seen_at": null,
     "store_updated_at": null,
-    "exported_at": "2026-12-13T20:59:38Z"
+    "exported_at": "2026-12-15T20:52:25Z"
   },
   "source": {
     "kind": "static_binary_analysis",
@@ -36,7 +36,7 @@
     "stale": false
   },
   "stack": {
-    "sdk_count": 24,
+    "sdk_count": 25,
     "languages": [
       "C/C++",
       "Objective-C",
@@ -171,6 +171,12 @@
         "version": null,
         "category": "serialization",
         "confidence": "observed"
+      },
+      {
+        "name": "SwiftProtobuf",
+        "version": null,
+        "category": "serialization",
+        "confidence": "inferred"
       },
       {
         "name": "FBLPromises",

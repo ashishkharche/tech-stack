@@ -13,12 +13,12 @@
 | Company | [HANLONG GROUP (HK) LIMITED](../../../../companies/hanlong-group-hk-limited.md) |
 | Store id | `com.ebookpdf.pdfreaderpro.allpdfviewer` |
 | Bundle / package id | `com.ebookpdf.pdfreaderpro.allpdfviewer` |
-| Latest version | 3.2.2 (analysed 2026-11-11) |
-| Versions tracked | 1 |
-| SDKs in latest version | 15 |
+| Latest version | 3.3.0 (analysed 2026-12-15) |
+| Versions tracked | 2 |
+| SDKs in latest version | 23 |
 | Languages | C/C++ (native), Java |
 | UI | Material Components |
-| Build | Gradle (inferred) |
+| Build | Android Gradle Plugin 9.3.1, Gradle (inferred) |
 | Minimum OS | API 26, targets API 36 |
 | Devices / ABIs | Android |
 | Capabilities | 9 |
@@ -29,16 +29,19 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/charts/apps/android/hanlong-group-hk-limited/pdf-reader-annotate-on-pdf-dark.svg"><img alt="SDKs by category" src="../../../../assets/charts/apps/android/hanlong-group-hk-limited/pdf-reader-annotate-on-pdf-light.svg"></picture>
 
-- **Firebase** (3): Firebase, Google DataTransport, Google Play services
-- **Analytics** (2): Firebase Analytics, Google App Measurement
+- **Ads** (4): Google Ads Mobile SDK, Google Mobile Ads (AdMob), Meta Audience Network, Pangle
+- **Firebase** (3): Firebase, Google DataTransport 5.0.0, Google Play services
+- **Networking** (3): Cronet, Cronet (Google), OkHttp 4.11.0
+- **Analytics** (2): Firebase Analytics 24.0.0, Google App Measurement
 - **Storage** (2): DataStore, Room
-- **Ads** (1): Google Mobile Ads (AdMob)
 - **Sign-in and auth** (1): Google Sign-In / Auth
-- **Crash and performance** (1): Firebase Crashlytics
+- **Crash and performance** (1): Firebase Crashlytics 21.1.0
 - **Feature flags** (1): Firebase Remote Config
+- **Maps and location** (1): Google Location 21.3.0
+- **Media** (1): CameraX
 - **Messaging and push** (1): Firebase Messaging
 - **ML and AI** (1): ML Kit
-- **Payments** (1): Google Play Billing
+- **Payments** (1): Google Play Billing 9.1.0
 - **UI and rendering** (1): Material Components
 
 <details>
@@ -52,7 +55,12 @@ Advertising ID, All-files storage access, Biometric auth, Camera, Fingerprint au
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
+| 3.3.0 | 2026-12-15 |  | 23 | +8 / −0 | No | No | [3.3.0.json](3.3.0.json) |
 | 3.2.2 | 2026-11-11 |  | 15 |  | No | No | [3.2.2.json](3.2.2.json) |
+
+### SDK changes between versions
+
+- 3.2.2 → 3.3.0: added CameraX, Cronet, Cronet (Google), Google Ads Mobile SDK, Google Location, Meta Audience Network, OkHttp, Pangle
 
 ---
 

@@ -11,15 +11,15 @@
 <rect x="435.3" y="34" width="314.7" height="18" rx="3" fill="#3DDC84"/>
 <text x="758.0" y="48" font-size="13" fill="#A9B2BC">330</text>
 <text x="172.99999999999994" y="76" font-size="13" text-anchor="end" fill="#F1F6F3">Lottie</text>
-<rect x="185.0" y="62" width="268.8" height="18" rx="3" fill="#0091FF"/>
-<rect x="455.8" y="62" width="212.0" height="18" rx="3" fill="#3DDC84"/>
-<text x="675.8" y="76" font-size="13" fill="#A9B2BC">282</text>
+<rect x="185.0" y="62" width="270.5" height="18" rx="3" fill="#0091FF"/>
+<rect x="457.5" y="62" width="212.0" height="18" rx="3" fill="#3DDC84"/>
+<text x="677.5" y="76" font-size="13" fill="#A9B2BC">283</text>
 <text x="172.99999999999994" y="104" font-size="13" text-anchor="end" fill="#F1F6F3">GoogleUtilities</text>
 <rect x="185.0" y="90" width="327.0" height="18" rx="3" fill="#0091FF"/>
 <text x="520.0" y="104" font-size="13" fill="#A9B2BC">191</text>
 <text x="172.99999999999994" y="132" font-size="13" text-anchor="end" fill="#F1F6F3">FBLPromises</text>
-<rect x="185.0" y="118" width="323.6" height="18" rx="3" fill="#0091FF"/>
-<text x="516.6" y="132" font-size="13" fill="#A9B2BC">189</text>
+<rect x="185.0" y="118" width="325.3" height="18" rx="3" fill="#0091FF"/>
+<text x="518.3" y="132" font-size="13" fill="#A9B2BC">190</text>
 <text x="172.99999999999994" y="160" font-size="13" text-anchor="end" fill="#F1F6F3">Google Play services</text>
 <rect x="185.0" y="146" width="320.2" height="18" rx="3" fill="#3DDC84"/>
 <text x="513.2" y="160" font-size="13" fill="#A9B2BC">187</text>
@@ -36,9 +36,9 @@
 <rect x="185.0" y="258" width="311.6" height="18" rx="3" fill="#0091FF"/>
 <text x="504.6" y="272" font-size="13" fill="#A9B2BC">182</text>
 <text x="172.99999999999994" y="300" font-size="13" text-anchor="end" fill="#F1F6F3">Google Mobile Ads (AdMob)</text>
-<rect x="185.0" y="286" width="102.7" height="18" rx="3" fill="#0091FF"/>
-<rect x="289.7" y="286" width="200.0" height="18" rx="3" fill="#3DDC84"/>
-<text x="497.8" y="300" font-size="13" fill="#A9B2BC">178</text>
+<rect x="185.0" y="286" width="104.4" height="18" rx="3" fill="#0091FF"/>
+<rect x="291.4" y="286" width="200.0" height="18" rx="3" fill="#3DDC84"/>
+<text x="499.5" y="300" font-size="13" fill="#A9B2BC">179</text>
 <text x="172.99999999999994" y="328" font-size="13" text-anchor="end" fill="#F1F6F3">Material Components</text>
 <rect x="185.0" y="314" width="299.6" height="18" rx="3" fill="#3DDC84"/>
 <text x="492.6" y="328" font-size="13" fill="#A9B2BC">175</text>

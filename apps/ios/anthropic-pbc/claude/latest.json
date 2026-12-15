@@ -15,13 +15,13 @@
       "unknown": false
     }
   },
-  "version": "1.261021.20",
+  "version": "1.261130.19",
   "public_store_build": true,
   "dates": {
-    "captured_at": "2026-10-23T14:45:37Z",
-    "store_first_seen_at": "2026-10-23T00:09:41Z",
-    "store_updated_at": "2026-10-22T17:27:35Z",
-    "exported_at": "2026-11-01T19:16:22Z"
+    "captured_at": "2026-12-14T23:06:47Z",
+    "store_first_seen_at": "2026-12-02T00:00:10Z",
+    "store_updated_at": "2026-12-01T18:42:48Z",
+    "exported_at": "2026-12-15T20:52:25Z"
   },
   "source": {
     "kind": "static_binary_analysis",
@@ -36,7 +36,7 @@
     "stale": false
   },
   "stack": {
-    "sdk_count": 43,
+    "sdk_count": 41,
     "languages": [
       "C/C++",
       "Metal (shaders)",
@@ -46,22 +46,26 @@
     "frameworks": [
       "ActivityKit (Live Activities)",
       "AdServices (Apple Search Ads attribution)",
+      "AdSupport (IDFA)",
       "App Intents",
+      "App Tracking Transparency (ATT)",
       "Authentication Services (Sign in with Apple / passkeys)",
       "AVFoundation (audio/video)",
-      "Background Tasks",
-      "CloudKit",
+      "AVKit",
       "Combine (reactive)",
       "Contacts",
       "Core Data",
       "Core Image",
       "Core Location",
+      "Core Motion",
       "CryptoKit",
       "DeviceCheck / App Attest",
       "EventKit (Calendar / Reminders)",
       "HealthKit",
       "Local Authentication (Face ID / Touch ID)",
+      "MapKit",
       "Media Player",
+      "MessageUI (mail / SMS compose)",
       "MetalKit",
       "MetricKit (diagnostics)",
       "Natural Language",
@@ -74,10 +78,10 @@
       "SiriKit (Intents)",
       "StoreKit (in-app purchase)",
       "Swift Charts",
-      "SwiftData (persistence)",
       "SwiftUI",
       "UIKit",
       "User Notifications",
+      "Watch Connectivity",
       "WidgetKit (widgets)"
     ],
     "ui_graphics": [
@@ -125,12 +129,6 @@
         "confidence": "observed"
       },
       {
-        "name": "opentelemetry",
-        "version": null,
-        "category": "crash_perf",
-        "confidence": "observed"
-      },
-      {
         "name": "Sentry",
         "version": null,
         "category": "crash_perf",
@@ -138,7 +136,7 @@
       },
       {
         "name": "LinkKit",
-        "version": "7.2.0",
+        "version": "7.2.3",
         "category": "payments",
         "confidence": "observed"
       },
@@ -186,6 +184,30 @@
       },
       {
         "name": "GoogleMaps",
+        "version": null,
+        "category": "maps",
+        "confidence": "observed"
+      },
+      {
+        "name": "GooglePlaces",
+        "version": "11.4.0",
+        "category": "maps",
+        "confidence": "observed"
+      },
+      {
+        "name": "GooglePlacesSwift",
+        "version": "11.4.0",
+        "category": "maps",
+        "confidence": "observed"
+      },
+      {
+        "name": "GooglePlacesSwiftTarget",
+        "version": null,
+        "category": "maps",
+        "confidence": "observed"
+      },
+      {
+        "name": "GooglePlacesTarget",
         "version": null,
         "category": "maps",
         "confidence": "observed"
@@ -299,12 +321,6 @@
         "confidence": "observed"
       },
       {
-        "name": "LiveKit",
-        "version": "1.0",
-        "category": "voice",
-        "confidence": "observed"
-      },
-      {
         "name": "PhoneNumberKit",
         "version": null,
         "category": "telephony",
@@ -321,38 +337,14 @@
         "version": null,
         "category": "apple_std",
         "confidence": "observed"
-      },
-      {
-        "name": "GooglePlaces",
-        "version": "11.2.0",
-        "category": "other",
-        "confidence": "observed"
-      },
-      {
-        "name": "GooglePlacesSwift",
-        "version": "11.2.0",
-        "category": "other",
-        "confidence": "observed"
-      },
-      {
-        "name": "GooglePlacesSwiftTarget",
-        "version": null,
-        "category": "other",
-        "confidence": "observed"
-      },
-      {
-        "name": "GooglePlacesTarget",
-        "version": null,
-        "category": "other",
-        "confidence": "observed"
       }
     ],
     "platform": {
       "min_os": "18.0",
       "min_sdk": null,
       "target_sdk": null,
-      "build_sdk": "iphoneos27.1",
-      "xcode": "27.1",
+      "build_sdk": "iphoneos27.2",
+      "xcode": "27.2",
       "device_families": [
         "iPhone",
         "iPad"
@@ -387,7 +379,9 @@
         "OtherUsageData",
         "PerformanceData",
         "PhoneNumber",
+        "PreciseLocation",
         "ProductInteraction",
+        "SearchHistory",
         "UserID"
       ],
       "required_reason_apis": [

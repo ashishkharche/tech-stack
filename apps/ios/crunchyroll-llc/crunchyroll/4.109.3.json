@@ -21,7 +21,7 @@
     "captured_at": "2026-06-23T04:37:07Z",
     "store_first_seen_at": null,
     "store_updated_at": null,
-    "exported_at": "2026-11-12T00:31:40Z"
+    "exported_at": "2026-12-15T20:52:25Z"
   },
   "source": {
     "kind": "static_binary_analysis",
@@ -36,7 +36,7 @@
     "stale": false
   },
   "stack": {
-    "sdk_count": 33,
+    "sdk_count": 39,
     "languages": [
       "C/C++",
       "Objective-C",
@@ -85,6 +85,24 @@
         "confidence": "observed"
       },
       {
+        "name": "FirebaseAnalytics",
+        "version": null,
+        "category": "analytics",
+        "confidence": "observed"
+      },
+      {
+        "name": "Heap",
+        "version": null,
+        "category": "analytics",
+        "confidence": "inferred"
+      },
+      {
+        "name": "JSONSafeEncoding",
+        "version": null,
+        "category": "analytics",
+        "confidence": "inferred"
+      },
+      {
         "name": "MUXSDKStats",
         "version": null,
         "category": "analytics",
@@ -121,7 +139,7 @@
         "confidence": "observed"
       },
       {
-        "name": "BrazePushStory",
+        "name": "braze",
         "version": "1.0",
         "category": "messaging",
         "confidence": "observed"
@@ -235,10 +253,28 @@
         "confidence": "observed"
       },
       {
+        "name": "MaterialDialogs",
+        "version": null,
+        "category": "rendering",
+        "confidence": "observed"
+      },
+      {
         "name": "SnapKit",
         "version": null,
         "category": "rendering",
         "confidence": "observed"
+      },
+      {
+        "name": "DequeModule",
+        "version": null,
+        "category": "apple_std",
+        "confidence": "inferred"
+      },
+      {
+        "name": "OrderedCollections",
+        "version": null,
+        "category": "apple_std",
+        "confidence": "inferred"
       },
       {
         "name": "Babylon",
@@ -329,40 +365,5 @@
       "android_permissions": []
     }
   },
-  "inferred": [
-    {
-      "kind": "analysis",
-      "method": "model_written_summary_of_detected_signals",
-      "note": "Written by a language model from the analysis; treat as unverified.",
-      "generated_at": "2026-06-23T04:17:40Z",
-      "headline": "SwiftUI/UIKit iOS app with App Intents, widgets, modular first-party DRM video player, Braze analytics, Datadog monitoring and Realm storage",
-      "insights": [
-        {
-          "theme": "ui",
-          "title": "App Intents with auto shortcuts",
-          "detail": "Declares 4 App Intents actions with automatic shortcuts plus WidgetKit and ActivityKit extensions for Siri integration and home screen widgets."
-        },
-        {
-          "theme": "sdks",
-          "title": "Multi-provider analytics stack",
-          "detail": "33 third-party SDKs include BrazeKit and Segment for analytics, DatadogCore and DatadogRUM for monitoring, plus FirebaseCrashlytics and MUXSDKStats."
-        },
-        {
-          "theme": "notable",
-          "title": "Custom video player with casting",
-          "detail": "Dedicated CrunchyrollVideoPlayer and CrunchyrollDRM modules integrated with GoogleCast, AVFoundation and GoogleInteractiveMediaAds for streaming and casting."
-        },
-        {
-          "theme": "notable",
-          "title": "Realm for local persistence",
-          "detail": "Bundles Realm and RealmSwift alongside the Core Data framework, indicating Realm as a primary store for content or user data."
-        },
-        {
-          "theme": "privacy",
-          "title": "Broad declared data collection",
-          "detail": "Privacy manifest lists collection of AdvertisingData, UserID, SearchHistory, ProductInteraction and other types with App Tracking Transparency."
-        }
-      ]
-    }
-  ]
+  "inferred": []
 }

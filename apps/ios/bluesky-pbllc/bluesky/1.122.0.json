@@ -21,7 +21,7 @@
     "captured_at": "2026-06-19T04:31:06Z",
     "store_first_seen_at": null,
     "store_updated_at": null,
-    "exported_at": "2026-11-12T00:31:40Z"
+    "exported_at": "2026-12-15T20:52:25Z"
   },
   "source": {
     "kind": "static_binary_analysis",
@@ -36,7 +36,7 @@
     "stale": false
   },
   "stack": {
-    "sdk_count": 16,
+    "sdk_count": 27,
     "languages": [
       "C/C++",
       "Metal (shaders)",
@@ -99,9 +99,9 @@
       },
       {
         "name": "MMKV",
-        "version": null,
+        "version": "2.4.0",
         "category": "storage",
-        "confidence": "inferred"
+        "confidence": "observed"
       },
       {
         "name": "hermes",
@@ -154,13 +154,79 @@
       {
         "name": "EXConstants",
         "version": "18.0.13",
-        "category": "other",
+        "category": "expo",
+        "confidence": "observed"
+      },
+      {
+        "name": "ExpoApplication_privacy",
+        "version": "7.0.8",
+        "category": "expo",
+        "confidence": "observed"
+      },
+      {
+        "name": "ExpoConstants_privacy",
+        "version": "18.0.13",
+        "category": "expo",
+        "confidence": "observed"
+      },
+      {
+        "name": "ExpoDevice_privacy",
+        "version": "8.0.10",
+        "category": "expo",
+        "confidence": "observed"
+      },
+      {
+        "name": "ExpoFileSystem_privacy",
+        "version": "19.0.22",
+        "category": "expo",
+        "confidence": "observed"
+      },
+      {
+        "name": "ExpoLocalization_privacy",
+        "version": "17.0.8",
+        "category": "expo",
+        "confidence": "observed"
+      },
+      {
+        "name": "ExpoMediaLibrary_privacy",
+        "version": "18.2.1",
+        "category": "expo",
+        "confidence": "observed"
+      },
+      {
+        "name": "ExpoNotifications_privacy",
+        "version": "0.32.17",
+        "category": "expo",
+        "confidence": "observed"
+      },
+      {
+        "name": "ExpoSystemUI_privacy",
+        "version": "6.0.9",
+        "category": "expo",
         "confidence": "observed"
       },
       {
         "name": "EXUpdates",
         "version": "29.0.17",
-        "category": "other",
+        "category": "expo",
+        "confidence": "observed"
+      },
+      {
+        "name": "boost",
+        "version": "1.84.0",
+        "category": "react_native",
+        "confidence": "observed"
+      },
+      {
+        "name": "glog",
+        "version": "0.3.5",
+        "category": "react_native",
+        "confidence": "observed"
+      },
+      {
+        "name": "React",
+        "version": "0.81.5",
+        "category": "react_native",
         "confidence": "observed"
       },
       {
@@ -212,35 +278,5 @@
       "android_permissions": []
     }
   },
-  "inferred": [
-    {
-      "kind": "analysis",
-      "method": "model_written_summary_of_detected_signals",
-      "note": "Written by a language model from the analysis; treat as unverified.",
-      "generated_at": "2026-06-10T17:53:25Z",
-      "headline": null,
-      "insights": [
-        {
-          "theme": "architecture",
-          "title": "Hybrid React Native and Swift",
-          "detail": "The app bundles React Native with Hermes JS engine and Expo modules alongside SwiftUI, UIKit, and native Apple frameworks, indicating a cross-platform core extended with native iOS code."
-        },
-        {
-          "theme": "languages",
-          "title": "Metal shaders and multi-runtime",
-          "detail": "Ships 2 Metal shader functions and includes C/C++, Objective-C, Swift, and React Native/JavaScript runtimes, revealing custom GPU code alongside multiple language runtimes."
-        },
-        {
-          "theme": "platform",
-          "title": "Notification and share extensions",
-          "detail": "Bundles BlueskyNSE.appex and Share-with-Bluesky.appex extensions along with App Groups and background push capabilities."
-        },
-        {
-          "theme": "sdks",
-          "title": "Sentry and Amplitude",
-          "detail": "Observed third-party SDKs include Sentry for crash and performance monitoring and Amplitude for analytics."
-        }
-      ]
-    }
-  ]
+  "inferred": []
 }

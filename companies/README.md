@@ -2,34 +2,34 @@
 
 # Companies
 
-358 companies. Each name is the developer name on the store listing.
+359 companies. Each name is the developer name on the store listing.
 
 | | Company | Apps | iOS | Android | Versions | SDKs (distinct) |
 |---|---|---|---|---|---|---|
-| <img src="../assets/icons/ios/6737527615.png" width="20" height="20" alt="Gemini Notebook icon"> <img src="../assets/icons/ios/422689480.png" width="20" height="20" alt="Gmail icon"> <img src="../assets/icons/ios/284815942.png" width="20" height="20" alt="Google icon"> <img src="../assets/icons/ios/388497605.png" width="20" height="20" alt="Google Authenticator icon"> <img src="../assets/icons/ios/909319292.png" width="20" height="20" alt="Google Calendar icon"> | [Google](google.md) | 21 | 21 | 0 | 34 | 85 |
+| <img src="../assets/icons/ios/6737527615.png" width="20" height="20" alt="Gemini Notebook icon"> <img src="../assets/icons/ios/422689480.png" width="20" height="20" alt="Gmail icon"> <img src="../assets/icons/ios/284815942.png" width="20" height="20" alt="Google icon"> <img src="../assets/icons/ios/388497605.png" width="20" height="20" alt="Google Authenticator icon"> <img src="../assets/icons/ios/909319292.png" width="20" height="20" alt="Google Calendar icon"> | [Google](google.md) | 21 | 21 | 0 | 38 | 86 |
 | <img src="../assets/icons/android/com.google.android.gm.png" width="20" height="20" alt="Gmail icon"> <img src="../assets/icons/android/com.google.android.googlequicksearchbox.png" width="20" height="20" alt="Google icon"> <img src="../assets/icons/android/com.google.android.calendar.png" width="20" height="20" alt="Google Calendar icon"> <img src="../assets/icons/android/com.google.android.apps.dynamite.png" width="20" height="20" alt="Google Chat icon"> <img src="../assets/icons/android/com.android.chrome.png" width="20" height="20" alt="Google Chrome icon"> | [Google LLC](google-llc.md) | 21 | 0 | 21 | 30 | 46 |
 | <img src="../assets/icons/android/com.azure.authenticator.png" width="20" height="20" alt="Microsoft Authenticator icon"> <img src="../assets/icons/ios/983156458.png" width="20" height="20" alt="Microsoft Authenticator icon"> <img src="../assets/icons/ios/345323231.png" width="20" height="20" alt="Microsoft Bing Search icon"> <img src="../assets/icons/android/com.microsoft.bingwebmastertools.twa.png" width="20" height="20" alt="Microsoft Bing Webmaster Tools icon"> <img src="../assets/icons/ios/541164041.png" width="20" height="20" alt="Microsoft Copilot icon"> | [Microsoft Corporation](microsoft-corporation.md) | 20 | 8 | 12 | 38 | 253 |
 | <img src="../assets/icons/android/com.facebook.katana.png" width="20" height="20" alt="Facebook icon"> <img src="../assets/icons/ios/284882215.png" width="20" height="20" alt="Facebook icon"> <img src="../assets/icons/ios/454638411.png" width="20" height="20" alt="Messenger icon"> <img src="../assets/icons/android/com.facebook.stella.png" width="20" height="20" alt="Meta AI icon"> <img src="../assets/icons/ios/1558240027.png" width="20" height="20" alt="Meta AI icon"> | [Meta Platforms, Inc.](meta-platforms-inc.md) | 7 | 4 | 3 | 13 | 46 |
-| <img src="../assets/icons/android/com.disney.disneyplus.png" width="20" height="20" alt="Disney+ icon"> <img src="../assets/icons/ios/1446075923.png" width="20" height="20" alt="Disney+ icon"> <img src="../assets/icons/android/com.espn.fantasy.lm.football.png" width="20" height="20" alt="ESPN Fantasy Sports icon"> <img src="../assets/icons/ios/317469184.png" width="20" height="20" alt="ESPN icon"> <img src="../assets/icons/android/com.hulu.plus.png" width="20" height="20" alt="Hulu icon"> | [Disney](disney.md) | 5 | 2 | 3 | 12 | 141 |
+| <img src="../assets/icons/android/com.disney.disneyplus.png" width="20" height="20" alt="Disney+ icon"> <img src="../assets/icons/ios/1446075923.png" width="20" height="20" alt="Disney+ icon"> <img src="../assets/icons/android/com.espn.fantasy.lm.football.png" width="20" height="20" alt="ESPN Fantasy Sports icon"> <img src="../assets/icons/ios/317469184.png" width="20" height="20" alt="ESPN icon"> <img src="../assets/icons/android/com.hulu.plus.png" width="20" height="20" alt="Hulu icon"> | [Disney](disney.md) | 5 | 2 | 3 | 12 | 143 |
 | <img src="../assets/icons/ios/6738967378.png" width="20" height="20" alt="Edits icon"> <img src="../assets/icons/ios/389801252.png" width="20" height="20" alt="Instagram icon"> <img src="../assets/icons/ios/6756442328.png" width="20" height="20" alt="Instants icon"> <img src="../assets/icons/ios/6446901002.png" width="20" height="20" alt="Threads icon"> | [Instagram, Inc.](instagram-inc.md) | 4 | 4 | 0 | 5 | 17 |
 | <img src="../assets/icons/android/com.ubercab.png" width="20" height="20" alt="Uber icon"> <img src="../assets/icons/ios/368677368.png" width="20" height="20" alt="Uber icon"> <img src="../assets/icons/ios/1058959277.png" width="20" height="20" alt="Uber Eats icon"> <img src="../assets/icons/android/com.ubercab.eats.png" width="20" height="20" alt="Uber Eats icon"> | [Uber Technologies, Inc.](uber-technologies-inc.md) | 4 | 2 | 2 | 9 | 147 |
 | <img src="../assets/icons/android/com.handmark.sportcaster.png" width="20" height="20" alt="CBS Sports icon"> <img src="../assets/icons/android/com.cbs.app.png" width="20" height="20" alt="Paramount+ icon"> <img src="../assets/icons/android/com.cbs.ott.png" width="20" height="20" alt="Paramount+ icon"> | [CBS Interactive, Inc.](cbs-interactive-inc.md) | 3 | 0 | 3 | 6 | 55 |
 | <img src="../assets/icons/android/me.lyft.android.png" width="20" height="20" alt="Lyft icon"> <img src="../assets/icons/ios/529379082.png" width="20" height="20" alt="Lyft icon"> <img src="../assets/icons/ios/6748404131.png" width="20" height="20" alt="TfL Santander Cycles icon"> | [Lyft, Inc.](lyft-inc.md) | 3 | 2 | 1 | 4 | 55 |
-| <img src="../assets/icons/android/com.netflix.mediaclient.png" width="20" height="20" alt="Netflix icon"> <img src="../assets/icons/ios/363590051.png" width="20" height="20" alt="Netflix icon"> <img src="../assets/icons/ios/6447582581.png" width="20" height="20" alt="Netflix Game Controller icon"> | [Netflix, Inc.](netflix-inc.md) | 3 | 2 | 1 | 3 | 129 |
+| <img src="../assets/icons/android/com.netflix.mediaclient.png" width="20" height="20" alt="Netflix icon"> <img src="../assets/icons/ios/363590051.png" width="20" height="20" alt="Netflix icon"> <img src="../assets/icons/ios/6447582581.png" width="20" height="20" alt="Netflix Game Controller icon"> | [Netflix, Inc.](netflix-inc.md) | 3 | 2 | 1 | 3 | 131 |
 | <img src="../assets/icons/android/ai.perplexity.comet.png" width="20" height="20" alt="Comet icon"> <img src="../assets/icons/ios/6748622471.png" width="20" height="20" alt="Comet icon"> <img src="../assets/icons/ios/1668000334.png" width="20" height="20" alt="Perplexity icon"> | [Perplexity AI, Inc.](perplexity-ai-inc.md) | 3 | 2 | 1 | 3 | 71 |
 | <img src="../assets/icons/android/com.zhiliaoapp.musically.png" width="20" height="20" alt="TikTok icon"> <img src="../assets/icons/android/com.tiktok.lite.go.png" width="20" height="20" alt="TikTok Lite icon"> <img src="../assets/icons/android/com.ss.android.ugc.tiktok.pro.png" width="20" height="20" alt="TikTok Pro icon"> | [TikTok Pte. Ltd.](tiktok-pte-ltd.md) | 3 | 0 | 3 | 4 | 39 |
 | <img src="../assets/icons/android/com.alibaba.intl.android.apps.poseidon.png" width="20" height="20" alt="Alibaba.com icon"> <img src="../assets/icons/android/com.alibaba.aliexpresshd.png" width="20" height="20" alt="AliExpress icon"> | [Alibaba Mobile](alibaba-mobile.md) | 2 | 0 | 2 | 5 | 34 |
 | <img src="../assets/icons/android/com.clubhouse.app.png" width="20" height="20" alt="Clubhouse icon"> <img src="../assets/icons/ios/1503133294.png" width="20" height="20" alt="Clubhouse icon"> | [Alpha Exploration Co.](alpha-exploration-co.md) | 2 | 1 | 1 | 4 | 70 |
 | <img src="../assets/icons/android/com.amazon.mShop.android.shopping.png" width="20" height="20" alt="Amazon Shopping icon"> <img src="../assets/icons/android/com.amazon.avod.thirdpartyclient.png" width="20" height="20" alt="Prime Video icon"> | [Amazon Mobile LLC](amazon-mobile-llc.md) | 2 | 0 | 2 | 2 | 51 |
 | <img src="../assets/icons/ios/510855668.png" width="20" height="20" alt="Amazon Music icon"> <img src="../assets/icons/ios/545519333.png" width="20" height="20" alt="Amazon Prime Video icon"> | [AMZN Mobile LLC](amzn-mobile-llc.md) | 2 | 2 | 0 | 2 | 108 |
-| <img src="../assets/icons/ios/6473753684.png" width="20" height="20" alt="Claude by Anthropic icon"> <img src="../assets/icons/ios/6812855318.png" width="20" height="20" alt="Claude Intune icon"> | [Anthropic PBC](anthropic-pbc.md) | 2 | 2 | 0 | 5 | 46 |
+| <img src="../assets/icons/ios/6473753684.png" width="20" height="20" alt="Claude by Anthropic icon"> <img src="../assets/icons/ios/6812855318.png" width="20" height="20" alt="Claude Intune icon"> | [Anthropic PBC](anthropic-pbc.md) | 2 | 2 | 0 | 6 | 44 |
 | <img src="../assets/icons/ios/640199958.png" width="20" height="20" alt="Apple Developer icon"> <img src="../assets/icons/ios/284993459.png" width="20" height="20" alt="Shazam icon"> | [Apple](apple.md) | 2 | 2 | 0 | 2 | 3 |
 | <img src="../assets/icons/android/com.audible.application.png" width="20" height="20" alt="Audible icon"> <img src="../assets/icons/ios/379693831.png" width="20" height="20" alt="Audible icon"> | [Audible, Inc.](audible-inc.md) | 2 | 1 | 1 | 2 | 70 |
 | <img src="../assets/icons/android/xyz.blueskyweb.app.png" width="20" height="20" alt="Bluesky icon"> <img src="../assets/icons/ios/6444370199.png" width="20" height="20" alt="Bluesky Social icon"> | [Bluesky PBLLC](bluesky-pbllc.md) | 2 | 1 | 1 | 5 | 36 |
 | <img src="../assets/icons/ios/6740909540.png" width="20" height="20" alt="Manus icon"> <img src="../assets/icons/android/tech.butterfly.app.png" width="20" height="20" alt="Manus AI icon"> | [BUTTERFLY EFFECT PTE. LTD.](butterfly-effect-pte-ltd.md) | 2 | 1 | 1 | 3 | 90 |
 | <img src="../assets/icons/android/com.lemon.lvoverseas.png" width="20" height="20" alt="CapCut icon"> <img src="../assets/icons/ios/1500855883.png" width="20" height="20" alt="CapCut icon"> | [Bytedance Pte. Ltd.](bytedance-pte-ltd.md) | 2 | 1 | 1 | 4 | 196 |
 | <img src="../assets/icons/ios/897446215.png" width="20" height="20" alt="Canva AI Photo &amp; Video Editor icon"> <img src="../assets/icons/android/com.canva.editor.png" width="20" height="20" alt="Canva icon"> | [Canva](canva.md) | 2 | 1 | 1 | 2 | 94 |
-| <img src="../assets/icons/ios/329913454.png" width="20" height="20" alt="Crunchyroll icon"> <img src="../assets/icons/android/com.crunchyroll.manga.png" width="20" height="20" alt="Crunchyroll Manga icon"> | [Crunchyroll, LLC](crunchyroll-llc.md) | 2 | 1 | 1 | 2 | 57 |
+| <img src="../assets/icons/ios/329913454.png" width="20" height="20" alt="Crunchyroll icon"> <img src="../assets/icons/android/com.crunchyroll.manga.png" width="20" height="20" alt="Crunchyroll Manga icon"> | [Crunchyroll, LLC](crunchyroll-llc.md) | 2 | 1 | 1 | 2 | 62 |
 | <img src="../assets/icons/android/com.dealseekorg.dealseek.png" width="20" height="20" alt="DealSeek icon"> <img src="../assets/icons/ios/6745274862.png" width="20" height="20" alt="DealSeek icon"> | [DealSeek LLC](dealseek-llc.md) | 2 | 1 | 1 | 3 | 68 |
 | <img src="../assets/icons/android/com.deezer.analytics.png" width="20" height="20" alt="Deezer for Creators icon"> <img src="../assets/icons/android/deezer.android.app.png" width="20" height="20" alt="Deezer icon"> | [Deezer Music](deezer-music.md) | 2 | 0 | 2 | 2 | 28 |
 | <img src="../assets/icons/android/com.deliveroo.orderapp.png" width="20" height="20" alt="Deliveroo icon"> <img src="../assets/icons/ios/1001501844.png" width="20" height="20" alt="Deliveroo icon"> | [Deliveroo](deliveroo.md) | 2 | 1 | 1 | 8 | 151 |
@@ -48,7 +48,7 @@
 | <img src="../assets/icons/android/com.moonshot.kimichat.png" width="20" height="20" alt="Kimi icon"> <img src="../assets/icons/ios/6474233312.png" width="20" height="20" alt="Kimi icon"> | [Moonshot AI](moonshot-ai.md) | 2 | 1 | 1 | 4 | 108 |
 | <img src="../assets/icons/android/com.navercorp.navershopping.jpg" width="20" height="20" alt="네이버플러스 스토어 icon"> <img src="../assets/icons/ios/6738063154.png" width="20" height="20" alt="네이버플러스 스토어 icon"> | [NAVER Corp.](naver-corp.md) | 2 | 1 | 1 | 3 | 75 |
 | <img src="../assets/icons/ios/6759314623.png" width="20" height="20" alt="Dubai Mall Online icon"> <img src="../assets/icons/ios/1269038866.png" width="20" height="20" alt="noon Shopping, Food, Grocery icon"> | [noon E Commerce](noon-e-commerce.md) | 2 | 2 | 0 | 4 | 93 |
-| <img src="../assets/icons/ios/6448311069.png" width="20" height="20" alt="ChatGPT icon"> <img src="../assets/icons/ios/6759581694.png" width="20" height="20" alt="ChatGPT for Intune icon"> | [OpenAI OpCo, LLC](openai-opco-llc.md) | 2 | 2 | 0 | 5 | 38 |
+| <img src="../assets/icons/ios/6448311069.png" width="20" height="20" alt="ChatGPT icon"> <img src="../assets/icons/ios/6759581694.png" width="20" height="20" alt="ChatGPT for Intune icon"> | [OpenAI OpCo, LLC](openai-opco-llc.md) | 2 | 2 | 0 | 5 | 39 |
 | <img src="../assets/icons/android/com.pandora.android.png" width="20" height="20" alt="Pandora icon"> <img src="../assets/icons/android/com.pandora.android.atv.png" width="20" height="20" alt="Pandora Music for TV icon"> | [Pandora](pandora.md) | 2 | 0 | 2 | 3 | 36 |
 | <img src="../assets/icons/android/com.reddit.frontpage.png" width="20" height="20" alt="Reddit icon"> <img src="../assets/icons/ios/1064216828.png" width="20" height="20" alt="Reddit icon"> | [reddit Inc.](reddit-inc.md) | 2 | 1 | 1 | 2 | 67 |
 | <img src="../assets/icons/ios/878577184.png" width="20" height="20" alt="SHEIN icon"> <img src="../assets/icons/android/com.zzkko.png" width="20" height="20" alt="SHEIN-Shopping Online icon"> | [Roadget Business PTE. LTD.](roadget-business-pte-ltd.md) | 2 | 1 | 1 | 3 | 66 |
@@ -63,9 +63,9 @@
 | <img src="../assets/icons/android/de.traderepublic.app.png" width="20" height="20" alt="Trade Republic icon"> <img src="../assets/icons/ios/1410703839.png" width="20" height="20" alt="Trade Republic icon"> | [Trade Republic Bank GmbH](trade-republic-bank-gmbh.md) | 2 | 1 | 1 | 2 | 104 |
 | <img src="../assets/icons/android/tv.twitch.android.app.png" width="20" height="20" alt="Twitch icon"> <img src="../assets/icons/ios/460177396.png" width="20" height="20" alt="Twitch icon"> | [Twitch Interactive, Inc.](twitch-interactive-inc.md) | 2 | 1 | 1 | 3 | 42 |
 | <img src="../assets/icons/android/com.wayfair.wayfair.png" width="20" height="20" alt="Wayfair icon"> <img src="../assets/icons/android/com.wayfair.wayhome.png" width="20" height="20" alt="Wayfair Service Pro icon"> | [Wayfair, LLC](wayfair-llc.md) | 2 | 0 | 2 | 3 | 47 |
-| <img src="../assets/icons/ios/1386412985.png" width="20" height="20" alt="WhatsApp Business icon"> <img src="../assets/icons/ios/310633997.png" width="20" height="20" alt="WhatsApp Messenger icon"> | [WhatsApp Inc.](whatsapp-inc.md) | 2 | 2 | 0 | 11 | 9 |
+| <img src="../assets/icons/ios/1386412985.png" width="20" height="20" alt="WhatsApp Business icon"> <img src="../assets/icons/ios/310633997.png" width="20" height="20" alt="WhatsApp Messenger icon"> | [WhatsApp Inc.](whatsapp-inc.md) | 2 | 2 | 0 | 12 | 9 |
 | <img src="../assets/icons/android/com.whatsapp.w4b.png" width="20" height="20" alt="WhatsApp Business icon"> <img src="../assets/icons/android/com.whatsapp.png" width="20" height="20" alt="WhatsApp Messenger icon"> | [WhatsApp LLC](whatsapp-llc.md) | 2 | 0 | 2 | 4 | 25 |
-| <img src="../assets/icons/ios/6767085653.png" width="20" height="20" alt="Grok Build icon"> <img src="../assets/icons/ios/6804636341.png" width="20" height="20" alt="Grok for Intune icon"> | [X Corp.](x-corp.md) | 2 | 2 | 0 | 2 | 51 |
+| <img src="../assets/icons/ios/6767085653.png" width="20" height="20" alt="Grok Build icon"> <img src="../assets/icons/ios/6804636341.png" width="20" height="20" alt="Grok for Intune icon"> | [X Corp.](x-corp.md) | 2 | 2 | 0 | 2 | 55 |
 | <img src="../assets/icons/ios/375279377.png" width="20" height="20" alt="건강보험25시 icon"> <img src="../assets/icons/ios/6444602589.png" width="20" height="20" alt="모바일 건강보험증 icon"> | [국민건강보험공단](or.md) | 2 | 2 | 0 | 2 | 13 |
 | <img src="../assets/icons/android/com.action.consumerapp.png" width="20" height="20" alt="Action icon"> | [Action BV](action-bv.md) | 1 | 0 | 1 | 1 | 30 |
 | <img src="../assets/icons/ios/644223359.png" width="20" height="20" alt="운전면허 PLUS icon"> | [Adrock Advertainment](adrock-advertainment.md) | 1 | 1 | 0 | 1 | 36 |
@@ -96,7 +96,7 @@
 | <img src="../assets/icons/ios/1463201795.png" width="20" height="20" alt="Bubilet icon"> | [BUBILET BILET BASIM VE DAGITIM ANONIM SIRKETI](bubilet-bilet-basim-ve-dagitim-anonim-sirketi.md) | 1 | 1 | 0 | 1 | 29 |
 | <img src="../assets/icons/android/com.emn8.mobilem8.nativeapp.bk.png" width="20" height="20" alt="BURGER KING® App icon"> | [Burger King, Inc.](burger-king-inc.md) | 1 | 0 | 1 | 3 | 29 |
 | <img src="../assets/icons/android/com.cbouvat.android.saracroche.png" width="20" height="20" alt="Saracroche icon"> | [Camille Bouvat](camille-bouvat.md) | 1 | 0 | 1 | 2 | 3 |
-| <img src="../assets/icons/ios/530168168.png" width="20" height="20" alt="Paramount+ icon"> | [CBS Interactive](cbs-interactive.md) | 1 | 1 | 0 | 1 | 30 |
+| <img src="../assets/icons/ios/530168168.png" width="20" height="20" alt="Paramount+ icon"> | [CBS Interactive](cbs-interactive.md) | 1 | 1 | 0 | 1 | 31 |
 | <img src="../assets/icons/ios/1671705818.png" width="20" height="20" alt="Character AI icon"> | [Character.AI](character-ai.md) | 1 | 1 | 0 | 1 | 74 |
 | <img src="../assets/icons/ios/6618119931.png" width="20" height="20" alt="FaceAlly icon"> | [Chengdu Dance Elephant Technology Co., LTD.](chengdu-dance-elephant-technology-co-ltd.md) | 1 | 1 | 0 | 1 | 36 |
 | <img src="../assets/icons/android/com.chickfila.cfaflagship.png" width="20" height="20" alt="Chick-fil-A® icon"> | [Chick-fil-A, Inc.](chick-fil-a-inc.md) | 1 | 0 | 1 | 3 | 35 |
@@ -126,7 +126,7 @@
 | <img src="../assets/icons/ios/719972451.png" width="20" height="20" alt="DoorDash icon"> | [DoorDash, Inc.](doordash-inc.md) | 1 | 1 | 0 | 1 | 98 |
 | <img src="../assets/icons/ios/1533612248.png" width="20" height="20" alt="ThaID icon"> | [dopa-bora](dopa-bora.md) | 1 | 1 | 0 | 1 | 49 |
 | <img src="../assets/icons/android/com.meetrixonline.drawnames.png" width="20" height="20" alt="drawnames icon"> | [drawnames](drawnames.md) | 1 | 0 | 1 | 2 | 15 |
-| <img src="../assets/icons/ios/327630330.png" width="20" height="20" alt="Dropbox icon"> | [Dropbox, Inc.](dropbox-inc.md) | 1 | 1 | 0 | 2 | 19 |
+| <img src="../assets/icons/ios/327630330.png" width="20" height="20" alt="Dropbox icon"> | [Dropbox, Inc.](dropbox-inc.md) | 1 | 1 | 0 | 2 | 21 |
 | <img src="../assets/icons/android/com.duckduckgo.mobile.android.png" width="20" height="20" alt="DuckDuckGo, optional Duck.ai icon"> | [DuckDuckGo](duckduckgo.md) | 1 | 0 | 1 | 5 | 21 |
 | <img src="../assets/icons/android/com.dunkinbrands.otgo.png" width="20" height="20" alt="Dunkin’ icon"> | [Dunkin' Brands, Inc.](dunkin-brands-inc.md) | 1 | 0 | 1 | 1 | 40 |
 | <img src="../assets/icons/android/com.ebay.mobile.png" width="20" height="20" alt="eBay online shopping &amp; selling icon"> | [eBay Mobile](ebay-mobile.md) | 1 | 0 | 1 | 1 | 41 |
@@ -162,18 +162,18 @@
 | <img src="../assets/icons/android/com.gsm.customer.png" width="20" height="20" alt="Green SM icon"> | [GSM Green and Smart Mobility JSC](gsm-green-and-smart-mobility-jsc.md) | 1 | 0 | 1 | 1 | 53 |
 | <img src="../assets/icons/ios/1139155460.png" width="20" height="20" alt="Gymshark icon"> | [Gymshark Ltd](gymshark-ltd.md) | 1 | 1 | 0 | 3 | 45 |
 | <img src="../assets/icons/ios/1630058362.png" width="20" height="20" alt="はま楽 icon"> | [HAMAZUSHI CO., LTD.](hamazushi-co-ltd.md) | 1 | 1 | 0 | 1 | 17 |
-| <img src="../assets/icons/android/com.ebookpdf.pdfreaderpro.allpdfviewer.png" width="20" height="20" alt="PDF Reader, Annotate on PDF icon"> | [HANLONG GROUP (HK) LIMITED](hanlong-group-hk-limited.md) | 1 | 0 | 1 | 1 | 15 |
+| <img src="../assets/icons/android/com.ebookpdf.pdfreaderpro.allpdfviewer.png" width="20" height="20" alt="PDF Reader, Annotate on PDF icon"> | [HANLONG GROUP (HK) LIMITED](hanlong-group-hk-limited.md) | 1 | 0 | 1 | 2 | 23 |
 | <img src="../assets/icons/ios/481035064.png" width="20" height="20" alt="Hepsiburada icon"> | [Hepsiburada](hepsiburada.md) | 1 | 1 | 0 | 1 | 286 |
 | <img src="../assets/icons/android/com.hilton.android.hhonors.png" width="20" height="20" alt="Hilton Honors icon"> | [Hilton](hilton.md) | 1 | 0 | 1 | 3 | 29 |
 | <img src="../assets/icons/android/com.hopper.mountainview.play.png" width="20" height="20" alt="Hopper icon"> | [Hopper Inc.](hopper-inc.md) | 1 | 0 | 1 | 2 | 37 |
 | <img src="../assets/icons/android/com.hcom.android.png" width="20" height="20" alt="Hotels.com icon"> | [Hotels.com LP](hotels-com-lp.md) | 1 | 0 | 1 | 3 | 43 |
 | <img src="../assets/icons/ios/6477774492.png" width="20" height="20" alt="Hudhud icon"> | [Hudhud Information Technology Company](hudhud-information-technology-company.md) | 1 | 1 | 0 | 1 | 38 |
-| <img src="../assets/icons/ios/376510438.png" width="20" height="20" alt="Hulu icon"> | [Hulu, LLC](hulu-llc.md) | 1 | 1 | 0 | 1 | 28 |
+| <img src="../assets/icons/ios/376510438.png" width="20" height="20" alt="Hulu icon"> | [Hulu, LLC](hulu-llc.md) | 1 | 1 | 0 | 1 | 29 |
 | <img src="../assets/icons/ios/1553931951.png" width="20" height="20" alt="iBoxen icon"> | [iBoxen Infrastruktur Sverige AB](iboxen-infrastruktur-sverige-ab.md) | 1 | 1 | 0 | 1 | 21 |
 | <img src="../assets/icons/ios/458324110.png" width="20" height="20" alt="ICA icon"> | [ICA Sverige AB](ica-sverige-ab.md) | 1 | 1 | 0 | 1 | 19 |
 | <img src="../assets/icons/ios/6476790495.png" width="20" height="20" alt="Ideogram AI icon"> | [Ideogram](ideogram.md) | 1 | 1 | 0 | 1 | 19 |
 | <img src="../assets/icons/ios/483017239.png" width="20" height="20" alt="iFood icon"> | [iFood](ifood.md) | 1 | 1 | 0 | 1 | 35 |
-| <img src="../assets/icons/ios/290638154.png" width="20" height="20" alt="iHeart icon"> | [iHeartMedia Management Services, Inc.](iheartmedia-management-services-inc.md) | 1 | 1 | 0 | 1 | 88 |
+| <img src="../assets/icons/ios/290638154.png" width="20" height="20" alt="iHeart icon"> | [iHeartMedia Management Services, Inc.](iheartmedia-management-services-inc.md) | 1 | 1 | 0 | 1 | 90 |
 | <img src="../assets/icons/android/com.imo.android.imoim.jpg" width="20" height="20" alt="imo-International Calls &amp; Chat icon"> | [imo.im](imo-im.md) | 1 | 0 | 1 | 1 | 37 |
 | <img src="../assets/icons/android/com.glassdoor.app.png" width="20" height="20" alt="Glassdoor icon"> | [Indeed, Inc.](indeed-inc.md) | 1 | 0 | 1 | 1 | 16 |
 | <img src="../assets/icons/ios/6762150545.png" width="20" height="20" alt="InfoMentor icon"> | [InfoMentor P.O.D.B AB](infomentor-p-o-d-b-ab.md) | 1 | 1 | 0 | 1 | 8 |
@@ -252,7 +252,7 @@
 | <img src="../assets/icons/ios/429047995.png" width="20" height="20" alt="Pinterest icon"> | [Pinterest, Inc.](pinterest-inc.md) | 1 | 1 | 0 | 1 | 28 |
 | <img src="../assets/icons/android/com.yum.pizzahut.png" width="20" height="20" alt="Pizza Hut icon"> | [Pizza Hut Inc](pizza-hut-inc.md) | 1 | 0 | 1 | 2 | 40 |
 | <img src="../assets/icons/ios/1631584032.png" width="20" height="20" alt="PLAYFUL REWARDS icon"> | [Playful Rewards](playful-rewards.md) | 1 | 1 | 0 | 1 | 44 |
-| <img src="../assets/icons/ios/383457673.png" width="20" height="20" alt="Plex icon"> | [Plex Inc.](plex-inc.md) | 1 | 1 | 0 | 1 | 38 |
+| <img src="../assets/icons/ios/383457673.png" width="20" height="20" alt="Plex icon"> | [Plex Inc.](plex-inc.md) | 1 | 1 | 0 | 1 | 43 |
 | <img src="../assets/icons/android/tv.pluto.android.png" width="20" height="20" alt="PlutoTV icon"> | [Pluto, Inc.](pluto-inc.md) | 1 | 0 | 1 | 1 | 38 |
 | <img src="../assets/icons/ios/751712884.png" width="20" height="20" alt="PlutoTV icon"> | [Pluto.tv](pluto-tv.md) | 1 | 1 | 0 | 1 | 39 |
 | <img src="../assets/icons/android/com.usepepper.kohlwholesaleapp.png" width="20" height="20" alt="Kohl Wholesale icon"> | [Pomegranate Technologies](pomegranate-technologies.md) | 1 | 0 | 1 | 1 | 45 |
@@ -288,13 +288,14 @@
 | <img src="../assets/icons/ios/392796698.png" width="20" height="20" alt="GroupMe icon"> | [Skype Communications S.a.r.l](skype-communications-s-a-r-l.md) | 1 | 1 | 0 | 1 | 76 |
 | <img src="../assets/icons/android/net.skyscanner.android.main.png" width="20" height="20" alt="Skyscanner Flights Hotels Cars icon"> | [Skyscanner Ltd](skyscanner-ltd.md) | 1 | 0 | 1 | 2 | 35 |
 | <img src="../assets/icons/android/com.sling.airtvmini.png" width="20" height="20" alt="SLING icon"> | [Sling TV](sling-tv.md) | 1 | 0 | 1 | 1 | 30 |
+| <img src="../assets/icons/ios/945077360.png" width="20" height="20" alt="Sling icon"> | [Sling TV, LLC](sling-tv-llc.md) | 1 | 1 | 0 | 1 | 39 |
 | <img src="../assets/icons/ios/6757288408.png" width="20" height="20" alt="Treblo icon"> | [Sonauto, inc.](sonauto-inc.md) | 1 | 1 | 0 | 1 | 43 |
 | <img src="../assets/icons/ios/587794258.png" width="20" height="20" alt="Sony LIV icon"> | [SONY PICTURES NETWORKS INDIA PVT LTD](sony-pictures-networks-india-pvt-ltd.md) | 1 | 1 | 0 | 1 | 53 |
 | <img src="../assets/icons/android/com.soundcloud.android.png" width="20" height="20" alt="SoundCloud icon"> | [SoundCloud](soundcloud.md) | 1 | 0 | 1 | 2 | 42 |
-| <img src="../assets/icons/ios/336353151.png" width="20" height="20" alt="SoundCloud icon"> | [SoundCloud Global Limited & Co KG](soundcloud-global-limited-co-kg.md) | 1 | 1 | 0 | 1 | 51 |
+| <img src="../assets/icons/ios/336353151.png" width="20" height="20" alt="SoundCloud icon"> | [SoundCloud Global Limited & Co KG](soundcloud-global-limited-co-kg.md) | 1 | 1 | 0 | 1 | 53 |
 | <img src="../assets/icons/android/com.southwestairlines.mobile.png" width="20" height="20" alt="Southwest Airlines icon"> | [Southwest Airlines](southwest-airlines.md) | 1 | 0 | 1 | 2 | 33 |
 | <img src="../assets/icons/ios/1209815023.png" width="20" height="20" alt="Speechify icon"> | [Speechify Inc.](speechify-inc.md) | 1 | 1 | 0 | 2 | 91 |
-| <img src="../assets/icons/ios/324684580.png" width="20" height="20" alt="Spotify icon"> | [Spotify](spotify.md) | 1 | 1 | 0 | 3 | 24 |
+| <img src="../assets/icons/ios/324684580.png" width="20" height="20" alt="Spotify icon"> | [Spotify](spotify.md) | 1 | 1 | 0 | 3 | 25 |
 | <img src="../assets/icons/android/com.spotify.music.png" width="20" height="20" alt="Spotify icon"> | [Spotify AB](spotify-ab.md) | 1 | 0 | 1 | 2 | 44 |
 | <img src="../assets/icons/android/com.starbucks.mobilecard.png" width="20" height="20" alt="Starbucks icon"> | [Starbucks Coffee Company](starbucks-coffee-company.md) | 1 | 0 | 1 | 2 | 28 |
 | <img src="../assets/icons/ios/6786701577.png" width="20" height="20" alt="mystc SA icon"> | [STC](stc.md) | 1 | 1 | 0 | 1 | 31 |
@@ -322,7 +323,7 @@
 | <img src="../assets/icons/ios/681752345.png" width="20" height="20" alt="Trip.com icon"> | [Trip.com Travel Singapore Pte. Ltd.](trip-com-travel-singapore-pte-ltd.md) | 1 | 1 | 0 | 1 | 71 |
 | <img src="../assets/icons/android/com.tripadvisor.tripadvisor.png" width="20" height="20" alt="Tripadvisor icon"> | [Tripadvisor](tripadvisor.md) | 1 | 0 | 1 | 2 | 35 |
 | <img src="../assets/icons/android/com.tubitv.png" width="20" height="20" alt="Tubi icon"> | [Tubi TV](tubi-tv.md) | 1 | 0 | 1 | 1 | 46 |
-| <img src="../assets/icons/ios/886445756.png" width="20" height="20" alt="Tubi icon"> | [Tubi, Inc](tubi-inc.md) | 1 | 1 | 0 | 1 | 40 |
+| <img src="../assets/icons/ios/886445756.png" width="20" height="20" alt="Tubi icon"> | [Tubi, Inc](tubi-inc.md) | 1 | 1 | 0 | 1 | 41 |
 | <img src="../assets/icons/ios/305343404.png" width="20" height="20" alt="Tumblr icon"> | [Tumblr, Inc.](tumblr-inc.md) | 1 | 1 | 0 | 1 | 60 |
 | <img src="../assets/icons/android/com.keylesspalace.tusky.png" width="20" height="20" alt="Tusky for Mastodon icon"> | [Tusky Team](tusky-team.md) | 1 | 0 | 1 | 1 | 9 |
 | <img src="../assets/icons/ios/6463031298.png" width="20" height="20" alt="Trendyol Go icon"> | [TYG TURKEY ELEKTRONIK TICARET HIZMETLERI VE YATIRIMLARI ANONIM SIRKETI](tyg-turkey-elektronik-ticaret-hizmetleri-ve-yatirimlari-anon.md) | 1 | 1 | 0 | 1 | 113 |
@@ -337,11 +338,11 @@
 | <img src="../assets/icons/ios/6465872138.png" width="20" height="20" alt="쿠우쿠우 멤버십 icon"> | [Waldlust Co., Ltd.](waldlust-co-ltd.md) | 1 | 1 | 0 | 1 | 5 |
 | <img src="../assets/icons/android/com.usablenet.mobile.walgreen.png" width="20" height="20" alt="Walgreens icon"> | [Walgreens Co](walgreens-co.md) | 1 | 0 | 1 | 2 | 44 |
 | <img src="../assets/icons/android/com.walmart.android.png" width="20" height="20" alt="Walmart icon"> | [Walmart](walmart.md) | 1 | 0 | 1 | 2 | 37 |
-| <img src="../assets/icons/ios/1666653815.png" width="20" height="20" alt="HBO Max icon"> | [WarnerMedia Global Digital Services, LLC](warnermedia-global-digital-services-llc.md) | 1 | 1 | 0 | 1 | 107 |
+| <img src="../assets/icons/ios/1666653815.png" width="20" height="20" alt="HBO Max icon"> | [WarnerMedia Global Digital Services, LLC](warnermedia-global-digital-services-llc.md) | 1 | 1 | 0 | 1 | 109 |
 | <img src="../assets/icons/android/com.waze.png" width="20" height="20" alt="Waze Navigation &amp; Live Traffic icon"> | [Waze](waze.md) | 1 | 0 | 1 | 2 | 20 |
 | <img src="../assets/icons/ios/323229106.png" width="20" height="20" alt="Waze Navigation &amp; Live Traffic icon"> | [Waze Inc.](waze-inc.md) | 1 | 1 | 0 | 1 | 4 |
 | <img src="../assets/icons/ios/6788947658.png" width="20" height="20" alt="Latent icon"> | [Weaive, Inc.](weaive-inc.md) | 1 | 1 | 0 | 1 | 18 |
-| <img src="../assets/icons/ios/414478124.png" width="20" height="20" alt="WeChat icon"> | [WeChat](wechat.md) | 1 | 1 | 0 | 1 | 17 |
+| <img src="../assets/icons/ios/414478124.png" width="20" height="20" alt="WeChat icon"> | [WeChat](wechat.md) | 1 | 1 | 0 | 1 | 18 |
 | <img src="../assets/icons/android/com.wendys.nutritiontool.png" width="20" height="20" alt="Wendy’s icon"> | [Wendy's Int'l., LLC](wendy-s-int-l-llc.md) | 1 | 0 | 1 | 1 | 39 |
 | <img src="../assets/icons/ios/6808156461.png" width="20" height="20" alt="Secure and Safe VPN +++ icon"> | [Wesley Perez](wesley-perez.md) | 1 | 1 | 0 | 1 | 0 |
 | <img src="../assets/icons/ios/1488269261.png" width="20" height="20" alt="Whatnot icon"> | [Whatnot Inc.](whatnot-inc.md) | 1 | 1 | 0 | 4 | 363 |
@@ -360,7 +361,7 @@
 | <img src="../assets/icons/android/com.gowish.app.jpg" width="20" height="20" alt="GoWish icon"> | [Ønskeskyen ApS](nskeskyen-aps.md) | 1 | 0 | 1 | 2 | 30 |
 | <img src="../assets/icons/ios/6741471889.png" width="20" height="20" alt="Mawhiba icon"> | [موهبة](mawhiba.md) | 1 | 1 | 0 | 1 | 18 |
 | <img src="../assets/icons/ios/1476359069.png" width="20" height="20" alt="MynaApp (formerly Mynaportal) icon"> | [デジタル庁](go.md) | 1 | 1 | 0 | 2 | 180 |
-| <img src="../assets/icons/ios/1044283059.png" width="20" height="20" alt="Pinduoduo icon"> | [上海寻梦信息技术有限公司](shanghai-xunmeng-information-technology-co-ltd.md) | 1 | 1 | 0 | 8 | 71 |
+| <img src="../assets/icons/ios/1044283059.png" width="20" height="20" alt="Pinduoduo icon"> | [上海寻梦信息技术有限公司](shanghai-xunmeng-information-technology-co-ltd.md) | 1 | 1 | 0 | 9 | 71 |
 | <img src="../assets/icons/ios/583700738.png" width="20" height="20" alt="中国移动（手机营业厅） icon"> | [中移在线](company-977ca1a6c7.md) | 1 | 1 | 0 | 1 | 125 |
 | <img src="../assets/icons/android/com.xingin.xhs.png" width="20" height="20" alt="rednote icon"> | [行吟信息科技(上海)有限公司](xingin-information-technology-shanghai-co-ltd.md) | 1 | 0 | 1 | 2 | 34 |
 | <img src="../assets/icons/ios/6462396737.png" width="20" height="20" alt="LH청약플러스 icon"> | [한국토지주택공사](lh.md) | 1 | 1 | 0 | 1 | 40 |

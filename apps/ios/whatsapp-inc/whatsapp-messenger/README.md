@@ -14,7 +14,7 @@
 | Store id | `310633997` |
 | Bundle / package id | `net.whatsapp.WhatsApp` |
 | Latest version | 26.41.75 (analysed 2026-10-23) |
-| Versions tracked | 2 |
+| Versions tracked | 3 |
 | SDKs in latest version | 6 |
 | Languages | C/C++, Metal (shaders), Objective-C, Swift |
 | UI | SwiftUI, UIKit |
@@ -55,11 +55,12 @@ App Groups, Associated Domains (Universal Links), Background App Refresh, Backgr
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
 | 26.41.75 | 2026-10-23 | 2026-10-22 | 6 | +2 / −0 | Yes | Yes | [26.41.75.json](26.41.75.json) |
+| 26.22.76 | 2026-12-14 |  | 4 | +0 / −0 | Yes | Yes | [26.22.76.json](26.22.76.json) |
 | 26.21.74 | 2026-06-19 |  | 4 |  | Yes | Yes | [26.21.74.json](26.21.74.json) |
 
 ### SDK changes between versions
 
-- 26.21.74 → 26.41.75: added CommonLibrary, OrderedCollections
+- 26.22.76 → 26.41.75: added CommonLibrary, OrderedCollections
 
 ---
 

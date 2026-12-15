@@ -4,17 +4,17 @@
 
 The company name is the developer name on the store listing.
 
-**1** apps (1 iOS, 0 Android) · **1** versions · **28** distinct SDKs across their latest versions
+**1** apps (1 iOS, 0 Android) · **1** versions · **29** distinct SDKs across their latest versions
 
 <table>
-<tr><td align="center" valign="top" width="16%"><a href="../apps/ios/hulu-llc/hulu/README.md"><img src="../assets/icons/ios/376510438.png" width="56" height="56" alt="Hulu icon"></a><br><a href="../apps/ios/hulu-llc/hulu/README.md"><sub><b>Hulu</b></sub></a><br><sub>iOS · 28 SDKs</sub></td></tr>
+<tr><td align="center" valign="top" width="16%"><a href="../apps/ios/hulu-llc/hulu/README.md"><img src="../assets/icons/ios/376510438.png" width="56" height="56" alt="Hulu icon"></a><br><a href="../apps/ios/hulu-llc/hulu/README.md"><sub><b>Hulu</b></sub></a><br><sub>iOS · 29 SDKs</sub></td></tr>
 </table>
 
 ## Apps
 
 | | App | Platform | Versions | Latest | Analysed | SDKs | Tracked |
 |---|---|---|---|---|---|---|---|
-| <img src="../assets/icons/ios/376510438.png" width="20" height="20" alt="Hulu icon"> | [Hulu: Stream TV shows & movies](../apps/ios/hulu-llc/hulu/README.md) | iOS | 1 | 9.34.0 | 2026-06-19 | 28 | No |
+| <img src="../assets/icons/ios/376510438.png" width="20" height="20" alt="Hulu icon"> | [Hulu: Stream TV shows & movies](../apps/ios/hulu-llc/hulu/README.md) | iOS | 1 | 9.34.0 | 2026-06-19 | 29 | No |
 
 ## SDKs by category
 

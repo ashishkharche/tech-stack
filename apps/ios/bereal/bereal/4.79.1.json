@@ -21,7 +21,7 @@
     "captured_at": "2026-06-23T04:28:53Z",
     "store_first_seen_at": null,
     "store_updated_at": null,
-    "exported_at": "2026-11-12T00:31:40Z"
+    "exported_at": "2026-12-15T20:52:25Z"
   },
   "source": {
     "kind": "static_binary_analysis",
@@ -36,7 +36,7 @@
     "stale": false
   },
   "stack": {
-    "sdk_count": 134,
+    "sdk_count": 135,
     "languages": [
       "C/C++",
       "Metal (shaders)",
@@ -111,6 +111,12 @@
         "version": "1.0",
         "category": "analytics",
         "confidence": "observed"
+      },
+      {
+        "name": "AnalyticsConnector",
+        "version": null,
+        "category": "analytics",
+        "confidence": "inferred"
       },
       {
         "name": "Kronos",
@@ -952,35 +958,5 @@
       "android_permissions": []
     }
   },
-  "inferred": [
-    {
-      "kind": "analysis",
-      "method": "model_written_summary_of_detected_signals",
-      "note": "Written by a language model from the analysis; treat as unverified.",
-      "generated_at": "2026-06-23T04:02:01Z",
-      "headline": null,
-      "insights": [
-        {
-          "theme": "analytics",
-          "title": "Layered crash and performance monitoring",
-          "detail": "Bundles Datadog (Core, CrashReporting, RUM), FirebaseCrashlytics, Sentry, and PLCrashReporter alongside MetricKit, revealing a multi-vendor observability stack."
-        },
-        {
-          "theme": "monetization",
-          "title": "Multi-network advertising stack",
-          "detail": "Integrates AppLovin, Google Mobile Ads, InMobi, Moloco, and Pubmatic, with asset catalog SDK markers for AppLovin and AdMob."
-        },
-        {
-          "theme": "platform",
-          "title": "Multiple app extensions and capabilities",
-          "detail": "Ships iMessageExtension, WidgetsExtension, NotificationServiceExtension, and RealMojiNotificationContentExtension with WidgetKit, ActivityKit, and extensive background/push capabilities."
-        },
-        {
-          "theme": "ml_ai",
-          "title": "On-device vision and GPU compute",
-          "detail": "Declares Vision, Core ML, and MetalKit with detected on-device image analysis, Metal GPU compute, and 2 Metal shader functions."
-        }
-      ]
-    }
-  ]
+  "inferred": []
 }

@@ -21,7 +21,7 @@
     "captured_at": "2026-06-23T04:40:58Z",
     "store_first_seen_at": null,
     "store_updated_at": null,
-    "exported_at": "2026-11-12T00:31:40Z"
+    "exported_at": "2026-12-15T20:52:25Z"
   },
   "source": {
     "kind": "static_binary_analysis",
@@ -543,35 +543,5 @@
       "android_permissions": []
     }
   },
-  "inferred": [
-    {
-      "kind": "analysis",
-      "method": "model_written_summary_of_detected_signals",
-      "note": "Written by a language model from the analysis; treat as unverified.",
-      "generated_at": "2026-06-23T04:24:46Z",
-      "headline": "Hybrid Flutter-Swift iOS app for FIFA World Cup 2026 with Firebase, AppsFlyer, THEOplayer and Wallet/Bluetooth tickets",
-      "insights": [
-        {
-          "theme": "architecture",
-          "title": "Hybrid Flutter and native code",
-          "detail": "Bundles Flutter/Dart runtime with Swift, Objective-C and C/C++ modules, indicating cross-platform logic plus native iOS extensions and frameworks."
-        },
-        {
-          "theme": "notable",
-          "title": "Wallet and Bluetooth ticket features",
-          "detail": "Registers Wallet passes and declares Bluetooth, NFC, location and camera permissions for ticket activation, venue entry and fan experiences."
-        },
-        {
-          "theme": "ui",
-          "title": "SwiftUI and UIKit with Lottie",
-          "detail": "Uses SwiftUI and UIKit for interface; includes Lottie animations and Kingfisher for image handling."
-        },
-        {
-          "theme": "sdks",
-          "title": "THEOplayer and Airship SDKs",
-          "detail": "Ships THEOplayerSDK for media and Airship for messaging, alongside FirebaseMessaging and AWS Cognito."
-        }
-      ]
-    }
-  ]
+  "inferred": []
 }

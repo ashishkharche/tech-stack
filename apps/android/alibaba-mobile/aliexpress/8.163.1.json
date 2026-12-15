@@ -21,7 +21,7 @@
     "captured_at": "2026-06-19T04:31:48Z",
     "store_first_seen_at": null,
     "store_updated_at": null,
-    "exported_at": "2026-12-04T21:11:22Z"
+    "exported_at": "2026-12-15T20:52:25Z"
   },
   "source": {
     "kind": "static_binary_analysis",
@@ -36,7 +36,7 @@
     "stale": false
   },
   "stack": {
-    "sdk_count": 26,
+    "sdk_count": 28,
     "languages": [
       "C/C++ (native)",
       "Java",
@@ -85,12 +85,6 @@
         "confidence": "observed"
       },
       {
-        "name": "AppAuth",
-        "version": null,
-        "category": "auth",
-        "confidence": "observed"
-      },
-      {
         "name": "Credential Manager",
         "version": null,
         "category": "auth",
@@ -101,6 +95,12 @@
         "version": null,
         "category": "auth",
         "confidence": "observed"
+      },
+      {
+        "name": "Google FIDO2 / Passkeys",
+        "version": "20.1.0",
+        "category": "auth",
+        "confidence": "inferred"
       },
       {
         "name": "Google Sign-In / Auth",
@@ -130,6 +130,12 @@
         "name": "Google Maps",
         "version": "17.0.0",
         "category": "maps",
+        "confidence": "observed"
+      },
+      {
+        "name": "libavif",
+        "version": null,
+        "category": "media",
         "confidence": "observed"
       },
       {
@@ -209,6 +215,12 @@
         "version": null,
         "category": "social",
         "confidence": "observed"
+      },
+      {
+        "name": "Google Play In-App Updates",
+        "version": "2.1.0",
+        "category": "architecture",
+        "confidence": "inferred"
       }
     ],
     "platform": {
@@ -313,20 +325,5 @@
       ]
     }
   },
-  "inferred": [
-    {
-      "kind": "analysis",
-      "method": "model_written_summary_of_detected_signals",
-      "note": "Written by a language model from the analysis; treat as unverified.",
-      "generated_at": "2026-06-10T16:45:08Z",
-      "headline": null,
-      "insights": [
-        {
-          "theme": "architecture",
-          "title": "Large component footprint",
-          "detail": "314 activities, 60 services, 46 receivers and 16 providers indicate a sprawling, long-lived codebase with many UI entry points and background tasks."
-        }
-      ]
-    }
-  ]
+  "inferred": []
 }

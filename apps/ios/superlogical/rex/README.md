@@ -30,8 +30,10 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/charts/apps/ios/superlogical/rex-dark.svg"><img alt="SDKs by category" src="../../../../assets/charts/apps/ios/superlogical/rex-light.svg"></picture>
 
-- **Other** (4): Crypto 1.0.0, GhosttyRender 1.0.0, SuperBlockIcons, SuperDesignTokens
+- **Other** (2): SuperBlockIcons, SuperDesignTokens
+- **Apple frameworks** (1): swift-crypto 1.0.0
 - **Networking** (1): NIOPosix 1.0.0
+- **UI and rendering** (1): GhosttyRender 1.0.0
 
 <details>
 <summary>Frameworks (14)</summary>

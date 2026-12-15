@@ -2,9 +2,9 @@
 <title>SDK count across versions</title>
 <rect x="0.5" y="0.5" width="859" height="417" rx="12" fill="#0C0D0E" stroke="#262A2D"/>
 <g transform="translate(20 20)">
-<text x="162.34" y="34" font-size="13" text-anchor="end" fill="#F1F6F3">WhatsApp Business (iOS)</text>
+<text x="162.34" y="34" font-size="13" text-anchor="end" fill="#F1F6F3">Pinduoduo (iOS)</text>
 <line x1="174.34" y1="50.5" x2="670.0" y2="50.5" stroke="#262A2D"/>
-<polyline fill="none" stroke-width="2" stroke-linejoin="round" stroke="#F1F6F3" points="174.3,42.0 236.3,42.0 298.3,42.0 360.2,42.0 422.2,42.0 484.1,42.0 546.1,42.0 608.0,34.0 670.0,18.0"/>
+<polyline fill="none" stroke-width="2" stroke-linejoin="round" stroke="#F1F6F3" points="174.3,42.0 236.3,42.0 298.3,42.0 360.2,42.0 422.2,42.0 484.1,42.0 546.1,42.0 608.0,42.0 670.0,42.0"/>
 <circle cx="174.3" cy="42.0" r="2.6" fill="#F1F6F3"/>
 <circle cx="236.3" cy="42.0" r="2.6" fill="#F1F6F3"/>
 <circle cx="298.3" cy="42.0" r="2.6" fill="#F1F6F3"/>
@@ -12,23 +12,24 @@
 <circle cx="422.2" cy="42.0" r="2.6" fill="#F1F6F3"/>
 <circle cx="484.1" cy="42.0" r="2.6" fill="#F1F6F3"/>
 <circle cx="546.1" cy="42.0" r="2.6" fill="#F1F6F3"/>
-<circle cx="608.0" cy="34.0" r="2.6" fill="#F1F6F3"/>
-<circle cx="670.0" cy="18.0" r="2.6" fill="#F1F6F3"/>
-<text x="684.0" y="34" font-size="13" fill="#A9B2BC">6 → 9 SDKs</text>
+<circle cx="608.0" cy="42.0" r="2.6" fill="#F1F6F3"/>
+<circle cx="670.0" cy="42.0" r="2.6" fill="#F1F6F3"/>
+<text x="684.0" y="34" font-size="13" fill="#A9B2BC">71 → 71 SDKs</text>
 <text x="684.0" y="50" font-size="11" fill="#A9B2BC">9 versions</text>
-<text x="162.34" y="80" font-size="13" text-anchor="end" fill="#F1F6F3">Pinduoduo (iOS)</text>
+<text x="162.34" y="80" font-size="13" text-anchor="end" fill="#F1F6F3">WhatsApp Business (iOS)</text>
 <line x1="174.34" y1="96.5" x2="670.0" y2="96.5" stroke="#262A2D"/>
-<polyline fill="none" stroke-width="2" stroke-linejoin="round" stroke="#F1F6F3" points="174.3,88.0 245.1,88.0 316.0,88.0 386.8,88.0 457.6,88.0 528.4,88.0 599.2,88.0 670.0,88.0"/>
+<polyline fill="none" stroke-width="2" stroke-linejoin="round" stroke="#F1F6F3" points="174.3,88.0 236.3,88.0 298.3,88.0 360.2,88.0 422.2,88.0 484.1,88.0 546.1,88.0 608.0,80.0 670.0,64.0"/>
 <circle cx="174.3" cy="88.0" r="2.6" fill="#F1F6F3"/>
-<circle cx="245.1" cy="88.0" r="2.6" fill="#F1F6F3"/>
-<circle cx="316.0" cy="88.0" r="2.6" fill="#F1F6F3"/>
-<circle cx="386.8" cy="88.0" r="2.6" fill="#F1F6F3"/>
-<circle cx="457.6" cy="88.0" r="2.6" fill="#F1F6F3"/>
-<circle cx="528.4" cy="88.0" r="2.6" fill="#F1F6F3"/>
-<circle cx="599.2" cy="88.0" r="2.6" fill="#F1F6F3"/>
-<circle cx="670.0" cy="88.0" r="2.6" fill="#F1F6F3"/>
-<text x="684.0" y="80" font-size="13" fill="#A9B2BC">71 → 71 SDKs</text>
-<text x="684.0" y="96" font-size="11" fill="#A9B2BC">8 versions</text>
+<circle cx="236.3" cy="88.0" r="2.6" fill="#F1F6F3"/>
+<circle cx="298.3" cy="88.0" r="2.6" fill="#F1F6F3"/>
+<circle cx="360.2" cy="88.0" r="2.6" fill="#F1F6F3"/>
+<circle cx="422.2" cy="88.0" r="2.6" fill="#F1F6F3"/>
+<circle cx="484.1" cy="88.0" r="2.6" fill="#F1F6F3"/>
+<circle cx="546.1" cy="88.0" r="2.6" fill="#F1F6F3"/>
+<circle cx="608.0" cy="80.0" r="2.6" fill="#F1F6F3"/>
+<circle cx="670.0" cy="64.0" r="2.6" fill="#F1F6F3"/>
+<text x="684.0" y="80" font-size="13" fill="#A9B2BC">6 → 9 SDKs</text>
+<text x="684.0" y="96" font-size="11" fill="#A9B2BC">9 versions</text>
 <text x="162.34" y="126" font-size="13" text-anchor="end" fill="#F1F6F3">Shop (iOS)</text>
 <line x1="174.34" y1="142.5" x2="670.0" y2="142.5" stroke="#262A2D"/>
 <polyline fill="none" stroke-width="2" stroke-linejoin="round" stroke="#F1F6F3" points="174.3,110.0 245.1,110.0 316.0,110.0 386.8,130.6 457.6,130.6 528.4,130.6 599.2,134.0 670.0,134.0"/>
@@ -56,25 +57,25 @@
 <text x="684.0" y="188" font-size="11" fill="#A9B2BC">7 versions</text>
 <text x="162.34" y="218" font-size="13" text-anchor="end" fill="#F1F6F3">BeReal (iOS)</text>
 <line x1="174.34" y1="234.5" x2="670.0" y2="234.5" stroke="#262A2D"/>
-<polyline fill="none" stroke-width="2" stroke-linejoin="round" stroke="#F1F6F3" points="174.3,206.0 273.5,202.0 372.6,222.0 471.7,222.0 570.9,224.0 670.0,226.0"/>
-<circle cx="174.3" cy="206.0" r="2.6" fill="#F1F6F3"/>
+<polyline fill="none" stroke-width="2" stroke-linejoin="round" stroke="#F1F6F3" points="174.3,207.5 273.5,202.0 372.6,222.3 471.7,222.3 570.9,224.2 670.0,226.0"/>
+<circle cx="174.3" cy="207.5" r="2.6" fill="#F1F6F3"/>
 <circle cx="273.5" cy="202.0" r="2.6" fill="#F1F6F3"/>
-<circle cx="372.6" cy="222.0" r="2.6" fill="#F1F6F3"/>
-<circle cx="471.7" cy="222.0" r="2.6" fill="#F1F6F3"/>
-<circle cx="570.9" cy="224.0" r="2.6" fill="#F1F6F3"/>
+<circle cx="372.6" cy="222.3" r="2.6" fill="#F1F6F3"/>
+<circle cx="471.7" cy="222.3" r="2.6" fill="#F1F6F3"/>
+<circle cx="570.9" cy="224.2" r="2.6" fill="#F1F6F3"/>
 <circle cx="670.0" cy="226.0" r="2.6" fill="#F1F6F3"/>
 <text x="684.0" y="218" font-size="13" fill="#A9B2BC">132 → 122 SDKs</text>
 <text x="684.0" y="234" font-size="11" fill="#A9B2BC">6 versions</text>
 <text x="162.34" y="264" font-size="13" text-anchor="end" fill="#F1F6F3">Disney+ (iOS)</text>
 <line x1="174.34" y1="280.5" x2="670.0" y2="280.5" stroke="#262A2D"/>
-<polyline fill="none" stroke-width="2" stroke-linejoin="round" stroke="#F1F6F3" points="174.3,272.0 273.5,260.0 372.6,252.0 471.7,248.0 570.9,248.0 670.0,248.0"/>
+<polyline fill="none" stroke-width="2" stroke-linejoin="round" stroke="#F1F6F3" points="174.3,272.0 273.5,262.4 372.6,252.8 471.7,248.0 570.9,248.0 670.0,248.0"/>
 <circle cx="174.3" cy="272.0" r="2.6" fill="#F1F6F3"/>
-<circle cx="273.5" cy="260.0" r="2.6" fill="#F1F6F3"/>
-<circle cx="372.6" cy="252.0" r="2.6" fill="#F1F6F3"/>
+<circle cx="273.5" cy="262.4" r="2.6" fill="#F1F6F3"/>
+<circle cx="372.6" cy="252.8" r="2.6" fill="#F1F6F3"/>
 <circle cx="471.7" cy="248.0" r="2.6" fill="#F1F6F3"/>
 <circle cx="570.9" cy="248.0" r="2.6" fill="#F1F6F3"/>
 <circle cx="670.0" cy="248.0" r="2.6" fill="#F1F6F3"/>
-<text x="684.0" y="264" font-size="13" fill="#A9B2BC">50 → 56 SDKs</text>
+<text x="684.0" y="264" font-size="13" fill="#A9B2BC">51 → 56 SDKs</text>
 <text x="684.0" y="280" font-size="11" fill="#A9B2BC">6 versions</text>
 <text x="162.34" y="310" font-size="13" text-anchor="end" fill="#F1F6F3">Google Meet (iOS)</text>
 <line x1="174.34" y1="326.5" x2="670.0" y2="326.5" stroke="#262A2D"/>

@@ -21,7 +21,7 @@
     "captured_at": "2026-06-19T04:30:17Z",
     "store_first_seen_at": null,
     "store_updated_at": null,
-    "exported_at": "2026-11-12T00:31:40Z"
+    "exported_at": "2026-12-15T20:52:25Z"
   },
   "source": {
     "kind": "static_binary_analysis",
@@ -90,7 +90,7 @@
         "confidence": "observed"
       },
       {
-        "name": "SQLite",
+        "name": "SQLite.swift",
         "version": null,
         "category": "storage",
         "confidence": "observed"
@@ -175,30 +175,5 @@
       "android_permissions": []
     }
   },
-  "inferred": [
-    {
-      "kind": "analysis",
-      "method": "model_written_summary_of_detected_signals",
-      "note": "Written by a language model from the analysis; treat as unverified.",
-      "generated_at": "2026-06-10T16:54:37Z",
-      "headline": null,
-      "insights": [
-        {
-          "theme": "privacy",
-          "title": "No tracking declared",
-          "detail": "Privacy section lists no collected data types and declares_tracking false; indicates minimal data collection configuration."
-        },
-        {
-          "theme": "ui",
-          "title": "Hybrid SwiftUI and UIKit",
-          "detail": "Both SwiftUI and UIKit frameworks are present; typical of apps mixing declarative UI with UIKit for complex or legacy views."
-        },
-        {
-          "theme": "languages",
-          "title": "Multi-language code",
-          "detail": "Contains Swift, Objective-C, and C/C++; points to modern Swift core with retained legacy or low-level components."
-        }
-      ]
-    }
-  ]
+  "inferred": []
 }

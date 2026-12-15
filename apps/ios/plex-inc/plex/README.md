@@ -15,8 +15,8 @@
 | Bundle / package id | `com.plexapp.plex` |
 | Latest version | 2026.11.0 (analysed 2026-06-19) |
 | Versions tracked | 1 |
-| SDKs in latest version | 38 |
-| Languages | C/C++, Metal (shaders), Objective-C, React Native / JavaScript, Swift |
+| SDKs in latest version | 43 |
+| Languages | C/C++, Kotlin Multiplatform, Metal (shaders), Objective-C, React Native / JavaScript, Swift |
 | UI | Lottie (animations), SwiftUI, UIKit |
 | Build | Swift Package Manager (SwiftPM) |
 | Minimum OS | iOS 16.0 (built with Xcode 26.0.1, SDK iphoneos26.0) |
@@ -30,11 +30,12 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/charts/apps/ios/plex-inc/plex-dark.svg"><img alt="SDKs by category" src="../../../../assets/charts/apps/ios/plex-inc/plex-light.svg"></picture>
 
-- **Other** (9): CocoaLumberjackPrivacy 3.8.5, hermesvm 0.12.0, KSPlayer, PrivacyInfo, RNDeviceInfoPrivacyInfo 15.0.2, RNImagePickerPrivacyInfo 8.2.1, RNPermissionsPrivacyInfo 5.4.4, VizbeeHomeOSKit 1.0.4, VizbeeKit 6.9.0
+- **Other** (8): CocoaLumberjackPrivacy 3.8.5, KSPlayer, PrivacyInfo, RNDeviceInfoPrivacyInfo 15.0.2, RNImagePickerPrivacyInfo 8.2.1, RNPermissionsPrivacyInfo 5.4.4, VizbeeHomeOSKit 1.0.4, VizbeeKit 6.9.0
+- **UI and rendering** (8): FlashList, Lottie 4.6.0, MaterialDialogs, React Native, React Native Reanimated, react-native-svg, RNSVGFilters 15.15.3, SDWebImage 5.21.0
 - **Firebase** (7): FBLPromises 2.4.0, FirebaseCore 12.8.0, FirebaseCoreInternal 12.8.0, FirebaseInstallations 12.8.0, GoogleDataTransport 10.1.0, GoogleUtilities 8.1.0, nanopb 3.30910.0
-- **UI and rendering** (7): FlashList, Lottie 4.6.0, React Native, React Native Reanimated, react-native-svg, RNSVGFilters 15.15.3, SDWebImage 5.21.0
 - **Sign-in and auth** (5): AppAuth 2.0.0, GoogleSignIn 9.1.0, GTMAppAuth 5.0.0, GTMSessionFetcher 3.5.0, VizbeeHomeSSOKit 1.0.3
-- **Analytics** (3): Amplitude, FullStory 1.68.0, Kochava 7.6.0
+- **Analytics** (4): Amplitude, FirebaseAnalytics, FullStory 1.68.0, Kochava 7.6.0
+- **React native** (4): boost 1.84.0, glog 0.3.5, hermesvm 0.12.0, React 0.83.6
 - **Media** (2): GoogleCast 4.8.0, GoogleInteractiveMediaAds 3.23.0
 - **Architecture** (1): React Navigation
 - **Crash and performance** (1): Sentry 8.58.0
@@ -60,13 +61,7 @@ App Groups, Associated Domains (Universal Links), Background App Refresh, Backgr
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
-| 2026.11.0 | 2026-06-19 |  | 38 |  | Yes | Yes | [2026.11.0.json](2026.11.0.json) |
-
-## Model-written summary
-
-> Hybrid React Native-Swift iOS app with 8 Metal shaders, Plex/Firebase backends, Google Cast, and Sentry/Amplitude analytics
-
-<sub>Written by a language model from the detected signals (`inferred[]`). It is commentary, not measurement.</sub>
+| 2026.11.0 | 2026-06-19 |  | 43 |  | Yes | Yes | [2026.11.0.json](2026.11.0.json) |
 
 ---
 

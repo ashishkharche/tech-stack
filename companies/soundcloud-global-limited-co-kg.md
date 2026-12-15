@@ -4,17 +4,17 @@
 
 The company name is the developer name on the store listing.
 
-**1** apps (1 iOS, 0 Android) · **1** versions · **51** distinct SDKs across their latest versions
+**1** apps (1 iOS, 0 Android) · **1** versions · **53** distinct SDKs across their latest versions
 
 <table>
-<tr><td align="center" valign="top" width="16%"><a href="../apps/ios/soundcloud-global-limited-co-kg/soundcloud/README.md"><img src="../assets/icons/ios/336353151.png" width="56" height="56" alt="SoundCloud icon"></a><br><a href="../apps/ios/soundcloud-global-limited-co-kg/soundcloud/README.md"><sub><b>SoundCloud</b></sub></a><br><sub>iOS · 51 SDKs</sub></td></tr>
+<tr><td align="center" valign="top" width="16%"><a href="../apps/ios/soundcloud-global-limited-co-kg/soundcloud/README.md"><img src="../assets/icons/ios/336353151.png" width="56" height="56" alt="SoundCloud icon"></a><br><a href="../apps/ios/soundcloud-global-limited-co-kg/soundcloud/README.md"><sub><b>SoundCloud</b></sub></a><br><sub>iOS · 53 SDKs</sub></td></tr>
 </table>
 
 ## Apps
 
 | | App | Platform | Versions | Latest | Analysed | SDKs | Tracked |
 |---|---|---|---|---|---|---|---|
-| <img src="../assets/icons/ios/336353151.png" width="20" height="20" alt="SoundCloud icon"> | [SoundCloud: The Music You Love](../apps/ios/soundcloud-global-limited-co-kg/soundcloud/README.md) | iOS | 1 | 8.63.1 | 2026-06-19 | 51 | No |
+| <img src="../assets/icons/ios/336353151.png" width="20" height="20" alt="SoundCloud icon"> | [SoundCloud: The Music You Love](../apps/ios/soundcloud-global-limited-co-kg/soundcloud/README.md) | iOS | 1 | 8.63.1 | 2026-06-19 | 53 | No |
 
 ## SDKs by category
 

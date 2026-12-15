@@ -54,12 +54,12 @@ App Groups, Associated Domains (Universal Links), Background Push, Communication
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
-| 1.136.0 | 2026-10-23 | 2026-10-22 | 13 | +3 / −6 | Yes | Yes | [1.136.0.json](1.136.0.json) |
-| 1.122.0 | 2026-06-19 |  | 16 |  | Yes | Yes | [1.122.0.json](1.122.0.json) |
+| 1.136.0 | 2026-10-23 | 2026-10-22 | 13 | +3 / −17 | Yes | Yes | [1.136.0.json](1.136.0.json) |
+| 1.122.0 | 2026-06-19 |  | 27 |  | Yes | Yes | [1.122.0.json](1.122.0.json) |
 
 ### SDK changes between versions
 
-- 1.122.0 → 1.136.0: added ExpoModulesJSI, hermesvm, RNViewShotPrivacyInfo; removed Amplitude, hermes, MMKV, React Native, React Native Reanimated, react-native-svg
+- 1.122.0 → 1.136.0: added ExpoModulesJSI, hermesvm, RNViewShotPrivacyInfo; removed Amplitude, boost, ExpoApplication_privacy, ExpoConstants_privacy, ExpoDevice_privacy, ExpoFileSystem_privacy, ExpoLocalization_privacy, ExpoMediaLibrary_privacy, ExpoNotifications_privacy, ExpoSystemUI_privacy, glog, hermes, MMKV, React, React Native, React Native Reanimated, react-native-svg
 
 ---
 

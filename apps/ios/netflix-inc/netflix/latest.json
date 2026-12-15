@@ -21,7 +21,7 @@
     "captured_at": "2026-06-19T04:27:49Z",
     "store_first_seen_at": null,
     "store_updated_at": null,
-    "exported_at": "2026-11-12T00:31:40Z"
+    "exported_at": "2026-12-15T20:52:25Z"
   },
   "source": {
     "kind": "static_binary_analysis",
@@ -36,7 +36,7 @@
     "stale": false
   },
   "stack": {
-    "sdk_count": 74,
+    "sdk_count": 76,
     "languages": [
       "C/C++",
       "Objective-C",
@@ -119,6 +119,18 @@
         "version": null,
         "category": "graphql",
         "confidence": "observed"
+      },
+      {
+        "name": "GoogleCast",
+        "version": null,
+        "category": "media",
+        "confidence": "observed"
+      },
+      {
+        "name": "FoundationModels",
+        "version": null,
+        "category": "ml_ai",
+        "confidence": "inferred"
       },
       {
         "name": "GRDB",
@@ -572,20 +584,5 @@
       "android_permissions": []
     }
   },
-  "inferred": [
-    {
-      "kind": "analysis",
-      "method": "model_written_summary_of_detected_signals",
-      "note": "Written by a language model from the analysis; treat as unverified.",
-      "generated_at": "2026-06-10T17:12:08Z",
-      "headline": null,
-      "insights": [
-        {
-          "theme": "ui",
-          "title": "SwiftUI/UIKit hybrid with Live Activities",
-          "detail": "Declares both SwiftUI and UIKit plus WidgetKit and ActivityKit, and ships a LiveActivityExtension.appex, supporting legacy UI alongside dynamic live-updating interfaces."
-        }
-      ]
-    }
-  ]
+  "inferred": []
 }

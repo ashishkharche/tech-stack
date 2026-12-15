@@ -21,7 +21,7 @@
     "captured_at": "2026-12-13T20:24:52Z",
     "store_first_seen_at": "2026-12-01T12:00:08Z",
     "store_updated_at": "2026-12-01T01:58:28Z",
-    "exported_at": "2026-12-13T20:59:38Z"
+    "exported_at": "2026-12-15T20:52:25Z"
   },
   "source": {
     "kind": "static_binary_analysis",
@@ -36,7 +36,7 @@
     "stale": false
   },
   "stack": {
-    "sdk_count": 29,
+    "sdk_count": 36,
     "languages": [
       "C/C++",
       "Metal (shaders)",
@@ -132,10 +132,40 @@
         "confidence": "observed"
       },
       {
+        "name": "Auth0",
+        "version": null,
+        "category": "auth",
+        "confidence": "inferred"
+      },
+      {
+        "name": "SimpleKeychain",
+        "version": null,
+        "category": "auth",
+        "confidence": "inferred"
+      },
+      {
+        "name": "APIClient",
+        "version": null,
+        "category": "networking",
+        "confidence": "inferred"
+      },
+      {
+        "name": "APICore",
+        "version": null,
+        "category": "networking",
+        "confidence": "inferred"
+      },
+      {
         "name": "NIOPosix",
         "version": "1.0",
         "category": "networking",
         "confidence": "observed"
+      },
+      {
+        "name": "Conversations",
+        "version": null,
+        "category": "messaging",
+        "confidence": "inferred"
       },
       {
         "name": "GoogleUtilities",
@@ -150,10 +180,22 @@
         "confidence": "observed"
       },
       {
+        "name": "Highlight.js",
+        "version": "11.11.1",
+        "category": "rendering",
+        "confidence": "inferred"
+      },
+      {
         "name": "Highlightr",
         "version": null,
         "category": "rendering",
         "confidence": "observed"
+      },
+      {
+        "name": "KaTeX",
+        "version": null,
+        "category": "rendering",
+        "confidence": "inferred"
       },
       {
         "name": "Kingfisher",

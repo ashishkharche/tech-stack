@@ -15,8 +15,8 @@
 | Bundle / package id | `com.google.GVDialer` |
 | Latest version | 26.22 (analysed 2026-06-19) |
 | Versions tracked | 2 |
-| SDKs in latest version | 3 |
-| Languages | C/C++, Objective-C, Swift |
+| SDKs in latest version | 10 |
+| Languages | C/C++, Kotlin Multiplatform, Objective-C, Swift |
 | UI | SwiftUI, UIKit |
 | Build | Unknown / Xcode native |
 | Minimum OS | iOS 18.0 (built with Xcode 26.2, SDK iphoneos26.2) |
@@ -30,6 +30,11 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/charts/apps/ios/google/google-voice-dark.svg"><img alt="SDKs by category" src="../../../../assets/charts/apps/ios/google/google-voice-light.svg"></picture>
 
+- **Networking** (2): GoogleKitCore, GoogleKitWeb
+- **UI and rendering** (2): MaterialDialogs, MaterialSearch
+- **Ads** (1): OneGoogle
+- **Sign-in and auth** (1): SSOAuth
+- **Firebase** (1): gRPC
 - **Maps and location** (1): GeocodingMetadata
 - **Other** (1): SystemIcons 26.22
 - **Serialization** (1): SwiftProtobuf
@@ -52,8 +57,12 @@ App Groups, Associated Domains (Universal Links), Background App Refresh, Backgr
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
-| 26.22 | 2026-06-19 |  | 3 | +0 / −0 | Yes | Yes | [26.22.json](26.22.json) |
+| 26.22 | 2026-06-19 |  | 10 | +7 / −0 | Yes | Yes | [26.22.json](26.22.json) |
 | 26.21 | 2026-06-09 |  | 3 |  | Yes | Yes | [26.21.json](26.21.json) |
+
+### SDK changes between versions
+
+- 26.21 → 26.22: added GoogleKitCore, GoogleKitWeb, gRPC, MaterialDialogs, MaterialSearch, OneGoogle, SSOAuth
 
 ---
 

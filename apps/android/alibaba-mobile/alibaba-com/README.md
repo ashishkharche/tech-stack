@@ -55,13 +55,13 @@ Advertising ID, Approximate location, Bluetooth, Bluetooth (connect), Camera, Dr
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
 | 26.42.1 | 2026-12-10 |  | 32 | +2 / −0 | No | No | [26.42.1.json](26.42.1.json) |
-| 26.38.0 | 2026-11-06 | 2026-11-03 | 30 | +4 / −5 | No | No | [26.38.0.json](26.38.0.json) |
-| 26.19.0 | 2026-06-19 |  | 31 |  | No | No | [26.19.0.json](26.19.0.json) |
+| 26.38.0 | 2026-11-06 | 2026-11-03 | 30 | +4 / −9 | No | No | [26.38.0.json](26.38.0.json) |
+| 26.19.0 | 2026-06-19 |  | 35 |  | No | No | [26.19.0.json](26.19.0.json) |
 
 ### SDK changes between versions
 
 - 26.38.0 → 26.42.1: added libavif, Play Install Referrer
-- 26.19.0 → 26.38.0: added AndroidSVG, Google Play Billing, jLaTeXMath, Markwon; removed ML Kit, Play Install Referrer, SQLCipher, TensorFlow, WebRTC
+- 26.19.0 → 26.38.0: added AndroidSVG, Google Play Billing, jLaTeXMath, Markwon; removed CameraX, Google FIDO2 / Passkeys, Google Play In-App Review, Google Play In-App Updates, libavif, ML Kit, Play Install Referrer, TensorFlow, WebRTC
 
 ---
 

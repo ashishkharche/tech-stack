@@ -21,7 +21,7 @@
     "captured_at": "2026-06-25T02:18:10Z",
     "store_first_seen_at": null,
     "store_updated_at": null,
-    "exported_at": "2026-12-04T21:11:22Z"
+    "exported_at": "2026-12-15T20:52:25Z"
   },
   "source": {
     "kind": "static_binary_analysis",
@@ -36,11 +36,12 @@
     "stale": false
   },
   "stack": {
-    "sdk_count": 48,
+    "sdk_count": 52,
     "languages": [
       "C/C++ (native)",
       "Java",
-      "Kotlin"
+      "Kotlin",
+      "Kotlin Multiplatform"
     ],
     "frameworks": [],
     "ui_graphics": [
@@ -55,12 +56,6 @@
       "Gradle (inferred)"
     ],
     "sdks": [
-      {
-        "name": "Adobe Experience Platform",
-        "version": null,
-        "category": "analytics",
-        "confidence": "observed"
-      },
       {
         "name": "AppsFlyer",
         "version": null,
@@ -84,6 +79,12 @@
         "version": null,
         "category": "analytics",
         "confidence": "observed"
+      },
+      {
+        "name": "Google Play In-App Review",
+        "version": "2.0.2",
+        "category": "analytics",
+        "confidence": "inferred"
       },
       {
         "name": "Play Install Referrer",
@@ -134,12 +135,6 @@
         "confidence": "observed"
       },
       {
-        "name": "Google Play Billing",
-        "version": null,
-        "category": "payments",
-        "confidence": "observed"
-      },
-      {
         "name": "Credential Manager",
         "version": null,
         "category": "auth",
@@ -150,6 +145,12 @@
         "version": null,
         "category": "auth",
         "confidence": "observed"
+      },
+      {
+        "name": "Google FIDO2 / Passkeys",
+        "version": "21.0.0",
+        "category": "auth",
+        "confidence": "inferred"
       },
       {
         "name": "Google Sign-In / Auth",
@@ -194,10 +195,22 @@
         "confidence": "observed"
       },
       {
+        "name": "Ably",
+        "version": null,
+        "category": "messaging",
+        "confidence": "observed"
+      },
+      {
         "name": "Firebase Messaging",
         "version": null,
         "category": "messaging",
         "confidence": "observed"
+      },
+      {
+        "name": "Google Play Engage",
+        "version": "1.5.6",
+        "category": "messaging",
+        "confidence": "inferred"
       },
       {
         "name": "Google Location",
@@ -212,9 +225,9 @@
         "confidence": "observed"
       },
       {
-        "name": "Mapbox",
+        "name": "CameraX",
         "version": null,
-        "category": "maps",
+        "category": "media",
         "confidence": "observed"
       },
       {
@@ -342,6 +355,18 @@
         "version": null,
         "category": "feature_flags",
         "confidence": "observed"
+      },
+      {
+        "name": "Kermit",
+        "version": null,
+        "category": "debugging",
+        "confidence": "observed"
+      },
+      {
+        "name": "Google Play In-App Updates",
+        "version": "2.1.0",
+        "category": "architecture",
+        "confidence": "inferred"
       }
     ],
     "platform": {
@@ -420,35 +445,5 @@
       ]
     }
   },
-  "inferred": [
-    {
-      "kind": "analysis",
-      "method": "model_written_summary_of_detected_signals",
-      "note": "Written by a language model from the analysis; treat as unverified.",
-      "generated_at": "2026-06-25T02:18:10Z",
-      "headline": null,
-      "insights": [
-        {
-          "theme": "ui",
-          "title": "Jetpack Compose UI with media libs",
-          "detail": "UI layer uses Jetpack Compose and Material Components alongside Glide, Coil and Lottie for images and animations."
-        },
-        {
-          "theme": "sdks",
-          "title": "Braintree payments and auth",
-          "detail": "Bundles Braintree for payments and supports Facebook Login, Google Sign-In and Credential Manager."
-        },
-        {
-          "theme": "architecture",
-          "title": "Large component set with native",
-          "detail": "Contains 145 activities, 23 services and 4 native JNI libraries including image processing and ARE detection."
-        },
-        {
-          "theme": "languages",
-          "title": "Kotlin, Java and native C/C++",
-          "detail": "Primary code in Kotlin and Java with C/C++ native libraries and JNI surface."
-        }
-      ]
-    }
-  ]
+  "inferred": []
 }

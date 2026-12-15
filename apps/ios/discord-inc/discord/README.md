@@ -54,12 +54,12 @@ App Attest, App Groups, Associated Domains (Universal Links), Background Audio, 
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
-| 350.0 | 2026-10-23 | 2026-10-19 | 15 | +1 / −6 | Yes | Yes | [350.0.json](350.0.json) |
-| 331.0 | 2026-06-19 |  | 20 |  | Yes | Yes | [331.0.json](331.0.json) |
+| 350.0 | 2026-10-23 | 2026-10-19 | 15 | +1 / −9 | Yes | Yes | [350.0.json](350.0.json) |
+| 331.0 | 2026-06-19 |  | 23 |  | Yes | Yes | [331.0.json](331.0.json) |
 
 ### SDK changes between versions
 
-- 331.0 → 350.0: added hermesvm; removed FlashList, hermes, Lodash, Moment.js, React Navigation, react-native-svg
+- 331.0 → 350.0: added hermesvm; removed boost, FlashList, glog, hermes, Lodash, Moment.js, React, React Navigation, react-native-svg
 
 ---
 

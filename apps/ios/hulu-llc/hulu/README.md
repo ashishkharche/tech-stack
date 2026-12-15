@@ -15,7 +15,7 @@
 | Bundle / package id | `com.hulu.plus` |
 | Latest version | 9.34.0 (analysed 2026-06-19) |
 | Versions tracked | 1 |
-| SDKs in latest version | 28 |
+| SDKs in latest version | 29 |
 | Languages | C/C++, Objective-C, React Native / JavaScript, Swift |
 | UI | Lottie (animations), SwiftUI, UIKit |
 | Build | Swift Package Manager (SwiftPM) |
@@ -30,14 +30,14 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/charts/apps/ios/hulu-llc/hulu-dark.svg"><img alt="SDKs by category" src="../../../../assets/charts/apps/ios/hulu-llc/hulu-light.svg"></picture>
 
-- **Other** (11): Bond 1.0, Clocks 1.0, Dependencies 1.0, Differ 1.0, FlexUIComponents, IssueReporting 1.0, MyDisneyFramework, StorageKit, TealiumCore, TrustKit, XCTestDynamicOverlay 1.0
+- **Other** (10): Bond 1.0, Clocks 1.0, Differ 1.0, FlexUIComponents, IssueReporting 1.0, MyDisneyFramework, StorageKit, TealiumCore, TrustKit, XCTestDynamicOverlay 1.0
 - **Crash and performance** (4): Datadog 1.0, DatadogCore, DatadogRUM, NewRelic 7.6.0
 - **Analytics** (3): AppsFlyerLib 1.0, ConvivaSDK 4.3.0, NielsenAppApi 9.1.0
+- **UI and rendering** (3): Lottie, MaterialDialogs, Nuke 1.0
+- **Architecture** (2): Dependencies 1.0, Resolver 1.0
 - **GraphQL** (2): Apollo, ApolloAPI
 - **Media** (2): GoogleCast 4.8.1, mamba
-- **UI and rendering** (2): Lottie, Nuke 1.0
 - **Anti-fraud and integrity** (1): RecaptchaEnterprise 1.0
-- **Networking** (1): Reachability
 - **Privacy and consent** (1): OTPublishersHeadlessSDK 202503.2.0
 - **Reactive and async** (1): ReactiveKit 1.0
 
@@ -59,7 +59,7 @@ App Groups, Associated Domains (Universal Links), Background App Refresh, Backgr
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
-| 9.34.0 | 2026-06-19 |  | 28 |  | Yes | Yes | [9.34.0.json](9.34.0.json) |
+| 9.34.0 | 2026-06-19 |  | 29 |  | Yes | Yes | [9.34.0.json](9.34.0.json) |
 
 ---
 

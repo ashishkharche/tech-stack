@@ -55,12 +55,12 @@ Advertising ID, Approximate location, Biometric auth, Calendar (read), Calendar 
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
-| 13.24.0 | 2026-11-29 |  | 33 | +0 / −6 | No | No | [13.24.0.json](13.24.0.json) |
-| 13.12.0 | 2026-06-25 |  | 39 |  | No | No | [13.12.0.json](13.12.0.json) |
+| 13.24.0 | 2026-11-29 |  | 33 | +0 / −8 | No | No | [13.24.0.json](13.24.0.json) |
+| 13.12.0 | 2026-06-25 |  | 41 |  | No | No | [13.12.0.json](13.12.0.json) |
 
 ### SDK changes between versions
 
-- 13.12.0 → 13.24.0: removed Braintree, Koin, kotlinx.serialization, Lottie, Play Install Referrer, Quantum Metric
+- 13.12.0 → 13.24.0: removed Braintree, Google FIDO2 / Passkeys, Google Play In-App Review, Koin, kotlinx.serialization, Lottie, Play Install Referrer, Quantum Metric
 
 ---
 

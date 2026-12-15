@@ -18,8 +18,8 @@
 <rect x="162.6" y="98" width="101.8" height="14" rx="3" fill="#0088FF"/>
 <text x="272.5" y="108" font-size="13" fill="#4D5755">3</text>
 <text x="150.63999999999996" y="130" font-size="13" text-anchor="end" fill="#090A0B">UI and rendering</text>
-<rect x="162.6" y="120" width="67.9" height="14" rx="3" fill="#0088FF"/>
-<text x="238.5" y="130" font-size="13" fill="#4D5755">2</text>
+<rect x="162.6" y="120" width="101.8" height="14" rx="3" fill="#0088FF"/>
+<text x="272.5" y="130" font-size="13" fill="#4D5755">3</text>
 <text x="150.63999999999996" y="152" font-size="13" text-anchor="end" fill="#090A0B">Crash and performance</text>
 <rect x="162.6" y="142" width="33.9" height="14" rx="3" fill="#0088FF"/>
 <text x="204.6" y="152" font-size="13" fill="#4D5755">1</text>

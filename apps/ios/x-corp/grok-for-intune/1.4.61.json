@@ -21,7 +21,7 @@
     "captured_at": "2026-12-02T23:30:15Z",
     "store_first_seen_at": "2026-12-11T00:00:14Z",
     "store_updated_at": "2026-10-30T09:55:50Z",
-    "exported_at": "2026-12-11T04:54:36Z"
+    "exported_at": "2026-12-15T20:52:25Z"
   },
   "source": {
     "kind": "static_binary_analysis",
@@ -36,7 +36,7 @@
     "stale": false
   },
   "stack": {
-    "sdk_count": 46,
+    "sdk_count": 50,
     "languages": [
       "C/C++",
       "Metal (shaders)",
@@ -103,6 +103,12 @@
         "confidence": "observed"
       },
       {
+        "name": "MixpanelSessionReplay",
+        "version": "1.0",
+        "category": "analytics",
+        "confidence": "observed"
+      },
+      {
         "name": "TikTokOpenSDK",
         "version": null,
         "category": "analytics",
@@ -157,6 +163,18 @@
         "confidence": "observed"
       },
       {
+        "name": "SimpleKeychain",
+        "version": null,
+        "category": "auth",
+        "confidence": "observed"
+      },
+      {
+        "name": "swift-secp256k1",
+        "version": null,
+        "category": "auth",
+        "confidence": "observed"
+      },
+      {
         "name": "connect-swift",
         "version": null,
         "category": "networking",
@@ -181,9 +199,39 @@
         "confidence": "observed"
       },
       {
+        "name": "swift-nio",
+        "version": null,
+        "category": "networking",
+        "confidence": "observed"
+      },
+      {
+        "name": "swift-nio-http2",
+        "version": null,
+        "category": "networking",
+        "confidence": "observed"
+      },
+      {
+        "name": "swift-nio-ssl",
+        "version": null,
+        "category": "networking",
+        "confidence": "observed"
+      },
+      {
         "name": "Intercom",
         "version": "19.6.3",
         "category": "messaging",
+        "confidence": "observed"
+      },
+      {
+        "name": "PINOperation",
+        "version": "1.2.3",
+        "category": "reactive",
+        "confidence": "observed"
+      },
+      {
+        "name": "PINCache",
+        "version": "3.0.4",
+        "category": "storage",
         "confidence": "observed"
       },
       {
@@ -259,9 +307,33 @@
         "confidence": "observed"
       },
       {
+        "name": "PINRemoteImage",
+        "version": "3.0.4",
+        "category": "rendering",
+        "confidence": "observed"
+      },
+      {
         "name": "swift-markdown",
         "version": null,
         "category": "rendering",
+        "confidence": "observed"
+      },
+      {
+        "name": "swiftui-introspect",
+        "version": null,
+        "category": "rendering",
+        "confidence": "observed"
+      },
+      {
+        "name": "CastleSDK",
+        "version": "4.3.2",
+        "category": "anti_fraud",
+        "confidence": "observed"
+      },
+      {
+        "name": "swift-atomics",
+        "version": null,
+        "category": "apple_std",
         "confidence": "observed"
       },
       {
@@ -271,14 +343,14 @@
         "confidence": "observed"
       },
       {
-        "name": "beautiful-mermaid-swift",
+        "name": "swift-system",
         "version": null,
-        "category": "other",
+        "category": "apple_std",
         "confidence": "observed"
       },
       {
-        "name": "CastleSDK",
-        "version": "4.3.2",
+        "name": "beautiful-mermaid-swift",
+        "version": null,
         "category": "other",
         "confidence": "observed"
       },
@@ -313,55 +385,7 @@
         "confidence": "observed"
       },
       {
-        "name": "SimpleKeychain",
-        "version": null,
-        "category": "other",
-        "confidence": "observed"
-      },
-      {
-        "name": "swift-atomics",
-        "version": null,
-        "category": "other",
-        "confidence": "observed"
-      },
-      {
         "name": "swift-cmark",
-        "version": null,
-        "category": "other",
-        "confidence": "observed"
-      },
-      {
-        "name": "swift-nio",
-        "version": null,
-        "category": "other",
-        "confidence": "observed"
-      },
-      {
-        "name": "swift-nio-http2",
-        "version": null,
-        "category": "other",
-        "confidence": "observed"
-      },
-      {
-        "name": "swift-nio-ssl",
-        "version": null,
-        "category": "other",
-        "confidence": "observed"
-      },
-      {
-        "name": "swift-secp256k1",
-        "version": null,
-        "category": "other",
-        "confidence": "observed"
-      },
-      {
-        "name": "swift-system",
-        "version": null,
-        "category": "other",
-        "confidence": "observed"
-      },
-      {
-        "name": "swiftui-introspect",
         "version": null,
         "category": "other",
         "confidence": "observed"

@@ -15,7 +15,7 @@
 | Bundle / package id | `com.tencent.xin` |
 | Latest version | 8.0.74 (analysed 2026-06-19) |
 | Versions tracked | 1 |
-| SDKs in latest version | 17 |
+| SDKs in latest version | 18 |
 | Languages | C/C++, Metal (shaders), Objective-C, Swift |
 | UI | Lottie (animations), SwiftUI, UIKit |
 | Build | Unknown / Xcode native |
@@ -33,6 +33,7 @@
 - **Other** (15): detector, JavaScriptCore2 615, jitruntimeres, Lodash, magicbrushres, MAVideoComposition, mmcronet 119.6045.214, MMRouter 1.0, NewMessageRingUtil 1.0, poseest, QMapKit, ufa, WCPlayer, WeAppCore, WeVisionSDK
 - **Analytics** (1): Facebook SDK
 - **UI and rendering** (1): Lottie 1.0
+- **Serialization** (1): Protobuf
 
 <details>
 <summary>Frameworks (38)</summary>
@@ -52,13 +53,7 @@ App Groups, Apple Pay, Associated Domains (Universal Links), Background App Refr
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
-| 8.0.74 | 2026-06-19 |  | 17 |  | Yes | Yes | [8.0.74.json](8.0.74.json) |
-
-## Model-written summary
-
-> Hybrid SwiftUI/UIKit iOS app for WeChat with 6 extensions (WidgetKit, Siri, ScreenCapture), 10 Metal shaders, first-party modules (TPFFmpeg, cronet_wrapper), and 29 localizations
-
-<sub>Written by a language model from the detected signals (`inferred[]`). It is commentary, not measurement.</sub>
+| 8.0.74 | 2026-06-19 |  | 18 |  | Yes | Yes | [8.0.74.json](8.0.74.json) |
 
 ---
 

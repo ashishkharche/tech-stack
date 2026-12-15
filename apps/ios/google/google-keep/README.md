@@ -13,13 +13,13 @@
 | Company | [Google](../../../../companies/google.md) |
 | Store id | `1029207872` |
 | Bundle / package id | `com.google.Keep` |
-| Latest version | 2.2026.46102 (analysed 2026-11-18) |
-| Versions tracked | 3 |
-| SDKs in latest version | 9 |
+| Latest version | 2.2026.50101 (analysed 2026-12-15) |
+| Versions tracked | 5 |
+| SDKs in latest version | 10 |
 | Languages | C/C++, Objective-C, Swift |
 | UI | SwiftUI, UIKit |
 | Build | Unknown / Xcode native |
-| Minimum OS | iOS 18.0 (built with Xcode 27.1, SDK iphoneos27.1) |
+| Minimum OS | iOS 18.0 (built with Xcode 27.2, SDK iphoneos27.2) |
 | Devices / ABIs | iPhone, iPad |
 | Localisations | 82 |
 | Capabilities | 5 |
@@ -30,8 +30,8 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/charts/apps/ios/google/google-keep-dark.svg"><img alt="SDKs by category" src="../../../../assets/charts/apps/ios/google/google-keep-light.svg"></picture>
 
+- **Other** (3): AppUpdateService, FeedbackKitFeedbackPrompt, MaterialM3CTextField
 - **Networking** (2): GoogleKitCore, GoogleKitWeb
-- **Other** (2): FeedbackKitFeedbackPrompt, MaterialM3CTextField
 - **UI and rendering** (2): MaterialDialogs, MaterialSearch
 - **Ads** (1): OneGoogle
 - **Sign-in and auth** (1): SSOAuth
@@ -55,12 +55,15 @@ App Groups, Associated Domains (Universal Links), Background Push, Keychain Shar
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
+| 2.2026.50101 | 2026-12-15 |  | 10 | +0 / −0 | Yes | Yes | [2.2026.50101.json](2.2026.50101.json) |
+| 2.2026.49100 | 2026-12-14 |  | 10 | +1 / −0 | Yes | Yes | [2.2026.49100.json](2.2026.49100.json) |
 | 2.2026.46102 | 2026-11-18 |  | 9 | +0 / −0 | Yes | Yes | [2.2026.46102.json](2.2026.46102.json) |
 | 2.2026.43101 | 2026-11-01 |  | 9 | +1 / −0 | Yes | Yes | [2.2026.43101.json](2.2026.43101.json) |
 | 2.2026.22200 | 2026-06-19 |  | 8 |  | Yes | Yes | [2.2026.22200.json](2.2026.22200.json) |
 
 ### SDK changes between versions
 
+- 2.2026.46102 → 2.2026.49100: added AppUpdateService
 - 2.2026.22200 → 2.2026.43101: added MaterialM3CTextField
 
 ---

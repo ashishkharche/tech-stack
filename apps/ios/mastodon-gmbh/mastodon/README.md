@@ -54,12 +54,12 @@ App Groups, Associated Domains (Universal Links), Background Push, Push Notifica
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
-| 2026.07 | 2026-11-04 | 2026-08-10 | 14 | +2 / −0 | Yes | Yes | [2026.07.json](2026.07.json) |
+| 2026.07 | 2026-11-04 | 2026-08-10 | 14 | +3 / −1 | Yes | Yes | [2026.07.json](2026.07.json) |
 | 2026.03 | 2026-06-19 |  | 12 |  | Yes | Yes | [2026.03.json](2026.03.json) |
 
 ### SDK changes between versions
 
-- 2026.03 → 2026.07: added Atomics, Bodega
+- 2026.03 → 2026.07: added Atomics, Bodega, SQLite; removed SQLite.swift
 
 ---
 

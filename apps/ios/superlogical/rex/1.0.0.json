@@ -21,7 +21,7 @@
     "captured_at": "2026-12-03T22:42:31Z",
     "store_first_seen_at": null,
     "store_updated_at": null,
-    "exported_at": "2026-12-04T21:11:22Z"
+    "exported_at": "2026-12-15T20:52:25Z"
   },
   "source": {
     "kind": "static_binary_analysis",
@@ -74,15 +74,15 @@
         "confidence": "observed"
       },
       {
-        "name": "Crypto",
+        "name": "GhosttyRender",
         "version": "1.0.0",
-        "category": "other",
+        "category": "rendering",
         "confidence": "observed"
       },
       {
-        "name": "GhosttyRender",
+        "name": "swift-crypto",
         "version": "1.0.0",
-        "category": "other",
+        "category": "apple_std",
         "confidence": "observed"
       },
       {

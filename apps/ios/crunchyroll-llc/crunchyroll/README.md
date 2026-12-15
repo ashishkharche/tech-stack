@@ -15,7 +15,7 @@
 | Bundle / package id | `com.crunchyroll.iphone` |
 | Latest version | 4.109.3 (analysed 2026-06-23) |
 | Versions tracked | 1 |
-| SDKs in latest version | 33 |
+| SDKs in latest version | 39 |
 | Languages | C/C++, Objective-C, Swift |
 | UI | Lottie (animations), SwiftUI, UIKit |
 | Build | Swift Package Manager (SwiftPM) |
@@ -31,12 +31,13 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/charts/apps/ios/crunchyroll-llc/crunchyroll-dark.svg"><img alt="SDKs by category" src="../../../../assets/charts/apps/ios/crunchyroll-llc/crunchyroll-light.svg"></picture>
 
 - **Firebase** (10): FBLPromises, Firebase, FirebaseCore, FirebaseCoreInternal, FirebaseInstallations, FirebaseRemoteConfig, GoogleDataTransport, GoogleUtilities 1.0, nanopb, Promises
+- **Analytics** (6): BrazeKit 1.0, FirebaseAnalytics, Heap, JSONSafeEncoding, MUXSDKStats, Segment
 - **Other** (6): Babylon, DeviceKit, MBProgressHUD, SwiftAssRenderer 1.0, SwiftLibass 1.0, TruexAdRenderer 3.4.0
-- **Analytics** (3): BrazeKit 1.0, MUXSDKStats, Segment
+- **UI and rendering** (4): Kingfisher, Lottie, MaterialDialogs, SnapKit
 - **Crash and performance** (3): DatadogCore, DatadogRUM, FirebaseCrashlytics
 - **Media** (3): GoogleCast 4.8.0, GoogleInteractiveMediaAds 3.23.0, MuxCore 5.4.0
-- **UI and rendering** (3): Kingfisher, Lottie, SnapKit
-- **Messaging and push** (2): BrazePushStory 1.0, BrazeUI 1.0
+- **Apple frameworks** (2): DequeModule, OrderedCollections
+- **Messaging and push** (2): braze 1.0, BrazeUI 1.0
 - **Storage** (2): Realm, RealmSwift 1.0
 - **Privacy and consent** (1): OTPublishersHeadlessSDK 202507.1.1
 
@@ -58,13 +59,7 @@ App Groups, Associated Domains (Universal Links), Background App Refresh, Backgr
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
-| 4.109.3 | 2026-06-23 |  | 33 |  | Yes | Yes | [4.109.3.json](4.109.3.json) |
-
-## Model-written summary
-
-> SwiftUI/UIKit iOS app with App Intents, widgets, modular first-party DRM video player, Braze analytics, Datadog monitoring and Realm storage
-
-<sub>Written by a language model from the detected signals (`inferred[]`). It is commentary, not measurement.</sub>
+| 4.109.3 | 2026-06-23 |  | 39 |  | Yes | Yes | [4.109.3.json](4.109.3.json) |
 
 ---
 

@@ -15,7 +15,7 @@
 | Bundle / package id | `com.facebook.Messenger` |
 | Latest version | 563.0.0 (analysed 2026-06-23) |
 | Versions tracked | 1 |
-| SDKs in latest version | 1 |
+| SDKs in latest version | 2 |
 | Languages | C/C++, Metal (shaders), Objective-C, Swift |
 | UI | SwiftUI, UIKit |
 | Build | Unknown / Xcode native |
@@ -31,6 +31,7 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/charts/apps/ios/meta-platforms-inc/messenger-dark.svg"><img alt="SDKs by category" src="../../../../assets/charts/apps/ios/meta-platforms-inc/messenger-light.svg"></picture>
 
 - **Analytics** (1): Facebook SDK
+- **Telephony** (1): libPhoneNumber
 
 <details>
 <summary>Frameworks (44)</summary>
@@ -50,13 +51,7 @@ App Groups, Associated Domains (Universal Links), Background App Refresh, Backgr
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
-| 563.0.0 | 2026-06-23 |  | 1 |  | Yes | Yes | [563.0.0.json](563.0.0.json) |
-
-## Model-written summary
-
-> Hybrid SwiftUI/UIKit iOS Messenger with 7 app extensions, 4 App Intents, 27 Metal shaders, and LightSpeed/RTC modules
-
-<sub>Written by a language model from the detected signals (`inferred[]`). It is commentary, not measurement.</sub>
+| 563.0.0 | 2026-06-23 |  | 2 |  | Yes | Yes | [563.0.0.json](563.0.0.json) |
 
 ---
 

@@ -21,7 +21,7 @@
     "captured_at": "2026-06-23T04:36:07Z",
     "store_first_seen_at": null,
     "store_updated_at": null,
-    "exported_at": "2026-11-12T00:31:40Z"
+    "exported_at": "2026-12-15T20:52:25Z"
   },
   "source": {
     "kind": "static_binary_analysis",
@@ -36,9 +36,10 @@
     "stale": false
   },
   "stack": {
-    "sdk_count": 30,
+    "sdk_count": 31,
     "languages": [
       "C/C++",
+      "Kotlin Multiplatform",
       "Objective-C",
       "Swift"
     ],
@@ -172,6 +173,12 @@
         "name": "MuxCore",
         "version": "5.3.1",
         "category": "media",
+        "confidence": "observed"
+      },
+      {
+        "name": "MaterialDialogs",
+        "version": null,
+        "category": "rendering",
         "confidence": "observed"
       },
       {
@@ -314,30 +321,5 @@
       "android_permissions": []
     }
   },
-  "inferred": [
-    {
-      "kind": "analysis",
-      "method": "model_written_summary_of_detected_signals",
-      "note": "Written by a language model from the analysis; treat as unverified.",
-      "generated_at": "2026-06-23T04:15:41Z",
-      "headline": "Native iOS 18+ Paramount+ app with SwiftUI, AVFoundation, Adobe AEPCore, Conviva analytics, GoogleCast, and RiveRuntime",
-      "insights": [
-        {
-          "theme": "sdks",
-          "title": "Multiple analytics and measurement SDKs",
-          "detail": "Integrates AEPCore, BrazeKit, ConvivaSDK, Kochava, NielsenAppApi, ComScore, NewRelic, and MUXSDKStats for analytics, video measurement, and performance monitoring."
-        },
-        {
-          "theme": "architecture",
-          "title": "SwiftUI and UIKit with extensions",
-          "detail": "Uses both SwiftUI and UIKit frameworks plus WidgetKit and ActivityKit; ships PPlusWidget and PPlusNotification extensions."
-        },
-        {
-          "theme": "ui",
-          "title": "RiveRuntime for UI components",
-          "detail": "Bundles RiveRuntime, indicating use of Rive for vector-based or animated interface elements."
-        }
-      ]
-    }
-  ]
+  "inferred": []
 }

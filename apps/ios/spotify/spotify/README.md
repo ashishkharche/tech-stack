@@ -15,7 +15,7 @@
 | Bundle / package id | `com.spotify.client` |
 | Latest version | 9.2.4 (analysed 2026-12-02) |
 | Versions tracked | 3 |
-| SDKs in latest version | 24 |
+| SDKs in latest version | 25 |
 | Languages | C/C++, Objective-C, Swift |
 | UI | Lottie (animations), SwiftUI, UIKit |
 | Build | Swift Package Manager (SwiftPM) |
@@ -35,9 +35,9 @@
 - **Analytics** (4): Branch, Facebook SDK, FBAEMKit, FBSDKCoreKit
 - **Media** (2): GoogleCast, MetaSmartGlassesKit 1.0
 - **UI and rendering** (2): Lottie, RiveRuntime 6.27.0
+- **Serialization** (2): Protobuf, SwiftProtobuf
 - **Crash and performance** (1): FirebaseCrashlytics 13.0.0
 - **Other** (1): BMWAppKitIdentities
-- **Serialization** (1): Protobuf
 
 <details>
 <summary>Frameworks (41)</summary>
@@ -57,13 +57,13 @@ App Groups, Associated Domains (Universal Links), Background App Refresh, Backgr
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
-| 9.2.4 | 2026-12-02 |  | 24 | +3 / −1 | Yes | Yes | [9.2.4.json](9.2.4.json) |
+| 9.2.4 | 2026-12-02 |  | 25 | +4 / −1 | Yes | Yes | [9.2.4.json](9.2.4.json) |
 | 9.1.92 | 2026-10-23 | 2026-10-19 | 22 | +1 / −2 | Yes | Yes | [9.1.92.json](9.1.92.json) |
 | 9.1.48 | 2026-06-23 |  | 23 |  | Yes | Yes | [9.1.48.json](9.1.48.json) |
 
 ### SDK changes between versions
 
-- 9.1.92 → 9.2.4: added FBAEMKit, FBSDKCoreKit, Lottie; removed Promises
+- 9.1.92 → 9.2.4: added FBAEMKit, FBSDKCoreKit, Lottie, SwiftProtobuf; removed Promises
 - 9.1.48 → 9.1.92: added RiveRuntime; removed Lottie, SPTPersistentCache
 
 ---

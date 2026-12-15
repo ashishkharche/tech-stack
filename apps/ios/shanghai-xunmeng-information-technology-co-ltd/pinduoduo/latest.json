@@ -15,13 +15,13 @@
       "unknown": false
     }
   },
-  "version": "8.35.0",
+  "version": "8.36.0",
   "public_store_build": true,
   "dates": {
-    "captured_at": "2026-12-08T08:21:00Z",
+    "captured_at": "2026-12-15T20:18:42Z",
     "store_first_seen_at": null,
     "store_updated_at": null,
-    "exported_at": "2026-12-08T08:57:22Z"
+    "exported_at": "2026-12-15T20:52:25Z"
   },
   "source": {
     "kind": "static_binary_analysis",
@@ -89,19 +89,19 @@
     "sdks": [
       {
         "name": "DuoduoWallet",
-        "version": "2.18.165",
+        "version": "2.18.169",
         "category": "payments",
         "confidence": "observed"
       },
       {
         "name": "PDDPaymentKit",
-        "version": "8.35.5",
+        "version": "8.36.3",
         "category": "payments",
         "confidence": "observed"
       },
       {
         "name": "PDDWalletPay",
-        "version": "8.35.2",
+        "version": "8.36.2",
         "category": "payments",
         "confidence": "observed"
       },
@@ -137,13 +137,13 @@
       },
       {
         "name": "AMNavigation",
-        "version": "8.35.2",
+        "version": "8.36.5",
         "category": "other",
         "confidence": "observed"
       },
       {
         "name": "AMSecurityPolicy",
-        "version": "8.35.3",
+        "version": "8.35.10",
         "category": "other",
         "confidence": "observed"
       },
@@ -161,7 +161,7 @@
       },
       {
         "name": "PDDAddressScene",
-        "version": "8.34.3",
+        "version": "8.36.1",
         "category": "other",
         "confidence": "observed"
       },
@@ -173,7 +173,7 @@
       },
       {
         "name": "PDDAVBaseKit",
-        "version": "8.34.1",
+        "version": "8.36.2",
         "category": "other",
         "confidence": "observed"
       },
@@ -197,43 +197,43 @@
       },
       {
         "name": "PDDBasePhotoBrowser",
-        "version": "8.35.3",
+        "version": "8.36.1",
         "category": "other",
         "confidence": "observed"
       },
       {
         "name": "PDDBizUIKit",
-        "version": "8.35.13",
+        "version": "8.36.9",
         "category": "other",
         "confidence": "observed"
       },
       {
         "name": "PDDBootScene",
-        "version": "8.35.1",
+        "version": "8.36.12",
         "category": "other",
         "confidence": "observed"
       },
       {
         "name": "PDDChatScene",
-        "version": "8.35.3",
+        "version": "8.36.5",
         "category": "other",
         "confidence": "observed"
       },
       {
         "name": "PDDComment",
-        "version": "8.28.47",
+        "version": "8.28.51",
         "category": "other",
         "confidence": "observed"
       },
       {
         "name": "PDDCommentListScene",
-        "version": "8.35.4",
+        "version": "8.36.8",
         "category": "other",
         "confidence": "observed"
       },
       {
         "name": "PDDCommentScene",
-        "version": "8.35.7",
+        "version": "8.36.5",
         "category": "other",
         "confidence": "observed"
       },
@@ -263,55 +263,55 @@
       },
       {
         "name": "PDDFavorite",
-        "version": "8.33.1",
+        "version": "8.36.1",
         "category": "other",
         "confidence": "observed"
       },
       {
         "name": "PDDFavoriteScene",
-        "version": "8.35.2",
+        "version": "8.36.4",
         "category": "other",
         "confidence": "observed"
       },
       {
         "name": "PDDGoodsDetail",
-        "version": "8.35.8",
+        "version": "8.36.11",
         "category": "other",
         "confidence": "observed"
       },
       {
         "name": "PDDGoodsDetailScene",
-        "version": "8.35.7",
+        "version": "8.36.10",
         "category": "other",
         "confidence": "observed"
       },
       {
         "name": "PDDGoodsListing",
-        "version": "8.33.3",
+        "version": "8.36.2",
         "category": "other",
         "confidence": "observed"
       },
       {
         "name": "PDDGoodsSku",
-        "version": "9.1.1652",
+        "version": "9.1.1657",
         "category": "other",
         "confidence": "observed"
       },
       {
         "name": "PDDHomeScene",
-        "version": "8.35.1",
+        "version": "8.36.5",
         "category": "other",
         "confidence": "observed"
       },
       {
         "name": "PDDHybrid",
-        "version": "5.78.88",
+        "version": "5.78.89",
         "category": "other",
         "confidence": "observed"
       },
       {
         "name": "PDDLego",
-        "version": "8.35.2",
+        "version": "8.36.9",
         "category": "other",
         "confidence": "observed"
       },
@@ -323,13 +323,13 @@
       },
       {
         "name": "PDDLivePublishScene",
-        "version": "8.33.1",
+        "version": "8.36.1",
         "category": "other",
         "confidence": "observed"
       },
       {
         "name": "PDDLiveScene",
-        "version": "8.35.2",
+        "version": "8.36.4",
         "category": "other",
         "confidence": "observed"
       },
@@ -347,13 +347,13 @@
       },
       {
         "name": "PDDMall",
-        "version": "8.35.6",
+        "version": "8.36.4",
         "category": "other",
         "confidence": "observed"
       },
       {
         "name": "PDDMallScene",
-        "version": "8.35.7",
+        "version": "8.36.6",
         "category": "other",
         "confidence": "observed"
       },
@@ -371,7 +371,7 @@
       },
       {
         "name": "PDDMomentsScene",
-        "version": "8.35.3",
+        "version": "8.36.2",
         "category": "other",
         "confidence": "observed"
       },
@@ -389,13 +389,13 @@
       },
       {
         "name": "PDDOrder",
-        "version": "8.35.5",
+        "version": "8.36.2",
         "category": "other",
         "confidence": "observed"
       },
       {
         "name": "PDDOrderListScene",
-        "version": "8.35.6",
+        "version": "8.36.2",
         "category": "other",
         "confidence": "observed"
       },
@@ -407,43 +407,43 @@
       },
       {
         "name": "PDDPersonalScene",
-        "version": "8.35.5",
+        "version": "8.36.4",
         "category": "other",
         "confidence": "observed"
       },
       {
         "name": "PDDSafeModeScene",
-        "version": "8.33.2",
+        "version": "8.36.2",
         "category": "other",
         "confidence": "observed"
       },
       {
         "name": "PDDSearch",
-        "version": "8.35.2",
+        "version": "8.36.7",
         "category": "other",
         "confidence": "observed"
       },
       {
         "name": "PDDSearchKit",
-        "version": "8.35.2",
+        "version": "8.36.9",
         "category": "other",
         "confidence": "observed"
       },
       {
         "name": "PDDSearchScene",
-        "version": "8.35.2",
+        "version": "8.36.11",
         "category": "other",
         "confidence": "observed"
       },
       {
         "name": "PDDShareImageTemplates",
-        "version": "8.35.1",
+        "version": "8.36.0",
         "category": "other",
         "confidence": "observed"
       },
       {
         "name": "PDDShareSharePages",
-        "version": "8.35.1",
+        "version": "8.36.0",
         "category": "other",
         "confidence": "observed"
       },
@@ -461,19 +461,19 @@
       },
       {
         "name": "PDDSocial",
-        "version": "8.35.4",
+        "version": "8.36.3",
         "category": "other",
         "confidence": "observed"
       },
       {
         "name": "PDDUser",
-        "version": "7.91.53",
+        "version": "7.91.57",
         "category": "other",
         "confidence": "observed"
       },
       {
         "name": "PDDVideoPageScene",
-        "version": "8.35.1",
+        "version": "8.36.2",
         "category": "other",
         "confidence": "observed"
       },
@@ -485,13 +485,13 @@
       },
       {
         "name": "PDDWeb",
-        "version": "5.78.531",
+        "version": "5.78.535",
         "category": "other",
         "confidence": "observed"
       },
       {
         "name": "PTZImagePicker",
-        "version": "8.35.1",
+        "version": "8.36.7",
         "category": "other",
         "confidence": "observed"
       },
@@ -509,7 +509,7 @@
       },
       {
         "name": "TronPlayerMetal",
-        "version": "8.35.1",
+        "version": "8.36.1",
         "category": "other",
         "confidence": "observed"
       }
@@ -525,7 +525,7 @@
         "iPad"
       ],
       "abis": [],
-      "localization_count": 0
+      "localization_count": 3
     },
     "capabilities": [
       "App Groups",

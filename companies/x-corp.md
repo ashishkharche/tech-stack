@@ -4,10 +4,10 @@
 
 The company name is the developer name on the store listing.
 
-**2** apps (2 iOS, 0 Android) · **2** versions · **51** distinct SDKs across their latest versions
+**2** apps (2 iOS, 0 Android) · **2** versions · **55** distinct SDKs across their latest versions
 
 <table>
-<tr><td align="center" valign="top" width="16%"><a href="../apps/ios/x-corp/grok-build/README.md"><img src="../assets/icons/ios/6767085653.png" width="56" height="56" alt="Grok Build icon"></a><br><a href="../apps/ios/x-corp/grok-build/README.md"><sub><b>Grok Build</b></sub></a><br><sub>iOS · 7 SDKs</sub></td><td align="center" valign="top" width="16%"><a href="../apps/ios/x-corp/grok-for-intune/README.md"><img src="../assets/icons/ios/6804636341.png" width="56" height="56" alt="Grok for Intune icon"></a><br><a href="../apps/ios/x-corp/grok-for-intune/README.md"><sub><b>Grok for Intune</b></sub></a><br><sub>iOS · 46 SDKs</sub></td></tr>
+<tr><td align="center" valign="top" width="16%"><a href="../apps/ios/x-corp/grok-build/README.md"><img src="../assets/icons/ios/6767085653.png" width="56" height="56" alt="Grok Build icon"></a><br><a href="../apps/ios/x-corp/grok-build/README.md"><sub><b>Grok Build</b></sub></a><br><sub>iOS · 7 SDKs</sub></td><td align="center" valign="top" width="16%"><a href="../apps/ios/x-corp/grok-for-intune/README.md"><img src="../assets/icons/ios/6804636341.png" width="56" height="56" alt="Grok for Intune icon"></a><br><a href="../apps/ios/x-corp/grok-for-intune/README.md"><sub><b>Grok for Intune</b></sub></a><br><sub>iOS · 50 SDKs</sub></td></tr>
 </table>
 
 ## Apps
@@ -15,7 +15,7 @@ The company name is the developer name on the store listing.
 | | App | Platform | Versions | Latest | Analysed | SDKs | Tracked |
 |---|---|---|---|---|---|---|---|
 | <img src="../assets/icons/ios/6767085653.png" width="20" height="20" alt="Grok Build icon"> | [Grok Build](../apps/ios/x-corp/grok-build/README.md) | iOS | 1 | 1.21.1 | 2026-12-02 | 7 | Yes |
-| <img src="../assets/icons/ios/6804636341.png" width="20" height="20" alt="Grok for Intune icon"> | [Grok for Intune](../apps/ios/x-corp/grok-for-intune/README.md) | iOS | 1 | 1.4.61 | 2026-12-02 | 46 | Yes |
+| <img src="../assets/icons/ios/6804636341.png" width="20" height="20" alt="Grok for Intune icon"> | [Grok for Intune](../apps/ios/x-corp/grok-for-intune/README.md) | iOS | 1 | 1.4.61 | 2026-12-02 | 50 | Yes |
 
 ## SDKs by category
 

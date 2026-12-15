@@ -21,7 +21,7 @@
     "captured_at": "2026-06-19T04:27:02Z",
     "store_first_seen_at": null,
     "store_updated_at": null,
-    "exported_at": "2026-11-12T00:31:40Z"
+    "exported_at": "2026-12-15T20:52:25Z"
   },
   "source": {
     "kind": "static_binary_analysis",
@@ -36,7 +36,7 @@
     "stale": false
   },
   "stack": {
-    "sdk_count": 20,
+    "sdk_count": 23,
     "languages": [
       "C/C++",
       "Metal (shaders)",
@@ -172,6 +172,24 @@
         "confidence": "inferred"
       },
       {
+        "name": "boost",
+        "version": "1.0.0",
+        "category": "react_native",
+        "confidence": "observed"
+      },
+      {
+        "name": "glog",
+        "version": "1.0.0",
+        "category": "react_native",
+        "confidence": "observed"
+      },
+      {
+        "name": "React",
+        "version": "1.0.0",
+        "category": "react_native",
+        "confidence": "observed"
+      },
+      {
         "name": "Lodash",
         "version": null,
         "category": "other",
@@ -250,40 +268,5 @@
       "android_permissions": []
     }
   },
-  "inferred": [
-    {
-      "kind": "analysis",
-      "method": "model_written_summary_of_detected_signals",
-      "note": "Written by a language model from the analysis; treat as unverified.",
-      "generated_at": "2026-06-10T22:07:38Z",
-      "headline": "Hybrid React Native-Swift iOS app with ActivityKit Live Activities, App Intents, Metal shaders, Firebase, and analytics SDKs",
-      "insights": [
-        {
-          "theme": "architecture",
-          "title": "Hybrid React Native and native Swift",
-          "detail": "Bundles React Native runtime, Swift, Objective-C, SwiftUI, and UIKit; indicates JS-based cross-platform core with native iOS layers for widgets, intents, and performance."
-        },
-        {
-          "theme": "platform",
-          "title": "Live Activities and App Intents",
-          "detail": "Declares ActivityKit and App Intents with 'Discord Live Activity Action'; combined with LockscreenWidget extension for real-time status on lock screen and Dynamic Island."
-        },
-        {
-          "theme": "languages",
-          "title": "Metal shaders and GPU compute",
-          "detail": "Includes MetalKit and exactly 2 Metal shader functions; detected Metal GPU compute usage points to custom rendering or processing beyond standard UI frameworks."
-        },
-        {
-          "theme": "notable",
-          "title": "Four specialized app extensions",
-          "detail": "Ships Share.appex, LockscreenWidget.appex, NotificationService.appex, and BroadcastUpload.appex; supports screen sharing, widgets, and enhanced notifications."
-        },
-        {
-          "theme": "sdks",
-          "title": "Analytics, tracking, and crash SDKs",
-          "detail": "Integrates AppsFlyerLib and Amplitude for analytics plus Sentry for crash/perf; declares tracking and links App Tracking Transparency framework."
-        }
-      ]
-    }
-  ]
+  "inferred": []
 }

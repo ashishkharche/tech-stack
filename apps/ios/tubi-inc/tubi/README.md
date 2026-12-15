@@ -15,7 +15,7 @@
 | Bundle / package id | `com.adrise.tubitv` |
 | Latest version | 10.22.1 (analysed 2026-06-23) |
 | Versions tracked | 1 |
-| SDKs in latest version | 40 |
+| SDKs in latest version | 41 |
 | Languages | C/C++, Objective-C, Swift |
 | UI | Lottie (animations), SwiftUI, UIKit |
 | Build | Swift Package Manager (SwiftPM) |
@@ -35,7 +35,7 @@
 - **Other** (5): confett, Fox 1.4.12, FOXPlayer 4.36.1, YOAdManagement 3.11.1, YouboraLib 6.7.23
 - **Media** (4): GoogleCast 4.8.3, GoogleInteractiveMediaAds 3.22.1, MatterTvCastingBridge 1.0, MuxCore 5.11.0
 - **Sign-in and auth** (3): AppAuth, GoogleSignIn, GTMSessionFetcher
-- **UI and rendering** (2): Kingfisher, Lottie
+- **UI and rendering** (3): Kingfisher, Lottie, MaterialDialogs
 - **Crash and performance** (1): FirebaseCrashlytics
 - **Messaging and push** (1): BrazeUI
 - **Privacy and consent** (1): OTPublishersHeadlessSDK 202602.1.0
@@ -59,13 +59,7 @@ App Groups, Associated Domains (Universal Links), Background App Refresh, Backgr
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
-| 10.22.1 | 2026-06-23 |  | 40 |  | Yes | Yes | [10.22.1.json](10.22.1.json) |
-
-## Model-written summary
-
-> SwiftUI/UIKit iOS streaming app with Firebase, Braze, Google Cast, 40+ third-party SDKs, encrypted binary, and broad tracking permissions
-
-<sub>Written by a language model from the detected signals (`inferred[]`). It is commentary, not measurement.</sub>
+| 10.22.1 | 2026-06-23 |  | 41 |  | Yes | Yes | [10.22.1.json](10.22.1.json) |
 
 ---
 

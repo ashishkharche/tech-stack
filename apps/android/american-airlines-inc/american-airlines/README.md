@@ -56,12 +56,12 @@ Advertising ID, Approximate location, Bluetooth, Camera, Foreground service, NFC
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
 | 2026.35 | 2026-12-09 |  | 34 | +0 / −0 | Yes | No | [2026.35.json](2026.35.json) |
-| 2026.33 | 2026-11-05 | 2026-10-30 | 34 | +2 / −3 | Yes | No | [2026.33.json](2026.33.json) |
-| 2026.18 | 2026-06-25 |  | 35 |  | Yes | No | [2026.18.json](2026.18.json) |
+| 2026.33 | 2026-11-05 | 2026-10-30 | 34 | +2 / −7 | Yes | No | [2026.33.json](2026.33.json) |
+| 2026.18 | 2026-06-25 |  | 39 |  | Yes | No | [2026.18.json](2026.18.json) |
 
 ### SDK changes between versions
 
-- 2026.18 → 2026.33: added Sentry, Sentry (native); removed kotlinx.serialization, MapLibre, Quantum Metric
+- 2026.18 → 2026.33: added Sentry, Sentry (native); removed CameraX, Compose Multiplatform, Google Play In-App Review, Haze, kotlinx.serialization, MapLibre, Quantum Metric
 
 ---
 

@@ -6,14 +6,14 @@
 <rect x="163.2" y="10" width="406.8" height="14" rx="3" fill="#0091FF"/>
 <text x="578.0" y="20" font-size="13" fill="#A9B2BC">28</text>
 <text x="151.15999999999997" y="42" font-size="13" text-anchor="end" fill="#F1F6F3">UI and rendering</text>
-<rect x="163.2" y="32" width="174.4" height="14" rx="3" fill="#0091FF"/>
-<text x="345.5" y="42" font-size="13" fill="#A9B2BC">12</text>
+<rect x="163.2" y="32" width="188.9" height="14" rx="3" fill="#0091FF"/>
+<text x="360.0" y="42" font-size="13" fill="#A9B2BC">13</text>
 <text x="151.15999999999997" y="64" font-size="13" text-anchor="end" fill="#F1F6F3">Firebase</text>
 <rect x="163.2" y="54" width="159.8" height="14" rx="3" fill="#0091FF"/>
 <text x="331.0" y="64" font-size="13" fill="#A9B2BC">11</text>
 <text x="151.15999999999997" y="86" font-size="13" text-anchor="end" fill="#F1F6F3">Analytics</text>
-<rect x="163.2" y="76" width="116.2" height="14" rx="3" fill="#0091FF"/>
-<text x="287.4" y="86" font-size="13" fill="#A9B2BC">8</text>
+<rect x="163.2" y="76" width="130.8" height="14" rx="3" fill="#0091FF"/>
+<text x="301.9" y="86" font-size="13" fill="#A9B2BC">9</text>
 <text x="151.15999999999997" y="108" font-size="13" text-anchor="end" fill="#F1F6F3">Sign-in and auth</text>
 <rect x="163.2" y="98" width="87.2" height="14" rx="3" fill="#0091FF"/>
 <text x="258.3" y="108" font-size="13" fill="#A9B2BC">6</text>

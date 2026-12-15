@@ -21,7 +21,7 @@
     "captured_at": "2026-06-19T04:28:03Z",
     "store_first_seen_at": null,
     "store_updated_at": null,
-    "exported_at": "2026-11-12T00:31:40Z"
+    "exported_at": "2026-12-15T20:52:25Z"
   },
   "source": {
     "kind": "static_binary_analysis",
@@ -36,9 +36,10 @@
     "stale": false
   },
   "stack": {
-    "sdk_count": 38,
+    "sdk_count": 43,
     "languages": [
       "C/C++",
+      "Kotlin Multiplatform",
       "Metal (shaders)",
       "Objective-C",
       "React Native / JavaScript",
@@ -89,6 +90,12 @@
         "version": null,
         "category": "analytics",
         "confidence": "inferred"
+      },
+      {
+        "name": "FirebaseAnalytics",
+        "version": null,
+        "category": "analytics",
+        "confidence": "observed"
       },
       {
         "name": "FullStory",
@@ -223,6 +230,12 @@
         "confidence": "observed"
       },
       {
+        "name": "MaterialDialogs",
+        "version": null,
+        "category": "rendering",
+        "confidence": "observed"
+      },
+      {
         "name": "React Native",
         "version": null,
         "category": "rendering",
@@ -259,14 +272,32 @@
         "confidence": "inferred"
       },
       {
-        "name": "CocoaLumberjackPrivacy",
-        "version": "3.8.5",
-        "category": "other",
+        "name": "boost",
+        "version": "1.84.0",
+        "category": "react_native",
+        "confidence": "observed"
+      },
+      {
+        "name": "glog",
+        "version": "0.3.5",
+        "category": "react_native",
         "confidence": "observed"
       },
       {
         "name": "hermesvm",
         "version": "0.12.0",
+        "category": "react_native",
+        "confidence": "observed"
+      },
+      {
+        "name": "React",
+        "version": "0.83.6",
+        "category": "react_native",
+        "confidence": "observed"
+      },
+      {
+        "name": "CocoaLumberjackPrivacy",
+        "version": "3.8.5",
         "category": "other",
         "confidence": "observed"
       },
@@ -366,35 +397,5 @@
       "android_permissions": []
     }
   },
-  "inferred": [
-    {
-      "kind": "analysis",
-      "method": "model_written_summary_of_detected_signals",
-      "note": "Written by a language model from the analysis; treat as unverified.",
-      "generated_at": "2026-06-11T13:48:03Z",
-      "headline": "Hybrid React Native-Swift iOS app with 8 Metal shaders, Plex/Firebase backends, Google Cast, and Sentry/Amplitude analytics",
-      "insights": [
-        {
-          "theme": "architecture",
-          "title": "Hybrid React Native and native layers",
-          "detail": "Ships React Native with hermesvm, Swift, Objective-C, and 8 Metal shader functions, indicating a hybrid architecture where JS core is extended by native GPU and performance code."
-        },
-        {
-          "theme": "analytics",
-          "title": "Multi-vendor analytics and crash reporting",
-          "detail": "Integrates Amplitude, FullStory, Kochava for analytics and Sentry for crashes alongside Firebase, indicating multi-vendor telemetry."
-        },
-        {
-          "theme": "ui",
-          "title": "Mixed SwiftUI, UIKit and React Native UI",
-          "detail": "Uses SwiftUI, UIKit, Lottie, FlashList, React Native Reanimated and react-native-svg, allowing a mix of native and cross-platform UI with animations and SVG."
-        },
-        {
-          "theme": "platform",
-          "title": "Media playback and casting SDKs",
-          "detail": "Includes KSPlayer, GoogleCast, AVFoundation, GoogleInteractiveMediaAds and MetalKit, indicating capabilities for advanced media streaming, casting and ad integration."
-        }
-      ]
-    }
-  ]
+  "inferred": []
 }
