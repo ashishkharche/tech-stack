@@ -13,8 +13,8 @@
 | Company | [ASUNGDAISO, Co.,Ltd.](../../../../companies/asungdaiso-co-ltd.md) |
 | Store id | `1070715498` |
 | Bundle / package id | `net.pointwell.wipoint` |
-| Latest version | 5.1.45 (analysed 2026-12-09) |
-| Versions tracked | 2 |
+| Latest version | 5.1.46 (analysed 2026-12-16) |
+| Versions tracked | 3 |
 | SDKs in latest version | 18 |
 | Languages | C/C++, Flutter / Dart, Objective-C, Swift |
 | UI | SwiftUI, UIKit |
@@ -55,6 +55,7 @@ App Groups, Associated Domains (Universal Links), Background App Refresh, Backgr
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
+| 5.1.46 | 2026-12-16 |  | 18 | +0 / −0 | Yes | Yes | [5.1.46.json](5.1.46.json) |
 | 5.1.45 | 2026-12-09 |  | 18 | +0 / −0 | Yes | Yes | [5.1.45.json](5.1.45.json) |
 | 5.1.44 | 2026-11-10 |  | 18 |  | Yes | Yes | [5.1.44.json](5.1.44.json) |
 

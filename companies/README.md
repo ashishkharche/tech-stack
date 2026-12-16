@@ -80,7 +80,7 @@
 | <img src="../assets/icons/ios/6818339091.png" width="20" height="20" alt="Skins Projeto Grau 2 icon"> | [Anderson Mateus de Lima](anderson-mateus-de-lima.md) | 1 | 1 | 0 | 1 | 3 |
 | <img src="../assets/icons/android/com.europark.mobilparkering.png" width="20" height="20" alt="APCOA FLOW icon"> | [APCOA GmbH](apcoa-gmbh.md) | 1 | 0 | 1 | 1 | 26 |
 | <img src="../assets/icons/android/co.astra_ai.app.twa.png" width="20" height="20" alt="Astra AI icon"> | [Astra AI](astra-ai.md) | 1 | 0 | 1 | 2 | 12 |
-| <img src="../assets/icons/ios/1070715498.png" width="20" height="20" alt="다이소몰 icon"> | [ASUNGDAISO, Co.,Ltd.](asungdaiso-co-ltd.md) | 1 | 1 | 0 | 2 | 18 |
+| <img src="../assets/icons/ios/1070715498.png" width="20" height="20" alt="다이소몰 icon"> | [ASUNGDAISO, Co.,Ltd.](asungdaiso-co-ltd.md) | 1 | 1 | 0 | 3 | 18 |
 | <img src="../assets/icons/android/com.audiomack.png" width="20" height="20" alt="Audiomack icon"> | [Audiomack Music Apps](audiomack-music-apps.md) | 1 | 0 | 1 | 1 | 62 |
 | <img src="../assets/icons/ios/380897313.png" width="20" height="20" alt="Australia Post icon"> | [Australia Post](australia-post.md) | 1 | 1 | 0 | 1 | 26 |
 | <img src="../assets/icons/ios/679805463.png" width="20" height="20" alt="AXS Tickets icon"> | [AXS](axs.md) | 1 | 1 | 0 | 1 | 23 |
