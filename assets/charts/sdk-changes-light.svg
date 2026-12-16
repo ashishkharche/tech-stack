@@ -10,8 +10,8 @@
 <text x="171.44" y="47" font-size="13" text-anchor="end" fill="#090A0B">kotlinx.serialization</text>
 <rect x="213.4" y="34" width="278.3" height="16" rx="3" fill="#5F6A6C"/>
 <text x="207.4" y="47" font-size="12" text-anchor="end" fill="#4D5755">42</text>
-<rect x="491.7" y="34" width="66.3" height="16" rx="3" fill="#090A0B"/>
-<text x="564.0" y="47" font-size="12" fill="#4D5755">10</text>
+<rect x="491.7" y="34" width="72.9" height="16" rx="3" fill="#090A0B"/>
+<text x="570.6" y="47" font-size="12" fill="#4D5755">11</text>
 <text x="171.44" y="72" font-size="13" text-anchor="end" fill="#090A0B">Play Install Referrer</text>
 <rect x="233.3" y="59" width="258.4" height="16" rx="3" fill="#5F6A6C"/>
 <text x="227.3" y="72" font-size="12" text-anchor="end" fill="#4D5755">39</text>
@@ -20,8 +20,8 @@
 <text x="171.44" y="97" font-size="13" text-anchor="end" fill="#090A0B">Yoga</text>
 <rect x="405.6" y="84" width="86.1" height="16" rx="3" fill="#5F6A6C"/>
 <text x="399.6" y="97" font-size="12" text-anchor="end" fill="#4D5755">13</text>
-<rect x="491.7" y="84" width="19.9" height="16" rx="3" fill="#090A0B"/>
-<text x="517.6" y="97" font-size="12" fill="#4D5755">3</text>
+<rect x="491.7" y="84" width="26.5" height="16" rx="3" fill="#090A0B"/>
+<text x="524.2" y="97" font-size="12" fill="#4D5755">4</text>
 <text x="171.44" y="122" font-size="13" text-anchor="end" fill="#090A0B">DataStore</text>
 <rect x="458.6" y="109" width="33.1" height="16" rx="3" fill="#5F6A6C"/>
 <text x="452.6" y="122" font-size="12" text-anchor="end" fill="#4D5755">5</text>
@@ -35,39 +35,39 @@
 <text x="459.2" y="172" font-size="12" text-anchor="end" fill="#4D5755">4</text>
 <rect x="491.7" y="159" width="46.4" height="16" rx="3" fill="#090A0B"/>
 <text x="544.1" y="172" font-size="12" fill="#4D5755">7</text>
-<text x="171.44" y="197" font-size="13" text-anchor="end" fill="#090A0B">mParticle</text>
-<rect x="438.7" y="184" width="53.0" height="16" rx="3" fill="#5F6A6C"/>
-<text x="432.7" y="197" font-size="12" text-anchor="end" fill="#4D5755">8</text>
-<rect x="491.7" y="184" width="13.3" height="16" rx="3" fill="#090A0B"/>
-<text x="511.0" y="197" font-size="12" fill="#4D5755">2</text>
-<text x="171.44" y="222" font-size="13" text-anchor="end" fill="#090A0B">Okio</text>
-<rect x="425.5" y="209" width="66.3" height="16" rx="3" fill="#5F6A6C"/>
-<text x="419.5" y="222" font-size="12" text-anchor="end" fill="#4D5755">10</text>
-<text x="171.44" y="247" font-size="13" text-anchor="end" fill="#090A0B">React Native</text>
-<rect x="458.6" y="234" width="33.1" height="16" rx="3" fill="#5F6A6C"/>
-<text x="452.6" y="247" font-size="12" text-anchor="end" fill="#4D5755">5</text>
-<rect x="491.7" y="234" width="33.1" height="16" rx="3" fill="#090A0B"/>
-<text x="530.8" y="247" font-size="12" fill="#4D5755">5</text>
-<text x="171.44" y="272" font-size="13" text-anchor="end" fill="#090A0B">Coil</text>
-<rect x="458.6" y="259" width="33.1" height="16" rx="3" fill="#5F6A6C"/>
-<text x="452.6" y="272" font-size="12" text-anchor="end" fill="#4D5755">5</text>
-<rect x="491.7" y="259" width="26.5" height="16" rx="3" fill="#090A0B"/>
-<text x="524.2" y="272" font-size="12" fill="#4D5755">4</text>
-<text x="171.44" y="297" font-size="13" text-anchor="end" fill="#090A0B">Google Play Billing</text>
-<rect x="445.3" y="284" width="46.4" height="16" rx="3" fill="#5F6A6C"/>
-<text x="439.3" y="297" font-size="12" text-anchor="end" fill="#4D5755">7</text>
-<rect x="491.7" y="284" width="13.3" height="16" rx="3" fill="#090A0B"/>
-<text x="511.0" y="297" font-size="12" fill="#4D5755">2</text>
-<text x="171.44" y="322" font-size="13" text-anchor="end" fill="#090A0B">Google Play In-App Review</text>
-<rect x="445.3" y="309" width="46.4" height="16" rx="3" fill="#5F6A6C"/>
-<text x="439.3" y="322" font-size="12" text-anchor="end" fill="#4D5755">7</text>
-<rect x="491.7" y="309" width="13.3" height="16" rx="3" fill="#090A0B"/>
-<text x="511.0" y="322" font-size="12" fill="#4D5755">2</text>
-<text x="171.44" y="347" font-size="13" text-anchor="end" fill="#090A0B">CameraX</text>
-<rect x="458.6" y="334" width="33.1" height="16" rx="3" fill="#5F6A6C"/>
-<text x="452.6" y="347" font-size="12" text-anchor="end" fill="#4D5755">5</text>
-<rect x="491.7" y="334" width="19.9" height="16" rx="3" fill="#090A0B"/>
-<text x="517.6" y="347" font-size="12" fill="#4D5755">3</text>
+<text x="171.44" y="197" font-size="13" text-anchor="end" fill="#090A0B">React Native</text>
+<rect x="458.6" y="184" width="33.1" height="16" rx="3" fill="#5F6A6C"/>
+<text x="452.6" y="197" font-size="12" text-anchor="end" fill="#4D5755">5</text>
+<rect x="491.7" y="184" width="39.8" height="16" rx="3" fill="#090A0B"/>
+<text x="537.5" y="197" font-size="12" fill="#4D5755">6</text>
+<text x="171.44" y="222" font-size="13" text-anchor="end" fill="#090A0B">Google Play In-App Review</text>
+<rect x="445.3" y="209" width="46.4" height="16" rx="3" fill="#5F6A6C"/>
+<text x="439.3" y="222" font-size="12" text-anchor="end" fill="#4D5755">7</text>
+<rect x="491.7" y="209" width="19.9" height="16" rx="3" fill="#090A0B"/>
+<text x="517.6" y="222" font-size="12" fill="#4D5755">3</text>
+<text x="171.44" y="247" font-size="13" text-anchor="end" fill="#090A0B">mParticle</text>
+<rect x="438.7" y="234" width="53.0" height="16" rx="3" fill="#5F6A6C"/>
+<text x="432.7" y="247" font-size="12" text-anchor="end" fill="#4D5755">8</text>
+<rect x="491.7" y="234" width="13.3" height="16" rx="3" fill="#090A0B"/>
+<text x="511.0" y="247" font-size="12" fill="#4D5755">2</text>
+<text x="171.44" y="272" font-size="13" text-anchor="end" fill="#090A0B">Okio</text>
+<rect x="425.5" y="259" width="66.3" height="16" rx="3" fill="#5F6A6C"/>
+<text x="419.5" y="272" font-size="12" text-anchor="end" fill="#4D5755">10</text>
+<text x="171.44" y="297" font-size="13" text-anchor="end" fill="#090A0B">CameraX</text>
+<rect x="458.6" y="284" width="33.1" height="16" rx="3" fill="#5F6A6C"/>
+<text x="452.6" y="297" font-size="12" text-anchor="end" fill="#4D5755">5</text>
+<rect x="491.7" y="284" width="26.5" height="16" rx="3" fill="#090A0B"/>
+<text x="524.2" y="297" font-size="12" fill="#4D5755">4</text>
+<text x="171.44" y="322" font-size="13" text-anchor="end" fill="#090A0B">Coil</text>
+<rect x="458.6" y="309" width="33.1" height="16" rx="3" fill="#5F6A6C"/>
+<text x="452.6" y="322" font-size="12" text-anchor="end" fill="#4D5755">5</text>
+<rect x="491.7" y="309" width="26.5" height="16" rx="3" fill="#090A0B"/>
+<text x="524.2" y="322" font-size="12" fill="#4D5755">4</text>
+<text x="171.44" y="347" font-size="13" text-anchor="end" fill="#090A0B">Google Play Billing</text>
+<rect x="445.3" y="334" width="46.4" height="16" rx="3" fill="#5F6A6C"/>
+<text x="439.3" y="347" font-size="12" text-anchor="end" fill="#4D5755">7</text>
+<rect x="491.7" y="334" width="13.3" height="16" rx="3" fill="#090A0B"/>
+<text x="511.0" y="347" font-size="12" fill="#4D5755">2</text>
 <text x="171.44" y="372" font-size="13" text-anchor="end" fill="#090A0B">Kotlin Coroutines</text>
 <rect x="445.3" y="359" width="46.4" height="16" rx="3" fill="#5F6A6C"/>
 <text x="439.3" y="372" font-size="12" text-anchor="end" fill="#4D5755">7</text>

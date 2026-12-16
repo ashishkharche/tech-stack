@@ -13,9 +13,9 @@
 | Company | [Uber Technologies, Inc.](../../../../companies/uber-technologies-inc.md) |
 | Store id | `1058959277` |
 | Bundle / package id | `com.ubercab.UberEats` |
-| Latest version | 6.352.10000 (analysed 2026-12-08) |
-| Versions tracked | 6 |
-| SDKs in latest version | 63 |
+| Latest version | 6.353.10002 (analysed 2026-12-16) |
+| Versions tracked | 7 |
+| SDKs in latest version | 64 |
 | Languages | C/C++, Metal (shaders), Objective-C, Swift |
 | UI | Intercom UI, Lottie (animations), SwiftUI, UIKit |
 | Build | Swift Package Manager (SwiftPM) |
@@ -42,6 +42,7 @@
 - **Sign-in and auth** (1): EatsSortAndFilterLib-Localizations-Eats
 - **Crash and performance** (1): FirebaseCrashlytics 11.15.0
 - **Messaging and push** (1): Intercom
+- **ML and AI** (1): FoundationModels
 - **Storage** (1): PlatformUI-Helix
 - **Voice** (1): TwilioVoice 6.13.6
 
@@ -63,6 +64,7 @@ App Groups, Apple Pay, Associated Domains (Universal Links), Background App Refr
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
+| 6.353.10002 | 2026-12-16 |  | 64 | +1 / −0 | Yes | Yes | [6.353.10002.json](6.353.10002.json) |
 | 6.352.10000 | 2026-12-08 |  | 63 | +0 / −0 | Yes | Yes | [6.352.10000.json](6.352.10000.json) |
 | 6.350.10001 | 2026-11-24 |  | 63 | +0 / −0 | Yes | Yes | [6.350.10001.json](6.350.10001.json) |
 | 6.349.10000 | 2026-11-17 |  | 63 | +0 / −0 | Yes | Yes | [6.349.10000.json](6.349.10000.json) |
@@ -72,6 +74,7 @@ App Groups, Apple Pay, Associated Domains (Universal Links), Background App Refr
 
 ### SDK changes between versions
 
+- 6.352.10000 → 6.353.10002: added FoundationModels
 - 6.345.10000 → 6.346.10000: added NavigationShared-Localizations-Common; removed NavigationRealtime-Localizations-Common
 
 ---

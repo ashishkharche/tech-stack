@@ -15,13 +15,13 @@
       "unknown": false
     }
   },
-  "version": "6.352.10000",
+  "version": "6.353.10002",
   "public_store_build": true,
   "dates": {
-    "captured_at": "2026-12-08T20:20:23Z",
+    "captured_at": "2026-12-16T04:18:35Z",
     "store_first_seen_at": null,
     "store_updated_at": null,
-    "exported_at": "2026-12-08T20:57:26Z"
+    "exported_at": "2026-12-16T04:51:59Z"
   },
   "source": {
     "kind": "static_binary_analysis",
@@ -36,7 +36,7 @@
     "stale": false
   },
   "stack": {
-    "sdk_count": 63,
+    "sdk_count": 64,
     "languages": [
       "C/C++",
       "Metal (shaders)",
@@ -178,6 +178,12 @@
         "version": null,
         "category": "maps",
         "confidence": "observed"
+      },
+      {
+        "name": "FoundationModels",
+        "version": null,
+        "category": "ml_ai",
+        "confidence": "inferred"
       },
       {
         "name": "PlatformUI-Helix",

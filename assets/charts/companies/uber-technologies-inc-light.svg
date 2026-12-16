@@ -35,10 +35,10 @@
 <text x="158.17999999999995" y="240" font-size="13" text-anchor="end" fill="#090A0B">Analytics</text>
 <rect x="170.2" y="230" width="26.1" height="14" rx="3" fill="#090A0B"/>
 <text x="204.3" y="240" font-size="13" fill="#4D5755">6</text>
-<text x="158.17999999999995" y="262" font-size="13" text-anchor="end" fill="#090A0B">Sign-in and auth</text>
-<rect x="170.2" y="252" width="21.7" height="14" rx="3" fill="#090A0B"/>
-<text x="199.9" y="262" font-size="13" fill="#4D5755">5</text>
-<text x="158.17999999999995" y="284" font-size="13" text-anchor="end" fill="#090A0B">ML and AI</text>
+<text x="158.17999999999995" y="262" font-size="13" text-anchor="end" fill="#090A0B">ML and AI</text>
+<rect x="170.2" y="252" width="26.1" height="14" rx="3" fill="#090A0B"/>
+<text x="204.3" y="262" font-size="13" fill="#4D5755">6</text>
+<text x="158.17999999999995" y="284" font-size="13" text-anchor="end" fill="#090A0B">Sign-in and auth</text>
 <rect x="170.2" y="274" width="21.7" height="14" rx="3" fill="#090A0B"/>
 <text x="199.9" y="284" font-size="13" fill="#4D5755">5</text>
 <text x="158.17999999999995" y="306" font-size="13" text-anchor="end" fill="#090A0B">Anti-fraud and integrity</text>

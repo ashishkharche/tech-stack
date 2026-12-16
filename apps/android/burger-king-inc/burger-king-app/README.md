@@ -13,12 +13,12 @@
 | Company | [Burger King, Inc.](../../../../companies/burger-king-inc.md) |
 | Store id | `com.emn8.mobilem8.nativeapp.bk` |
 | Bundle / package id | `com.emn8.mobilem8.nativeapp.bk` |
-| Latest version | 7.86.0 (analysed 2026-11-13) |
-| Versions tracked | 3 |
-| SDKs in latest version | 29 |
+| Latest version | 7.88.0 (analysed 2026-12-16) |
+| Versions tracked | 4 |
+| SDKs in latest version | 46 |
 | Languages | C/C++ (native), Java, Kotlin, React Native / JavaScript |
 | UI | Fresco, Glide, Lottie, Material Components |
-| Build | Gradle (inferred), R8 / ProGuard (name obfuscation detected) |
+| Build | Android Gradle Plugin 8.12.0, Gradle (inferred), R8 / ProGuard (name obfuscation detected) |
 | Minimum OS | API 24, targets API 36 |
 | Devices / ABIs | Android |
 | Capabilities | 12 |
@@ -29,21 +29,24 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/charts/apps/android/burger-king-inc/burger-king-app-dark.svg"><img alt="SDKs by category" src="../../../../assets/charts/apps/android/burger-king-inc/burger-king-app-light.svg"></picture>
 
-- **UI and rendering** (6): Fresco, Glide, Lottie, Material Components, React Native Reanimated, react-native-svg
+- **UI and rendering** (9): FrameAnimation, Fresco, Glide, Hermes, Lottie, Material Components, React Native Reanimated, react-native-svg, Yoga
+- **React native** (6): Nitro Modules, React Native, React Native Gesture Handler, React Native Safe Area Context, React Native Screens, React Native Worklets
+- **Analytics** (3): Amplitude, Branch, Google Play In-App Review 2.0.1
 - **Firebase** (3): Firebase, Google DataTransport, Google Play services
+- **Media** (3): CameraX, libavif, Media3 (ExoPlayer)
+- **ML and AI** (3): Google Code Scanner 16.1.0, ML Kit, ML Kit (barcode/vision)
 - **Storage** (3): DataStore, MMKV, Room
-- **Analytics** (2): Amplitude, Branch
+- **Sign-in and auth** (2): Google FIDO2 / Passkeys 20.0.1, Google Sign-In / Auth
 - **Crash and performance** (2): Datadog, Datadog (native)
-- **Maps and location** (2): Google Location, Google Maps
+- **Expo** (2): Expo, Expo Updates
+- **Maps and location** (2): Google Location 21.3.0, Google Maps 19.1.0
 - **Messaging and push** (2): Braze, Firebase Messaging
-- **ML and AI** (2): ML Kit, ML Kit (barcode/vision)
 - **Architecture** (1): Redux
-- **Sign-in and auth** (1): Google Sign-In / Auth
 - **AWS** (1): AWS SDK
 - **Feature flags** (1): LaunchDarkly
-- **Media** (1): Media3 (ExoPlayer)
-- **Networking** (1): OkHttp
+- **Networking** (1): OkHttp 4.12.0
 - **Payments** (1): Braintree
+- **Serialization** (1): kotlinx.serialization
 
 <details>
 <summary>Capabilities (12)</summary>
@@ -56,12 +59,14 @@ Advertising ID, Approximate location, Biometric auth, Camera, Draw over other ap
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
+| 7.88.0 | 2026-12-16 |  | 46 | +17 / −0 | Yes | No | [7.88.0.json](7.88.0.json) |
 | 7.86.0 | 2026-11-13 |  | 29 | +0 / −0 | Yes | No | [7.86.0.json](7.86.0.json) |
 | 7.85.0 | 2026-11-01 | 2026-10-26 | 29 | +1 / −10 | Yes | No | [7.85.0.json](7.85.0.json) |
 | 7.75.0 | 2026-06-22 |  | 38 |  | Yes | No | [7.75.0.json](7.75.0.json) |
 
 ### SDK changes between versions
 
+- 7.86.0 → 7.88.0: added CameraX, Expo, Expo Updates, FrameAnimation, Google Code Scanner, Google FIDO2 / Passkeys, Google Play In-App Review, Hermes, kotlinx.serialization, libavif, Nitro Modules, React Native, React Native Gesture Handler, React Native Safe Area Context, React Native Screens, React Native Worklets, Yoga
 - 7.75.0 → 7.85.0: added Lottie; removed Firebase Analytics, Firebase Crashlytics, Firebase Performance, Firebase Remote Config, FrameAnimation, Google App Measurement, Jetpack Compose, Kotlin Coroutines, kotlinx.serialization, Yoga
 
 ---
