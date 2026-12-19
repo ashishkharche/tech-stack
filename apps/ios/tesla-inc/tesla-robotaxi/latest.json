@@ -1,0 +1,559 @@
+{
+  "schema_version": "1.1",
+  "app": {
+    "name": "Tesla Robotaxi",
+    "slug": "tesla-robotaxi",
+    "platform": "ios",
+    "store": "app_store",
+    "store_id": "6744257048",
+    "bundle_id": "com.tesla.riders",
+    "active": false,
+    "company": {
+      "name": "Tesla, Inc.",
+      "slug": "tesla-inc",
+      "source": "store_listing_developer",
+      "unknown": false
+    }
+  },
+  "version": "26.12.0",
+  "public_store_build": true,
+  "dates": {
+    "captured_at": "2026-12-17T20:06:45Z",
+    "store_first_seen_at": null,
+    "store_updated_at": null,
+    "exported_at": "2026-12-19T20:40:16Z"
+  },
+  "source": {
+    "kind": "static_binary_analysis",
+    "artifact": "ipa",
+    "tool": "static-analyzer"
+  },
+  "confidence": {
+    "sdk_list_is_floor": true,
+    "binary_encrypted": true,
+    "packed": false,
+    "packers": [],
+    "stale": false
+  },
+  "stack": {
+    "sdk_count": 62,
+    "languages": [
+      "C/C++",
+      "Metal (shaders)",
+      "Objective-C",
+      "React Native / JavaScript",
+      "Swift"
+    ],
+    "frameworks": [
+      "ActivityKit (Live Activities)",
+      "AdServices (Apple Search Ads attribution)",
+      "AdSupport (IDFA)",
+      "App Tracking Transparency (ATT)",
+      "ARKit",
+      "Authentication Services (Sign in with Apple / passkeys)",
+      "AVFoundation (audio/video)",
+      "AVKit",
+      "Combine (reactive)",
+      "Contacts",
+      "Core Bluetooth",
+      "Core Data",
+      "Core Image",
+      "Core Location",
+      "Core Motion",
+      "Core NFC",
+      "CryptoKit",
+      "DeviceCheck / App Attest",
+      "EventKit (Calendar / Reminders)",
+      "Local Authentication (Face ID / Touch ID)",
+      "MapKit",
+      "Media Player",
+      "MessageUI (mail / SMS compose)",
+      "MetalKit",
+      "MetricKit (diagnostics)",
+      "Natural Language",
+      "Nearby Interaction (UWB)",
+      "Network.framework",
+      "PassKit (Wallet / Apple Pay)",
+      "PDFKit",
+      "Photos",
+      "PhotosUI",
+      "PushKit (VoIP push)",
+      "SafariServices",
+      "SiriKit (Intents)",
+      "StoreKit (in-app purchase)",
+      "SwiftUI",
+      "UIKit",
+      "User Notifications",
+      "Vision",
+      "VisionKit (document/data scanning)",
+      "Watch Connectivity",
+      "WidgetKit (widgets)"
+    ],
+    "ui_graphics": [
+      "Lottie (animations)",
+      "SwiftUI",
+      "UIKit"
+    ],
+    "build_system": [
+      "Swift Package Manager (SwiftPM)"
+    ],
+    "sdks": [
+      {
+        "name": "Amplitude",
+        "version": null,
+        "category": "analytics",
+        "confidence": "inferred"
+      },
+      {
+        "name": "FirebaseAnalytics",
+        "version": "12.19.2",
+        "category": "analytics",
+        "confidence": "observed"
+      },
+      {
+        "name": "GoogleAppMeasurement",
+        "version": "12.19.2",
+        "category": "analytics",
+        "confidence": "observed"
+      },
+      {
+        "name": "GoogleAppMeasurementIdentitySupport",
+        "version": "12.19.2",
+        "category": "analytics",
+        "confidence": "observed"
+      },
+      {
+        "name": "GoogleAdsOnDeviceConversion",
+        "version": "3.7.0",
+        "category": "ads",
+        "confidence": "observed"
+      },
+      {
+        "name": "Sentry",
+        "version": "8.57.3",
+        "category": "crash_perf",
+        "confidence": "observed"
+      },
+      {
+        "name": "Adyen",
+        "version": "2.4.2",
+        "category": "payments",
+        "confidence": "observed"
+      },
+      {
+        "name": "LinkKit",
+        "version": "6.4.7",
+        "category": "payments",
+        "confidence": "observed"
+      },
+      {
+        "name": "Stripe",
+        "version": "25.0.1",
+        "category": "payments",
+        "confidence": "observed"
+      },
+      {
+        "name": "Axios",
+        "version": null,
+        "category": "networking",
+        "confidence": "inferred"
+      },
+      {
+        "name": "Apollo GraphQL",
+        "version": null,
+        "category": "graphql",
+        "confidence": "inferred"
+      },
+      {
+        "name": "Relay",
+        "version": null,
+        "category": "graphql",
+        "confidence": "inferred"
+      },
+      {
+        "name": "Mapbox",
+        "version": "24.20.3",
+        "category": "maps",
+        "confidence": "observed"
+      },
+      {
+        "name": "MapboxMaps",
+        "version": "11.20.3",
+        "category": "maps",
+        "confidence": "observed"
+      },
+      {
+        "name": "RxJS",
+        "version": null,
+        "category": "reactive",
+        "confidence": "inferred"
+      },
+      {
+        "name": "Realm",
+        "version": "10.54.2",
+        "category": "storage",
+        "confidence": "observed"
+      },
+      {
+        "name": "SwiftProtobuf",
+        "version": null,
+        "category": "serialization",
+        "confidence": "observed"
+      },
+      {
+        "name": "FBLPromises",
+        "version": null,
+        "category": "firebase",
+        "confidence": "observed"
+      },
+      {
+        "name": "FirebaseCore",
+        "version": null,
+        "category": "firebase",
+        "confidence": "observed"
+      },
+      {
+        "name": "FirebaseCoreInternal",
+        "version": null,
+        "category": "firebase",
+        "confidence": "observed"
+      },
+      {
+        "name": "FirebaseInstallations",
+        "version": null,
+        "category": "firebase",
+        "confidence": "observed"
+      },
+      {
+        "name": "GoogleUtilities",
+        "version": null,
+        "category": "firebase",
+        "confidence": "observed"
+      },
+      {
+        "name": "nanopb",
+        "version": null,
+        "category": "firebase",
+        "confidence": "observed"
+      },
+      {
+        "name": "FlashList",
+        "version": null,
+        "category": "rendering",
+        "confidence": "inferred"
+      },
+      {
+        "name": "hermes",
+        "version": "0.12.0",
+        "category": "rendering",
+        "confidence": "observed"
+      },
+      {
+        "name": "Lottie",
+        "version": "4.5.0",
+        "category": "rendering",
+        "confidence": "observed"
+      },
+      {
+        "name": "MathJax",
+        "version": null,
+        "category": "rendering",
+        "confidence": "inferred"
+      },
+      {
+        "name": "React Native",
+        "version": null,
+        "category": "rendering",
+        "confidence": "inferred"
+      },
+      {
+        "name": "React Native Reanimated",
+        "version": null,
+        "category": "rendering",
+        "confidence": "inferred"
+      },
+      {
+        "name": "react-native-svg",
+        "version": null,
+        "category": "rendering",
+        "confidence": "inferred"
+      },
+      {
+        "name": "RNSVGFilters",
+        "version": "15.14.0",
+        "category": "rendering",
+        "confidence": "observed"
+      },
+      {
+        "name": "Forter",
+        "version": "3.1.5",
+        "category": "anti_fraud",
+        "confidence": "observed"
+      },
+      {
+        "name": "CocoaLumberjack",
+        "version": null,
+        "category": "debugging",
+        "confidence": "observed"
+      },
+      {
+        "name": "Dependencies",
+        "version": null,
+        "category": "architecture",
+        "confidence": "inferred"
+      },
+      {
+        "name": "React Navigation",
+        "version": null,
+        "category": "architecture",
+        "confidence": "inferred"
+      },
+      {
+        "name": "Redux",
+        "version": null,
+        "category": "architecture",
+        "confidence": "inferred"
+      },
+      {
+        "name": "DequeModule",
+        "version": null,
+        "category": "apple_std",
+        "confidence": "inferred"
+      },
+      {
+        "name": "InternalCollectionsUtilities",
+        "version": null,
+        "category": "apple_std",
+        "confidence": "inferred"
+      },
+      {
+        "name": "OrderedCollections",
+        "version": null,
+        "category": "apple_std",
+        "confidence": "inferred"
+      },
+      {
+        "name": "swift-crypto",
+        "version": null,
+        "category": "apple_std",
+        "confidence": "observed"
+      },
+      {
+        "name": "EXConstants",
+        "version": "18.0.14",
+        "category": "expo",
+        "confidence": "observed"
+      },
+      {
+        "name": "ExpoConstants_privacy",
+        "version": "18.0.14",
+        "category": "expo",
+        "confidence": "observed"
+      },
+      {
+        "name": "ExpoFileSystem_privacy",
+        "version": "19.0.24",
+        "category": "expo",
+        "confidence": "observed"
+      },
+      {
+        "name": "boost",
+        "version": "1.84.0",
+        "category": "react_native",
+        "confidence": "observed"
+      },
+      {
+        "name": "glog",
+        "version": "0.3.5",
+        "category": "react_native",
+        "confidence": "observed"
+      },
+      {
+        "name": "React",
+        "version": "0.81.6",
+        "category": "react_native",
+        "confidence": "observed"
+      },
+      {
+        "name": "AlicornLiveActivityUI",
+        "version": null,
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "CocoaLumberjackPrivacy",
+        "version": "3.8.5",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "dayjs",
+        "version": null,
+        "category": "other",
+        "confidence": "inferred"
+      },
+      {
+        "name": "DLDirectSDK",
+        "version": "2.1.0",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "FTRAuth",
+        "version": "1.0.1",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "FTRCommon",
+        "version": "1.0.1",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "HvacAirstream",
+        "version": "0.2.0",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "Lodash",
+        "version": null,
+        "category": "other",
+        "confidence": "inferred"
+      },
+      {
+        "name": "Moment.js",
+        "version": null,
+        "category": "other",
+        "confidence": "inferred"
+      },
+      {
+        "name": "NetworkUtilities",
+        "version": null,
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "OwnerAPIClient",
+        "version": null,
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "ReactNativeMapsPrivacy",
+        "version": "1.15.4",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "SharedProtocolExtensions",
+        "version": null,
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "Threads",
+        "version": null,
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "Turf",
+        "version": "4.0.0",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "VehicleLiveActivityUI",
+        "version": null,
+        "category": "other",
+        "confidence": "observed"
+      }
+    ],
+    "platform": {
+      "min_os": "18.0",
+      "min_sdk": null,
+      "target_sdk": null,
+      "build_sdk": "iphoneos27.1",
+      "xcode": "27.1",
+      "device_families": [
+        "iPhone",
+        "iPad"
+      ],
+      "abis": [],
+      "localization_count": 30
+    },
+    "capabilities": [
+      "App Groups",
+      "Apple Pay",
+      "Associated Domains (Universal Links)",
+      "Background App Refresh",
+      "Background Push",
+      "Bluetooth (central)",
+      "Keychain Sharing",
+      "Nearby Interaction",
+      "Push Notifications (APNs)",
+      "Time-Sensitive Notifications"
+    ],
+    "privacy": {
+      "declares_tracking": false,
+      "tracking_domain_count": 0,
+      "collected_data_types": [
+        "CoarseLocation",
+        "CrashData",
+        "DeviceID",
+        "EmailAddress",
+        "Name",
+        "OtherDiagnosticData",
+        "OtherUsageData",
+        "OtherUserContactInfo",
+        "PaymentInfo",
+        "PerformanceData",
+        "PhoneNumber",
+        "PhysicalAddress",
+        "PreciseLocation",
+        "ProductInteraction",
+        "UserID"
+      ],
+      "required_reason_apis": [
+        "DiskSpace",
+        "FileTimestamp",
+        "SystemBootTime",
+        "UserDefaults"
+      ],
+      "android_permissions": []
+    }
+  },
+  "inferred": [
+    {
+      "kind": "analysis",
+      "method": "model_written_summary_of_detected_signals",
+      "note": "Written by a language model from the analysis; treat as unverified.",
+      "generated_at": "2026-12-17T20:06:45Z",
+      "headline": null,
+      "insights": [
+        {
+          "theme": "architecture",
+          "title": "Hybrid RN + native Swift stack",
+          "detail": "Static analysis shows React Native (Hermes, Expo modules, React Navigation, Redux) coexisting with Swift/SwiftUI/UIKit and C/C++. Under FairPlay the recovered surface is a floor, implying JS-driven product UI bridged to native modules for device and vehicle features."
+        },
+        {
+          "theme": "ui",
+          "title": "Ride Live Activities + widgets",
+          "detail": "The bundle ships ActivityKit/WidgetKit, named VehicleLiveActivityUI and AlicornLiveActivityUI modules, plus RemoteMediaSessionExtension and a widgets appex—observed Lock Screen/Dynamic Island surface for live ride or media session state."
+        },
+        {
+          "theme": "monetization",
+          "title": "Multi-PSP plus Apple Pay",
+          "detail": "Observed payment SDKs include Stripe, Adyen, and LinkKit alongside PassKit and StoreKit—multiple processors plus Apple Pay/IAP rather than a single checkout path."
+        },
+        {
+          "theme": "sdks",
+          "title": "Mapbox beside Apple MapKit",
+          "detail": "Mapbox/MapboxMaps and Turf are bundled with Apple MapKit—custom vector map stack typical for ride-hailing UX rather than stock MKMapView alone."
+        }
+      ]
+    }
+  ]
+}

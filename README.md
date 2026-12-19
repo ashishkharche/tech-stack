@@ -9,7 +9,7 @@
 <!-- ts:begin intro -->
 <p align="center">The SDKs, languages and frameworks in public App Store and Google Play builds, read from the binaries. One JSON file per app version.</p>
 
-<p align="center">493 apps · 771 versions · 359 companies · 6,367 SDKs</p>
+<p align="center">500 apps · 787 versions · 361 companies · 6,381 SDKs</p>
 
 <p align="center"><a href="#how-apps-are-built">Findings</a> · <a href="#explore-the-apps">Browse the apps</a> · <a href="docs/data-notes.md">About the data</a></p>
 
@@ -19,7 +19,7 @@
 <!-- ts:begin story -->
 ## How apps are built
 
-SwiftUI is in 290 of 300 iOS apps, and Jetpack Compose is in 150 of 193 Android apps. 142 apps also use a cross-platform runtime.
+SwiftUI is in 292 of 302 iOS apps, and Jetpack Compose is in 155 of 198 Android apps. 151 apps also use a cross-platform runtime.
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/charts/languages-dark.svg"><img alt="Languages and runtimes" src="assets/charts/languages-light.svg"></picture>
 
@@ -27,7 +27,7 @@ SwiftUI is in 290 of 300 iOS apps, and Jetpack Compose is in 150 of 193 Android 
 
 ## What most apps ship
 
-Firebase is in 330 of 493 apps. 78% of apps ship at least one analytics SDK.
+Firebase is in 335 of 500 apps. 79% of apps ship at least one analytics SDK.
 
 **Most used SDKs**
 
@@ -43,7 +43,7 @@ Firebase is in 330 of 493 apps. 78% of apps ship at least one analytics SDK.
 
 ## How big an SDK list gets
 
-The median app ships 38 SDKs on iOS and 31 on Android. Whatnot (iOS) has the most, at 363.
+The median app ships 38 SDKs on iOS and 31.5 on Android. Whatnot (iOS) has the most, at 363.
 
 **Apps by number of SDKs**
 
@@ -51,9 +51,9 @@ The median app ships 38 SDKs on iOS and 31 on Android. Whatnot (iOS) has the mos
 
 <br>
 
-**The same app on both stores (16 largest of 79)**
+**The same app on both stores (16 largest of 82)**
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/charts/both-platforms-dark.svg"><img alt="The same app on both stores (16 largest of 79)" src="assets/charts/both-platforms-light.svg"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/charts/both-platforms-dark.svg"><img alt="The same app on both stores (16 largest of 82)" src="assets/charts/both-platforms-light.svg"></picture>
 
 <br>
 
@@ -75,7 +75,7 @@ The median app ships 38 SDKs on iOS and 31 on Android. Whatnot (iOS) has the mos
 
 ## How apps change between versions
 
-156 of 278 updates changed the SDK list. Together they added 451 SDKs and removed 636.
+164 of 287 updates changed the SDK list. Together they added 480 SDKs and removed 638.
 
 **SDKs added and removed between versions**
 
@@ -107,7 +107,7 @@ The most common minimum is iOS 15 and Android API 29. The most common Android ta
 
 ## Who makes the apps
 
-Google and Google LLC share the most apps, with 21 each. 298 of 359 companies have one app each.
+Google and Google LLC share the most apps, with 21 each. 298 of 361 companies have one app each.
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/charts/top-companies-dark.svg"><img alt="Companies with the most apps" src="assets/charts/top-companies-light.svg"></picture>
 
@@ -129,14 +129,14 @@ Google and Google LLC share the most apps, with 21 each. 298 of 359 companies ha
 ### Recently analysed
 
 <table>
-<tr><td align="center" valign="top" width="16%"><a href="apps/ios/asungdaiso-co-ltd/app/README.md"><img src="assets/icons/ios/1070715498.png" width="56" height="56" alt="다이소몰 icon"></a><br><a href="apps/ios/asungdaiso-co-ltd/app/README.md"><sub><b>다이소몰</b></sub></a><br><sub>iOS · 2026-12-16</sub></td><td align="center" valign="top" width="16%"><a href="apps/android/burger-king-inc/burger-king-app/README.md"><img src="assets/icons/android/com.emn8.mobilem8.nativeapp.bk.png" width="56" height="56" alt="BURGER KING® App icon"></a><br><a href="apps/android/burger-king-inc/burger-king-app/README.md"><sub><b>BURGER KING® App</b></sub></a><br><sub>Android · 2026-12-16</sub></td><td align="center" valign="top" width="16%"><a href="apps/ios/uber-technologies-inc/uber-eats/README.md"><img src="assets/icons/ios/1058959277.png" width="56" height="56" alt="Uber Eats icon"></a><br><a href="apps/ios/uber-technologies-inc/uber-eats/README.md"><sub><b>Uber Eats</b></sub></a><br><sub>iOS · 2026-12-16</sub></td><td align="center" valign="top" width="16%"><a href="apps/ios/shanghai-xunmeng-information-technology-co-ltd/pinduoduo/README.md"><img src="assets/icons/ios/1044283059.png" width="56" height="56" alt="Pinduoduo icon"></a><br><a href="apps/ios/shanghai-xunmeng-information-technology-co-ltd/pinduoduo/README.md"><sub><b>Pinduoduo</b></sub></a><br><sub>iOS · 2026-12-15</sub></td><td align="center" valign="top" width="16%"><a href="apps/android/hanlong-group-hk-limited/pdf-reader-annotate-on-pdf/README.md"><img src="assets/icons/android/com.ebookpdf.pdfreaderpro.allpdfviewer.png" width="56" height="56" alt="PDF Reader, Annotate on PDF icon"></a><br><a href="apps/android/hanlong-group-hk-limited/pdf-reader-annotate-on-pdf/README.md"><sub><b>PDF Reader, Annotate on PDF</b></sub></a><br><sub>Android · 2026-12-15</sub></td><td align="center" valign="top" width="16%"><a href="apps/ios/google/google-keep/README.md"><img src="assets/icons/ios/1029207872.png" width="56" height="56" alt="Google Keep icon"></a><br><a href="apps/ios/google/google-keep/README.md"><sub><b>Google Keep</b></sub></a><br><sub>iOS · 2026-12-15</sub></td></tr>
-<tr><td align="center" valign="top" width="16%"><a href="apps/ios/google/youtube-music/README.md"><img src="assets/icons/ios/1017492454.png" width="56" height="56" alt="YouTube Music icon"></a><br><a href="apps/ios/google/youtube-music/README.md"><sub><b>YouTube Music</b></sub></a><br><sub>iOS · 2026-12-14</sub></td><td align="center" valign="top" width="16%"><a href="apps/ios/google/gemini/README.md"><img src="assets/icons/ios/6477489729.png" width="56" height="56" alt="Google Gemini icon"></a><br><a href="apps/ios/google/gemini/README.md"><sub><b>Google Gemini</b></sub></a><br><sub>iOS · 2026-12-14</sub></td><td align="center" valign="top" width="16%"><a href="apps/ios/sling-tv-llc/sling/README.md"><img src="assets/icons/ios/945077360.png" width="56" height="56" alt="Sling icon"></a><br><a href="apps/ios/sling-tv-llc/sling/README.md"><sub><b>Sling</b></sub></a><br><sub>iOS · 2026-12-14</sub></td><td align="center" valign="top" width="16%"><a href="apps/ios/anthropic-pbc/claude/README.md"><img src="assets/icons/ios/6473753684.png" width="56" height="56" alt="Claude by Anthropic icon"></a><br><a href="apps/ios/anthropic-pbc/claude/README.md"><sub><b>Claude by Anthropic</b></sub></a><br><sub>iOS · 2026-12-14</sub></td><td align="center" valign="top" width="16%"><a href="apps/ios/inter-ikea-systems-b-v/ikea/README.md"><img src="assets/icons/ios/1452164827.png" width="56" height="56" alt="IKEA icon"></a><br><a href="apps/ios/inter-ikea-systems-b-v/ikea/README.md"><sub><b>IKEA</b></sub></a><br><sub>iOS · 2026-12-14</sub></td><td align="center" valign="top" width="16%"><a href="apps/ios/disney/disney/README.md"><img src="assets/icons/ios/1446075923.png" width="56" height="56" alt="Disney+ icon"></a><br><a href="apps/ios/disney/disney/README.md"><sub><b>Disney+</b></sub></a><br><sub>iOS · 2026-12-14</sub></td></tr>
+<tr><td align="center" valign="top" width="16%"><a href="apps/android/google-llc/google-photos/README.md"><img src="assets/icons/android/com.google.android.apps.photos.png" width="56" height="56" alt="Google Photos icon"></a><br><a href="apps/android/google-llc/google-photos/README.md"><sub><b>Google Photos</b></sub></a><br><sub>Android · 2026-12-19</sub></td><td align="center" valign="top" width="16%"><a href="apps/android/anthropic-pbc/claude-duet/README.md"><img src="assets/icons/android/com.anthropic.aibo.png" width="56" height="56" alt="Claude Duet by Anthropic icon"></a><br><a href="apps/android/anthropic-pbc/claude-duet/README.md"><sub><b>Claude Duet by Anthropic</b></sub></a><br><sub>Android · 2026-12-18</sub></td><td align="center" valign="top" width="16%"><a href="apps/android/google-llc/google-drive/README.md"><img src="assets/icons/android/com.google.android.apps.docs.png" width="56" height="56" alt="Google Drive icon"></a><br><a href="apps/android/google-llc/google-drive/README.md"><sub><b>Google Drive</b></sub></a><br><sub>Android · 2026-12-18</sub></td><td align="center" valign="top" width="16%"><a href="apps/android/skywork-ai-pte-ltd/freereels/README.md"><img src="assets/icons/android/com.freereels.app.png" width="56" height="56" alt="FreeReels icon"></a><br><a href="apps/android/skywork-ai-pte-ltd/freereels/README.md"><sub><b>FreeReels</b></sub></a><br><sub>Android · 2026-12-18</sub></td><td align="center" valign="top" width="16%"><a href="apps/android/tiktok-pte-ltd/pinedrama/README.md"><img src="assets/icons/android/com.ss.android.ttmd.video.png" width="56" height="56" alt="PineDrama icon"></a><br><a href="apps/android/tiktok-pte-ltd/pinedrama/README.md"><sub><b>PineDrama</b></sub></a><br><sub>Android · 2026-12-17</sub></td><td align="center" valign="top" width="16%"><a href="apps/android/meta-platforms-inc/facebook/README.md"><img src="assets/icons/android/com.facebook.katana.png" width="56" height="56" alt="Facebook icon"></a><br><a href="apps/android/meta-platforms-inc/facebook/README.md"><sub><b>Facebook</b></sub></a><br><sub>Android · 2026-12-17</sub></td></tr>
+<tr><td align="center" valign="top" width="16%"><a href="apps/ios/waymo-llc/waymo/README.md"><img src="assets/icons/ios/1343524838.png" width="56" height="56" alt="Waymo icon"></a><br><a href="apps/ios/waymo-llc/waymo/README.md"><sub><b>Waymo</b></sub></a><br><sub>iOS · 2026-12-17</sub></td><td align="center" valign="top" width="16%"><a href="apps/ios/tesla-inc/tesla-robotaxi/README.md"><img src="assets/icons/ios/6744257048.png" width="56" height="56" alt="Tesla Robotaxi icon"></a><br><a href="apps/ios/tesla-inc/tesla-robotaxi/README.md"><sub><b>Tesla Robotaxi</b></sub></a><br><sub>iOS · 2026-12-17</sub></td><td align="center" valign="top" width="16%"><a href="apps/android/x-corp/grok-build/README.md"><img src="assets/icons/android/ai.x.grok.build.png" width="56" height="56" alt="Grok Build icon"></a><br><a href="apps/android/x-corp/grok-build/README.md"><sub><b>Grok Build</b></sub></a><br><sub>Android · 2026-12-17</sub></td><td align="center" valign="top" width="16%"><a href="apps/android/apcoa-gmbh/apcoa-flow/README.md"><img src="assets/icons/android/com.europark.mobilparkering.png" width="56" height="56" alt="APCOA FLOW icon"></a><br><a href="apps/android/apcoa-gmbh/apcoa-flow/README.md"><sub><b>APCOA FLOW</b></sub></a><br><sub>Android · 2026-12-17</sub></td><td align="center" valign="top" width="16%"><a href="apps/android/disney/espn-fantasy-sports/README.md"><img src="assets/icons/android/com.espn.fantasy.lm.football.png" width="56" height="56" alt="ESPN Fantasy Sports icon"></a><br><a href="apps/android/disney/espn-fantasy-sports/README.md"><sub><b>ESPN Fantasy Sports</b></sub></a><br><sub>Android · 2026-12-17</sub></td><td align="center" valign="top" width="16%"><a href="apps/ios/sbs-i-m-co-ltd/sbs/README.md"><img src="assets/icons/ios/1020136055.png" width="56" height="56" alt="SBS icon"></a><br><a href="apps/ios/sbs-i-m-co-ltd/sbs/README.md"><sub><b>SBS</b></sub></a><br><sub>iOS · 2026-12-17</sub></td></tr>
 </table>
 
 ### All apps
 
 <details>
-<summary>iOS (300 apps)</summary>
+<summary>iOS (302 apps)</summary>
 
 | | App | Company | Latest | SDKs |
 |---|---|---|---|---|
@@ -187,7 +187,7 @@ Google and Google LLC share the most apps, with 21 each. 298 of 359 companies ha
 | <img src="assets/icons/ios/1129523589.png" width="20" height="20" alt="DAZN icon"> | [DAZN: Stream Live Sports](apps/ios/dazn-limited/dazn/README.md) | [DAZN Limited](companies/dazn-limited.md) | 2.45.97 | 61 |
 | <img src="assets/icons/ios/1422471180.png" width="20" height="20" alt="Dazz Cam icon"> | [Dazz Cam - Vintage Camera](apps/ios/dazz-pte-ltd/dazz-cam/README.md) | [DAZZ PTE. LTD.](companies/dazz-pte-ltd.md) | 2.18.2 | 19 |
 | <img src="assets/icons/ios/6745274862.png" width="20" height="20" alt="DealSeek icon"> | [DealSeek: Coupons & Discounts](apps/ios/dealseek-llc/dealseek/README.md) | [DealSeek LLC](companies/dealseek-llc.md) | 1.64.0 | 32 |
-| <img src="assets/icons/ios/1001501844.png" width="20" height="20" alt="Deliveroo icon"> | [Deliveroo: Food & Shopping](apps/ios/deliveroo/deliveroo/README.md) | [Deliveroo](companies/deliveroo.md) | 3.351.0 | 100 |
+| <img src="assets/icons/ios/1001501844.png" width="20" height="20" alt="Deliveroo icon"> | [Deliveroo: Food & Shopping](apps/ios/deliveroo/deliveroo/README.md) | [Deliveroo](companies/deliveroo.md) | 3.352.0 | 102 |
 | <img src="assets/icons/ios/518684914.png" width="20" height="20" alt="Depop icon"> | [Depop - Buy & Sell Clothes](apps/ios/depop-ltd/depop/README.md) | [Depop Ltd](companies/depop-ltd.md) | 2.418 | 344 |
 | <img src="assets/icons/ios/985746746.png" width="20" height="20" alt="Discord icon"> | [Discord - Talk, Play, Hang Out](apps/ios/discord-inc/discord/README.md) | [Discord Inc.](companies/discord-inc.md) | 350.0 | 15 |
 | <img src="assets/icons/ios/1446075923.png" width="20" height="20" alt="Disney+ icon"> | [Disney+](apps/ios/disney/disney/README.md) | [Disney](companies/disney.md) | 5.23.5 | 56 |
@@ -247,7 +247,7 @@ Google and Google LLC share the most apps, with 21 each. 298 of 359 companies ha
 | <img src="assets/icons/ios/318698524.png" width="20" height="20" alt="Google Voice icon"> | [Google Voice](apps/ios/google/google-voice/README.md) | [Google](companies/google.md) | 26.22 | 10 |
 | <img src="assets/icons/ios/1605170923.png" width="20" height="20" alt="GoWish icon"> | [GoWish - Your Digital Wishlist](apps/ios/onskeskyen-aps/gowish/README.md) | [Onskeskyen ApS](companies/onskeskyen-aps.md) | 9.2.4 | 45 |
 | <img src="assets/icons/ios/647268330.png" width="20" height="20" alt="Grab icon"> | [Grab: Taxi Ride, Food Delivery](apps/ios/grab-com/grab/README.md) | [Grab.com](companies/grab-com.md) | 5.432.0 | 79 |
-| <img src="assets/icons/ios/6739429409.png" width="20" height="20" alt="Granola icon"> | [Granola - AI Meeting Notes](apps/ios/granola-inc/granola/README.md) | [Granola inc](companies/granola-inc.md) | 1.15.11 | 31 |
+| <img src="assets/icons/ios/6739429409.png" width="20" height="20" alt="Granola icon"> | [Granola](apps/ios/granola-inc/granola/README.md) | [Granola inc](companies/granola-inc.md) | 1.15.11 | 31 |
 | <img src="assets/icons/ios/6767085653.png" width="20" height="20" alt="Grok Build icon"> | [Grok Build](apps/ios/x-corp/grok-build/README.md) | [X Corp.](companies/x-corp.md) | 1.21.1 | 7 |
 | <img src="assets/icons/ios/6804636341.png" width="20" height="20" alt="Grok for Intune icon"> | [Grok for Intune](apps/ios/x-corp/grok-for-intune/README.md) | [X Corp.](companies/x-corp.md) | 1.4.61 | 50 |
 | <img src="assets/icons/ios/392796698.png" width="20" height="20" alt="GroupMe icon"> | [GroupMe](apps/ios/skype-communications-s-a-r-l/groupme/README.md) | [Skype Communications S.a.r.l](companies/skype-communications-s-a-r-l.md) | 15.76.3 | 76 |
@@ -271,7 +271,7 @@ Google and Google LLC share the most apps, with 21 each. 298 of 359 companies ha
 | <img src="assets/icons/ios/6740224837.png" width="20" height="20" alt="Joybuy-Don't just buy, Joybuy! icon"> | [Joybuy-Don't just buy, Joybuy!](apps/ios/joybuy/joybuy-don-t-just-buy-joybuy/README.md) | [Joybuy](companies/joybuy.md) | 1.1.6 | 102 |
 | <img src="assets/icons/ios/6752915724.png" width="20" height="20" alt="Kalo icon"> | [Kalo: AI Calorie Counter](apps/ios/shelgaon-ltd/kalo/README.md) | [Shelgaon Ltd](companies/shelgaon-ltd.md) | 1.6.9 | 24 |
 | <img src="assets/icons/ios/1662451643.png" width="20" height="20" alt="Keeta icon"> | [Keeta - Food Delivery](apps/ios/kangaroo-limited/keeta/README.md) | [Kangaroo Limited](companies/kangaroo-limited.md) | 3.14.200 | 81 |
-| <img src="assets/icons/ios/6474233312.png" width="20" height="20" alt="Kimi icon"> | [Kimi - Your Personal AI Agent](apps/ios/moonshot-ai/kimi/README.md) | [Moonshot AI](companies/moonshot-ai.md) | 3.1.6 | 82 |
+| <img src="assets/icons/ios/6474233312.png" width="20" height="20" alt="Kimi icon"> | [Kimi](apps/ios/moonshot-ai/kimi/README.md) | [Moonshot AI](companies/moonshot-ai.md) | 3.1.6 | 82 |
 | <img src="assets/icons/ios/1484296272.png" width="20" height="20" alt="Knowunity icon"> | [Knowunity: AI Revision App](apps/ios/knowunity-gmbh/knowunity/README.md) | [Knowunity GmbH](companies/knowunity-gmbh.md) | 6.48.2 | 61 |
 | <img src="assets/icons/ios/6472232952.png" width="20" height="20" alt="Koupon icon"> | [Koupon: Vouchers & Discounts](apps/ios/koupon-inc/koupon/README.md) | [Koupon Inc.](companies/koupon-inc.md) | 3.1.4 | 38 |
 | <img src="assets/icons/ios/6788947658.png" width="20" height="20" alt="Latent icon"> | [Latent: Focus Timelapse](apps/ios/weaive-inc/latent/README.md) | [Weaive, Inc.](companies/weaive-inc.md) | 1.2.6 | 18 |
@@ -288,7 +288,7 @@ Google and Google LLC share the most apps, with 21 each. 298 of 359 companies ha
 | <img src="assets/icons/ios/1148204349.png" width="20" height="20" alt="Liverpool icon"> | [Liverpool: Compra en línea](apps/ios/distribuidora-liverpool-s-a-de-c-v/liverpool/README.md) | [Distribuidora Liverpool S.A. De C.V.](companies/distribuidora-liverpool-s-a-de-c-v.md) | 10.9.7 | 93 |
 | <img src="assets/icons/ios/529379082.png" width="20" height="20" alt="Lyft icon"> | [Lyft](apps/ios/lyft-inc/lyft/README.md) | [Lyft, Inc.](companies/lyft-inc.md) | 2026.41.3 | 14 |
 | <img src="assets/icons/ios/784387995.png" width="20" height="20" alt="m.tix icon"> | [m.tix - XXI](apps/ios/nusantara-sejahtera-raya-pt/m-tix/README.md) | [Nusantara Sejahtera Raya, PT](companies/nusantara-sejahtera-raya-pt.md) | 9.4.2 | 26 |
-| <img src="assets/icons/ios/6740909540.png" width="20" height="20" alt="Manus icon"> | [Manus - AI Agent & Automation](apps/ios/butterfly-effect-pte-ltd/manus/README.md) | [BUTTERFLY EFFECT PTE. LTD.](companies/butterfly-effect-pte-ltd.md) | 26.19.2 | 63 |
+| <img src="assets/icons/ios/6740909540.png" width="20" height="20" alt="Manus icon"> | [Manus](apps/ios/butterfly-effect-pte-ltd/manus/README.md) | [BUTTERFLY EFFECT PTE. LTD.](companies/butterfly-effect-pte-ltd.md) | 26.19.2 | 63 |
 | <img src="assets/icons/ios/6809328945.png" width="20" height="20" alt="Masi icon"> | [Masi - Trains & More](apps/ios/rimthan/masi/README.md) | [Rimthan](companies/rimthan.md) | 1.1.1 | 27 |
 | <img src="assets/icons/ios/1571998974.png" width="20" height="20" alt="Mastodon icon"> | [Mastodon](apps/ios/mastodon-gmbh/mastodon/README.md) | [Mastodon GmbH](companies/mastodon-gmbh.md) | 2026.07 | 14 |
 | <img src="assets/icons/ios/6741471889.png" width="20" height="20" alt="Mawhiba icon"> | [Mawhiba \| موهبة](apps/ios/mawhiba/mawhiba/README.md) | [موهبة](companies/mawhiba.md) | 2.7.5 | 18 |
@@ -332,7 +332,7 @@ Google and Google LLC share the most apps, with 21 each. 298 of 359 companies ha
 | <img src="assets/icons/ios/1423089781.png" width="20" height="20" alt="Nykaa Man-Men's Shopping App icon"> | [Nykaa Man-Men's Shopping App](apps/ios/fsn-e-commerce-ventures-private-limited/nykaa-man-men-s-shopping-app/README.md) | [FSN E-COMMERCE VENTURES PRIVATE LIMITED](companies/fsn-e-commerce-ventures-private-limited.md) | 5.4.0 | 78 |
 | <img src="assets/icons/ios/284862083.png" width="20" height="20" alt="NYTimes icon"> | [NYTimes: Breaking World News](apps/ios/the-new-york-times-company/nytimes/README.md) | [The New York Times Company](companies/the-new-york-times-company.md) | 11.98.0 | 30 |
 | <img src="assets/icons/ios/484504034.png" width="20" height="20" alt="Odido icon"> | [Odido](apps/ios/odido-netherlands-b-v/odido/README.md) | [Odido Netherlands B.V.](companies/odido-netherlands-b-v.md) | 9.11.0 | 38 |
-| <img src="assets/icons/ios/1276437113.png" width="20" height="20" alt="Otter Transcribe Voice Notes icon"> | [Otter Transcribe Voice Notes](apps/ios/otter-ai-inc/otter-transcribe-voice-notes/README.md) | [Otter.ai, Inc.](companies/otter-ai-inc.md) | 3.111.0 | 36 |
+| <img src="assets/icons/ios/1276437113.png" width="20" height="20" alt="Otter icon"> | [Otter](apps/ios/otter-ai-inc/otter-transcribe-voice-notes/README.md) | [Otter.ai, Inc.](companies/otter-ai-inc.md) | 3.111.0 | 36 |
 | <img src="assets/icons/ios/284035177.png" width="20" height="20" alt="Pandora icon"> | [Pandora: Music & Podcasts](apps/ios/pandora-media-llc/pandora/README.md) | [Pandora Media, LLC](companies/pandora-media-llc.md) | 2606.1 | 41 |
 | <img src="assets/icons/ios/530168168.png" width="20" height="20" alt="Paramount+ icon"> | [Paramount+](apps/ios/cbs-interactive/paramount/README.md) | [CBS Interactive](companies/cbs-interactive.md) | 15.18.2 | 31 |
 | <img src="assets/icons/ios/6657993734.png" width="20" height="20" alt="Parkin icon"> | [Parkin](apps/ios/parkin-pjsc/parkin/README.md) | [Parkin PJSC](companies/parkin-pjsc.md) | 1.7.2 | 38 |
@@ -363,7 +363,7 @@ Google and Google LLC share the most apps, with 21 each. 298 of 359 companies ha
 | <img src="assets/icons/ios/6813649254.png" width="20" height="20" alt="Rex by Superlogical icon"> | [Rex by Superlogical](apps/ios/superlogical/rex/README.md) | [Superlogical](companies/superlogical.md) | 1.0.0 | 5 |
 | <img src="assets/icons/ios/482066631.png" width="20" height="20" alt="Roku Remote (Official) icon"> | [Roku Remote (Official)](apps/ios/roku-inc/roku-remote-official/README.md) | [ROKU INC](companies/roku-inc.md) | 14.1.2 | 39 |
 | <img src="assets/icons/ios/6472413092.png" width="20" height="20" alt="Sahatna icon"> | [Sahatna - صحتنا](apps/ios/department-of-health-abu-dhabi/sahatna/README.md) | [Department of Health Abu Dhabi](companies/department-of-health-abu-dhabi.md) | 3.0.0 | 27 |
-| <img src="assets/icons/ios/1020136055.png" width="20" height="20" alt="SBS icon"> | [SBS - 온에어 제공, VOD 7만편 제공](apps/ios/sbs-i-m-co-ltd/sbs/README.md) | [SBS I&M Co., Ltd.](companies/sbs-i-m-co-ltd.md) | 3.31.0 | 47 |
+| <img src="assets/icons/ios/1020136055.png" width="20" height="20" alt="SBS icon"> | [SBS - 온에어 제공, VOD 7만편 제공](apps/ios/sbs-i-m-co-ltd/sbs/README.md) | [SBS I&M Co., Ltd.](companies/sbs-i-m-co-ltd.md) | 3.32.0 | 48 |
 | <img src="assets/icons/ios/6808156461.png" width="20" height="20" alt="Secure and Safe VPN +++ icon"> | [Secure and Safe VPN +++](apps/ios/wesley-perez/secure-and-safe-vpn/README.md) | [Wesley Perez](companies/wesley-perez.md) | 1.0.2 | 0 |
 | <img src="assets/icons/ios/6758883667.png" width="20" height="20" alt="Setline icon"> | [Setline](apps/ios/luke-meehan/setline/README.md) | [Luke Meehan](companies/luke-meehan.md) | 3.0 | 25 |
 | <img src="assets/icons/ios/6587576438.png" width="20" height="20" alt="setlog icon"> | [setlog - friends camera](apps/ios/new-chat/setlog/README.md) | [new chat](companies/new-chat.md) | 2.7.7 | 1 |
@@ -381,9 +381,10 @@ Google and Google LLC share the most apps, with 21 each. 298 of 359 companies ha
 | <img src="assets/icons/ios/6741806791.png" width="20" height="20" alt="Stichting Zevenheuvelenloop icon"> | [Stichting Zevenheuvelenloop](apps/ios/stichting-zevenheuvelenloop/stichting-zevenheuvelenloop/README.md) | [Stichting Zevenheuvelenloop](companies/stichting-zevenheuvelenloop.md) | 2.0.6 | 15 |
 | <img src="assets/icons/ios/6741477140.png" width="20" height="20" alt="Stockmann icon"> | [Stockmann](apps/ios/stockmann/stockmann/README.md) | [Stockmann](companies/stockmann.md) | 1.0.330 | 34 |
 | <img src="assets/icons/ios/426826309.png" width="20" height="20" alt="Strava icon"> | [Strava: Run, Bike, Walk](apps/ios/strava-inc/strava/README.md) | [Strava, Inc.](companies/strava-inc.md) | 466.0.0 | 50 |
-| <img src="assets/icons/ios/6480136315.png" width="20" height="20" alt="Suno icon"> | [Suno - AI Songs, Music, Lyrics](apps/ios/suno-inc/suno/README.md) | [Suno, Inc.](companies/suno-inc.md) | 1.93.0 | 35 |
+| <img src="assets/icons/ios/6480136315.png" width="20" height="20" alt="Suno icon"> | [Suno](apps/ios/suno-inc/suno/README.md) | [Suno, Inc.](companies/suno-inc.md) | 1.93.0 | 35 |
 | <img src="assets/icons/ios/686449807.png" width="20" height="20" alt="Telegram Messenger icon"> | [Telegram Messenger](apps/ios/telegram-fz-llc/telegram-messenger/README.md) | [Telegram FZ-LLC](companies/telegram-fz-llc.md) | 13.1.1 | 2 |
 | <img src="assets/icons/ios/1641486558.png" width="20" height="20" alt="Temu icon"> | [Temu: Shop Like a Billionaire](apps/ios/temu/temu/README.md) | [Temu](companies/temu.md) | 4.95.0 | 30 |
+| <img src="assets/icons/ios/6744257048.png" width="20" height="20" alt="Tesla Robotaxi icon"> | [Tesla Robotaxi](apps/ios/tesla-inc/tesla-robotaxi/README.md) | [Tesla, Inc.](companies/tesla-inc.md) | 26.12.0 | 62 |
 | <img src="assets/icons/ios/6748404131.png" width="20" height="20" alt="TfL Santander Cycles icon"> | [TfL Santander Cycles](apps/ios/lyft-inc/tfl-santander-cycles/README.md) | [Lyft, Inc.](companies/lyft-inc.md) | 2026.36.36 | 18 |
 | <img src="assets/icons/ios/1533612248.png" width="20" height="20" alt="ThaID icon"> | [ThaID](apps/ios/dopa-bora/thaid/README.md) | [dopa-bora](companies/dopa-bora.md) | 3.2.2 | 49 |
 | <img src="assets/icons/ios/6466677376.png" width="20" height="20" alt="The Rhyme Game icon"> | [The Rhyme Game](apps/ios/create-rhythm/the-rhyme-game/README.md) | [Create Rhythm](companies/create-rhythm.md) | 3.9.1 | 41 |
@@ -409,6 +410,7 @@ Google and Google LLC share the most apps, with 21 each. 298 of 359 companies ha
 | <img src="assets/icons/ios/6808060141.png" width="20" height="20" alt="Vox Translate icon"> | [Vox Translate - Docs](apps/ios/fuzhou-qingyue-network-technology-co-ltd/vox-translate/README.md) | [Fuzhou Qingyue Network Technology Co., Ltd.](companies/fuzhou-qingyue-network-technology-co-ltd.md) | 1.1.0 | 45 |
 | <img src="assets/icons/ios/1370293473.png" width="20" height="20" alt="VPN icon"> | [VPN - Super Unlimited Proxy ™](apps/ios/mobile-jump-pte-ltd/vpn/README.md) | [Mobile Jump Pte Ltd](companies/mobile-jump-pte-ltd.md) | 2.65.0 | 76 |
 | <img src="assets/icons/ios/6790945719.png" width="20" height="20" alt="VVT Tickets icon"> | [VVT Tickets](apps/ios/verkehrsverbund-tirol-gesmbh/vvt-tickets/README.md) | [Verkehrsverbund Tirol GesmbH](companies/verkehrsverbund-tirol-gesmbh.md) | 5.2647.0 | 11 |
+| <img src="assets/icons/ios/1343524838.png" width="20" height="20" alt="Waymo icon"> | [Waymo](apps/ios/waymo-llc/waymo/README.md) | [Waymo LLC](companies/waymo-llc.md) | 2.3.26112300 | 13 |
 | <img src="assets/icons/ios/6749303003.png" width="20" height="20" alt="WayShot icon"> | [WayShot:Aesthetic Photo Editor](apps/ios/romangic-lab-llc/wayshot-aesthetic-photo-editor/README.md) | [Romangic Lab LLC](companies/romangic-lab-llc.md) | 2.14.0 | 59 |
 | <img src="assets/icons/ios/323229106.png" width="20" height="20" alt="Waze Navigation &amp; Live Traffic icon"> | [Waze Navigation & Live Traffic](apps/ios/waze-inc/waze-navigation-live-traffic/README.md) | [Waze Inc.](companies/waze-inc.md) | 5.26.0 | 4 |
 | <img src="assets/icons/ios/414478124.png" width="20" height="20" alt="WeChat icon"> | [WeChat](apps/ios/wechat/wechat/README.md) | [WeChat](companies/wechat.md) | 8.0.74 | 18 |
@@ -444,7 +446,7 @@ Google and Google LLC share the most apps, with 21 each. 298 of 359 companies ha
 </details>
 
 <details>
-<summary>Android (193 apps)</summary>
+<summary>Android (198 apps)</summary>
 
 | | App | Company | Latest | SDKs |
 |---|---|---|---|---|
@@ -455,7 +457,7 @@ Google and Google LLC share the most apps, with 21 each. 298 of 359 companies ha
 | <img src="assets/icons/android/com.alibaba.aliexpresshd.png" width="20" height="20" alt="AliExpress icon"> | [AliExpress - Shopping App](apps/android/alibaba-mobile/aliexpress/README.md) | [Alibaba Mobile](companies/alibaba-mobile.md) | 8.180.1 | 24 |
 | <img src="assets/icons/android/com.amazon.mShop.android.shopping.png" width="20" height="20" alt="Amazon Shopping icon"> | [Amazon Shopping](apps/android/amazon-mobile-llc/amazon-shopping/README.md) | [Amazon Mobile LLC](companies/amazon-mobile-llc.md) | 32.11.0.100 | 47 |
 | <img src="assets/icons/android/com.aa.android.png" width="20" height="20" alt="American Airlines icon"> | [American Airlines](apps/android/american-airlines-inc/american-airlines/README.md) | [American Airlines, Inc.](companies/american-airlines-inc.md) | 2026.35 | 34 |
-| <img src="assets/icons/android/com.europark.mobilparkering.png" width="20" height="20" alt="APCOA FLOW icon"> | [APCOA FLOW: Mobile Parking App](apps/android/apcoa-gmbh/apcoa-flow/README.md) | [APCOA GmbH](companies/apcoa-gmbh.md) | 26.11.8 | 26 |
+| <img src="assets/icons/android/com.europark.mobilparkering.png" width="20" height="20" alt="APCOA FLOW icon"> | [APCOA FLOW: Mobile Parking App](apps/android/apcoa-gmbh/apcoa-flow/README.md) | [APCOA GmbH](companies/apcoa-gmbh.md) | 26.13.0 | 31 |
 | <img src="assets/icons/android/co.astra_ai.app.twa.png" width="20" height="20" alt="Astra AI icon"> | [Astra AI: Study & Exam Prep](apps/android/astra-ai/astra-ai/README.md) | [Astra AI](companies/astra-ai.md) | 3.9.450 | 12 |
 | <img src="assets/icons/android/com.audible.application.png" width="20" height="20" alt="Audible icon"> | [Audible: Audiobooks & Podcasts](apps/android/audible-inc/audible/README.md) | [Audible, Inc.](companies/audible-inc.md) | 26.23.01 | 43 |
 | <img src="assets/icons/android/com.audiomack.png" width="20" height="20" alt="Audiomack icon"> | [Audiomack: Music Downloader](apps/android/audiomack-music-apps/audiomack/README.md) | [Audiomack Music Apps](companies/audiomack-music-apps.md) | 8.4.0 | 62 |
@@ -463,7 +465,7 @@ Google and Google LLC share the most apps, with 21 each. 298 of 359 companies ha
 | <img src="assets/icons/android/com.jmireports.bluesky.png" width="20" height="20" alt="BlueSkyVUE icon"> | [BlueSkyVUE](apps/android/morelandconnect/blueskyvue/README.md) | [MorelandConnect](companies/morelandconnect.md) | 2.13.0 | 32 |
 | <img src="assets/icons/android/com.booking.png" width="20" height="20" alt="Booking.com icon"> | [Booking.com: Hotels & Travel](apps/android/booking-com-hotels-vacation-rentals/booking-com/README.md) | [Booking.com Hotels & Vacation Rentals](companies/booking-com-hotels-vacation-rentals.md) | 66.6 | 49 |
 | <img src="assets/icons/android/ma.safe.bn.jpg" width="20" height="20" alt="Breaking News icon"> | [Breaking News: Local & Alerts](apps/android/beloud-com/breaking-news/README.md) | [Beloud.com](companies/beloud-com.md) | 13.0.83 | 28 |
-| <img src="assets/icons/android/com.bring.sporing.controller.png" width="20" height="20" alt="Bring icon"> | [Bring](apps/android/posten-bring/bring/README.md) | [Posten & Bring](companies/posten-bring.md) | 8.4.5 | 25 |
+| <img src="assets/icons/android/com.bring.sporing.controller.png" width="20" height="20" alt="Bring icon"> | [Bring](apps/android/posten-bring/bring/README.md) | [Posten & Bring](companies/posten-bring.md) | 8.6 | 32 |
 | <img src="assets/icons/android/com.emn8.mobilem8.nativeapp.bk.png" width="20" height="20" alt="BURGER KING® App icon"> | [BURGER KING® App](apps/android/burger-king-inc/burger-king-app/README.md) | [Burger King, Inc.](companies/burger-king-inc.md) | 7.88.0 | 46 |
 | <img src="assets/icons/android/com.canva.editor.png" width="20" height="20" alt="Canva icon"> | [Canva: AI Photo & Video Editor](apps/android/canva/canva/README.md) | [Canva](companies/canva.md) | 2.383.0 | 39 |
 | <img src="assets/icons/android/com.lemon.lvoverseas.png" width="20" height="20" alt="CapCut icon"> | [CapCut - Video Editor](apps/android/bytedance-pte-ltd/capcut/README.md) | [Bytedance Pte. Ltd.](companies/bytedance-pte-ltd.md) | 20.2.0 | 37 |
@@ -472,6 +474,7 @@ Google and Google LLC share the most apps, with 21 each. 298 of 359 companies ha
 | <img src="assets/icons/android/com.chickfila.cfaflagship.png" width="20" height="20" alt="Chick-fil-A® icon"> | [Chick-fil-A®](apps/android/chick-fil-a-inc/chick-fil-a/README.md) | [Chick-fil-A, Inc.](companies/chick-fil-a-inc.md) | 2026.24.0 | 35 |
 | <img src="assets/icons/android/com.advitaortho.chime.png" width="20" height="20" alt="Chime icon"> | [Chime](apps/android/advita-ortho-llc/chime/README.md) | [Advita Ortho, LLC](companies/advita-ortho-llc.md) | 1.0.810 | 25 |
 | <img src="assets/icons/android/com.classdojo.android.png" width="20" height="20" alt="ClassDojo icon"> | [ClassDojo](apps/android/classdojo/classdojo/README.md) | [ClassDojo](companies/classdojo.md) | 8.59.0 | 51 |
+| <img src="assets/icons/android/com.anthropic.aibo.png" width="20" height="20" alt="Claude Duet by Anthropic icon"> | [Claude Duet by Anthropic](apps/android/anthropic-pbc/claude-duet/README.md) | [Anthropic PBC](companies/anthropic-pbc.md) | 1.261217.17 | 33 |
 | <img src="assets/icons/android/com.clubhouse.app.png" width="20" height="20" alt="Clubhouse icon"> | [Clubhouse](apps/android/alpha-exploration-co/clubhouse/README.md) | [Alpha Exploration Co.](companies/alpha-exploration-co.md) | 26.12.08 | 43 |
 | <img src="assets/icons/android/ai.perplexity.comet.png" width="20" height="20" alt="Comet icon"> | [Comet - AI Browser & Assistant](apps/android/perplexity-ai-inc/perplexity-comet/README.md) | [Perplexity AI, Inc.](companies/perplexity-ai-inc.md) | 1.40.0 | 46 |
 | <img src="assets/icons/android/com.crunchyroll.manga.png" width="20" height="20" alt="Crunchyroll Manga icon"> | [Crunchyroll Manga](apps/android/crunchyroll-llc/crunchyroll-manga/README.md) | [Crunchyroll, LLC](companies/crunchyroll-llc.md) | 1.1.3 | 27 |
@@ -490,10 +493,10 @@ Google and Google LLC share the most apps, with 21 each. 298 of 359 companies ha
 | <img src="assets/icons/android/com.dunkinbrands.otgo.png" width="20" height="20" alt="Dunkin’ icon"> | [Dunkin’](apps/android/dunkin-brands-inc/dunkin/README.md) | [Dunkin' Brands, Inc.](companies/dunkin-brands-inc.md) | 11.8.0.358 | 40 |
 | <img src="assets/icons/android/com.duolingo.png" width="20" height="20" alt="Duolingo icon"> | [Duolingo: Learn Languages](apps/android/duolingo/duolingo/README.md) | [Duolingo](companies/duolingo.md) | 6.108.3 | 52 |
 | <img src="assets/icons/android/com.ebay.mobile.png" width="20" height="20" alt="eBay online shopping &amp; selling icon"> | [eBay online shopping & selling](apps/android/ebay-mobile/ebay-online-shopping-selling/README.md) | [eBay Mobile](companies/ebay-mobile.md) | 6.260.0.1 | 41 |
-| <img src="assets/icons/android/com.espn.fantasy.lm.football.png" width="20" height="20" alt="ESPN Fantasy Sports icon"> | [ESPN Fantasy Sports](apps/android/disney/espn-fantasy-sports/README.md) | [Disney](companies/disney.md) | 9.12.0 | 34 |
+| <img src="assets/icons/android/com.espn.fantasy.lm.football.png" width="20" height="20" alt="ESPN Fantasy Sports icon"> | [ESPN Fantasy Sports](apps/android/disney/espn-fantasy-sports/README.md) | [Disney](companies/disney.md) | 9.13.1 | 35 |
 | <img src="assets/icons/android/com.Etisalat.ETIDA.png" width="20" height="20" alt="etisalat UAE icon"> | [etisalat UAE](apps/android/etisalat-uae/etisalat-uae/README.md) | [etisalat UAE](companies/etisalat-uae.md) | 10.7.6 | 42 |
-| <img src="assets/icons/android/com.facebook.katana.png" width="20" height="20" alt="Facebook icon"> | [Facebook](apps/android/meta-platforms-inc/facebook/README.md) | [Meta Platforms, Inc.](companies/meta-platforms-inc.md) | 587.0.0.39.55 | 2 |
-| <img src="assets/icons/android/com.freereels.app.png" width="20" height="20" alt="FreeReels icon"> | [FreeReels - Dramas & Reels](apps/android/skywork-ai-pte-ltd/freereels/README.md) | [SKYWORK AI PTE.LTD.](companies/skywork-ai-pte-ltd.md) | 2.5.40 | 38 |
+| <img src="assets/icons/android/com.facebook.katana.png" width="20" height="20" alt="Facebook icon"> | [Facebook](apps/android/meta-platforms-inc/facebook/README.md) | [Meta Platforms, Inc.](companies/meta-platforms-inc.md) | 590.1.0.55.111 | 7 |
+| <img src="assets/icons/android/com.freereels.app.png" width="20" height="20" alt="FreeReels icon"> | [FreeReels - Dramas & Reels](apps/android/skywork-ai-pte-ltd/freereels/README.md) | [SKYWORK AI PTE.LTD.](companies/skywork-ai-pte-ltd.md) | 2.6.01 | 43 |
 | <img src="assets/icons/android/com.glassdoor.app.png" width="20" height="20" alt="Glassdoor icon"> | [Glassdoor \| Jobs & Careers](apps/android/indeed-inc/glassdoor-jobs-careers/README.md) | [Indeed, Inc.](companies/indeed-inc.md) | 13.16.0 | 16 |
 | <img src="assets/icons/android/com.google.android.gm.png" width="20" height="20" alt="Gmail icon"> | [Gmail](apps/android/google-llc/gmail/README.md) | [Google LLC](companies/google-llc.md) | 2026.10.19.1005695425.Release | 21 |
 | <img src="assets/icons/android/br.com.tapps.goatevolution.png" width="20" height="20" alt="Goat Evolution icon"> | [Goat Evolution: Animal Merge](apps/android/tapps-games/goat-evolution/README.md) | [Tapps Games](companies/tapps-games.md) | 1.3.75 | 42 |
@@ -503,14 +506,14 @@ Google and Google LLC share the most apps, with 21 each. 298 of 359 companies ha
 | <img src="assets/icons/android/com.google.android.apps.dynamite.png" width="20" height="20" alt="Google Chat icon"> | [Google Chat](apps/android/google-llc/google-chat/README.md) | [Google LLC](companies/google-llc.md) | 2026.05.25.920828381.Release | 14 |
 | <img src="assets/icons/android/com.android.chrome.png" width="20" height="20" alt="Google Chrome icon"> | [Google Chrome](apps/android/google-llc/google-chrome/README.md) | [Google LLC](companies/google-llc.md) | 148.0.7778.217 | 17 |
 | <img src="assets/icons/android/com.google.android.apps.docs.editors.docs.png" width="20" height="20" alt="Google Docs icon"> | [Google Docs](apps/android/google-llc/google-docs/README.md) | [Google LLC](companies/google-llc.md) | 1.26.461.00.90 | 19 |
-| <img src="assets/icons/android/com.google.android.apps.docs.png" width="20" height="20" alt="Google Drive icon"> | [Google Drive](apps/android/google-llc/google-drive/README.md) | [Google LLC](companies/google-llc.md) | 2.26.437.0.all.alldpi | 21 |
+| <img src="assets/icons/android/com.google.android.apps.docs.png" width="20" height="20" alt="Google Drive icon"> | [Google Drive](apps/android/google-llc/google-drive/README.md) | [Google LLC](companies/google-llc.md) | 2.26.502.0.all.alldpi | 21 |
 | <img src="assets/icons/android/com.google.android.apps.bard.png" width="20" height="20" alt="Google Gemini icon"> | [Google Gemini](apps/android/google-llc/gemini/README.md) | [Google LLC](companies/google-llc.md) | 1.0.995038376 | 5 |
 | <img src="assets/icons/android/com.google.android.keep.png" width="20" height="20" alt="Google Keep icon"> | [Google Keep - Notes and lists](apps/android/google-llc/google-keep/README.md) | [Google LLC](companies/google-llc.md) | 5.26.431.02.90 | 13 |
 | <img src="assets/icons/android/com.google.ar.lens.png" width="20" height="20" alt="Google Lens icon"> | [Google Lens](apps/android/google-llc/google-lens/README.md) | [Google LLC](companies/google-llc.md) | 1.18.250731009 | 8 |
 | <img src="assets/icons/android/com.google.android.apps.maps.png" width="20" height="20" alt="Google Maps icon"> | [Google Maps](apps/android/google-llc/google-maps/README.md) | [Google LLC](companies/google-llc.md) | 26.22.04.920688788 | 26 |
 | <img src="assets/icons/android/com.google.android.apps.tachyon.png" width="20" height="20" alt="Google Meet icon"> | [Google Meet](apps/android/google-llc/google-meet/README.md) | [Google LLC](companies/google-llc.md) | 362.0.924540007.duo.android_20260601.01_p0 | 17 |
 | <img src="assets/icons/android/com.google.android.apps.magazines.png" width="20" height="20" alt="Google News icon"> | [Google News - Daily Headlines](apps/android/google-llc/google-news/README.md) | [Google LLC](companies/google-llc.md) | 5.159.0.914722252 | 23 |
-| <img src="assets/icons/android/com.google.android.apps.photos.png" width="20" height="20" alt="Google Photos icon"> | [Google Photos](apps/android/google-llc/google-photos/README.md) | [Google LLC](companies/google-llc.md) | 8.1.0.1020990585 | 24 |
+| <img src="assets/icons/android/com.google.android.apps.photos.png" width="20" height="20" alt="Google Photos icon"> | [Google Photos](apps/android/google-llc/google-photos/README.md) | [Google LLC](companies/google-llc.md) | 8.4.0.1038368332 | 25 |
 | <img src="assets/icons/android/com.google.android.apps.docs.editors.sheets.png" width="20" height="20" alt="Google Sheets icon"> | [Google Sheets](apps/android/google-llc/google-sheets/README.md) | [Google LLC](companies/google-llc.md) | 1.26.222.02.90 | 23 |
 | <img src="assets/icons/android/com.google.android.apps.docs.editors.slides.png" width="20" height="20" alt="Google Slides icon"> | [Google Slides](apps/android/google-llc/google-slides/README.md) | [Google LLC](companies/google-llc.md) | 1.26.431.03.90 | 21 |
 | <img src="assets/icons/android/com.google.android.apps.translate.png" width="20" height="20" alt="Google Translate icon"> | [Google Translate](apps/android/google-llc/google-translate/README.md) | [Google LLC](companies/google-llc.md) | 10.20.41.923213375.5-release | 14 |
@@ -519,6 +522,7 @@ Google and Google LLC share the most apps, with 21 each. 298 of 359 companies ha
 | <img src="assets/icons/android/com.gowish.app.jpg" width="20" height="20" alt="GoWish icon"> | [GoWish - Your Digital Wishlist](apps/android/nskeskyen-aps/gowish/README.md) | [Ønskeskyen ApS](companies/nskeskyen-aps.md) | 9.3.0 | 30 |
 | <img src="assets/icons/android/com.grabtaxi.passenger.png" width="20" height="20" alt="Grab icon"> | [Grab - Taxi & Food Delivery](apps/android/grab-holdings/grab/README.md) | [Grab Holdings](companies/grab-holdings.md) | 5.436.0 | 47 |
 | <img src="assets/icons/android/com.gsm.customer.png" width="20" height="20" alt="Green SM icon"> | [Green SM: Electric Mobility](apps/android/gsm-green-and-smart-mobility-jsc/green-sm/README.md) | [GSM Green and Smart Mobility JSC](companies/gsm-green-and-smart-mobility-jsc.md) | 5.15.1 | 53 |
+| <img src="assets/icons/android/ai.x.grok.build.png" width="20" height="20" alt="Grok Build icon"> | [Grok Build](apps/android/x-corp/grok-build/README.md) | [X Corp.](companies/x-corp.md) | 0.5.0 | 13 |
 | <img src="assets/icons/android/com.grubhub.android.png" width="20" height="20" alt="Grubhub icon"> | [Grubhub: Food Delivery](apps/android/grubhub/grubhub/README.md) | [Grubhub](companies/grubhub.md) | 2026.45 | 45 |
 | <img src="assets/icons/android/com.hilton.android.hhonors.png" width="20" height="20" alt="Hilton Honors icon"> | [Hilton Honors: Book Hotels](apps/android/hilton/hilton-honors/README.md) | [Hilton](companies/hilton.md) | 2026.11.3 | 29 |
 | <img src="assets/icons/android/com.hopper.mountainview.play.png" width="20" height="20" alt="Hopper icon"> | [Hopper: Hotels, Flights & Cars](apps/android/hopper-inc/hopper/README.md) | [Hopper Inc.](companies/hopper-inc.md) | 5.116.0 | 37 |
@@ -542,7 +546,7 @@ Google and Google LLC share the most apps, with 21 each. 298 of 359 companies ha
 | <img src="assets/icons/android/com.lowes.android.png" width="20" height="20" alt="Lowe's icon"> | [Lowe's](apps/android/lowe-s-companies-inc/lowe-s/README.md) | [Lowe's Companies, Inc.](companies/lowe-s-companies-inc.md) | 26.10.7 | 40 |
 | <img src="assets/icons/android/com.lowes.serviceproviders.png" width="20" height="20" alt="Lowe's Provider icon"> | [Lowe's Provider](apps/android/lowe-s-companies-inc/lowe-s-provider/README.md) | [Lowe's Companies, Inc.](companies/lowe-s-companies-inc.md) | 26.1.13 | 19 |
 | <img src="assets/icons/android/me.lyft.android.png" width="20" height="20" alt="Lyft icon"> | [Lyft](apps/android/lyft-inc/lyft/README.md) | [Lyft, Inc.](companies/lyft-inc.md) | 2026.46.3.1795591425 | 31 |
-| <img src="assets/icons/android/tech.butterfly.app.png" width="20" height="20" alt="Manus AI icon"> | [Manus AI](apps/android/butterfly-effect-pte-ltd/manus-ai/README.md) | [BUTTERFLY EFFECT PTE. LTD.](companies/butterfly-effect-pte-ltd.md) | 26.20.6 | 32 |
+| <img src="assets/icons/android/tech.butterfly.app.png" width="20" height="20" alt="Manus icon"> | [Manus](apps/android/butterfly-effect-pte-ltd/manus-ai/README.md) | [BUTTERFLY EFFECT PTE. LTD.](companies/butterfly-effect-pte-ltd.md) | 26.20.6 | 32 |
 | <img src="assets/icons/android/com.marriott.mrt.png" width="20" height="20" alt="Marriott Bonvoy icon"> | [Marriott Bonvoy: Book Hotels](apps/android/marriott-international/marriott-bonvoy/README.md) | [Marriott International](companies/marriott-international.md) | 10.68.0 | 29 |
 | <img src="assets/icons/android/com.mcdonalds.mobileapp.png" width="20" height="20" alt="McDonald's icon"> | [McDonald's](apps/android/mcdonald-s-apps/mcdonald-s/README.md) | [McDonald's Apps](companies/mcdonald-s-apps.md) | 3.55.1 | 40 |
 | <img src="assets/icons/android/com.mcdonalds.app.png" width="20" height="20" alt="McDonald's icon"> | [McDonald's](apps/android/mcdonalds-usa-llc/mcdonald-s/README.md) | [McDonalds USA, LLC](companies/mcdonalds-usa-llc.md) | 26.102.0 | 49 |
@@ -577,6 +581,7 @@ Google and Google LLC share the most apps, with 21 each. 298 of 359 companies ha
 | <img src="assets/icons/android/com.google.android.dialer.png" width="20" height="20" alt="Phone by Google icon"> | [Phone by Google](apps/android/google-llc/phone-by-google/README.md) | [Google LLC](companies/google-llc.md) | 224.0.924927661-go | 16 |
 | <img src="assets/icons/android/com.photoroom.app.png" width="20" height="20" alt="Photoroom icon"> | [Photoroom: AI Photo Editor](apps/android/photoroom-ai-photo-editor/photoroom/README.md) | [Photoroom AI Photo Editor](companies/photoroom-ai-photo-editor.md) | 2026.43.04 | 37 |
 | <img src="assets/icons/android/com.pickle.client.png" width="20" height="20" alt="Pickle icon"> | [Pickle: Your personal AI agent](apps/android/pickle-inc/pickle/README.md) | [Pickle, Inc.](companies/pickle-inc.md) | 1.1.20 | 28 |
+| <img src="assets/icons/android/com.ss.android.ttmd.video.png" width="20" height="20" alt="PineDrama icon"> | [PineDrama - Short Dramas](apps/android/tiktok-pte-ltd/pinedrama/README.md) | [TikTok Pte. Ltd.](companies/tiktok-pte-ltd.md) | 48.2.4 | 38 |
 | <img src="assets/icons/android/com.pinterest.png" width="20" height="20" alt="Pinterest icon"> | [Pinterest](apps/android/pinterest/pinterest/README.md) | [Pinterest](companies/pinterest.md) | 14.21.0 | 38 |
 | <img src="assets/icons/android/com.yum.pizzahut.png" width="20" height="20" alt="Pizza Hut icon"> | [Pizza Hut - Delivery & Takeout](apps/android/pizza-hut-inc/pizza-hut/README.md) | [Pizza Hut Inc](companies/pizza-hut-inc.md) | 6.1.18 | 40 |
 | <img src="assets/icons/android/tv.pluto.android.png" width="20" height="20" alt="PlutoTV icon"> | [PlutoTV: Stream Free Movies/TV](apps/android/pluto-inc/plutotv/README.md) | [Pluto, Inc.](companies/pluto-inc.md) | 5.66.0-leanback | 38 |
@@ -605,11 +610,12 @@ Google and Google LLC share the most apps, with 21 each. 298 of 359 companies ha
 | <img src="assets/icons/android/com.spotify.music.png" width="20" height="20" alt="Spotify icon"> | [Spotify: Music and Podcasts](apps/android/spotify-ab/spotify/README.md) | [Spotify AB](companies/spotify-ab.md) | 9.2.4.2659 | 44 |
 | <img src="assets/icons/android/com.starbucks.mobilecard.png" width="20" height="20" alt="Starbucks icon"> | [Starbucks](apps/android/starbucks-coffee-company/starbucks/README.md) | [Starbucks Coffee Company](companies/starbucks-coffee-company.md) | 6.136 | 28 |
 | <img src="assets/icons/android/com.subway.mobile.subwayapp03.png" width="20" height="20" alt="Subway® icon"> | [Subway®](apps/android/subway-restaurants/subway/README.md) | [SUBWAY Restaurants](companies/subway-restaurants.md) | 103.1.1 | 38 |
-| <img src="assets/icons/android/com.suno.android.png" width="20" height="20" alt="Suno icon"> | [Suno - AI Music & Songs Maker](apps/android/suno-inc/suno/README.md) | [Suno, Inc](companies/suno-inc.md) | 1.98.0 | 37 |
+| <img src="assets/icons/android/com.suno.android.png" width="20" height="20" alt="Suno icon"> | [Suno](apps/android/suno-inc/suno/README.md) | [Suno, Inc](companies/suno-inc.md) | 1.98.0 | 37 |
 | <img src="assets/icons/android/com.tacobell.ordering.png" width="20" height="20" alt="Taco Bell Fast Food &amp; Delivery icon"> | [Taco Bell Fast Food & Delivery](apps/android/taco-bell-mobile/taco-bell-fast-food-delivery/README.md) | [Taco Bell Mobile](companies/taco-bell-mobile.md) | 8.90.0 | 48 |
 | <img src="assets/icons/android/com.target.ui.png" width="20" height="20" alt="Target icon"> | [Target: Shop. Style. Save.](apps/android/target-corporation/target/README.md) | [Target Corporation](companies/target-corporation.md) | 2026.44.0 | 39 |
 | <img src="assets/icons/android/org.telegram.messenger.png" width="20" height="20" alt="Telegram icon"> | [Telegram](apps/android/telegram-fz-llc/telegram/README.md) | [Telegram FZ-LLC](companies/telegram-fz-llc.md) | 12.7.3 | 22 |
 | <img src="assets/icons/android/com.einnovation.temu.png" width="20" height="20" alt="Temu icon"> | [Temu: Shop Like a Billionaire](apps/android/temu/temu/README.md) | [Temu](companies/temu.md) | 4.91.0 | 21 |
+| <img src="assets/icons/android/com.tesla.riders.png" width="20" height="20" alt="Tesla Robotaxi icon"> | [Tesla Robotaxi](apps/android/tesla-inc/tesla-robotaxi/README.md) | [Tesla, Inc.](companies/tesla-inc.md) | 26.11.5-7803 | 58 |
 | <img src="assets/icons/android/com.bsport_76__2656.png" width="20" height="20" alt="The Clubhouse Gym icon"> | [The Clubhouse Gym](apps/android/the-clubhouse-gym/the-clubhouse-gym/README.md) | [The Clubhouse Gym](companies/the-clubhouse-gym.md) | 7.24.0 | 29 |
 | <img src="assets/icons/android/com.thehomedepot.png" width="20" height="20" alt="The Home Depot icon"> | [The Home Depot](apps/android/the-home-depot-inc/the-home-depot/README.md) | [The Home Depot, Inc](companies/the-home-depot-inc.md) | 7.61.2 | 48 |
 | <img src="assets/icons/android/com.zhiliaoapp.musically.png" width="20" height="20" alt="TikTok icon"> | [TikTok - Videos, Shop & LIVE](apps/android/tiktok-pte-ltd/tiktok/README.md) | [TikTok Pte. Ltd.](companies/tiktok-pte-ltd.md) | 45.5.1 | 39 |
@@ -631,6 +637,7 @@ Google and Google LLC share the most apps, with 21 each. 298 of 359 companies ha
 | <img src="assets/icons/android/com.walmart.android.png" width="20" height="20" alt="Walmart icon"> | [Walmart: Shopping & Savings](apps/android/walmart/walmart/README.md) | [Walmart](companies/walmart.md) | 26.42.3 | 37 |
 | <img src="assets/icons/android/com.wayfair.wayfair.png" width="20" height="20" alt="Wayfair icon"> | [Wayfair - Shop All Things Home](apps/android/wayfair-llc/wayfair/README.md) | [Wayfair, LLC](companies/wayfair-llc.md) | 7.21.0 | 47 |
 | <img src="assets/icons/android/com.wayfair.wayhome.png" width="20" height="20" alt="Wayfair Service Pro icon"> | [Wayfair Service Pro](apps/android/wayfair-llc/wayfair-service-pro/README.md) | [Wayfair, LLC](companies/wayfair-llc.md) | 1.104.0 | 26 |
+| <img src="assets/icons/android/com.waymo.carapp.png" width="20" height="20" alt="Waymo icon"> | [Waymo](apps/android/waymo-llc/waymo/README.md) | [Waymo LLC](companies/waymo-llc.md) | 26092803.998073886-release | 24 |
 | <img src="assets/icons/android/com.waze.png" width="20" height="20" alt="Waze Navigation &amp; Live Traffic icon"> | [Waze Navigation & Live Traffic](apps/android/waze/waze-navigation-live-traffic/README.md) | [Waze](companies/waze.md) | 5.28.5.0 | 20 |
 | <img src="assets/icons/android/com.wendys.nutritiontool.png" width="20" height="20" alt="Wendy’s icon"> | [Wendy’s](apps/android/wendy-s-int-l-llc/wendy-s/README.md) | [Wendy's Int'l., LLC](companies/wendy-s-int-l-llc.md) | 11.53.1 | 39 |
 | <img src="assets/icons/android/com.whatsapp.w4b.png" width="20" height="20" alt="WhatsApp Business icon"> | [WhatsApp Business](apps/android/whatsapp-llc/whatsapp-business/README.md) | [WhatsApp LLC](companies/whatsapp-llc.md) | 2.26.47.79 | 24 |

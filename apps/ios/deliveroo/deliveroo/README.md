@@ -13,9 +13,9 @@
 | Company | [Deliveroo](../../../../companies/deliveroo.md) |
 | Store id | `1001501844` |
 | Bundle / package id | `com.deliveroo.orderapp` |
-| Latest version | 3.351.0 (analysed 2026-12-09) |
-| Versions tracked | 5 |
-| SDKs in latest version | 100 |
+| Latest version | 3.352.0 (analysed 2026-12-17) |
+| Versions tracked | 6 |
+| SDKs in latest version | 102 |
 | Languages | C/C++, Metal (shaders), Objective-C, Swift |
 | UI | Lottie (animations), SwiftUI, UIKit |
 | Build | Swift Package Manager (SwiftPM) |
@@ -30,19 +30,18 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/charts/apps/ios/deliveroo/deliveroo-dark.svg"><img alt="SDKs by category" src="../../../../assets/charts/apps/ios/deliveroo/deliveroo-light.svg"></picture>
 
-- **Other** (46): AppFeedback, AppIntegrationRooConsumer, CommonModelsService, DebugTools, Frames, GooglePlaces 10.0.0, GooglePlacesSwift 10.0.0, GooglePlacesSwiftTarget, GooglePlacesTarget, Home, IconSet 1.0, IdentityService, IdentityServiceCore, IllustrationBadges 1.0, LiveActivity, Localisations, MagicCamera, MapsCore, Mosaic, MosaicPedregalStoreWebServicePrivate, MosaicSandbox, OrderTrackingContentServicePrivate, PedregalFeedWebServicePrivate, PedregalSearchWebServicePrivate, Prism, PrismIcons, PrismTokens, PrismTokensConsumer, PrismTokensDeliveroo, PrismTokensDeliverooPlus, ProductComponents 1.0, RooBlocksConsumer, SelfHelp, Stories, UnifiedADPPrivate, UnifiedBenefitsPrivate, UnifiedConsumerBrandedAssetsRoo, UnifiedConsumerLocalizations, UnifiedLiveActivityViews, UnifiedOrderTrackingPrivate, UnifiedReturnsReceiptCapture, UnifiedStoreCardLocalization, UnifiedStorePrivate, UnifiedUGCSubmissionPrivate, UniversalOTP, VoiceClient 1.0
+- **Other** (43): AppFeedback, AppIntegrationRooConsumer, CommonModelsService, DDIcons, DebugTools, Frames, Home, IconSet 1.0, IdentityService, IdentityServiceCore, IllustrationBadges 1.0, LiveActivity, Localisations, MagicCamera, MapsCore, Mosaic, MosaicPedregalStoreWebServicePrivate, MosaicSandbox, OrderTrackingContentServicePrivate, PedregalFeedWebServicePrivate, PedregalSearchWebServicePrivate, Prism, PrismIcons, PrismTokens, PrismTokensConsumer, PrismTokensDeliveroo, PrismTokensDeliverooPlus, ProductComponents 1.0, RooBlocksConsumer, SelfHelp, Stories, UnifiedADPPrivate, UnifiedBenefitsPrivate, UnifiedConsumerBrandedAssetsRoo, UnifiedConsumerLocalizations, UnifiedLiveActivityViews, UnifiedOrderTrackingPrivate, UnifiedReturnsReceiptCapture, UnifiedStoreCardLocalization, UnifiedStorePrivate, UnifiedUGCSubmissionPrivate, UniversalOTP, VoiceClient 1.0
 - **Firebase** (10): FBLPromises, Firebase, FirebaseCore, FirebaseCoreInternal, FirebaseInstallations, FirebaseRemoteConfig, GoogleDataTransport, GoogleUtilities 1.0, nanopb, Promises
+- **Analytics** (8): AppsFlyerLib, Branch, BrazeKit 14.0.1, FacebookAEM, FacebookCore, FBAEMKit 1.0, FBSDKCoreKit 1.0, mParticle 8.43.1
+- **Maps and location** (8): GMSCore 25.23.0, GoogleMaps, GooglePlaces 10.0.0, GooglePlacesSwift 10.0.0, GooglePlacesSwiftTarget, GooglePlacesTarget, Mapbox 23.13.1, MapboxMaps
 - **Payments** (8): Adyen, Braintree, CheckoutConsumer, CheckoutEventLoggerKit 1.0, PaymentComponent 1.0, Payments, Stripe, UnifiedPostCheckoutAdsPrivate
-- **Analytics** (7): AppsFlyerLib, Branch, BrazeKit 14.0.1, FacebookAEM, FacebookCore, FBAEMKit 1.0, FBSDKCoreKit 1.0
 - **Sign-in and auth** (7): AppAuth, FacebookLogin, FBSDKLoginKit 1.0, GoogleSignIn, GTMAppAuth, GTMSessionFetcher, LoginSignup
 - **Anti-fraud and integrity** (4): Fingerprint 2.16.0, Fraud, RecaptchaEnterprise, ShieldFraud 1.0
-- **Maps and location** (4): GMSCore 25.23.0, GoogleMaps, Mapbox 23.13.1, MapboxMaps
 - **Crash and performance** (3): DatadogCore, FirebaseCrashlytics, Sentry
 - **Ads** (2): Google Mobile Ads (AdMob), GoogleMobileAds
 - **GraphQL** (2): Apollo, ApolloAPI
+- **Privacy and consent** (2): OTPublishersHeadlessSDK 202604.1.0, UserMessagingPlatform
 - **Messaging and push** (1): BrazeUI 1.0
-- **Networking** (1): Reachability
-- **Privacy and consent** (1): OTPublishersHeadlessSDK 202604.1.0
 - **UI and rendering** (1): Lottie 4.5.2
 - **Serialization** (1): SwiftProtobuf
 - **Telephony** (1): PhoneNumberKit
@@ -66,6 +65,7 @@ App Groups, Apple Pay, Associated Domains (Universal Links), Background Push, Ke
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
+| 3.352.0 | 2026-12-17 |  | 102 | +3 / −1 | Yes | Yes | [3.352.0.json](3.352.0.json) |
 | 3.351.0 | 2026-12-09 |  | 100 | +5 / −0 | Yes | Yes | [3.351.0.json](3.351.0.json) |
 | 3.350.0 | 2026-12-02 |  | 95 | +0 / −0 | Yes | Yes | [3.350.0.json](3.350.0.json) |
 | 3.349.0 | 2026-11-25 |  | 95 | +5 / −8 | Yes | Yes | [3.349.0.json](3.349.0.json) |
@@ -74,6 +74,7 @@ App Groups, Apple Pay, Associated Domains (Universal Links), Background Push, Ke
 
 ### SDK changes between versions
 
+- 3.351.0 → 3.352.0: added DDIcons, mParticle, UserMessagingPlatform; removed Reachability
 - 3.350.0 → 3.351.0: added Fraud, IdentityService, IdentityServiceCore, UnifiedBenefitsPrivate, UniversalOTP
 - 3.346.0 → 3.349.0: added AppFeedback, CheckoutConsumer, MagicCamera, Sentry, UnifiedUGCSubmissionPrivate; removed FirebaseAnalytics, FirebasePerformance, GoogleAdsOnDeviceConversion, GoogleAppMeasurement, GoogleAppMeasurementIdentitySupport, KMPItemPage, PPRiskMagnes, UserMessagingPlatform
 

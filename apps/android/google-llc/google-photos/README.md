@@ -13,10 +13,10 @@
 | Company | [Google LLC](../../../../companies/google-llc.md) |
 | Store id | `com.google.android.apps.photos` |
 | Bundle / package id | `com.google.android.apps.photos` |
-| Latest version | 8.1.0.1020990585 (analysed 2026-11-15) |
-| Versions tracked | 3 |
-| SDKs in latest version | 24 |
-| Languages | C/C++ (native), Java, Kotlin |
+| Latest version | 8.4.0.1038368332 (analysed 2026-12-19) |
+| Versions tracked | 4 |
+| SDKs in latest version | 25 |
+| Languages | C/C++ (native), Java, Kotlin, Kotlin Multiplatform |
 | UI | Coil, Glide, Jetpack Compose, Lottie, Material Components |
 | Build | Gradle (inferred) |
 | Minimum OS | API 24, targets API 37 |
@@ -30,11 +30,11 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/charts/apps/android/google-llc/google-photos-dark.svg"><img alt="SDKs by category" src="../../../../assets/charts/apps/android/google-llc/google-photos-light.svg"></picture>
 
 - **UI and rendering** (5): Coil, Glide, Jetpack Compose, Lottie, Material Components
+- **Media** (3): CameraX, Google Cast, Media3 (ExoPlayer)
 - **ML and AI** (3): ML Kit, TensorFlow, TensorFlow Lite
 - **Analytics** (2): Firebase Analytics, Google App Measurement
 - **Firebase** (2): Firebase, Google Play services
 - **Maps and location** (2): Google Location, Google Maps
-- **Media** (2): Google Cast, Media3 (ExoPlayer)
 - **Networking** (2): Cronet, Cronet (Google)
 - **Storage** (2): DataStore, Room
 - **Sign-in and auth** (1): Google Sign-In / Auth
@@ -53,12 +53,14 @@ Advertising ID, Approximate location, Bluetooth, Calendar (read), Calendar (writ
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
+| 8.4.0.1038368332 | 2026-12-19 |  | 25 | +1 / −0 | No | No | [8.4.0.1038368332.json](8.4.0.1038368332.json) |
 | 8.1.0.1020990585 | 2026-11-15 |  | 24 | +0 / −0 | No | No | [8.1.0.1020990585.json](8.1.0.1020990585.json) |
 | 7.99.0.1007655401 | 2026-11-02 |  | 24 | +2 / −0 | No | No | [7.99.0.1007655401.json](7.99.0.1007655401.json) |
 | 7.79.0.924379438 | 2026-06-19 |  | 22 |  | No | No | [7.79.0.924379438.json](7.79.0.924379438.json) |
 
 ### SDK changes between versions
 
+- 8.1.0.1020990585 → 8.4.0.1038368332: added CameraX
 - 7.79.0.924379438 → 7.99.0.1007655401: added Coil, DataStore
 
 ---

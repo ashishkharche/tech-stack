@@ -15,7 +15,7 @@ The company name is the developer name on the store listing.
 | | App | Platform | Versions | Latest | Analysed | SDKs | Tracked |
 |---|---|---|---|---|---|---|---|
 | <img src="../assets/icons/android/com.moonshot.kimichat.png" width="20" height="20" alt="Kimi icon"> | [Kimi](../apps/android/moonshot-ai/kimi/README.md) | Android | 3 | 3.1.8 | 2026-11-23 | 27 | Yes |
-| <img src="../assets/icons/ios/6474233312.png" width="20" height="20" alt="Kimi icon"> | [Kimi - Your Personal AI Agent](../apps/ios/moonshot-ai/kimi/README.md) | iOS | 1 | 3.1.6 | 2026-10-24 | 82 | Yes |
+| <img src="../assets/icons/ios/6474233312.png" width="20" height="20" alt="Kimi icon"> | [Kimi](../apps/ios/moonshot-ai/kimi/README.md) | iOS | 1 | 3.1.6 | 2026-10-24 | 82 | Yes |
 
 ## SDKs by category
 

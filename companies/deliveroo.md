@@ -4,10 +4,10 @@
 
 The company name is the developer name on the store listing.
 
-**2** apps (1 iOS, 1 Android) · **8** versions · **151** distinct SDKs across their latest versions
+**2** apps (1 iOS, 1 Android) · **9** versions · **152** distinct SDKs across their latest versions
 
 <table>
-<tr><td align="center" valign="top" width="16%"><a href="../apps/android/deliveroo/deliveroo/README.md"><img src="../assets/icons/android/com.deliveroo.orderapp.png" width="56" height="56" alt="Deliveroo icon"></a><br><a href="../apps/android/deliveroo/deliveroo/README.md"><sub><b>Deliveroo</b></sub></a><br><sub>Android · 59 SDKs</sub></td><td align="center" valign="top" width="16%"><a href="../apps/ios/deliveroo/deliveroo/README.md"><img src="../assets/icons/ios/1001501844.png" width="56" height="56" alt="Deliveroo icon"></a><br><a href="../apps/ios/deliveroo/deliveroo/README.md"><sub><b>Deliveroo</b></sub></a><br><sub>iOS · 100 SDKs</sub></td></tr>
+<tr><td align="center" valign="top" width="16%"><a href="../apps/android/deliveroo/deliveroo/README.md"><img src="../assets/icons/android/com.deliveroo.orderapp.png" width="56" height="56" alt="Deliveroo icon"></a><br><a href="../apps/android/deliveroo/deliveroo/README.md"><sub><b>Deliveroo</b></sub></a><br><sub>Android · 59 SDKs</sub></td><td align="center" valign="top" width="16%"><a href="../apps/ios/deliveroo/deliveroo/README.md"><img src="../assets/icons/ios/1001501844.png" width="56" height="56" alt="Deliveroo icon"></a><br><a href="../apps/ios/deliveroo/deliveroo/README.md"><sub><b>Deliveroo</b></sub></a><br><sub>iOS · 102 SDKs</sub></td></tr>
 </table>
 
 ## Apps
@@ -15,7 +15,7 @@ The company name is the developer name on the store listing.
 | | App | Platform | Versions | Latest | Analysed | SDKs | Tracked |
 |---|---|---|---|---|---|---|---|
 | <img src="../assets/icons/android/com.deliveroo.orderapp.png" width="20" height="20" alt="Deliveroo icon"> | [Deliveroo: Food & Shopping](../apps/android/deliveroo/deliveroo/README.md) | Android | 3 | 3.302.0 | 2026-12-13 | 59 | No |
-| <img src="../assets/icons/ios/1001501844.png" width="20" height="20" alt="Deliveroo icon"> | [Deliveroo: Food & Shopping](../apps/ios/deliveroo/deliveroo/README.md) | iOS | 5 | 3.351.0 | 2026-12-09 | 100 | No |
+| <img src="../assets/icons/ios/1001501844.png" width="20" height="20" alt="Deliveroo icon"> | [Deliveroo: Food & Shopping](../apps/ios/deliveroo/deliveroo/README.md) | iOS | 6 | 3.352.0 | 2026-12-17 | 102 | No |
 
 ## SDKs by category
 
@@ -33,6 +33,7 @@ Counted across the latest version of each app.
 | Google Mobile Ads (AdMob) | 2 of 2 |
 | Lottie | 2 of 2 |
 | Mapbox | 2 of 2 |
+| mParticle | 2 of 2 |
 | Sentry | 2 of 2 |
 | Stripe | 2 of 2 |
 

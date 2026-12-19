@@ -13,9 +13,9 @@
 | Company | [SBS I&M Co., Ltd.](../../../../companies/sbs-i-m-co-ltd.md) |
 | Store id | `1020136055` |
 | Bundle / package id | `kr.co.sbs.sbsplayer` |
-| Latest version | 3.31.0 (analysed 2026-11-19) |
-| Versions tracked | 1 |
-| SDKs in latest version | 47 |
+| Latest version | 3.32.0 (analysed 2026-12-17) |
+| Versions tracked | 2 |
+| SDKs in latest version | 48 |
 | Languages | C/C++, Objective-C, Swift |
 | UI | Lottie (animations), SwiftUI, UIKit |
 | Build | Swift Package Manager (SwiftPM) |
@@ -34,10 +34,10 @@
 - **Other** (9): absl 1.20240116.2, abslWrapper, AdFitSDK 3.18.3, APSSPSDK 1.0, CryptoSwift, GFPSDK 1.2.3, NaverAdsServices 1.0, Navercorp 1.6.2, opensslWrapper
 - **Crash and performance** (6): Datadog, DatadogCore, DatadogCrashReporting, DatadogRUM, FirebaseCrashlytics, KSCrash
 - **Analytics** (4): FirebaseAnalytics 11.4.0, GoogleAppMeasurement 11.4.0, GoogleAppMeasurementIdentitySupport 11.4.0, GoogleAppMeasurementOnDeviceConversion 11.0.0
+- **UI and rendering** (3): Lottie 4.5.0, MaterialDialogs, SkeletonView
 - **Ads** (2): Google Mobile Ads (AdMob), GoogleMobileAds 11.12.0
 - **Media** (2): GoogleCast 4.8.3, GoogleInteractiveMediaAds 3.23.0
 - **Networking** (2): Alamofire, Starscream
-- **UI and rendering** (2): Lottie 4.5.0, SkeletonView
 - **Sign-in and auth** (1): GTMSessionFetcher
 - **Messaging and push** (1): FirebaseMessaging
 - **Privacy and consent** (1): UserMessagingPlatform 2.7.0
@@ -61,7 +61,12 @@ App Groups, Background App Refresh, Background Audio, Background Push, Push Noti
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
+| 3.32.0 | 2026-12-17 |  | 48 | +1 / −0 | Yes | Yes | [3.32.0.json](3.32.0.json) |
 | 3.31.0 | 2026-11-19 |  | 47 |  | Yes | Yes | [3.31.0.json](3.31.0.json) |
+
+### SDK changes between versions
+
+- 3.31.0 → 3.32.0: added MaterialDialogs
 
 ---
 

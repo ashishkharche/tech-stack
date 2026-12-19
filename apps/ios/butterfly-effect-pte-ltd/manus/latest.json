@@ -1,7 +1,7 @@
 {
   "schema_version": "1.1",
   "app": {
-    "name": "Manus - AI Agent & Automation",
+    "name": "Manus",
     "slug": "manus",
     "platform": "ios",
     "store": "app_store",
@@ -21,7 +21,7 @@
     "captured_at": "2026-10-24T19:10:44Z",
     "store_first_seen_at": "2026-10-25T00:39:31Z",
     "store_updated_at": "2026-10-23T03:17:16Z",
-    "exported_at": "2026-11-01T19:16:22Z"
+    "exported_at": "2026-12-19T20:40:15Z"
   },
   "source": {
     "kind": "static_binary_analysis",

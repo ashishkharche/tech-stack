@@ -14,16 +14,16 @@
 <text x="150.63999999999996" y="86" font-size="13" text-anchor="end" fill="#090A0B">Analytics</text>
 <rect x="162.6" y="76" width="101.8" height="14" rx="3" fill="#0088FF"/>
 <text x="272.5" y="86" font-size="13" fill="#4D5755">4</text>
-<text x="150.63999999999996" y="108" font-size="13" text-anchor="end" fill="#090A0B">Ads</text>
-<rect x="162.6" y="98" width="50.9" height="14" rx="3" fill="#0088FF"/>
-<text x="221.6" y="108" font-size="13" fill="#4D5755">2</text>
-<text x="150.63999999999996" y="130" font-size="13" text-anchor="end" fill="#090A0B">Media</text>
+<text x="150.63999999999996" y="108" font-size="13" text-anchor="end" fill="#090A0B">UI and rendering</text>
+<rect x="162.6" y="98" width="76.4" height="14" rx="3" fill="#0088FF"/>
+<text x="247.0" y="108" font-size="13" fill="#4D5755">3</text>
+<text x="150.63999999999996" y="130" font-size="13" text-anchor="end" fill="#090A0B">Ads</text>
 <rect x="162.6" y="120" width="50.9" height="14" rx="3" fill="#0088FF"/>
 <text x="221.6" y="130" font-size="13" fill="#4D5755">2</text>
-<text x="150.63999999999996" y="152" font-size="13" text-anchor="end" fill="#090A0B">Networking</text>
+<text x="150.63999999999996" y="152" font-size="13" text-anchor="end" fill="#090A0B">Media</text>
 <rect x="162.6" y="142" width="50.9" height="14" rx="3" fill="#0088FF"/>
 <text x="221.6" y="152" font-size="13" fill="#4D5755">2</text>
-<text x="150.63999999999996" y="174" font-size="13" text-anchor="end" fill="#090A0B">UI and rendering</text>
+<text x="150.63999999999996" y="174" font-size="13" text-anchor="end" fill="#090A0B">Networking</text>
 <rect x="162.6" y="164" width="50.9" height="14" rx="3" fill="#0088FF"/>
 <text x="221.6" y="174" font-size="13" fill="#4D5755">2</text>
 <text x="150.63999999999996" y="196" font-size="13" text-anchor="end" fill="#090A0B">Sign-in and auth</text>

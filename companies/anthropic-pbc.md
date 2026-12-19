@@ -4,10 +4,10 @@
 
 The company name is the developer name on the store listing.
 
-**2** apps (2 iOS, 0 Android) · **6** versions · **44** distinct SDKs across their latest versions
+**3** apps (2 iOS, 1 Android) · **7** versions · **74** distinct SDKs across their latest versions
 
 <table>
-<tr><td align="center" valign="top" width="16%"><a href="../apps/ios/anthropic-pbc/claude/README.md"><img src="../assets/icons/ios/6473753684.png" width="56" height="56" alt="Claude by Anthropic icon"></a><br><a href="../apps/ios/anthropic-pbc/claude/README.md"><sub><b>Claude by Anthropic</b></sub></a><br><sub>iOS · 41 SDKs</sub></td><td align="center" valign="top" width="16%"><a href="../apps/ios/anthropic-pbc/claude-intune/README.md"><img src="../assets/icons/ios/6812855318.png" width="56" height="56" alt="Claude Intune icon"></a><br><a href="../apps/ios/anthropic-pbc/claude-intune/README.md"><sub><b>Claude Intune</b></sub></a><br><sub>iOS · 43 SDKs</sub></td></tr>
+<tr><td align="center" valign="top" width="16%"><a href="../apps/ios/anthropic-pbc/claude/README.md"><img src="../assets/icons/ios/6473753684.png" width="56" height="56" alt="Claude by Anthropic icon"></a><br><a href="../apps/ios/anthropic-pbc/claude/README.md"><sub><b>Claude by Anthropic</b></sub></a><br><sub>iOS · 41 SDKs</sub></td><td align="center" valign="top" width="16%"><a href="../apps/android/anthropic-pbc/claude-duet/README.md"><img src="../assets/icons/android/com.anthropic.aibo.png" width="56" height="56" alt="Claude Duet by Anthropic icon"></a><br><a href="../apps/android/anthropic-pbc/claude-duet/README.md"><sub><b>Claude Duet by Anthropic</b></sub></a><br><sub>Android · 33 SDKs</sub></td><td align="center" valign="top" width="16%"><a href="../apps/ios/anthropic-pbc/claude-intune/README.md"><img src="../assets/icons/ios/6812855318.png" width="56" height="56" alt="Claude Intune icon"></a><br><a href="../apps/ios/anthropic-pbc/claude-intune/README.md"><sub><b>Claude Intune</b></sub></a><br><sub>iOS · 43 SDKs</sub></td></tr>
 </table>
 
 ## Apps
@@ -15,6 +15,7 @@ The company name is the developer name on the store listing.
 | | App | Platform | Versions | Latest | Analysed | SDKs | Tracked |
 |---|---|---|---|---|---|---|---|
 | <img src="../assets/icons/ios/6473753684.png" width="20" height="20" alt="Claude by Anthropic icon"> | [Claude by Anthropic](../apps/ios/anthropic-pbc/claude/README.md) | iOS | 5 | 1.261130.19 | 2026-12-14 | 41 | Yes |
+| <img src="../assets/icons/android/com.anthropic.aibo.png" width="20" height="20" alt="Claude Duet by Anthropic icon"> | [Claude Duet by Anthropic](../apps/android/anthropic-pbc/claude-duet/README.md) | Android | 1 | 1.261217.17 | 2026-12-18 | 33 | Yes |
 | <img src="../assets/icons/ios/6812855318.png" width="20" height="20" alt="Claude Intune icon"> | [Claude Intune](../apps/ios/anthropic-pbc/claude-intune/README.md) | iOS | 1 | 1.261207.19 | 2026-12-10 | 43 | Yes |
 
 ## SDKs by category
@@ -27,26 +28,26 @@ Counted across the latest version of each app.
 
 | SDK | Apps |
 |---|---|
-| abseil | 2 of 2 |
-| AppAuth | 2 of 2 |
-| AppCheck | 2 of 2 |
-| cmark-gfm | 2 of 2 |
-| Datadog | 2 of 2 |
-| DatadogCore | 2 of 2 |
-| DatadogCrashReporting | 2 of 2 |
-| DatadogRUM | 2 of 2 |
-| FBLPromises | 2 of 2 |
-| Firebase | 2 of 2 |
-| FirebaseCore | 2 of 2 |
-| FirebaseCoreInternal | 2 of 2 |
-| FirebaseInstallations | 2 of 2 |
-| FirebaseMessaging | 2 of 2 |
-| GMSCore | 2 of 2 |
-| GoogleAppMeasurement | 2 of 2 |
-| GoogleDataTransport | 2 of 2 |
-| GoogleMaps | 2 of 2 |
-| GooglePlaces | 2 of 2 |
-| GooglePlacesSwift | 2 of 2 |
+| Datadog | 3 of 3 |
+| Firebase | 3 of 3 |
+| Sentry | 3 of 3 |
+| abseil | 2 of 3 |
+| AppAuth | 2 of 3 |
+| AppCheck | 2 of 3 |
+| cmark-gfm | 2 of 3 |
+| DatadogCore | 2 of 3 |
+| DatadogCrashReporting | 2 of 3 |
+| DatadogRUM | 2 of 3 |
+| FBLPromises | 2 of 3 |
+| FirebaseCore | 2 of 3 |
+| FirebaseCoreInternal | 2 of 3 |
+| FirebaseInstallations | 2 of 3 |
+| FirebaseMessaging | 2 of 3 |
+| GMSCore | 2 of 3 |
+| GoogleAppMeasurement | 2 of 3 |
+| GoogleDataTransport | 2 of 3 |
+| GoogleMaps | 2 of 3 |
+| GooglePlaces | 2 of 3 |
 
 ---
 

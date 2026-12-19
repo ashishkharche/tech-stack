@@ -2,7 +2,7 @@
 
 <img src="../../../../assets/icons/android/com.suno.android.png" width="96" height="96" alt="Suno icon">
 
-# Suno - AI Music & Songs Maker
+# Suno
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/badges/android-dark.svg"><img alt="Android" src="../../../../assets/badges/android-light.svg"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/badges/active-dark.svg"><img alt="Tracked" src="../../../../assets/badges/active-light.svg"></picture>
 

@@ -13,12 +13,12 @@
 | Company | [Posten & Bring](../../../../companies/posten-bring.md) |
 | Store id | `com.bring.sporing.controller` |
 | Bundle / package id | `com.bring.sporing.controller` |
-| Latest version | 8.4.5 (analysed 2026-11-13) |
-| Versions tracked | 1 |
-| SDKs in latest version | 25 |
-| Languages | C/C++ (native), Java, Kotlin |
-| UI | Coil, Jetpack Compose, Material Components |
-| Build | Gradle (inferred) |
+| Latest version | 8.6 (analysed 2026-12-17) |
+| Versions tracked | 2 |
+| SDKs in latest version | 32 |
+| Languages | C/C++ (native), Java, Kotlin, Kotlin Multiplatform |
+| UI | Coil, Jetpack Compose, Material Components, Rive |
+| Build | Android Gradle Plugin 9.5.3, Gradle (inferred) |
 | Minimum OS | API 24, targets API 37 |
 | Devices / ABIs | Android |
 | Capabilities | 10 |
@@ -29,17 +29,19 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/charts/apps/android/posten-bring/bring-dark.svg"><img alt="SDKs by category" src="../../../../assets/charts/apps/android/posten-bring/bring-light.svg"></picture>
 
-- **UI and rendering** (4): AndroidSVG, Coil, Jetpack Compose, Material Components
-- **Analytics** (3): Amplitude, Firebase Analytics, Google App Measurement
-- **Crash and performance** (3): Firebase Crashlytics, Sentry, Sentry (native)
-- **Firebase** (3): Firebase, Google DataTransport, Google Play services
-- **Networking** (3): Ktor, OkHttp, Retrofit
-- **Maps and location** (2): Google Location, Google Maps
+- **UI and rendering** (6): AndroidSVG, Coil, Jetpack Compose, Material Components, Navigation 3, Rive
+- **Analytics** (4): Amplitude 1.37.2, Firebase Analytics 24.0.0, Google App Measurement, Google Play In-App Review 2.0.2
+- **Networking** (4): Ktor, OkHttp 4.12.0, Retrofit, Volley
+- **Crash and performance** (3): Firebase Crashlytics 21.1.0, Sentry, Sentry (native)
+- **Firebase** (3): Firebase, Google DataTransport 5.0.0, Google Play services
+- **Maps and location** (2): Google Location 21.4.0, Google Maps 20.0.0
+- **ML and AI** (2): Google Code Scanner 16.1.0, ML Kit
 - **Storage** (2): DataStore, Room
+- **Architecture** (1): Google Play In-App Updates 2.1.0
 - **Sign-in and auth** (1): Google Sign-In / Auth
 - **Messaging and push** (1): Firebase Messaging
-- **ML and AI** (1): ML Kit
 - **Reactive and async** (1): Kotlin Coroutines
+- **Serialization** (1): kotlinx.serialization
 - **Telephony** (1): libphonenumber
 
 <details>
@@ -53,7 +55,12 @@ Approximate location, Background location, Bluetooth, Bluetooth (connect), Bluet
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
+| 8.6 | 2026-12-17 |  | 32 | +7 / −0 | No | No | [8.6.json](8.6.json) |
 | 8.4.5 | 2026-11-13 |  | 25 |  | No | No | [8.4.5.json](8.4.5.json) |
+
+### SDK changes between versions
+
+- 8.4.5 → 8.6: added Google Code Scanner, Google Play In-App Review, Google Play In-App Updates, kotlinx.serialization, Navigation 3, Rive, Volley
 
 ---
 

@@ -1,0 +1,263 @@
+{
+  "schema_version": "1.1",
+  "app": {
+    "name": "Waymo",
+    "slug": "waymo",
+    "platform": "ios",
+    "store": "app_store",
+    "store_id": "1343524838",
+    "bundle_id": "com.waymo.client",
+    "active": false,
+    "company": {
+      "name": "Waymo LLC",
+      "slug": "waymo-llc",
+      "source": "store_listing_developer",
+      "unknown": false
+    }
+  },
+  "version": "2.3.26112300",
+  "public_store_build": true,
+  "dates": {
+    "captured_at": "2026-12-17T20:07:28Z",
+    "store_first_seen_at": null,
+    "store_updated_at": null,
+    "exported_at": "2026-12-19T20:40:16Z"
+  },
+  "source": {
+    "kind": "static_binary_analysis",
+    "artifact": "ipa",
+    "tool": "static-analyzer"
+  },
+  "confidence": {
+    "sdk_list_is_floor": true,
+    "binary_encrypted": true,
+    "packed": false,
+    "packers": [],
+    "stale": false
+  },
+  "stack": {
+    "sdk_count": 13,
+    "languages": [
+      "C/C++",
+      "Metal (shaders)",
+      "Objective-C",
+      "Swift"
+    ],
+    "frameworks": [
+      "ActivityKit (Live Activities)",
+      "AdServices (Apple Search Ads attribution)",
+      "AdSupport (IDFA)",
+      "App Intents",
+      "App Tracking Transparency (ATT)",
+      "Authentication Services (Sign in with Apple / passkeys)",
+      "AVFoundation (audio/video)",
+      "Background Tasks",
+      "Combine (reactive)",
+      "Contacts",
+      "Core Bluetooth",
+      "Core Data",
+      "Core Image",
+      "Core Location",
+      "Core Motion",
+      "Core NFC",
+      "CryptoKit",
+      "DeviceCheck / App Attest",
+      "Local Authentication (Face ID / Touch ID)",
+      "MapKit",
+      "MessageUI (mail / SMS compose)",
+      "MetricKit (diagnostics)",
+      "Nearby Interaction (UWB)",
+      "Network.framework",
+      "PassKit (Wallet / Apple Pay)",
+      "PDFKit",
+      "Photos",
+      "PhotosUI",
+      "RealityKit",
+      "SafariServices",
+      "SceneKit",
+      "SiriKit (Intents)",
+      "Speech (recognition)",
+      "StoreKit (in-app purchase)",
+      "SwiftUI",
+      "UIKit",
+      "User Notifications",
+      "WidgetKit (widgets)"
+    ],
+    "ui_graphics": [
+      "SwiftUI",
+      "UIKit"
+    ],
+    "build_system": [
+      "Unknown / Xcode native"
+    ],
+    "sdks": [
+      {
+        "name": "Kochava",
+        "version": "9.1.0",
+        "category": "analytics",
+        "confidence": "observed"
+      },
+      {
+        "name": "SSOAuth",
+        "version": null,
+        "category": "auth",
+        "confidence": "observed"
+      },
+      {
+        "name": "GoogleKitCore",
+        "version": null,
+        "category": "networking",
+        "confidence": "observed"
+      },
+      {
+        "name": "GoogleKitWeb",
+        "version": null,
+        "category": "networking",
+        "confidence": "observed"
+      },
+      {
+        "name": "SMIClientCore",
+        "version": "1.11.2",
+        "category": "messaging",
+        "confidence": "observed"
+      },
+      {
+        "name": "SMIClientUI",
+        "version": "1.11.2",
+        "category": "messaging",
+        "confidence": "observed"
+      },
+      {
+        "name": "GMSCore",
+        "version": "26.45.0",
+        "category": "maps",
+        "confidence": "observed"
+      },
+      {
+        "name": "GoogleMaps",
+        "version": "11.4.0",
+        "category": "maps",
+        "confidence": "observed"
+      },
+      {
+        "name": "SwiftProtobuf",
+        "version": null,
+        "category": "serialization",
+        "confidence": "inferred"
+      },
+      {
+        "name": "MaterialDialogs",
+        "version": null,
+        "category": "rendering",
+        "confidence": "observed"
+      },
+      {
+        "name": "CardinalMobile",
+        "version": "2.2.5",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "SMIMultimediaCommon",
+        "version": "1.11.2",
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
+        "name": "SMIMultimediaCore",
+        "version": "1.11.2",
+        "category": "other",
+        "confidence": "observed"
+      }
+    ],
+    "platform": {
+      "min_os": "18.0",
+      "min_sdk": null,
+      "target_sdk": null,
+      "build_sdk": "iphoneos27.0",
+      "xcode": "27.0",
+      "device_families": [
+        "iPhone",
+        "iPad"
+      ],
+      "abis": [],
+      "localization_count": 20
+    },
+    "capabilities": [
+      "App Groups",
+      "Apple Pay",
+      "Associated Domains (Universal Links)",
+      "Background App Refresh",
+      "Background Audio",
+      "Background Location",
+      "Background Push",
+      "Bluetooth (central)",
+      "Keychain Sharing",
+      "Nearby Interaction",
+      "NFC",
+      "Push Notifications (APNs)",
+      "Time-Sensitive Notifications"
+    ],
+    "privacy": {
+      "declares_tracking": true,
+      "tracking_domain_count": 1,
+      "collected_data_types": [
+        "CrashData",
+        "DeviceID",
+        "OtherDataTypes",
+        "PerformanceData",
+        "PreciseLocation",
+        "ProductInteraction",
+        "UserID"
+      ],
+      "required_reason_apis": [
+        "DiskSpace",
+        "FileTimestamp",
+        "SystemBootTime",
+        "UserDefaults"
+      ],
+      "android_permissions": []
+    }
+  },
+  "inferred": [
+    {
+      "kind": "analysis",
+      "method": "model_written_summary_of_detected_signals",
+      "note": "Written by a language model from the analysis; treat as unverified.",
+      "generated_at": "2026-12-17T20:07:28Z",
+      "headline": "Encrypted Waymo iOS rider app: SwiftUI/UIKit with 123 Metal shaders, RealityKit, UWB/NFC/BT car proximity, Live Activities, App Attest, Firebase + Google Maps",
+      "insights": [
+        {
+          "theme": "ui",
+          "title": "Heavy Metal + RealityKit surface",
+          "detail": "Static analysis observes 123 Metal shader functions plus RealityKit and SceneKit linked alongside SwiftUI/UIKit. That density implies a custom GPU rendering path for vehicle/map visualization rather than stock MapKit alone."
+        },
+        {
+          "theme": "platform",
+          "title": "Hardware car-proximity stack",
+          "detail": "Declared capabilities and permission copy cover Nearby Interaction (UWB), NFC, and Bluetooth central, with purposes stating communication with the car and pickup find. Engineers should expect a multi-radio ranging/pairing surface, not location-only pickup."
+        },
+        {
+          "theme": "architecture",
+          "title": "Live Activities + rich extensions",
+          "detail": "Ships LiveActivityExtension and NotificationServiceExtension with ActivityKit, WidgetKit, and time-sensitive notification capability. Ride-state UI is designed to surface outside the main process via system Live Activities and modified push payloads."
+        },
+        {
+          "theme": "sdks",
+          "title": "Google Maps + support messaging",
+          "detail": "Bundled GMSCore/GoogleMaps plus SMIClientCore/UI and first-party feedback/support modules (GFBFeedback, SUPSupportContent). Mapping is Google-stack; in-app support appears productized via the SMI client rather than a thin mail compose path alone."
+        },
+        {
+          "theme": "analytics",
+          "title": "Tracker-light but not tracker-free",
+          "detail": "ATT is declared with tracking enabled and Kochava is the observed third-party analytics/attribution SDK, alongside AdServices and AdSupport. The third-party analytics footprint looks narrow relative to the app’s size, but tracking is intentional."
+        },
+        {
+          "theme": "notable",
+          "title": "Aggressive iOS 18 baseline",
+          "detail": "Minimum iOS is 18.0 with App Intents framework present, iPhone+iPad idioms, and 20 locales. The version floor signals willingness to drop older devices in exchange for current ActivityKit/App Intents and system APIs."
+        }
+      ]
+    }
+  ]
+}

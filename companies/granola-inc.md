@@ -14,7 +14,7 @@ The company name is the developer name on the store listing.
 
 | | App | Platform | Versions | Latest | Analysed | SDKs | Tracked |
 |---|---|---|---|---|---|---|---|
-| <img src="../assets/icons/ios/6739429409.png" width="20" height="20" alt="Granola icon"> | [Granola - AI Meeting Notes](../apps/ios/granola-inc/granola/README.md) | iOS | 1 | 1.15.11 | 2026-10-24 | 31 | Yes |
+| <img src="../assets/icons/ios/6739429409.png" width="20" height="20" alt="Granola icon"> | [Granola](../apps/ios/granola-inc/granola/README.md) | iOS | 1 | 1.15.11 | 2026-10-24 | 31 | Yes |
 
 ## SDKs by category
 

@@ -15,13 +15,13 @@
       "unknown": false
     }
   },
-  "version": "8.4.5",
+  "version": "8.6",
   "public_store_build": true,
   "dates": {
-    "captured_at": "2026-11-13T21:36:29Z",
+    "captured_at": "2026-12-17T04:24:18Z",
     "store_first_seen_at": null,
     "store_updated_at": null,
-    "exported_at": "2026-11-13T22:14:02Z"
+    "exported_at": "2026-12-19T20:40:16Z"
   },
   "source": {
     "kind": "static_binary_analysis",
@@ -36,31 +36,34 @@
     "stale": false
   },
   "stack": {
-    "sdk_count": 25,
+    "sdk_count": 32,
     "languages": [
       "C/C++ (native)",
       "Java",
-      "Kotlin"
+      "Kotlin",
+      "Kotlin Multiplatform"
     ],
     "frameworks": [],
     "ui_graphics": [
       "Coil",
       "Jetpack Compose",
-      "Material Components"
+      "Material Components",
+      "Rive"
     ],
     "build_system": [
+      "Android Gradle Plugin 9.5.3",
       "Gradle (inferred)"
     ],
     "sdks": [
       {
         "name": "Amplitude",
-        "version": null,
+        "version": "1.37.2",
         "category": "analytics",
         "confidence": "observed"
       },
       {
         "name": "Firebase Analytics",
-        "version": null,
+        "version": "24.0.0",
         "category": "analytics",
         "confidence": "observed"
       },
@@ -71,8 +74,14 @@
         "confidence": "observed"
       },
       {
+        "name": "Google Play In-App Review",
+        "version": "2.0.2",
+        "category": "analytics",
+        "confidence": "inferred"
+      },
+      {
         "name": "Firebase Crashlytics",
-        "version": null,
+        "version": "21.1.0",
         "category": "crash_perf",
         "confidence": "observed"
       },
@@ -102,12 +111,18 @@
       },
       {
         "name": "OkHttp",
-        "version": null,
+        "version": "4.12.0",
         "category": "networking",
         "confidence": "observed"
       },
       {
         "name": "Retrofit",
+        "version": null,
+        "category": "networking",
+        "confidence": "observed"
+      },
+      {
+        "name": "Volley",
         "version": null,
         "category": "networking",
         "confidence": "observed"
@@ -120,15 +135,21 @@
       },
       {
         "name": "Google Location",
-        "version": null,
+        "version": "21.4.0",
         "category": "maps",
         "confidence": "observed"
       },
       {
         "name": "Google Maps",
-        "version": null,
+        "version": "20.0.0",
         "category": "maps",
         "confidence": "observed"
+      },
+      {
+        "name": "Google Code Scanner",
+        "version": "16.1.0",
+        "category": "ml_ai",
+        "confidence": "inferred"
       },
       {
         "name": "ML Kit",
@@ -155,6 +176,12 @@
         "confidence": "observed"
       },
       {
+        "name": "kotlinx.serialization",
+        "version": null,
+        "category": "serialization",
+        "confidence": "observed"
+      },
+      {
         "name": "Firebase",
         "version": null,
         "category": "firebase",
@@ -162,7 +189,7 @@
       },
       {
         "name": "Google DataTransport",
-        "version": null,
+        "version": "5.0.0",
         "category": "firebase",
         "confidence": "observed"
       },
@@ -197,10 +224,28 @@
         "confidence": "observed"
       },
       {
+        "name": "Navigation 3",
+        "version": null,
+        "category": "rendering",
+        "confidence": "observed"
+      },
+      {
+        "name": "Rive",
+        "version": null,
+        "category": "rendering",
+        "confidence": "observed"
+      },
+      {
         "name": "libphonenumber",
         "version": null,
         "category": "telephony",
         "confidence": "observed"
+      },
+      {
+        "name": "Google Play In-App Updates",
+        "version": "2.1.0",
+        "category": "architecture",
+        "confidence": "inferred"
       }
     ],
     "platform": {

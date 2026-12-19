@@ -15,13 +15,13 @@
       "unknown": false
     }
   },
-  "version": "9.12.0",
+  "version": "9.13.1",
   "public_store_build": true,
   "dates": {
-    "captured_at": "2026-11-01T21:40:25Z",
-    "store_first_seen_at": "2026-11-04T12:06:34Z",
-    "store_updated_at": "2026-10-17T01:35:06Z",
-    "exported_at": "2026-11-12T00:31:40Z"
+    "captured_at": "2026-12-17T08:31:34Z",
+    "store_first_seen_at": null,
+    "store_updated_at": null,
+    "exported_at": "2026-12-19T20:40:16Z"
   },
   "source": {
     "kind": "static_binary_analysis",
@@ -36,7 +36,7 @@
     "stale": false
   },
   "stack": {
-    "sdk_count": 34,
+    "sdk_count": 35,
     "languages": [
       "C/C++ (native)",
       "Java",
@@ -52,6 +52,7 @@
       "Rive"
     ],
     "build_system": [
+      "Android Gradle Plugin 9.1.1",
       "Gradle (inferred)"
     ],
     "sdks": [
@@ -74,8 +75,14 @@
         "confidence": "observed"
       },
       {
+        "name": "Google Play In-App Review",
+        "version": "2.0.1",
+        "category": "analytics",
+        "confidence": "inferred"
+      },
+      {
         "name": "Google Mobile Ads (AdMob)",
-        "version": null,
+        "version": "23.5.0",
         "category": "ads",
         "confidence": "observed"
       },
@@ -83,12 +90,6 @@
         "name": "New Relic",
         "version": null,
         "category": "crash_perf",
-        "confidence": "observed"
-      },
-      {
-        "name": "Google Play Billing",
-        "version": null,
-        "category": "payments",
         "confidence": "observed"
       },
       {
@@ -117,7 +118,7 @@
       },
       {
         "name": "OkHttp",
-        "version": null,
+        "version": "5.1.0",
         "category": "networking",
         "confidence": "observed"
       },
@@ -153,7 +154,7 @@
       },
       {
         "name": "Google Location",
-        "version": null,
+        "version": "21.3.0",
         "category": "maps",
         "confidence": "observed"
       },
@@ -200,6 +201,12 @@
         "confidence": "observed"
       },
       {
+        "name": "kotlinx.serialization",
+        "version": null,
+        "category": "serialization",
+        "confidence": "observed"
+      },
+      {
         "name": "Firebase",
         "version": null,
         "category": "firebase",
@@ -207,7 +214,7 @@
       },
       {
         "name": "Google DataTransport",
-        "version": null,
+        "version": "3.1.9",
         "category": "firebase",
         "confidence": "observed"
       },
@@ -270,7 +277,7 @@
         "Android"
       ],
       "abis": [
-        "arm64-v8a"
+        "armeabi-v7a"
       ],
       "localization_count": null
     },
@@ -312,7 +319,6 @@
         "android.permission.USE_FINGERPRINT",
         "android.permission.WAKE_LOCK",
         "android.permission.WRITE_EXTERNAL_STORAGE",
-        "com.android.vending.BILLING",
         "com.espn.fantasy.lm.football.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
         "com.google.android.c2dm.permission.RECEIVE",
         "com.google.android.gms.permission.AD_ID"

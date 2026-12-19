@@ -13,9 +13,9 @@
 | Company | [Meta Platforms, Inc.](../../../../companies/meta-platforms-inc.md) |
 | Store id | `com.facebook.katana` |
 | Bundle / package id | `com.facebook.katana` |
-| Latest version | 587.0.0.39.55 (analysed 2026-11-14) |
-| Versions tracked | 3 |
-| SDKs in latest version | 2 |
+| Latest version | 590.1.0.55.111 (analysed 2026-12-17) |
+| Versions tracked | 4 |
+| SDKs in latest version | 7 |
 | Languages | C/C++ (native), Java, Kotlin, React Native / JavaScript |
 | UI | Android Views (inferred) |
 | Build | Gradle (inferred) |
@@ -30,6 +30,11 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/charts/apps/android/meta-platforms-inc/facebook-dark.svg"><img alt="SDKs by category" src="../../../../assets/charts/apps/android/meta-platforms-inc/facebook-light.svg"></picture>
 
 - **Ads** (1): Meta Audience Network
+- **Analytics** (1): Google Play In-App Review 2.0.1
+- **Architecture** (1): Google Play In-App Updates 2.1.0
+- **Sign-in and auth** (1): Google FIDO2 / Passkeys 21.0.0
+- **ML and AI** (1): ML Kit GenAI (Gemini Nano) 1.0.0-beta3
+- **React native** (1): React Native
 - **Reactive and async** (1): Kotlin Coroutines
 
 <details>
@@ -43,9 +48,14 @@ Advertising ID, Approximate location, Biometric auth, Bluetooth, Bluetooth (conn
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
+| 590.1.0.55.111 | 2026-12-17 |  | 7 | +5 / −0 | No | No | [590.1.0.55.111.json](590.1.0.55.111.json) |
 | 587.0.0.39.55 | 2026-11-14 |  | 2 | +0 / −0 | No | No | [587.0.0.39.55.json](587.0.0.39.55.json) |
 | 585.0.0.47.54 | 2026-11-02 |  | 2 | +0 / −0 | No | No | [585.0.0.47.54.json](585.0.0.47.54.json) |
 | 584.0.0.51.56 | 2026-10-24 |  | 2 |  | No | No | [584.0.0.51.56.json](584.0.0.51.56.json) |
+
+### SDK changes between versions
+
+- 587.0.0.39.55 → 590.1.0.55.111: added Google FIDO2 / Passkeys, Google Play In-App Review, Google Play In-App Updates, ML Kit GenAI (Gemini Nano), React Native
 
 ---
 

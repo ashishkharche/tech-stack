@@ -4,16 +4,17 @@
 
 The company name is the developer name on the store listing.
 
-**3** apps (0 iOS, 3 Android) · **4** versions · **39** distinct SDKs across their latest versions
+**4** apps (0 iOS, 4 Android) · **5** versions · **44** distinct SDKs across their latest versions
 
 <table>
-<tr><td align="center" valign="top" width="16%"><a href="../apps/android/tiktok-pte-ltd/tiktok/README.md"><img src="../assets/icons/android/com.zhiliaoapp.musically.png" width="56" height="56" alt="TikTok icon"></a><br><a href="../apps/android/tiktok-pte-ltd/tiktok/README.md"><sub><b>TikTok</b></sub></a><br><sub>Android · 39 SDKs</sub></td><td align="center" valign="top" width="16%"><a href="../apps/android/tiktok-pte-ltd/tiktok-lite/README.md"><img src="../assets/icons/android/com.tiktok.lite.go.png" width="56" height="56" alt="TikTok Lite icon"></a><br><a href="../apps/android/tiktok-pte-ltd/tiktok-lite/README.md"><sub><b>TikTok Lite</b></sub></a><br><sub>Android · 17 SDKs</sub></td><td align="center" valign="top" width="16%"><a href="../apps/android/tiktok-pte-ltd/tiktok-pro/README.md"><img src="../assets/icons/android/com.ss.android.ugc.tiktok.pro.png" width="56" height="56" alt="TikTok Pro icon"></a><br><a href="../apps/android/tiktok-pte-ltd/tiktok-pro/README.md"><sub><b>TikTok Pro</b></sub></a><br><sub>Android · 21 SDKs</sub></td></tr>
+<tr><td align="center" valign="top" width="16%"><a href="../apps/android/tiktok-pte-ltd/pinedrama/README.md"><img src="../assets/icons/android/com.ss.android.ttmd.video.png" width="56" height="56" alt="PineDrama icon"></a><br><a href="../apps/android/tiktok-pte-ltd/pinedrama/README.md"><sub><b>PineDrama</b></sub></a><br><sub>Android · 38 SDKs</sub></td><td align="center" valign="top" width="16%"><a href="../apps/android/tiktok-pte-ltd/tiktok/README.md"><img src="../assets/icons/android/com.zhiliaoapp.musically.png" width="56" height="56" alt="TikTok icon"></a><br><a href="../apps/android/tiktok-pte-ltd/tiktok/README.md"><sub><b>TikTok</b></sub></a><br><sub>Android · 39 SDKs</sub></td><td align="center" valign="top" width="16%"><a href="../apps/android/tiktok-pte-ltd/tiktok-lite/README.md"><img src="../assets/icons/android/com.tiktok.lite.go.png" width="56" height="56" alt="TikTok Lite icon"></a><br><a href="../apps/android/tiktok-pte-ltd/tiktok-lite/README.md"><sub><b>TikTok Lite</b></sub></a><br><sub>Android · 17 SDKs</sub></td><td align="center" valign="top" width="16%"><a href="../apps/android/tiktok-pte-ltd/tiktok-pro/README.md"><img src="../assets/icons/android/com.ss.android.ugc.tiktok.pro.png" width="56" height="56" alt="TikTok Pro icon"></a><br><a href="../apps/android/tiktok-pte-ltd/tiktok-pro/README.md"><sub><b>TikTok Pro</b></sub></a><br><sub>Android · 21 SDKs</sub></td></tr>
 </table>
 
 ## Apps
 
 | | App | Platform | Versions | Latest | Analysed | SDKs | Tracked |
 |---|---|---|---|---|---|---|---|
+| <img src="../assets/icons/android/com.ss.android.ttmd.video.png" width="20" height="20" alt="PineDrama icon"> | [PineDrama - Short Dramas](../apps/android/tiktok-pte-ltd/pinedrama/README.md) | Android | 1 | 48.2.4 | 2026-12-17 | 38 | No |
 | <img src="../assets/icons/android/com.zhiliaoapp.musically.png" width="20" height="20" alt="TikTok icon"> | [TikTok - Videos, Shop & LIVE](../apps/android/tiktok-pte-ltd/tiktok/README.md) | Android | 1 | 45.5.1 | 2026-06-19 | 39 | No |
 | <img src="../assets/icons/android/com.tiktok.lite.go.png" width="20" height="20" alt="TikTok Lite icon"> | [TikTok Lite - Faster TikTok](../apps/android/tiktok-pte-ltd/tiktok-lite/README.md) | Android | 1 | 47.5.52 | 2026-11-02 | 17 | No |
 | <img src="../assets/icons/android/com.ss.android.ugc.tiktok.pro.png" width="20" height="20" alt="TikTok Pro icon"> | [TikTok Pro - Events](../apps/android/tiktok-pte-ltd/tiktok-pro/README.md) | Android | 2 | 47.7.3 | 2026-11-29 | 21 | No |
@@ -28,26 +29,26 @@ Counted across the latest version of each app.
 
 | SDK | Apps |
 |---|---|
-| Firebase | 3 of 3 |
-| Firebase Analytics | 3 of 3 |
-| Firebase Messaging | 3 of 3 |
-| Fresco | 3 of 3 |
-| Google App Measurement | 3 of 3 |
-| Google DataTransport | 3 of 3 |
-| Google Maps | 3 of 3 |
-| Google Play services | 3 of 3 |
-| Google Sign-In / Auth | 3 of 3 |
-| Material Components | 3 of 3 |
-| OkHttp | 3 of 3 |
-| AppAuth | 2 of 3 |
-| AppsFlyer | 2 of 3 |
-| Cronet | 2 of 3 |
-| Facebook Login | 2 of 3 |
-| Facebook SDK | 2 of 3 |
-| Facebook Share | 2 of 3 |
-| Google Location | 2 of 3 |
-| Google Mobile Ads (AdMob) | 2 of 3 |
-| Kotlin Coroutines | 2 of 3 |
+| Firebase | 4 of 4 |
+| Firebase Analytics | 4 of 4 |
+| Firebase Messaging | 4 of 4 |
+| Fresco | 4 of 4 |
+| Google App Measurement | 4 of 4 |
+| Google DataTransport | 4 of 4 |
+| Google Maps | 4 of 4 |
+| Google Play services | 4 of 4 |
+| Google Sign-In / Auth | 4 of 4 |
+| Material Components | 4 of 4 |
+| OkHttp | 4 of 4 |
+| AppAuth | 3 of 4 |
+| AppsFlyer | 3 of 4 |
+| Cronet | 3 of 4 |
+| Facebook Login | 3 of 4 |
+| Facebook SDK | 3 of 4 |
+| Facebook Share | 3 of 4 |
+| Google Location | 3 of 4 |
+| Google Mobile Ads (AdMob) | 3 of 4 |
+| Kotlin Coroutines | 3 of 4 |
 
 ---
 

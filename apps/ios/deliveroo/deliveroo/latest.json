@@ -15,13 +15,13 @@
       "unknown": false
     }
   },
-  "version": "3.351.0",
+  "version": "3.352.0",
   "public_store_build": true,
   "dates": {
-    "captured_at": "2026-12-09T04:22:31Z",
+    "captured_at": "2026-12-17T04:19:47Z",
     "store_first_seen_at": null,
     "store_updated_at": null,
-    "exported_at": "2026-12-09T04:56:45Z"
+    "exported_at": "2026-12-19T20:40:16Z"
   },
   "source": {
     "kind": "static_binary_analysis",
@@ -36,7 +36,7 @@
     "stale": false
   },
   "stack": {
-    "sdk_count": 100,
+    "sdk_count": 102,
     "languages": [
       "C/C++",
       "Metal (shaders)",
@@ -135,6 +135,12 @@
       {
         "name": "FBSDKCoreKit",
         "version": "1.0",
+        "category": "analytics",
+        "confidence": "observed"
+      },
+      {
+        "name": "mParticle",
+        "version": "8.43.1",
         "category": "analytics",
         "confidence": "observed"
       },
@@ -265,9 +271,9 @@
         "confidence": "observed"
       },
       {
-        "name": "Reachability",
+        "name": "UserMessagingPlatform",
         "version": null,
-        "category": "networking",
+        "category": "privacy_consent",
         "confidence": "observed"
       },
       {
@@ -296,6 +302,30 @@
       },
       {
         "name": "GoogleMaps",
+        "version": null,
+        "category": "maps",
+        "confidence": "observed"
+      },
+      {
+        "name": "GooglePlaces",
+        "version": "10.0.0",
+        "category": "maps",
+        "confidence": "observed"
+      },
+      {
+        "name": "GooglePlacesSwift",
+        "version": "10.0.0",
+        "category": "maps",
+        "confidence": "observed"
+      },
+      {
+        "name": "GooglePlacesSwiftTarget",
+        "version": null,
+        "category": "maps",
+        "confidence": "observed"
+      },
+      {
+        "name": "GooglePlacesTarget",
         "version": null,
         "category": "maps",
         "confidence": "observed"
@@ -439,6 +469,12 @@
         "confidence": "observed"
       },
       {
+        "name": "DDIcons",
+        "version": null,
+        "category": "other",
+        "confidence": "observed"
+      },
+      {
         "name": "DebugTools",
         "version": null,
         "category": "other",
@@ -446,30 +482,6 @@
       },
       {
         "name": "Frames",
-        "version": null,
-        "category": "other",
-        "confidence": "observed"
-      },
-      {
-        "name": "GooglePlaces",
-        "version": "10.0.0",
-        "category": "other",
-        "confidence": "observed"
-      },
-      {
-        "name": "GooglePlacesSwift",
-        "version": "10.0.0",
-        "category": "other",
-        "confidence": "observed"
-      },
-      {
-        "name": "GooglePlacesSwiftTarget",
-        "version": null,
-        "category": "other",
-        "confidence": "observed"
-      },
-      {
-        "name": "GooglePlacesTarget",
         "version": null,
         "category": "other",
         "confidence": "observed"

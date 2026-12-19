@@ -13,12 +13,12 @@
 | Company | [APCOA GmbH](../../../../companies/apcoa-gmbh.md) |
 | Store id | `com.europark.mobilparkering` |
 | Bundle / package id | `com.europark.mobilparkering` |
-| Latest version | 26.11.8 (analysed 2026-11-10) |
-| Versions tracked | 1 |
-| SDKs in latest version | 26 |
+| Latest version | 26.13.0 (analysed 2026-12-17) |
+| Versions tracked | 2 |
+| SDKs in latest version | 31 |
 | Languages | C/C++ (native), Flutter / Dart, Java, Kotlin, React Native / JavaScript |
 | UI | Fresco, Jetpack Compose, Material Components |
-| Build | Gradle (inferred) |
+| Build | Android Gradle Plugin 8.9.1, Gradle (inferred) |
 | Minimum OS | API 28, targets API 36 |
 | Devices / ABIs | Android |
 | Capabilities | 9 |
@@ -29,19 +29,21 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/charts/apps/android/apcoa-gmbh/apcoa-flow-dark.svg"><img alt="SDKs by category" src="../../../../assets/charts/apps/android/apcoa-gmbh/apcoa-flow-light.svg"></picture>
 
+- **Analytics** (4): Firebase Analytics, Google Play In-App Review 2.0.2, Mixpanel, Play Install Referrer
 - **Storage** (4): DataStore, Okio, Room, SQLCipher
-- **Firebase** (3): Firebase, Google DataTransport, Google Play services
-- **Maps and location** (3): Google Location, Google Maps, Mapbox
-- **Networking** (3): Cronet, Cronet (Google), OkHttp
+- **Firebase** (3): Firebase, Google DataTransport 3.3.0, Google Play services
+- **Maps and location** (3): Google Location 21.3.0, Google Maps 20.0.0, Mapbox
+- **Networking** (3): Cronet, Cronet (Google), OkHttp 4.12.0
 - **UI and rendering** (3): Fresco, Jetpack Compose, Material Components
-- **Analytics** (2): Firebase Analytics, Mixpanel
+- **Sign-in and auth** (2): Google FIDO2 / Passkeys 20.0.1, Google Sign-In / Auth
 - **Messaging and push** (2): CleverTap, Firebase Messaging
-- **Anti-fraud and integrity** (1): Play Integrity
-- **Sign-in and auth** (1): Google Sign-In / Auth
-- **Crash and performance** (1): Firebase Crashlytics
+- **Anti-fraud and integrity** (1): Play Integrity 1.4.0
+- **Crash and performance** (1): Firebase Crashlytics 20.0.4
 - **Feature flags** (1): Firebase Remote Config
 - **Payments** (1): Stripe
+- **React native** (1): React Native
 - **Reactive and async** (1): Kotlin Coroutines
+- **Serialization** (1): kotlinx.serialization
 
 <details>
 <summary>Capabilities (9)</summary>
@@ -54,7 +56,12 @@ Activity / fitness recognition, Approximate location, Background location, Draw 
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
+| 26.13.0 | 2026-12-17 |  | 31 | +5 / −0 | No | No | [26.13.0.json](26.13.0.json) |
 | 26.11.8 | 2026-11-10 |  | 26 |  | No | No | [26.11.8.json](26.11.8.json) |
+
+### SDK changes between versions
+
+- 26.11.8 → 26.13.0: added Google FIDO2 / Passkeys, Google Play In-App Review, kotlinx.serialization, Play Install Referrer, React Native
 
 ---
 

@@ -13,15 +13,15 @@
 | Company | [SKYWORK AI PTE.LTD.](../../../../companies/skywork-ai-pte-ltd.md) |
 | Store id | `com.freereels.app` |
 | Bundle / package id | `com.freereels.app` |
-| Latest version | 2.5.40 (analysed 2026-11-14) |
-| Versions tracked | 2 |
-| SDKs in latest version | 38 |
+| Latest version | 2.6.01 (analysed 2026-12-18) |
+| Versions tracked | 3 |
+| SDKs in latest version | 43 |
 | Languages | C/C++ (native), Java, Kotlin, Unity (C# / IL2CPP) |
 | UI | Coil, Jetpack Compose, Lottie, Material Components |
-| Build | Gradle (inferred) |
+| Build | Android Gradle Plugin 8.13.2, Gradle (inferred) |
 | Minimum OS | API 26, targets API 36 |
 | Devices / ABIs | Android |
-| Capabilities | 8 |
+| Capabilities | 9 |
 | Declares tracking | Yes |
 | Tracked | No. Kept for history. |
 
@@ -29,26 +29,28 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/charts/apps/android/skywork-ai-pte-ltd/freereels-dark.svg"><img alt="SDKs by category" src="../../../../assets/charts/apps/android/skywork-ai-pte-ltd/freereels-light.svg"></picture>
 
-- **Ads** (8): AppLovin, Fyber, Google Ad Manager, Google Mobile Ads (AdMob), Meta Audience Network, Pangle, Unity Ads, Vungle
-- **Analytics** (4): AppsFlyer, Facebook SDK, Firebase Analytics, Google App Measurement
-- **Networking** (4): Cronet, Cronet (Google), OkHttp, Retrofit
+- **Ads** (9): AppLovin, Fyber, Google Ad Manager, Google Ads Mobile SDK, Google Mobile Ads (AdMob), Meta Audience Network, Pangle, Unity Ads, Vungle
+- **Analytics** (5): AppsFlyer, Facebook SDK, Firebase Analytics 23.0.0, Google App Measurement, Play Install Referrer
+- **Networking** (4): Cronet, Cronet (Google), OkHttp 4.12.0, Retrofit
 - **UI and rendering** (4): Coil, Jetpack Compose, Lottie, Material Components
 - **Storage** (4): DataStore, MMKV, Okio, Room
-- **Firebase** (3): Firebase, Google DataTransport, Google Play services
-- **Sign-in and auth** (2): Facebook Login, Google Sign-In / Auth
-- **Crash and performance** (2): Firebase Crashlytics, Firebase Performance
-- **Anti-fraud and integrity** (1): Play Integrity
+- **Sign-in and auth** (3): Facebook Login, Google FIDO2 / Passkeys 20.0.1, Google Sign-In / Auth
+- **Firebase** (3): Firebase, Google DataTransport 3.3.0, Google Play services
+- **Crash and performance** (2): Firebase Crashlytics 20.0.0, Firebase Performance
+- **Anti-fraud and integrity** (1): Play Integrity 1.3.0
 - **Feature flags** (1): Firebase Remote Config
-- **Maps and location** (1): Google Location
+- **Maps and location** (1): Google Location 19.0.0
+- **Media** (1): Media3 (ExoPlayer)
 - **Messaging and push** (1): Firebase Messaging
-- **Payments** (1): Google Play Billing
+- **Payments** (1): Google Play Billing 8.3.0
 - **Reactive and async** (1): Kotlin Coroutines
+- **Serialization** (1): kotlinx.serialization
 - **Social** (1): Facebook Share
 
 <details>
-<summary>Capabilities (8)</summary>
+<summary>Capabilities (9)</summary>
 
-Advertising ID, Bluetooth, Calendar (write), Camera, Foreground service, Notifications, Phone / carrier info, Storage (read)
+Advertising ID, Bluetooth, Calendar (write), Camera, Foreground service, Media: video, Notifications, Phone / carrier info, Storage (read)
 
 </details>
 
@@ -56,8 +58,13 @@ Advertising ID, Bluetooth, Calendar (write), Camera, Foreground service, Notific
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
+| 2.6.01 | 2026-12-18 |  | 43 | +5 / −0 | No | No | [2.6.01.json](2.6.01.json) |
 | 2.5.40 | 2026-11-14 |  | 38 | +0 / −0 | No | No | [2.5.40.json](2.5.40.json) |
 | 2.5.20 | 2026-11-02 | 2026-10-27 | 38 |  | No | No | [2.5.20.json](2.5.20.json) |
+
+### SDK changes between versions
+
+- 2.5.40 → 2.6.01: added Google Ads Mobile SDK, Google FIDO2 / Passkeys, kotlinx.serialization, Media3 (ExoPlayer), Play Install Referrer
 
 ---
 

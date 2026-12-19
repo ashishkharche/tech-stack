@@ -1,7 +1,7 @@
 {
   "schema_version": "1.1",
   "app": {
-    "name": "Manus AI",
+    "name": "Manus",
     "slug": "manus-ai",
     "platform": "android",
     "store": "google_play",
@@ -21,7 +21,7 @@
     "captured_at": "2026-12-06T20:36:31Z",
     "store_first_seen_at": "2026-12-05T00:00:05Z",
     "store_updated_at": "2026-12-04T15:59:57Z",
-    "exported_at": "2026-12-06T20:59:43Z"
+    "exported_at": "2026-12-19T20:40:16Z"
   },
   "source": {
     "kind": "static_binary_analysis",

@@ -4,17 +4,17 @@
 
 The company name is the developer name on the store listing.
 
-**1** apps (0 iOS, 1 Android) · **1** versions · **25** distinct SDKs across their latest versions
+**1** apps (0 iOS, 1 Android) · **2** versions · **32** distinct SDKs across their latest versions
 
 <table>
-<tr><td align="center" valign="top" width="16%"><a href="../apps/android/posten-bring/bring/README.md"><img src="../assets/icons/android/com.bring.sporing.controller.png" width="56" height="56" alt="Bring icon"></a><br><a href="../apps/android/posten-bring/bring/README.md"><sub><b>Bring</b></sub></a><br><sub>Android · 25 SDKs</sub></td></tr>
+<tr><td align="center" valign="top" width="16%"><a href="../apps/android/posten-bring/bring/README.md"><img src="../assets/icons/android/com.bring.sporing.controller.png" width="56" height="56" alt="Bring icon"></a><br><a href="../apps/android/posten-bring/bring/README.md"><sub><b>Bring</b></sub></a><br><sub>Android · 32 SDKs</sub></td></tr>
 </table>
 
 ## Apps
 
 | | App | Platform | Versions | Latest | Analysed | SDKs | Tracked |
 |---|---|---|---|---|---|---|---|
-| <img src="../assets/icons/android/com.bring.sporing.controller.png" width="20" height="20" alt="Bring icon"> | [Bring](../apps/android/posten-bring/bring/README.md) | Android | 1 | 8.4.5 | 2026-11-13 | 25 | No |
+| <img src="../assets/icons/android/com.bring.sporing.controller.png" width="20" height="20" alt="Bring icon"> | [Bring](../apps/android/posten-bring/bring/README.md) | Android | 2 | 8.6 | 2026-12-17 | 32 | No |
 
 ## SDKs by category
 

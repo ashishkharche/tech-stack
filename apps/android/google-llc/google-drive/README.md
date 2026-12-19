@@ -13,10 +13,10 @@
 | Company | [Google LLC](../../../../companies/google-llc.md) |
 | Store id | `com.google.android.apps.docs` |
 | Bundle / package id | `com.google.android.apps.docs` |
-| Latest version | 2.26.437.0.all.alldpi (analysed 2026-11-02) |
-| Versions tracked | 2 |
+| Latest version | 2.26.502.0.all.alldpi (analysed 2026-12-18) |
+| Versions tracked | 3 |
 | SDKs in latest version | 21 |
-| Languages | C/C++ (native), Java, Kotlin |
+| Languages | C/C++ (native), Java, Kotlin, Kotlin Multiplatform |
 | UI | Coil, Glide, Jetpack Compose, Lottie, Material Components |
 | Build | Gradle (inferred) |
 | Minimum OS | API 26, targets API 37 |
@@ -30,7 +30,7 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/charts/apps/android/google-llc/google-drive-dark.svg"><img alt="SDKs by category" src="../../../../assets/charts/apps/android/google-llc/google-drive-light.svg"></picture>
 
 - **UI and rendering** (5): Coil, Glide, Jetpack Compose, Lottie, Material Components
-- **Networking** (3): Cronet, Cronet (Google), OkHttp
+- **Networking** (3): Cronet, Cronet (Google), OkHttp 5.5.0
 - **Sign-in and auth** (2): AppAuth, Google Sign-In / Auth
 - **Firebase** (2): Firebase, Google Play services
 - **Storage** (2): DataStore, Room
@@ -53,6 +53,7 @@ Camera, Contacts (read), Foreground service, Foreground service: media playback,
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
+| 2.26.502.0.all.alldpi | 2026-12-18 |  | 21 | +0 / −0 | No | No | [2.26.502.0.all.alldpi.json](2.26.502.0.all.alldpi.json) |
 | 2.26.437.0.all.alldpi | 2026-11-02 |  | 21 | +3 / −1 | No | No | [2.26.437.0.all.alldpi.json](2.26.437.0.all.alldpi.json) |
 | 2.26.227.0.all.alldpi | 2026-06-19 |  | 19 |  | No | No | [2.26.227.0.all.alldpi.json](2.26.227.0.all.alldpi.json) |
 

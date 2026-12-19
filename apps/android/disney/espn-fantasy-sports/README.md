@@ -13,12 +13,12 @@
 | Company | [Disney](../../../../companies/disney.md) |
 | Store id | `com.espn.fantasy.lm.football` |
 | Bundle / package id | `com.espn.fantasy.lm.football` |
-| Latest version | 9.12.0 (analysed 2026-11-01) |
-| Versions tracked | 2 |
-| SDKs in latest version | 34 |
+| Latest version | 9.13.1 (analysed 2026-12-17) |
+| Versions tracked | 3 |
+| SDKs in latest version | 35 |
 | Languages | C/C++ (native), Java, Kotlin |
 | UI | Coil, Glide, Jetpack Compose, Lottie, Material Components, Rive |
-| Build | Gradle (inferred) |
+| Build | Android Gradle Plugin 9.1.1, Gradle (inferred) |
 | Minimum OS | API 24, targets API 36 |
 | Devices / ABIs | Android |
 | Capabilities | 11 |
@@ -30,20 +30,20 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/charts/apps/android/disney/espn-fantasy-sports-dark.svg"><img alt="SDKs by category" src="../../../../assets/charts/apps/android/disney/espn-fantasy-sports-light.svg"></picture>
 
 - **UI and rendering** (7): AndroidSVG, Coil, Glide, Jetpack Compose, Lottie, Material Components, Rive
-- **Networking** (5): Cronet, Cronet (Google), OkHttp, Retrofit, Volley
-- **Analytics** (3): Adobe Experience Platform, comScore, Firebase Analytics
-- **Firebase** (3): Firebase, Google DataTransport, Google Play services
+- **Networking** (5): Cronet, Cronet (Google), OkHttp 5.1.0, Retrofit, Volley
+- **Analytics** (4): Adobe Experience Platform, comScore, Firebase Analytics, Google Play In-App Review 2.0.1
+- **Firebase** (3): Firebase, Google DataTransport 3.1.9, Google Play services
 - **Storage** (3): DataStore, Okio, Room
 - **Media** (2): Google Cast, Media3 (ExoPlayer)
 - **Messaging and push** (2): Braze, Firebase Messaging
 - **Reactive and async** (2): Kotlin Coroutines, RxJava
-- **Ads** (1): Google Mobile Ads (AdMob)
+- **Ads** (1): Google Mobile Ads (AdMob) 23.5.0
 - **Sign-in and auth** (1): Google Sign-In / Auth
 - **Crash and performance** (1): New Relic
 - **GraphQL** (1): Apollo GraphQL
-- **Maps and location** (1): Google Location
-- **Payments** (1): Google Play Billing
+- **Maps and location** (1): Google Location 21.3.0
 - **Privacy and consent** (1): OneTrust
+- **Serialization** (1): kotlinx.serialization
 
 <details>
 <summary>Capabilities (11)</summary>
@@ -56,11 +56,13 @@ Advertising ID, Approximate location, Biometric auth, Camera, Fingerprint auth, 
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
+| 9.13.1 | 2026-12-17 |  | 35 | +2 / −1 | No | No | [9.13.1.json](9.13.1.json) |
 | 9.12.0 | 2026-11-01 | 2026-10-17 | 34 | +4 / −3 | No | No | [9.12.0.json](9.12.0.json) |
 | 9.8.0 | 2026-06-19 |  | 33 |  | No | No | [9.8.0.json](9.8.0.json) |
 
 ### SDK changes between versions
 
+- 9.12.0 → 9.13.1: added Google Play In-App Review, kotlinx.serialization; removed Google Play Billing
 - 9.8.0 → 9.12.0: added Cronet, Cronet (Google), Rive, Volley; removed Kochava, kotlinx.serialization, Play Install Referrer
 
 ---

@@ -15,13 +15,13 @@
       "unknown": false
     }
   },
-  "version": "587.0.0.39.55",
+  "version": "590.1.0.55.111",
   "public_store_build": true,
   "dates": {
-    "captured_at": "2026-11-14T04:35:36Z",
+    "captured_at": "2026-12-17T20:18:35Z",
     "store_first_seen_at": null,
     "store_updated_at": null,
-    "exported_at": "2026-11-14T05:32:40Z"
+    "exported_at": "2026-12-19T20:40:16Z"
   },
   "source": {
     "kind": "static_binary_analysis",
@@ -36,7 +36,7 @@
     "stale": false
   },
   "stack": {
-    "sdk_count": 2,
+    "sdk_count": 7,
     "languages": [
       "C/C++ (native)",
       "Java",
@@ -52,15 +52,45 @@
     ],
     "sdks": [
       {
+        "name": "Google Play In-App Review",
+        "version": "2.0.1",
+        "category": "analytics",
+        "confidence": "inferred"
+      },
+      {
         "name": "Meta Audience Network",
         "version": null,
         "category": "ads",
         "confidence": "observed"
       },
       {
+        "name": "Google FIDO2 / Passkeys",
+        "version": "21.0.0",
+        "category": "auth",
+        "confidence": "inferred"
+      },
+      {
+        "name": "ML Kit GenAI (Gemini Nano)",
+        "version": "1.0.0-beta3",
+        "category": "ml_ai",
+        "confidence": "inferred"
+      },
+      {
         "name": "Kotlin Coroutines",
         "version": null,
         "category": "reactive",
+        "confidence": "observed"
+      },
+      {
+        "name": "Google Play In-App Updates",
+        "version": "2.1.0",
+        "category": "architecture",
+        "confidence": "inferred"
+      },
+      {
+        "name": "React Native",
+        "version": null,
+        "category": "react_native",
         "confidence": "observed"
       }
     ],

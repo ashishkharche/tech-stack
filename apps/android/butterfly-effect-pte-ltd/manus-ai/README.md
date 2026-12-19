@@ -1,8 +1,8 @@
-<sub><picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/logo/logo-dark.svg"><img src="../../../../assets/logo/logo-light.svg" width="14" height="14" alt=""></picture> [Tech Stack](../../../../README.md) / [BUTTERFLY EFFECT PTE. LTD.](../../../../companies/butterfly-effect-pte-ltd.md) / Manus AI</sub>
+<sub><picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/logo/logo-dark.svg"><img src="../../../../assets/logo/logo-light.svg" width="14" height="14" alt=""></picture> [Tech Stack](../../../../README.md) / [BUTTERFLY EFFECT PTE. LTD.](../../../../companies/butterfly-effect-pte-ltd.md) / Manus</sub>
 
-<img src="../../../../assets/icons/android/tech.butterfly.app.png" width="96" height="96" alt="Manus AI icon">
+<img src="../../../../assets/icons/android/tech.butterfly.app.png" width="96" height="96" alt="Manus icon">
 
-# Manus AI
+# Manus
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/badges/android-dark.svg"><img alt="Android" src="../../../../assets/badges/android-light.svg"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/badges/active-dark.svg"><img alt="Tracked" src="../../../../assets/badges/active-light.svg"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/badges/floor-dark.svg"><img alt="SDK list is a floor" src="../../../../assets/badges/floor-light.svg"></picture>
 

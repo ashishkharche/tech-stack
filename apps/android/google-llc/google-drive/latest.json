@@ -15,13 +15,13 @@
       "unknown": false
     }
   },
-  "version": "2.26.437.0.all.alldpi",
+  "version": "2.26.502.0.all.alldpi",
   "public_store_build": true,
   "dates": {
-    "captured_at": "2026-11-02T02:28:31Z",
+    "captured_at": "2026-12-18T20:18:01Z",
     "store_first_seen_at": null,
     "store_updated_at": null,
-    "exported_at": "2026-11-12T00:31:40Z"
+    "exported_at": "2026-12-19T20:40:16Z"
   },
   "source": {
     "kind": "static_binary_analysis",
@@ -40,7 +40,8 @@
     "languages": [
       "C/C++ (native)",
       "Java",
-      "Kotlin"
+      "Kotlin",
+      "Kotlin Multiplatform"
     ],
     "frameworks": [],
     "ui_graphics": [
@@ -86,7 +87,7 @@
       },
       {
         "name": "OkHttp",
-        "version": null,
+        "version": "5.5.0",
         "category": "networking",
         "confidence": "observed"
       },
