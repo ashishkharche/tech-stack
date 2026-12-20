@@ -40,21 +40,21 @@
 <text x="452.6" y="197" font-size="12" text-anchor="end" fill="#4D5755">5</text>
 <rect x="491.7" y="184" width="53.0" height="16" rx="3" fill="#090A0B"/>
 <text x="550.7" y="197" font-size="12" fill="#4D5755">8</text>
-<text x="171.44" y="222" font-size="13" text-anchor="end" fill="#090A0B">Lottie</text>
-<rect x="465.2" y="209" width="26.5" height="16" rx="3" fill="#5F6A6C"/>
-<text x="459.2" y="222" font-size="12" text-anchor="end" fill="#4D5755">4</text>
-<rect x="491.7" y="209" width="46.4" height="16" rx="3" fill="#090A0B"/>
-<text x="544.1" y="222" font-size="12" fill="#4D5755">7</text>
-<text x="171.44" y="247" font-size="13" text-anchor="end" fill="#090A0B">mParticle</text>
-<rect x="438.7" y="234" width="53.0" height="16" rx="3" fill="#5F6A6C"/>
-<text x="432.7" y="247" font-size="12" text-anchor="end" fill="#4D5755">8</text>
-<rect x="491.7" y="234" width="19.9" height="16" rx="3" fill="#090A0B"/>
-<text x="517.6" y="247" font-size="12" fill="#4D5755">3</text>
-<text x="171.44" y="272" font-size="13" text-anchor="end" fill="#090A0B">CameraX</text>
-<rect x="458.6" y="259" width="33.1" height="16" rx="3" fill="#5F6A6C"/>
-<text x="452.6" y="272" font-size="12" text-anchor="end" fill="#4D5755">5</text>
-<rect x="491.7" y="259" width="33.1" height="16" rx="3" fill="#090A0B"/>
-<text x="530.8" y="272" font-size="12" fill="#4D5755">5</text>
+<text x="171.44" y="222" font-size="13" text-anchor="end" fill="#090A0B">CameraX</text>
+<rect x="458.6" y="209" width="33.1" height="16" rx="3" fill="#5F6A6C"/>
+<text x="452.6" y="222" font-size="12" text-anchor="end" fill="#4D5755">5</text>
+<rect x="491.7" y="209" width="39.8" height="16" rx="3" fill="#090A0B"/>
+<text x="537.5" y="222" font-size="12" fill="#4D5755">6</text>
+<text x="171.44" y="247" font-size="13" text-anchor="end" fill="#090A0B">Lottie</text>
+<rect x="465.2" y="234" width="26.5" height="16" rx="3" fill="#5F6A6C"/>
+<text x="459.2" y="247" font-size="12" text-anchor="end" fill="#4D5755">4</text>
+<rect x="491.7" y="234" width="46.4" height="16" rx="3" fill="#090A0B"/>
+<text x="544.1" y="247" font-size="12" fill="#4D5755">7</text>
+<text x="171.44" y="272" font-size="13" text-anchor="end" fill="#090A0B">mParticle</text>
+<rect x="438.7" y="259" width="53.0" height="16" rx="3" fill="#5F6A6C"/>
+<text x="432.7" y="272" font-size="12" text-anchor="end" fill="#4D5755">8</text>
+<rect x="491.7" y="259" width="19.9" height="16" rx="3" fill="#090A0B"/>
+<text x="517.6" y="272" font-size="12" fill="#4D5755">3</text>
 <text x="171.44" y="297" font-size="13" text-anchor="end" fill="#090A0B">Google FIDO2 / Passkeys</text>
 <rect x="465.2" y="284" width="26.5" height="16" rx="3" fill="#5F6A6C"/>
 <text x="459.2" y="297" font-size="12" text-anchor="end" fill="#4D5755">4</text>

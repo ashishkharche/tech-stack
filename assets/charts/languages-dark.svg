@@ -37,8 +37,8 @@
 <text x="260.7" y="272" font-size="13" fill="#A9B2BC">38</text>
 <text x="169.09999999999994" y="300" font-size="13" text-anchor="end" fill="#F1F6F3">Kotlin Multiplatform</text>
 <rect x="181.1" y="286" width="28.3" height="18" rx="3" fill="#0091FF"/>
-<rect x="211.4" y="286" width="24.4" height="18" rx="3" fill="#3DDC84"/>
-<text x="243.7" y="300" font-size="13" fill="#A9B2BC">29</text>
+<rect x="211.4" y="286" width="26.3" height="18" rx="3" fill="#3DDC84"/>
+<text x="245.6" y="300" font-size="13" fill="#A9B2BC">30</text>
 <text x="169.09999999999994" y="328" font-size="13" text-anchor="end" fill="#F1F6F3">Unity (C# / IL2CPP)</text>
 <rect x="181.1" y="314" width="5.7" height="18" rx="3" fill="#0091FF"/>
 <rect x="188.8" y="314" width="15.0" height="18" rx="3" fill="#3DDC84"/>

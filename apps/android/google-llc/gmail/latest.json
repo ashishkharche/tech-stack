@@ -15,13 +15,13 @@
       "unknown": false
     }
   },
-  "version": "2026.10.19.1005695425.Release",
+  "version": "2026.12.07.1044564123.Release",
   "public_store_build": true,
   "dates": {
-    "captured_at": "2026-11-02T15:27:19Z",
+    "captured_at": "2026-12-20T16:18:40Z",
     "store_first_seen_at": null,
     "store_updated_at": null,
-    "exported_at": "2026-11-12T00:31:40Z"
+    "exported_at": "2026-12-20T16:40:44Z"
   },
   "source": {
     "kind": "static_binary_analysis",
@@ -36,11 +36,12 @@
     "stale": false
   },
   "stack": {
-    "sdk_count": 21,
+    "sdk_count": 22,
     "languages": [
       "C/C++ (native)",
       "Java",
-      "Kotlin"
+      "Kotlin",
+      "Kotlin Multiplatform"
     ],
     "frameworks": [],
     "ui_graphics": [
@@ -86,7 +87,7 @@
       },
       {
         "name": "OkHttp",
-        "version": null,
+        "version": "5.5.0",
         "category": "networking",
         "confidence": "observed"
       },
@@ -100,6 +101,12 @@
         "name": "Google Maps",
         "version": null,
         "category": "maps",
+        "confidence": "observed"
+      },
+      {
+        "name": "CameraX",
+        "version": null,
+        "category": "media",
         "confidence": "observed"
       },
       {
@@ -191,7 +198,7 @@
         "Android"
       ],
       "abis": [
-        "arm64-v8a"
+        "armeabi-v7a"
       ],
       "localization_count": null
     },

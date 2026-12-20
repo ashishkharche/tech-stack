@@ -13,10 +13,10 @@
 | Company | [Google LLC](../../../../companies/google-llc.md) |
 | Store id | `com.google.android.gm` |
 | Bundle / package id | `com.google.android.gm` |
-| Latest version | 2026.10.19.1005695425.Release (analysed 2026-11-02) |
-| Versions tracked | 2 |
-| SDKs in latest version | 21 |
-| Languages | C/C++ (native), Java, Kotlin |
+| Latest version | 2026.12.07.1044564123.Release (analysed 2026-12-20) |
+| Versions tracked | 3 |
+| SDKs in latest version | 22 |
+| Languages | C/C++ (native), Java, Kotlin, Kotlin Multiplatform |
 | UI | Coil, Glide, Jetpack Compose, Lottie, Material Components |
 | Build | Gradle (inferred) |
 | Minimum OS | API 24, targets API 37 |
@@ -30,12 +30,12 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/charts/apps/android/google-llc/gmail-dark.svg"><img alt="SDKs by category" src="../../../../assets/charts/apps/android/google-llc/gmail-light.svg"></picture>
 
 - **UI and rendering** (5): Coil, Glide, Jetpack Compose, Lottie, Material Components
-- **Networking** (3): Cronet, Cronet (Google), OkHttp
+- **Networking** (3): Cronet, Cronet (Google), OkHttp 5.5.0
 - **Sign-in and auth** (2): AppAuth, Google Sign-In / Auth
 - **Firebase** (2): Firebase, Google Play services
+- **Media** (2): CameraX, Media3 (ExoPlayer)
 - **Storage** (2): DataStore, Room
 - **Maps and location** (1): Google Maps
-- **Media** (1): Media3 (ExoPlayer)
 - **Messaging and push** (1): Firebase Messaging
 - **ML and AI** (1): ML Kit
 - **Payments** (1): Google Play Billing
@@ -53,11 +53,13 @@ Advertising ID, Bluetooth, Bluetooth (connect), Calendar (read), Calendar (write
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
+| 2026.12.07.1044564123.Release | 2026-12-20 |  | 22 | +1 / −0 | No | No | [2026.12.07.1044564123.Release.json](2026.12.07.1044564123.Release.json) |
 | 2026.10.19.1005695425.Release | 2026-11-02 |  | 21 | +1 / −0 | No | No | [2026.10.19.1005695425.Release.json](2026.10.19.1005695425.Release.json) |
 | 2026.05.19.925511829.Release | 2026-06-19 |  | 20 |  | No | No | [2026.05.19.925511829.Release.json](2026.05.19.925511829.Release.json) |
 
 ### SDK changes between versions
 
+- 2026.10.19.1005695425.Release → 2026.12.07.1044564123.Release: added CameraX
 - 2026.05.19.925511829.Release → 2026.10.19.1005695425.Release: added OkHttp
 
 ---
