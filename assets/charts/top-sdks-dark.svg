@@ -47,8 +47,8 @@
 <rect x="188.7" y="342" width="298.2" height="18" rx="3" fill="#3DDC84"/>
 <text x="494.9" y="356" font-size="13" fill="#A9B2BC">179</text>
 <text x="172.99999999999994" y="384" font-size="13" text-anchor="end" fill="#F1F6F3">Firebase Messaging</text>
-<rect x="185.0" y="370" width="296.8" height="18" rx="3" fill="#3DDC84"/>
-<text x="489.8" y="384" font-size="13" fill="#A9B2BC">176</text>
+<rect x="185.0" y="370" width="298.5" height="18" rx="3" fill="#3DDC84"/>
+<text x="491.5" y="384" font-size="13" fill="#A9B2BC">177</text>
 <text x="172.99999999999994" y="412" font-size="13" text-anchor="end" fill="#F1F6F3">nanopb</text>
 <rect x="185.0" y="398" width="296.8" height="18" rx="3" fill="#0091FF"/>
 <text x="489.8" y="412" font-size="13" fill="#A9B2BC">176</text>

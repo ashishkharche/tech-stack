@@ -23,16 +23,16 @@
 <text x="125.16" y="152" font-size="13" text-anchor="end" fill="#090A0B">Media</text>
 <rect x="137.2" y="142" width="94.3" height="14" rx="3" fill="#090A0B"/>
 <text x="239.4" y="152" font-size="13" fill="#4D5755">22</text>
-<text x="125.16" y="174" font-size="13" text-anchor="end" fill="#090A0B">ML and AI</text>
+<text x="125.16" y="174" font-size="13" text-anchor="end" fill="#090A0B">Maps and location</text>
 <rect x="137.2" y="164" width="77.1" height="14" rx="3" fill="#090A0B"/>
 <text x="222.3" y="174" font-size="13" fill="#4D5755">18</text>
-<text x="125.16" y="196" font-size="13" text-anchor="end" fill="#090A0B">Maps and location</text>
-<rect x="137.2" y="186" width="72.9" height="14" rx="3" fill="#090A0B"/>
-<text x="218.0" y="196" font-size="13" fill="#4D5755">17</text>
-<text x="125.16" y="218" font-size="13" text-anchor="end" fill="#090A0B">Analytics</text>
-<rect x="137.2" y="208" width="64.3" height="14" rx="3" fill="#090A0B"/>
-<text x="209.4" y="218" font-size="13" fill="#4D5755">15</text>
-<text x="125.16" y="240" font-size="13" text-anchor="end" fill="#090A0B">Messaging and push</text>
+<text x="125.16" y="196" font-size="13" text-anchor="end" fill="#090A0B">ML and AI</text>
+<rect x="137.2" y="186" width="77.1" height="14" rx="3" fill="#090A0B"/>
+<text x="222.3" y="196" font-size="13" fill="#4D5755">18</text>
+<text x="125.16" y="218" font-size="13" text-anchor="end" fill="#090A0B">Messaging and push</text>
+<rect x="137.2" y="208" width="68.6" height="14" rx="3" fill="#090A0B"/>
+<text x="213.7" y="218" font-size="13" fill="#4D5755">16</text>
+<text x="125.16" y="240" font-size="13" text-anchor="end" fill="#090A0B">Analytics</text>
 <rect x="137.2" y="230" width="64.3" height="14" rx="3" fill="#090A0B"/>
 <text x="209.4" y="240" font-size="13" fill="#4D5755">15</text>
 <text x="125.16" y="262" font-size="13" text-anchor="end" fill="#090A0B">Payments</text>

@@ -13,9 +13,9 @@
 | Company | [Google LLC](../../../../companies/google-llc.md) |
 | Store id | `com.google.android.calendar` |
 | Bundle / package id | `com.google.android.calendar` |
-| Latest version | 2026.21.0-924344952-release (analysed 2026-06-19) |
-| Versions tracked | 1 |
-| SDKs in latest version | 16 |
+| Latest version | 2026.49.0-1043555446-release (analysed 2026-12-20) |
+| Versions tracked | 2 |
+| SDKs in latest version | 18 |
 | Languages | C/C++ (native), Java, Kotlin |
 | UI | Glide, Jetpack Compose, Lottie, Material Components |
 | Build | Gradle (inferred) |
@@ -29,12 +29,13 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/charts/apps/android/google-llc/google-calendar-dark.svg"><img alt="SDKs by category" src="../../../../assets/charts/apps/android/google-llc/google-calendar-light.svg"></picture>
 
-- **Networking** (4): Cronet, Cronet (Google), OkHttp 4.12.0, Volley
+- **Networking** (4): Cronet, Cronet (Google), OkHttp 5.5.0, Volley
 - **UI and rendering** (4): Glide, Jetpack Compose, Lottie, Material Components
 - **Sign-in and auth** (2): AppAuth, Google Sign-In / Auth
 - **Firebase** (2): Firebase, Google Play services
+- **Maps and location** (2): Google Location, Google Maps
 - **Storage** (2): DataStore, Room
-- **Maps and location** (1): Google Location
+- **Messaging and push** (1): Firebase Messaging
 - **Reactive and async** (1): Kotlin Coroutines
 
 <details>
@@ -48,13 +49,12 @@ Approximate location, Calendar (read), Calendar (write), Contacts (read), Foregr
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
+| 2026.49.0-1043555446-release | 2026-12-20 |  | 18 | +2 / −0 | No | No | [2026.49.0-1043555446-release.json](2026.49.0-1043555446-release.json) |
 | 2026.21.0-924344952-release | 2026-06-19 |  | 16 |  | No | No | [2026.21.0-924344952-release.json](2026.21.0-924344952-release.json) |
 
-## Model-written summary
+### SDK changes between versions
 
-> Android Google Calendar app in Kotlin/Java using Jetpack Compose, native crash handler, Play Core, and Google-only backends.
-
-<sub>Written by a language model from the detected signals (`inferred[]`). It is commentary, not measurement.</sub>
+- 2026.21.0-924344952-release → 2026.49.0-1043555446-release: added Firebase Messaging, Google Maps
 
 ---
 
