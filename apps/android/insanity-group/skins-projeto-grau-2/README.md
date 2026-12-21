@@ -13,12 +13,12 @@
 | Company | [Insanity Group](../../../../companies/insanity-group.md) |
 | Store id | `com.InsanityGroup.SkinsProjetoGrau2` |
 | Bundle / package id | `com.InsanityGroup.SkinsProjetoGrau2` |
-| Latest version | 1.0.2 (analysed 2026-11-18) |
-| Versions tracked | 1 |
+| Latest version | 1.0.4 (analysed 2026-12-21) |
+| Versions tracked | 2 |
 | SDKs in latest version | 8 |
 | Languages | C/C++ (native), Java, Kotlin, Unity (C# / IL2CPP) |
 | UI | Android Views (inferred) |
-| Build | Gradle (inferred) |
+| Build | Android Gradle Plugin 9.0.0, Gradle (inferred) |
 | Minimum OS | API 32, targets API 36 |
 | Devices / ABIs | Android |
 | Capabilities | 2 |
@@ -31,7 +31,7 @@
 
 - **Firebase** (2): Firebase, Google Play services
 - **Storage** (2): DataStore, Room
-- **Ads** (1): Google Mobile Ads (AdMob)
+- **Ads** (1): Google Mobile Ads (AdMob) 25.4.0
 - **Analytics** (1): Google App Measurement
 - **Sign-in and auth** (1): Google Sign-In / Auth
 - **Reactive and async** (1): Kotlin Coroutines
@@ -47,6 +47,7 @@ Advertising ID, Foreground service
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
+| 1.0.4 | 2026-12-21 |  | 8 | +0 / −0 | No | No | [1.0.4.json](1.0.4.json) |
 | 1.0.2 | 2026-11-18 |  | 8 |  | No | No | [1.0.2.json](1.0.2.json) |
 
 ---
