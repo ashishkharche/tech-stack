@@ -36,8 +36,8 @@
 <rect x="522.2" y="290" width="166.2" height="18" rx="3" fill="#3DDC84"/>
 <text x="696.4" y="304" font-size="13" fill="#A9B2BC">143</text>
 <text x="510.22" y="332" font-size="13" text-anchor="end" fill="#F1F6F3">CAMERA</text>
-<rect x="522.2" y="318" width="165.0" height="18" rx="3" fill="#3DDC84"/>
-<text x="695.2" y="332" font-size="13" fill="#A9B2BC">142</text>
+<rect x="522.2" y="318" width="166.2" height="18" rx="3" fill="#3DDC84"/>
+<text x="696.4" y="332" font-size="13" fill="#A9B2BC">143</text>
 <text x="510.22" y="360" font-size="13" text-anchor="end" fill="#F1F6F3">WRITE_EXTERNAL_STORAGE</text>
 <rect x="522.2" y="346" width="158.1" height="18" rx="3" fill="#3DDC84"/>
 <text x="688.3" y="360" font-size="13" fill="#A9B2BC">136</text>

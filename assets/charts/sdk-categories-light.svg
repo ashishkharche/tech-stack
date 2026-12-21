@@ -64,16 +64,16 @@
 <text x="384.0" y="412" font-size="13" fill="#4D5755">153</text>
 <text x="158.17999999999995" y="440" font-size="13" text-anchor="end" fill="#090A0B">Serialization</text>
 <rect x="170.2" y="426" width="114.3" height="18" rx="3" fill="#0088FF"/>
-<rect x="286.5" y="426" width="85.4" height="18" rx="3" fill="#1EA45A"/>
-<text x="380.0" y="440" font-size="13" fill="#4D5755">150</text>
+<rect x="286.5" y="426" width="86.8" height="18" rx="3" fill="#1EA45A"/>
+<text x="381.3" y="440" font-size="13" fill="#4D5755">151</text>
 <text x="158.17999999999995" y="468" font-size="13" text-anchor="end" fill="#090A0B">Feature flags</text>
 <rect x="170.2" y="454" width="20.2" height="18" rx="3" fill="#0088FF"/>
-<rect x="192.4" y="454" width="124.5" height="18" rx="3" fill="#1EA45A"/>
-<text x="324.8" y="468" font-size="13" fill="#4D5755">109</text>
+<rect x="192.4" y="454" width="125.8" height="18" rx="3" fill="#1EA45A"/>
+<text x="326.2" y="468" font-size="13" fill="#4D5755">110</text>
 <text x="158.17999999999995" y="496" font-size="13" text-anchor="end" fill="#090A0B">ML and AI</text>
 <rect x="170.2" y="482" width="10.8" height="18" rx="3" fill="#0088FF"/>
-<rect x="182.9" y="482" width="132.5" height="18" rx="3" fill="#1EA45A"/>
-<text x="323.5" y="496" font-size="13" fill="#4D5755">108</text>
+<rect x="182.9" y="482" width="133.9" height="18" rx="3" fill="#1EA45A"/>
+<text x="324.8" y="496" font-size="13" fill="#4D5755">109</text>
 <text x="158.17999999999995" y="524" font-size="13" text-anchor="end" fill="#090A0B">Privacy and consent</text>
 <rect x="170.2" y="510" width="106.3" height="18" rx="3" fill="#0088FF"/>
 <rect x="278.5" y="510" width="33.0" height="18" rx="3" fill="#1EA45A"/>
@@ -111,11 +111,11 @@
 <text x="219.9" y="748" font-size="13" fill="#4D5755">31</text>
 <text x="158.17999999999995" y="776" font-size="13" text-anchor="end" fill="#090A0B">React native</text>
 <rect x="170.2" y="762" width="13.5" height="18" rx="3" fill="#0088FF"/>
-<rect x="185.6" y="762" width="8.8" height="18" rx="3" fill="#1EA45A"/>
-<text x="202.4" y="776" font-size="13" fill="#4D5755">18</text>
+<rect x="185.6" y="762" width="10.1" height="18" rx="3" fill="#1EA45A"/>
+<text x="203.7" y="776" font-size="13" fill="#4D5755">19</text>
 <text x="158.17999999999995" y="804" font-size="13" text-anchor="end" fill="#090A0B">Expo</text>
 <rect x="170.2" y="790" width="8.1" height="18" rx="3" fill="#0088FF"/>
-<rect x="180.3" y="790" width="3.4" height="18" rx="3" fill="#1EA45A"/>
-<text x="191.6" y="804" font-size="13" fill="#4D5755">10</text>
+<rect x="180.3" y="790" width="4.7" height="18" rx="3" fill="#1EA45A"/>
+<text x="193.0" y="804" font-size="13" fill="#4D5755">11</text>
 </g>
 </svg>

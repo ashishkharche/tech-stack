@@ -13,15 +13,15 @@
 | Company | [Ønskeskyen ApS](../../../../companies/nskeskyen-aps.md) |
 | Store id | `com.gowish.app` |
 | Bundle / package id | `com.gowish.app` |
-| Latest version | 9.3.0 (analysed 2026-11-17) |
-| Versions tracked | 2 |
-| SDKs in latest version | 30 |
-| Languages | C/C++ (native), Java, Kotlin, React Native / JavaScript |
+| Latest version | 9.3.11 (analysed 2026-12-21) |
+| Versions tracked | 3 |
+| SDKs in latest version | 54 |
+| Languages | C/C++ (native), Java, Kotlin, React Native / JavaScript, Rust (native) |
 | UI | Coil, Fresco, Glide, Jetpack Compose, Material Components |
-| Build | Gradle (inferred), R8 / ProGuard (name obfuscation detected) |
+| Build | Android Gradle Plugin 8.12.0, Gradle (inferred), R8 / ProGuard (name obfuscation detected) |
 | Minimum OS | API 24, targets API 36 |
 | Devices / ABIs | Android |
-| Capabilities | 10 |
+| Capabilities | 11 |
 | Declares tracking | Yes |
 | Tracked | No. Kept for history. |
 
@@ -29,25 +29,30 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/charts/apps/android/nskeskyen-aps/gowish-dark.svg"><img alt="SDKs by category" src="../../../../assets/charts/apps/android/nskeskyen-aps/gowish-light.svg"></picture>
 
-- **UI and rendering** (6): Coil, Fresco, Glide, Jetpack Compose, Material Components, React Native Reanimated
-- **Analytics** (5): Amplitude, AppsFlyer, Branch, Firebase Analytics, Google App Measurement
+- **UI and rendering** (11): Coil, FrameAnimation, Fresco, Glide, Hermes, Jetpack Compose, Material Components, React Native Reanimated, React Native Skia, react-native-svg, Yoga
+- **Analytics** (7): Amplitude, AppsFlyer, Branch, Firebase Analytics 23.0.0, Google App Measurement, Google Play In-App Review 2.0.2, Play Install Referrer
+- **React native** (5): React Native, React Native Gesture Handler, React Native Safe Area Context, React Native Screens, React Native Worklets
 - **Firebase** (3): Firebase, Google DataTransport, Google Play services
+- **Media** (3): CameraX, libavif, Media3 (ExoPlayer)
+- **Messaging and push** (3): Ably, Firebase Messaging, Intercom
+- **ML and AI** (3): Google Code Scanner 16.1.0, ML Kit, ML Kit (barcode/vision)
 - **Storage** (3): DataStore, Okio, Room
+- **Architecture** (2): Redux, UniFFI (Rust)
+- **Sign-in and auth** (2): Google FIDO2 / Passkeys 20.0.1, Google Sign-In / Auth
 - **Crash and performance** (2): Sentry, Sentry (native)
-- **Messaging and push** (2): Firebase Messaging, Intercom
-- **Networking** (2): OkHttp, Retrofit
-- **Anti-fraud and integrity** (1): Play Integrity
-- **Architecture** (1): Redux
-- **Sign-in and auth** (1): Google Sign-In / Auth
+- **Expo** (2): Expo, Expo Updates
+- **Networking** (2): OkHttp 4.12.0, Retrofit
+- **Anti-fraud and integrity** (1): Play Integrity 1.3.0
+- **Feature flags** (1): Statsig
 - **GraphQL** (1): Apollo GraphQL
-- **Media** (1): Media3 (ExoPlayer)
 - **Privacy and consent** (1): Usercentrics
 - **Reactive and async** (1): Kotlin Coroutines
+- **Serialization** (1): kotlinx.serialization
 
 <details>
-<summary>Capabilities (10)</summary>
+<summary>Capabilities (11)</summary>
 
-Advertising ID, Approximate location, Biometric auth, Contacts (read), Contacts (write), Draw over other apps, Fingerprint auth, Foreground service, Notifications, Storage (write)
+Advertising ID, Approximate location, Biometric auth, Camera, Contacts (read), Contacts (write), Draw over other apps, Fingerprint auth, Foreground service, Notifications, Storage (write)
 
 </details>
 
@@ -55,11 +60,13 @@ Advertising ID, Approximate location, Biometric auth, Contacts (read), Contacts 
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
+| 9.3.11 | 2026-12-21 |  | 54 | +24 / −0 | Yes | No | [9.3.11.json](9.3.11.json) |
 | 9.3.0 | 2026-11-17 |  | 30 | +0 / −2 | Yes | No | [9.3.0.json](9.3.0.json) |
 | 9.2.7 | 2026-11-09 |  | 32 |  | Yes | No | [9.2.7.json](9.2.7.json) |
 
 ### SDK changes between versions
 
+- 9.3.0 → 9.3.11: added Ably, CameraX, Expo, Expo Updates, FrameAnimation, Google Code Scanner, Google FIDO2 / Passkeys, Google Play In-App Review, Hermes, kotlinx.serialization, libavif, ML Kit, ML Kit (barcode/vision), Play Install Referrer, React Native, React Native Gesture Handler, React Native Safe Area Context, React Native Screens, React Native Skia, React Native Worklets, react-native-svg, Statsig, UniFFI (Rust), Yoga
 - 9.2.7 → 9.3.0: removed react-native-svg, Realm
 
 ---
