@@ -13,12 +13,12 @@
 | Company | [Grab Holdings](../../../../companies/grab-holdings.md) |
 | Store id | `com.grabtaxi.passenger` |
 | Bundle / package id | `com.grabtaxi.passenger` |
-| Latest version | 5.436.0 (analysed 2026-11-18) |
-| Versions tracked | 2 |
-| SDKs in latest version | 47 |
+| Latest version | 5.441.0 (analysed 2026-12-21) |
+| Versions tracked | 3 |
+| SDKs in latest version | 55 |
 | Languages | C/C++ (native), Java, Kotlin |
 | UI | Coil, Glide, Jetpack Compose, Lottie, Material Components, Picasso |
-| Build | Gradle (inferred) |
+| Build | Android Gradle Plugin 8.13.2, Gradle (inferred) |
 | Minimum OS | API 24, targets API 36 |
 | Devices / ABIs | Android |
 | Capabilities | 22 |
@@ -29,21 +29,23 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/charts/apps/android/grab-holdings/grab-dark.svg"><img alt="SDKs by category" src="../../../../assets/charts/apps/android/grab-holdings/grab-light.svg"></picture>
 
+- **Analytics** (7): AppsFlyer, Facebook SDK, Firebase Analytics 23.2.0, Google App Measurement, Google Play In-App Review 2.0.2, Leanplum, Play Install Referrer
 - **UI and rendering** (7): Coil, Glide, Jetpack Compose, Lottie, Markwon, Material Components, Picasso
-- **Analytics** (5): AppsFlyer, Facebook SDK, Firebase Analytics, Google App Measurement, Leanplum
-- **Crash and performance** (4): Datadog, Firebase Crashlytics, Firebase Performance, Sentry
+- **Ads** (4): Google Ad Manager, Google Ads Mobile SDK, Google Mobile Ads (AdMob), Interactive Media Ads
+- **Sign-in and auth** (4): Credential Manager, Facebook Login, Google FIDO2 / Passkeys 21.0.0, Google Sign-In / Auth
+- **Crash and performance** (4): Datadog, Firebase Crashlytics 20.1.0, Firebase Performance, Sentry
 - **ML and AI** (4): ML Kit, Mobile Vision, TensorFlow, TensorFlow Lite
 - **Networking** (4): Cronet, Cronet (Google), OkHttp, Retrofit
-- **Sign-in and auth** (3): Credential Manager, Facebook Login, Google Sign-In / Auth
-- **Firebase** (3): Firebase, Google DataTransport, Google Play services
+- **Firebase** (3): Firebase, Google DataTransport 3.3.0, Google Play services
 - **Storage** (3): DataStore, Okio, Room
-- **Ads** (2): Google Ad Manager, Google Mobile Ads (AdMob)
-- **Anti-fraud and integrity** (2): Play Integrity, reCAPTCHA
-- **Maps and location** (2): Google Location, Mapbox
+- **Anti-fraud and integrity** (2): Play Integrity 1.3.0, reCAPTCHA 18.6.1
+- **Maps and location** (2): Google Location 21.0.1, Mapbox
+- **Media** (2): CameraX, ExoPlayer
 - **Reactive and async** (2): Kotlin Coroutines, RxJava
+- **Architecture** (1): Koin
 - **Feature flags** (1): Firebase Remote Config
-- **Media** (1): ExoPlayer
 - **Messaging and push** (1): Firebase Messaging
+- **Serialization** (1): kotlinx.serialization
 - **Social** (1): Facebook Share
 - **Telephony** (1): libphonenumber
 - **Voice** (1): WebRTC
@@ -59,8 +61,13 @@ Advertising ID, Approximate location, Background location, Biometric auth, Bluet
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
+| 5.441.0 | 2026-12-21 |  | 55 | +8 / −0 | No | No | [5.441.0.json](5.441.0.json) |
 | 5.436.0 | 2026-11-18 |  | 47 | +0 / −0 | No | No | [5.436.0.json](5.436.0.json) |
 | 5.430.0 | 2026-10-24 | 2026-10-20 | 47 |  | No | No | [5.430.0.json](5.430.0.json) |
+
+### SDK changes between versions
+
+- 5.436.0 → 5.441.0: added CameraX, Google Ads Mobile SDK, Google FIDO2 / Passkeys, Google Play In-App Review, Interactive Media Ads, Koin, kotlinx.serialization, Play Install Referrer
 
 ---
 

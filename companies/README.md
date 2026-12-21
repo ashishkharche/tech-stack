@@ -156,7 +156,7 @@
 | <img src="../assets/icons/android/com.airgoat.goat.png" width="20" height="20" alt="GOAT icon"> | [GOAT](goat.md) | 1 | 0 | 1 | 3 | 26 |
 | <img src="../assets/icons/android/com.main.gopuff.png" width="20" height="20" alt="Gopuff icon"> | [Gopuff](gopuff.md) | 1 | 0 | 1 | 1 | 66 |
 | <img src="../assets/icons/ios/1590142959.png" width="20" height="20" alt="France Identité icon"> | [Gouvernement Francais](gouvernement-francais.md) | 1 | 1 | 0 | 1 | 35 |
-| <img src="../assets/icons/android/com.grabtaxi.passenger.png" width="20" height="20" alt="Grab icon"> | [Grab Holdings](grab-holdings.md) | 1 | 0 | 1 | 2 | 47 |
+| <img src="../assets/icons/android/com.grabtaxi.passenger.png" width="20" height="20" alt="Grab icon"> | [Grab Holdings](grab-holdings.md) | 1 | 0 | 1 | 3 | 55 |
 | <img src="../assets/icons/ios/647268330.png" width="20" height="20" alt="Grab icon"> | [Grab.com](grab-com.md) | 1 | 1 | 0 | 1 | 79 |
 | <img src="../assets/icons/ios/6739429409.png" width="20" height="20" alt="Granola icon"> | [Granola inc](granola-inc.md) | 1 | 1 | 0 | 1 | 31 |
 | <img src="../assets/icons/android/com.grubhub.android.png" width="20" height="20" alt="Grubhub icon"> | [Grubhub](grubhub.md) | 1 | 0 | 1 | 3 | 45 |

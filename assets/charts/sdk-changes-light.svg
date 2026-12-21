@@ -10,13 +10,13 @@
 <text x="171.44" y="47" font-size="13" text-anchor="end" fill="#090A0B">kotlinx.serialization</text>
 <rect x="213.4" y="34" width="278.3" height="16" rx="3" fill="#5F6A6C"/>
 <text x="207.4" y="47" font-size="12" text-anchor="end" fill="#4D5755">42</text>
-<rect x="491.7" y="34" width="106.0" height="16" rx="3" fill="#090A0B"/>
-<text x="603.7" y="47" font-size="12" fill="#4D5755">16</text>
+<rect x="491.7" y="34" width="112.6" height="16" rx="3" fill="#090A0B"/>
+<text x="610.4" y="47" font-size="12" fill="#4D5755">17</text>
 <text x="171.44" y="72" font-size="13" text-anchor="end" fill="#090A0B">Play Install Referrer</text>
 <rect x="233.3" y="59" width="258.4" height="16" rx="3" fill="#5F6A6C"/>
 <text x="227.3" y="72" font-size="12" text-anchor="end" fill="#4D5755">39</text>
-<rect x="491.7" y="59" width="99.4" height="16" rx="3" fill="#090A0B"/>
-<text x="597.1" y="72" font-size="12" fill="#4D5755">15</text>
+<rect x="491.7" y="59" width="106.0" height="16" rx="3" fill="#090A0B"/>
+<text x="603.7" y="72" font-size="12" fill="#4D5755">16</text>
 <text x="171.44" y="97" font-size="13" text-anchor="end" fill="#090A0B">Yoga</text>
 <rect x="405.6" y="84" width="86.1" height="16" rx="3" fill="#5F6A6C"/>
 <text x="399.6" y="97" font-size="12" text-anchor="end" fill="#4D5755">13</text>
@@ -25,31 +25,33 @@
 <text x="171.44" y="122" font-size="13" text-anchor="end" fill="#090A0B">Google Play In-App Review</text>
 <rect x="445.3" y="109" width="46.4" height="16" rx="3" fill="#5F6A6C"/>
 <text x="439.3" y="122" font-size="12" text-anchor="end" fill="#4D5755">7</text>
-<rect x="491.7" y="109" width="53.0" height="16" rx="3" fill="#090A0B"/>
-<text x="550.7" y="122" font-size="12" fill="#4D5755">8</text>
-<text x="171.44" y="147" font-size="13" text-anchor="end" fill="#090A0B">React Native</text>
-<rect x="458.6" y="134" width="33.1" height="16" rx="3" fill="#5F6A6C"/>
-<text x="452.6" y="147" font-size="12" text-anchor="end" fill="#4D5755">5</text>
-<rect x="491.7" y="134" width="59.6" height="16" rx="3" fill="#090A0B"/>
-<text x="557.4" y="147" font-size="12" fill="#4D5755">9</text>
-<text x="171.44" y="172" font-size="13" text-anchor="end" fill="#090A0B">DataStore</text>
+<rect x="491.7" y="109" width="59.6" height="16" rx="3" fill="#090A0B"/>
+<text x="557.4" y="122" font-size="12" fill="#4D5755">9</text>
+<text x="171.44" y="147" font-size="13" text-anchor="end" fill="#090A0B">Koin</text>
+<rect x="405.6" y="134" width="86.1" height="16" rx="3" fill="#5F6A6C"/>
+<text x="399.6" y="147" font-size="12" text-anchor="end" fill="#4D5755">13</text>
+<rect x="491.7" y="134" width="6.6" height="16" rx="3" fill="#090A0B"/>
+<text x="504.3" y="147" font-size="12" fill="#4D5755">1</text>
+<text x="171.44" y="172" font-size="13" text-anchor="end" fill="#090A0B">React Native</text>
 <rect x="458.6" y="159" width="33.1" height="16" rx="3" fill="#5F6A6C"/>
 <text x="452.6" y="172" font-size="12" text-anchor="end" fill="#4D5755">5</text>
-<rect x="491.7" y="159" width="53.0" height="16" rx="3" fill="#090A0B"/>
-<text x="550.7" y="172" font-size="12" fill="#4D5755">8</text>
-<text x="171.44" y="197" font-size="13" text-anchor="end" fill="#090A0B">Koin</text>
-<rect x="405.6" y="184" width="86.1" height="16" rx="3" fill="#5F6A6C"/>
-<text x="399.6" y="197" font-size="12" text-anchor="end" fill="#4D5755">13</text>
-<text x="171.44" y="222" font-size="13" text-anchor="end" fill="#090A0B">CameraX</text>
+<rect x="491.7" y="159" width="59.6" height="16" rx="3" fill="#090A0B"/>
+<text x="557.4" y="172" font-size="12" fill="#4D5755">9</text>
+<text x="171.44" y="197" font-size="13" text-anchor="end" fill="#090A0B">CameraX</text>
+<rect x="458.6" y="184" width="33.1" height="16" rx="3" fill="#5F6A6C"/>
+<text x="452.6" y="197" font-size="12" text-anchor="end" fill="#4D5755">5</text>
+<rect x="491.7" y="184" width="53.0" height="16" rx="3" fill="#090A0B"/>
+<text x="550.7" y="197" font-size="12" fill="#4D5755">8</text>
+<text x="171.44" y="222" font-size="13" text-anchor="end" fill="#090A0B">DataStore</text>
 <rect x="458.6" y="209" width="33.1" height="16" rx="3" fill="#5F6A6C"/>
 <text x="452.6" y="222" font-size="12" text-anchor="end" fill="#4D5755">5</text>
-<rect x="491.7" y="209" width="46.4" height="16" rx="3" fill="#090A0B"/>
-<text x="544.1" y="222" font-size="12" fill="#4D5755">7</text>
+<rect x="491.7" y="209" width="53.0" height="16" rx="3" fill="#090A0B"/>
+<text x="550.7" y="222" font-size="12" fill="#4D5755">8</text>
 <text x="171.44" y="247" font-size="13" text-anchor="end" fill="#090A0B">Google FIDO2 / Passkeys</text>
 <rect x="465.2" y="234" width="26.5" height="16" rx="3" fill="#5F6A6C"/>
 <text x="459.2" y="247" font-size="12" text-anchor="end" fill="#4D5755">4</text>
-<rect x="491.7" y="234" width="46.4" height="16" rx="3" fill="#090A0B"/>
-<text x="544.1" y="247" font-size="12" fill="#4D5755">7</text>
+<rect x="491.7" y="234" width="53.0" height="16" rx="3" fill="#090A0B"/>
+<text x="550.7" y="247" font-size="12" fill="#4D5755">8</text>
 <text x="171.44" y="272" font-size="13" text-anchor="end" fill="#090A0B">Lottie</text>
 <rect x="465.2" y="259" width="26.5" height="16" rx="3" fill="#5F6A6C"/>
 <text x="459.2" y="272" font-size="12" text-anchor="end" fill="#4D5755">4</text>
