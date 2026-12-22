@@ -20,8 +20,8 @@
 <text x="171.44" y="97" font-size="13" text-anchor="end" fill="#F1F6F3">Google Play In-App Review</text>
 <rect x="445.3" y="84" width="46.4" height="16" rx="3" fill="#5F6A6C"/>
 <text x="439.3" y="97" font-size="12" text-anchor="end" fill="#A9B2BC">7</text>
-<rect x="491.7" y="84" width="79.5" height="16" rx="3" fill="#F1F6F3"/>
-<text x="577.2" y="97" font-size="12" fill="#A9B2BC">12</text>
+<rect x="491.7" y="84" width="86.1" height="16" rx="3" fill="#F1F6F3"/>
+<text x="583.9" y="97" font-size="12" fill="#A9B2BC">13</text>
 <text x="171.44" y="122" font-size="13" text-anchor="end" fill="#F1F6F3">Yoga</text>
 <rect x="405.6" y="109" width="86.1" height="16" rx="3" fill="#5F6A6C"/>
 <text x="399.6" y="122" font-size="12" text-anchor="end" fill="#A9B2BC">13</text>
@@ -30,8 +30,8 @@
 <text x="171.44" y="147" font-size="13" text-anchor="end" fill="#F1F6F3">Google FIDO2 / Passkeys</text>
 <rect x="465.2" y="134" width="26.5" height="16" rx="3" fill="#5F6A6C"/>
 <text x="459.2" y="147" font-size="12" text-anchor="end" fill="#A9B2BC">4</text>
-<rect x="491.7" y="134" width="72.9" height="16" rx="3" fill="#F1F6F3"/>
-<text x="570.6" y="147" font-size="12" fill="#A9B2BC">11</text>
+<rect x="491.7" y="134" width="79.5" height="16" rx="3" fill="#F1F6F3"/>
+<text x="577.2" y="147" font-size="12" fill="#A9B2BC">12</text>
 <text x="171.44" y="172" font-size="13" text-anchor="end" fill="#F1F6F3">Koin</text>
 <rect x="405.6" y="159" width="86.1" height="16" rx="3" fill="#5F6A6C"/>
 <text x="399.6" y="172" font-size="12" text-anchor="end" fill="#A9B2BC">13</text>

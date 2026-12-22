@@ -13,12 +13,12 @@
 | Company | [Hilton](../../../../companies/hilton.md) |
 | Store id | `com.hilton.android.hhonors` |
 | Bundle / package id | `com.hilton.android.hhonors` |
-| Latest version | 2026.11.3 (analysed 2026-11-19) |
-| Versions tracked | 3 |
-| SDKs in latest version | 29 |
+| Latest version | 2026.12.1 (analysed 2026-12-22) |
+| Versions tracked | 4 |
+| SDKs in latest version | 32 |
 | Languages | C/C++ (native), Java, Kotlin |
 | UI | Coil, Glide, Jetpack Compose, Material Components |
-| Build | Gradle (inferred), R8 / ProGuard (name obfuscation detected) |
+| Build | Android Gradle Plugin 8.10.1, Gradle (inferred), R8 / ProGuard (name obfuscation detected) |
 | Minimum OS | API 30, targets API 36 |
 | Devices / ABIs | Android |
 | Capabilities | 12 |
@@ -31,14 +31,14 @@
 
 - **UI and rendering** (5): Coil, Glide, Jetpack Compose, Markwon, Material Components
 - **Storage** (5): Okio, Realm, Room, SQLCipher, SQLDelight
-- **Analytics** (3): Adobe Experience Platform, Branch, Qualtrics
-- **Firebase** (3): Firebase, Google DataTransport, Google Play services
+- **Analytics** (4): Adobe Experience Platform, Branch, Google Play In-App Review 2.0.1, Qualtrics
+- **Firebase** (3): Firebase, Google DataTransport 3.1.8, Google Play services
+- **Maps and location** (3): Google Location 21.0.1, Google Maps 18.2.0, MapLibre
+- **Sign-in and auth** (2): Google FIDO2 / Passkeys 20.0.1, Google Sign-In / Auth
 - **Crash and performance** (2): Embrace, OpenTelemetry
-- **Maps and location** (2): Google Location, Google Maps
 - **Messaging and push** (2): Braze, Firebase Messaging
-- **Networking** (2): OkHttp, Retrofit
+- **Networking** (2): OkHttp 4.12.0, Retrofit
 - **Reactive and async** (2): Kotlin Coroutines, RxJava
-- **Sign-in and auth** (1): Google Sign-In / Auth
 - **GraphQL** (1): Apollo GraphQL
 - **Payments** (1): Adyen
 
@@ -53,9 +53,14 @@ Approximate location, Bluetooth, Bluetooth (connect), Bluetooth (scan), Contacts
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
+| 2026.12.1 | 2026-12-22 |  | 32 | +3 / −0 | Yes | No | [2026.12.1.json](2026.12.1.json) |
 | 2026.11.3 | 2026-11-19 |  | 29 | +0 / −0 | Yes | No | [2026.11.3.json](2026.11.3.json) |
 | 2026.10.20 | 2026-11-02 | 2026-11-02 | 29 | +0 / −0 | Yes | No | [2026.10.20.json](2026.10.20.json) |
 | 2026.6.9 | 2026-06-28 |  | 29 |  | Yes | No | [2026.6.9.json](2026.6.9.json) |
+
+### SDK changes between versions
+
+- 2026.11.3 → 2026.12.1: added Google FIDO2 / Passkeys, Google Play In-App Review, MapLibre
 
 ---
 
