@@ -60,8 +60,8 @@
 <text x="460.0" y="384" font-size="13" fill="#4D5755">210</text>
 <text x="158.17999999999995" y="412" font-size="13" text-anchor="end" fill="#090A0B">Serialization</text>
 <rect x="170.2" y="398" width="114.1" height="18" rx="3" fill="#0088FF"/>
-<rect x="286.3" y="398" width="92.0" height="18" rx="3" fill="#1EA45A"/>
-<text x="386.2" y="412" font-size="13" fill="#4D5755">155</text>
+<rect x="286.3" y="398" width="93.3" height="18" rx="3" fill="#1EA45A"/>
+<text x="387.6" y="412" font-size="13" fill="#4D5755">156</text>
 <text x="158.17999999999995" y="440" font-size="13" text-anchor="end" fill="#090A0B">Anti-fraud and integrity</text>
 <rect x="170.2" y="426" width="89.9" height="18" rx="3" fill="#0088FF"/>
 <rect x="262.1" y="426" width="114.8" height="18" rx="3" fill="#1EA45A"/>
@@ -88,12 +88,12 @@
 <text x="297.6" y="580" font-size="13" fill="#4D5755">89</text>
 <text x="158.17999999999995" y="608" font-size="13" text-anchor="end" fill="#090A0B">Logging and diagnostics</text>
 <rect x="170.2" y="594" width="85.9" height="18" rx="3" fill="#0088FF"/>
-<rect x="258.1" y="594" width="28.9" height="18" rx="3" fill="#1EA45A"/>
-<text x="294.9" y="608" font-size="13" fill="#4D5755">87</text>
+<rect x="258.1" y="594" width="30.2" height="18" rx="3" fill="#1EA45A"/>
+<text x="296.3" y="608" font-size="13" fill="#4D5755">88</text>
 <text x="158.17999999999995" y="636" font-size="13" text-anchor="end" fill="#090A0B">Architecture</text>
 <rect x="170.2" y="622" width="56.4" height="18" rx="3" fill="#0088FF"/>
-<rect x="228.6" y="622" width="55.7" height="18" rx="3" fill="#1EA45A"/>
-<text x="292.3" y="636" font-size="13" fill="#4D5755">85</text>
+<rect x="228.6" y="622" width="57.1" height="18" rx="3" fill="#1EA45A"/>
+<text x="293.6" y="636" font-size="13" fill="#4D5755">86</text>
 <text x="158.17999999999995" y="664" font-size="13" text-anchor="end" fill="#090A0B">Voice</text>
 <rect x="170.2" y="650" width="56.4" height="18" rx="3" fill="#0088FF"/>
 <rect x="228.6" y="650" width="39.6" height="18" rx="3" fill="#1EA45A"/>

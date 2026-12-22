@@ -13,12 +13,12 @@
 | Company | [Hotels.com LP](../../../../companies/hotels-com-lp.md) |
 | Store id | `com.hcom.android` |
 | Bundle / package id | `com.hcom.android` |
-| Latest version | 2026.45.0 (analysed 2026-11-18) |
-| Versions tracked | 3 |
-| SDKs in latest version | 43 |
-| Languages | C/C++ (native), Java, Kotlin |
-| UI | Coil, Glide, Jetpack Compose, Lottie, Material Components |
-| Build | Gradle (inferred) |
+| Latest version | 2026.50.0 (analysed 2026-12-22) |
+| Versions tracked | 4 |
+| SDKs in latest version | 56 |
+| Languages | C/C++ (native), Java, Kotlin, Kotlin Multiplatform, Rust (native) |
+| UI | Coil, Glide, Jetpack Compose, Lottie, Material Components, Picasso |
+| Build | Android Gradle Plugin 9.5.1, Gradle (inferred) |
 | Minimum OS | API 29, targets API 36 |
 | Devices / ABIs | Android |
 | Capabilities | 13 |
@@ -29,23 +29,26 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/charts/apps/android/hotels-com-lp/hotels-com-dark.svg"><img alt="SDKs by category" src="../../../../assets/charts/apps/android/hotels-com-lp/hotels-com-light.svg"></picture>
 
-- **UI and rendering** (6): AndroidSVG, Coil, Glide, Jetpack Compose, Lottie, Material Components
-- **Analytics** (5): AppsFlyer, Facebook SDK, Firebase Analytics, Google App Measurement, Qualtrics
+- **Analytics** (8): AppsFlyer, Facebook SDK, Firebase Analytics 23.2.0, Google App Measurement, Google Play In-App Review 2.0.2, Play Install Referrer, Qualtrics, Quantum Metric
+- **UI and rendering** (7): AndroidSVG, Coil, Glide, Jetpack Compose, Lottie, Material Components, Picasso
+- **Sign-in and auth** (4): Credential Manager, Facebook Login, Google FIDO2 / Passkeys 21.0.0, Google Sign-In / Auth
+- **Crash and performance** (4): Datadog, Firebase Crashlytics 20.1.0, Firebase Performance, OpenTelemetry
 - **Networking** (4): Ktor, OkHttp, Retrofit, Volley
 - **Storage** (4): DataStore, Okio, Room, SQLDelight
-- **Sign-in and auth** (3): Credential Manager, Facebook Login, Google Sign-In / Auth
-- **Crash and performance** (3): Datadog, Firebase Crashlytics, Firebase Performance
-- **Firebase** (3): Firebase, Google DataTransport, Google Play services
-- **Maps and location** (3): Google Location, Google Maps, Mapbox
+- **Firebase** (3): Firebase, Google DataTransport 3.3.0, Google Play services
+- **Maps and location** (3): Google Location 21.3.0, Google Maps 19.2.0, Mapbox
+- **Messaging and push** (3): Ably, Firebase Messaging, Google Play Engage 1.5.6
 - **Reactive and async** (3): Kotlin Coroutines, RxJava, RxJava 3
+- **Architecture** (2): Google Play In-App Updates 2.1.0, UniFFI (Rust)
+- **Media** (2): CameraX, Media3 (ExoPlayer)
 - **Ads** (1): Google Mobile Ads (AdMob)
-- **Anti-fraud and integrity** (1): Play Integrity
+- **Anti-fraud and integrity** (1): Play Integrity 1.3.0
+- **Logging and diagnostics** (1): Kermit
 - **Feature flags** (1): Firebase Remote Config
 - **GraphQL** (1): Apollo GraphQL
-- **Media** (1): Media3 (ExoPlayer)
-- **Messaging and push** (1): Firebase Messaging
 - **Payments** (1): Braintree
 - **Privacy and consent** (1): OneTrust
+- **Serialization** (1): kotlinx.serialization
 - **Social** (1): Facebook Share
 
 <details>
@@ -59,12 +62,14 @@ Advertising ID, Approximate location, Biometric auth, Calendar (read), Calendar 
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
+| 2026.50.0 | 2026-12-22 |  | 56 | +13 / −0 | No | No | [2026.50.0.json](2026.50.0.json) |
 | 2026.45.0 | 2026-11-18 |  | 43 | +0 / −0 | No | No | [2026.45.0.json](2026.45.0.json) |
 | 2026.43.0 | 2026-11-02 | 2026-10-30 | 43 | +1 / −10 | No | No | [2026.43.0.json](2026.43.0.json) |
 | 2026.25.0 | 2026-06-25 |  | 52 |  | No | No | [2026.25.0.json](2026.25.0.json) |
 
 ### SDK changes between versions
 
+- 2026.45.0 → 2026.50.0: added Ably, CameraX, Google FIDO2 / Passkeys, Google Play Engage, Google Play In-App Review, Google Play In-App Updates, Kermit, kotlinx.serialization, OpenTelemetry, Picasso, Play Install Referrer, Quantum Metric, UniFFI (Rust)
 - 2026.25.0 → 2026.43.0: added Mapbox; removed Ably, CameraX, Google FIDO2 / Passkeys, Google Play Engage, Google Play In-App Review, Google Play In-App Updates, Kermit, kotlinx.serialization, Play Install Referrer, Quantum Metric
 
 ---
