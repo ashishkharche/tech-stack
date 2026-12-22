@@ -16,14 +16,14 @@
 <rect x="181.1" y="90" width="565.1" height="18" rx="3" fill="#0091FF"/>
 <text x="754.2" y="104" font-size="13" fill="#A9B2BC">300</text>
 <text x="169.09999999999994" y="132" font-size="13" text-anchor="end" fill="#F1F6F3">Java</text>
-<rect x="181.1" y="118" width="373.0" height="18" rx="3" fill="#3DDC84"/>
-<text x="562.1" y="132" font-size="13" fill="#A9B2BC">198</text>
+<rect x="181.1" y="118" width="374.9" height="18" rx="3" fill="#3DDC84"/>
+<text x="564.0" y="132" font-size="13" fill="#A9B2BC">199</text>
 <text x="169.09999999999994" y="160" font-size="13" text-anchor="end" fill="#F1F6F3">C/C++ (native)</text>
-<rect x="181.1" y="146" width="365.5" height="18" rx="3" fill="#3DDC84"/>
-<text x="554.6" y="160" font-size="13" fill="#A9B2BC">194</text>
+<rect x="181.1" y="146" width="367.3" height="18" rx="3" fill="#3DDC84"/>
+<text x="556.4" y="160" font-size="13" fill="#A9B2BC">195</text>
 <text x="169.09999999999994" y="188" font-size="13" text-anchor="end" fill="#F1F6F3">Kotlin</text>
-<rect x="181.1" y="174" width="361.7" height="18" rx="3" fill="#3DDC84"/>
-<text x="550.8" y="188" font-size="13" fill="#A9B2BC">192</text>
+<rect x="181.1" y="174" width="363.6" height="18" rx="3" fill="#3DDC84"/>
+<text x="552.7" y="188" font-size="13" fill="#A9B2BC">193</text>
 <text x="169.09999999999994" y="216" font-size="13" text-anchor="end" fill="#F1F6F3">Metal (shaders)</text>
 <rect x="181.1" y="202" width="325.9" height="18" rx="3" fill="#0091FF"/>
 <text x="515.0" y="216" font-size="13" fill="#A9B2BC">173</text>
@@ -37,8 +37,8 @@
 <text x="260.7" y="272" font-size="13" fill="#A9B2BC">38</text>
 <text x="169.09999999999994" y="300" font-size="13" text-anchor="end" fill="#F1F6F3">Kotlin Multiplatform</text>
 <rect x="181.1" y="286" width="28.3" height="18" rx="3" fill="#0091FF"/>
-<rect x="211.4" y="286" width="26.3" height="18" rx="3" fill="#3DDC84"/>
-<text x="245.6" y="300" font-size="13" fill="#A9B2BC">30</text>
+<rect x="211.4" y="286" width="28.1" height="18" rx="3" fill="#3DDC84"/>
+<text x="247.5" y="300" font-size="13" fill="#A9B2BC">31</text>
 <text x="169.09999999999994" y="328" font-size="13" text-anchor="end" fill="#F1F6F3">Unity (C# / IL2CPP)</text>
 <rect x="181.1" y="314" width="5.7" height="18" rx="3" fill="#0091FF"/>
 <rect x="188.8" y="314" width="15.0" height="18" rx="3" fill="#3DDC84"/>

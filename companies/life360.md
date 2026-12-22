@@ -4,16 +4,17 @@
 
 The company name is the developer name on the store listing.
 
-**1** apps (1 iOS, 0 Android) · **1** versions · **137** distinct SDKs across their latest versions
+**2** apps (1 iOS, 1 Android) · **2** versions · **186** distinct SDKs across their latest versions
 
 <table>
-<tr><td align="center" valign="top" width="16%"><a href="../apps/ios/life360/life360/README.md"><img src="../assets/icons/ios/384830320.png" width="56" height="56" alt="Life360 icon"></a><br><a href="../apps/ios/life360/life360/README.md"><sub><b>Life360</b></sub></a><br><sub>iOS · 137 SDKs</sub></td></tr>
+<tr><td align="center" valign="top" width="16%"><a href="../apps/android/life360/life360/README.md"><img src="../assets/icons/android/com.life360.android.safetymapd.png" width="56" height="56" alt="Life360 icon"></a><br><a href="../apps/android/life360/life360/README.md"><sub><b>Life360</b></sub></a><br><sub>Android · 56 SDKs</sub></td><td align="center" valign="top" width="16%"><a href="../apps/ios/life360/life360/README.md"><img src="../assets/icons/ios/384830320.png" width="56" height="56" alt="Life360 icon"></a><br><a href="../apps/ios/life360/life360/README.md"><sub><b>Life360</b></sub></a><br><sub>iOS · 137 SDKs</sub></td></tr>
 </table>
 
 ## Apps
 
 | | App | Platform | Versions | Latest | Analysed | SDKs | Tracked |
 |---|---|---|---|---|---|---|---|
+| <img src="../assets/icons/android/com.life360.android.safetymapd.png" width="20" height="20" alt="Life360 icon"> | [Life360: Family Safety & GPS](../apps/android/life360/life360/README.md) | Android | 1 | 26.48.0 | 2026-12-22 | 56 | No |
 | <img src="../assets/icons/ios/384830320.png" width="20" height="20" alt="Life360 icon"> | [Life360: Family Safety & GPS](../apps/ios/life360/life360/README.md) | iOS | 1 | 26.41.0 | 2026-11-02 | 137 | No |
 
 ## SDKs by category
@@ -21,6 +22,18 @@ The company name is the developer name on the store listing.
 Counted across the latest version of each app.
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="../assets/charts/companies/life360-dark.svg"><img alt="SDKs by category" src="../assets/charts/companies/life360-light.svg"></picture>
+
+## SDKs shared across their apps
+
+| SDK | Apps |
+|---|---|
+| Amplitude | 2 of 2 |
+| Branch | 2 of 2 |
+| Firebase | 2 of 2 |
+| Google Mobile Ads (AdMob) | 2 of 2 |
+| libPhoneNumber | 2 of 2 |
+| Lottie | 2 of 2 |
+| Sentry | 2 of 2 |
 
 ---
 

@@ -15,13 +15,13 @@
       "unknown": false
     }
   },
-  "version": "10.78",
+  "version": "10.82",
   "public_store_build": true,
   "dates": {
-    "captured_at": "2026-11-02T18:37:48Z",
-    "store_first_seen_at": "2026-11-04T12:06:34Z",
-    "store_updated_at": "2026-11-01T04:00:28Z",
-    "exported_at": "2026-11-12T00:31:40Z"
+    "captured_at": "2026-12-22T15:17:44Z",
+    "store_first_seen_at": null,
+    "store_updated_at": null,
+    "exported_at": "2026-12-22T15:37:59Z"
   },
   "source": {
     "kind": "static_binary_analysis",
@@ -36,7 +36,7 @@
     "stale": false
   },
   "stack": {
-    "sdk_count": 47,
+    "sdk_count": 63,
     "languages": [
       "C/C++ (native)",
       "Java",
@@ -53,6 +53,7 @@
       "Picasso"
     ],
     "build_system": [
+      "Android Gradle Plugin 9.4.1",
       "Gradle (inferred)"
     ],
     "sdks": [
@@ -82,7 +83,7 @@
       },
       {
         "name": "Firebase Analytics",
-        "version": null,
+        "version": "22.0.2",
         "category": "analytics",
         "confidence": "observed"
       },
@@ -93,9 +94,27 @@
         "confidence": "observed"
       },
       {
+        "name": "Google Play In-App Review",
+        "version": "2.0.2",
+        "category": "analytics",
+        "confidence": "inferred"
+      },
+      {
         "name": "Kochava",
         "version": null,
         "category": "analytics",
+        "confidence": "observed"
+      },
+      {
+        "name": "Play Install Referrer",
+        "version": null,
+        "category": "analytics",
+        "confidence": "observed"
+      },
+      {
+        "name": "Amazon Ads",
+        "version": null,
+        "category": "ads",
         "confidence": "observed"
       },
       {
@@ -106,6 +125,18 @@
       },
       {
         "name": "Google Mobile Ads (AdMob)",
+        "version": "24.9.0",
+        "category": "ads",
+        "confidence": "observed"
+      },
+      {
+        "name": "InMobi",
+        "version": null,
+        "category": "ads",
+        "confidence": "observed"
+      },
+      {
+        "name": "Interactive Media Ads",
         "version": null,
         "category": "ads",
         "confidence": "observed"
@@ -124,7 +155,7 @@
       },
       {
         "name": "Google Play Billing",
-        "version": null,
+        "version": "9.1.0",
         "category": "payments",
         "confidence": "observed"
       },
@@ -139,6 +170,12 @@
         "version": null,
         "category": "auth",
         "confidence": "observed"
+      },
+      {
+        "name": "Google FIDO2 / Passkeys",
+        "version": "21.0.0",
+        "category": "auth",
+        "confidence": "inferred"
       },
       {
         "name": "Google Sign-In / Auth",
@@ -166,7 +203,7 @@
       },
       {
         "name": "OkHttp",
-        "version": null,
+        "version": "4.12.0",
         "category": "networking",
         "confidence": "observed"
       },
@@ -201,8 +238,14 @@
         "confidence": "observed"
       },
       {
-        "name": "Google Location",
+        "name": "PubNub",
         "version": null,
+        "category": "messaging",
+        "confidence": "observed"
+      },
+      {
+        "name": "Google Location",
+        "version": "21.3.0",
         "category": "maps",
         "confidence": "observed"
       },
@@ -255,6 +298,12 @@
         "confidence": "observed"
       },
       {
+        "name": "kotlinx.serialization",
+        "version": null,
+        "category": "serialization",
+        "confidence": "observed"
+      },
+      {
         "name": "AWS SDK",
         "version": null,
         "category": "aws",
@@ -286,6 +335,12 @@
       },
       {
         "name": "Glide",
+        "version": null,
+        "category": "rendering",
+        "confidence": "observed"
+      },
+      {
+        "name": "Hermes",
         "version": null,
         "category": "rendering",
         "confidence": "observed"
@@ -327,6 +382,12 @@
         "confidence": "inferred"
       },
       {
+        "name": "Yoga",
+        "version": null,
+        "category": "rendering",
+        "confidence": "observed"
+      },
+      {
         "name": "Facebook Share",
         "version": null,
         "category": "social",
@@ -336,6 +397,42 @@
         "name": "Firebase Remote Config",
         "version": null,
         "category": "feature_flags",
+        "confidence": "observed"
+      },
+      {
+        "name": "Google Play In-App Updates",
+        "version": "2.1.0",
+        "category": "architecture",
+        "confidence": "inferred"
+      },
+      {
+        "name": "Expo",
+        "version": null,
+        "category": "expo",
+        "confidence": "observed"
+      },
+      {
+        "name": "Expo Updates",
+        "version": null,
+        "category": "expo",
+        "confidence": "observed"
+      },
+      {
+        "name": "React Native",
+        "version": null,
+        "category": "react_native",
+        "confidence": "observed"
+      },
+      {
+        "name": "React Native Gesture Handler",
+        "version": null,
+        "category": "react_native",
+        "confidence": "observed"
+      },
+      {
+        "name": "React Native Safe Area Context",
+        "version": null,
+        "category": "react_native",
         "confidence": "observed"
       }
     ],

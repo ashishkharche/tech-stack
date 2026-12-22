@@ -13,12 +13,12 @@
 | Company | [CBS Interactive, Inc.](../../../../companies/cbs-interactive-inc.md) |
 | Store id | `com.handmark.sportcaster` |
 | Bundle / package id | `com.handmark.sportcaster` |
-| Latest version | 10.78 (analysed 2026-11-02) |
-| Versions tracked | 2 |
-| SDKs in latest version | 47 |
+| Latest version | 10.82 (analysed 2026-12-22) |
+| Versions tracked | 3 |
+| SDKs in latest version | 63 |
 | Languages | C/C++ (native), Java, Kotlin, React Native / JavaScript |
 | UI | Fresco, Glide, Jetpack Compose, Lottie, Material Components, Picasso |
-| Build | Gradle (inferred) |
+| Build | Android Gradle Plugin 9.4.1, Gradle (inferred) |
 | Minimum OS | API 28, targets API 36 |
 | Devices / ABIs | Android |
 | Capabilities | 9 |
@@ -29,22 +29,26 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/charts/apps/android/cbs-interactive-inc/cbs-sports-dark.svg"><img alt="SDKs by category" src="../../../../assets/charts/apps/android/cbs-interactive-inc/cbs-sports-light.svg"></picture>
 
-- **UI and rendering** (8): Fresco, Glide, Jetpack Compose, Lottie, Material Components, Picasso, React Native Reanimated, react-native-svg
-- **Analytics** (7): Adobe Experience Platform, Amplitude, comScore, Facebook SDK, Firebase Analytics, Google App Measurement, Kochava
-- **Networking** (6): Cronet, Cronet (Google), Ktor, OkHttp, Retrofit, Volley
+- **UI and rendering** (10): Fresco, Glide, Hermes, Jetpack Compose, Lottie, Material Components, Picasso, React Native Reanimated, react-native-svg, Yoga
+- **Analytics** (9): Adobe Experience Platform, Amplitude, comScore, Facebook SDK, Firebase Analytics 22.0.2, Google App Measurement, Google Play In-App Review 2.0.2, Kochava, Play Install Referrer
+- **Networking** (6): Cronet, Cronet (Google), Ktor, OkHttp 4.12.0, Retrofit, Volley
+- **Ads** (5): Amazon Ads, Google Ad Manager, Google Mobile Ads (AdMob) 24.9.0, InMobi, Interactive Media Ads
+- **Sign-in and auth** (4): Credential Manager, Facebook Login, Google FIDO2 / Passkeys 21.0.0, Google Sign-In / Auth
 - **Storage** (4): DataStore, Okio, Realm, Room
-- **Sign-in and auth** (3): Credential Manager, Facebook Login, Google Sign-In / Auth
 - **Firebase** (3): Firebase, Google DataTransport, Google Play services
 - **Media** (3): Google Cast, Media3 (ExoPlayer), Mux
-- **Ads** (2): Google Ad Manager, Google Mobile Ads (AdMob)
+- **Messaging and push** (3): Airship, Firebase Messaging, PubNub
+- **React native** (3): React Native, React Native Gesture Handler, React Native Safe Area Context
 - **Crash and performance** (2): Firebase Crashlytics, Firebase Performance
-- **Messaging and push** (2): Airship, Firebase Messaging
+- **Expo** (2): Expo, Expo Updates
+- **Architecture** (1): Google Play In-App Updates 2.1.0
 - **AWS** (1): AWS SDK
 - **Feature flags** (1): Firebase Remote Config
 - **GraphQL** (1): Apollo GraphQL
-- **Maps and location** (1): Google Location
-- **Payments** (1): Google Play Billing
+- **Maps and location** (1): Google Location 21.3.0
+- **Payments** (1): Google Play Billing 9.1.0
 - **Reactive and async** (1): Kotlin Coroutines
+- **Serialization** (1): kotlinx.serialization
 - **Social** (1): Facebook Share
 
 <details>
@@ -58,11 +62,13 @@ Advertising ID, Approximate location, Biometric auth, Fingerprint auth, Foregrou
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
+| 10.82 | 2026-12-22 |  | 63 | +16 / −0 | No | No | [10.82.json](10.82.json) |
 | 10.78 | 2026-11-02 | 2026-11-01 | 47 | +2 / −13 | No | No | [10.78.json](10.78.json) |
 | 10.72.1 | 2026-06-19 |  | 58 |  | No | No | [10.72.1.json](10.72.1.json) |
 
 ### SDK changes between versions
 
+- 10.78 → 10.82: added Amazon Ads, Expo, Expo Updates, Google FIDO2 / Passkeys, Google Play In-App Review, Google Play In-App Updates, Hermes, InMobi, Interactive Media Ads, kotlinx.serialization, Play Install Referrer, PubNub, React Native, React Native Gesture Handler, React Native Safe Area Context, Yoga
 - 10.72.1 → 10.78: added Ktor, Media3 (ExoPlayer); removed Amazon Ads, Branch, ExoPlayer, InMobi, Interactive Media Ads, kotlinx.serialization, Optimizely, Play Install Referrer, PubNub, Sentry, Sentry (native), Stream, Yoga
 
 ---

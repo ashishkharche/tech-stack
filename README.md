@@ -9,7 +9,7 @@
 <!-- ts:begin intro -->
 <p align="center">The SDKs, languages and frameworks in public App Store and Google Play builds, read from the binaries. One JSON file per app version.</p>
 
-<p align="center">500 apps · 793 versions · 361 companies · 6,381 SDKs</p>
+<p align="center">501 apps · 795 versions · 361 companies · 6,381 SDKs</p>
 
 <p align="center"><a href="#how-apps-are-built">Findings</a> · <a href="#explore-the-apps">Browse the apps</a> · <a href="docs/data-notes.md">About the data</a></p>
 
@@ -19,7 +19,7 @@
 <!-- ts:begin story -->
 ## How apps are built
 
-SwiftUI is in 292 of 302 iOS apps, and Jetpack Compose is in 155 of 198 Android apps. 152 apps also use a cross-platform runtime.
+SwiftUI is in 292 of 302 iOS apps, and Jetpack Compose is in 156 of 199 Android apps. 153 apps also use a cross-platform runtime.
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/charts/languages-dark.svg"><img alt="Languages and runtimes" src="assets/charts/languages-light.svg"></picture>
 
@@ -27,7 +27,7 @@ SwiftUI is in 292 of 302 iOS apps, and Jetpack Compose is in 155 of 198 Android 
 
 ## What most apps ship
 
-Firebase is in 335 of 500 apps. 79% of apps ship at least one analytics SDK.
+Firebase is in 336 of 501 apps. 79% of apps ship at least one analytics SDK.
 
 **Most used SDKs**
 
@@ -51,9 +51,9 @@ The median app ships 38 SDKs on iOS and 32 on Android. Whatnot (iOS) has the mos
 
 <br>
 
-**The same app on both stores (16 largest of 82)**
+**The same app on both stores (16 largest of 83)**
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/charts/both-platforms-dark.svg"><img alt="The same app on both stores (16 largest of 82)" src="assets/charts/both-platforms-light.svg"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/charts/both-platforms-dark.svg"><img alt="The same app on both stores (16 largest of 83)" src="assets/charts/both-platforms-light.svg"></picture>
 
 <br>
 
@@ -75,7 +75,7 @@ The median app ships 38 SDKs on iOS and 32 on Android. Whatnot (iOS) has the mos
 
 ## How apps change between versions
 
-169 of 293 updates changed the SDK list. Together they added 522 SDKs and removed 638.
+170 of 294 updates changed the SDK list. Together they added 538 SDKs and removed 638.
 
 **SDKs added and removed between versions**
 
@@ -107,7 +107,7 @@ The most common minimum is iOS 15 and Android API 29. The most common Android ta
 
 ## Who makes the apps
 
-Google and Google LLC share the most apps, with 21 each. 298 of 361 companies have one app each.
+Google and Google LLC share the most apps, with 21 each. 297 of 361 companies have one app each.
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/charts/top-companies-dark.svg"><img alt="Companies with the most apps" src="assets/charts/top-companies-light.svg"></picture>
 
@@ -129,8 +129,8 @@ Google and Google LLC share the most apps, with 21 each. 298 of 361 companies ha
 ### Recently analysed
 
 <table>
-<tr><td align="center" valign="top" width="16%"><a href="apps/android/grubhub/grubhub/README.md"><img src="assets/icons/android/com.grubhub.android.png" width="56" height="56" alt="Grubhub icon"></a><br><a href="apps/android/grubhub/grubhub/README.md"><sub><b>Grubhub</b></sub></a><br><sub>Android · 2026-12-22</sub></td><td align="center" valign="top" width="16%"><a href="apps/android/insanity-group/skins-projeto-grau-2/README.md"><img src="assets/icons/android/com.InsanityGroup.SkinsProjetoGrau2.png" width="56" height="56" alt="Skins Projeto Grau 2 icon"></a><br><a href="apps/android/insanity-group/skins-projeto-grau-2/README.md"><sub><b>Skins Projeto Grau 2</b></sub></a><br><sub>Android · 2026-12-21</sub></td><td align="center" valign="top" width="16%"><a href="apps/android/grab-holdings/grab/README.md"><img src="assets/icons/android/com.grabtaxi.passenger.png" width="56" height="56" alt="Grab icon"></a><br><a href="apps/android/grab-holdings/grab/README.md"><sub><b>Grab</b></sub></a><br><sub>Android · 2026-12-21</sub></td><td align="center" valign="top" width="16%"><a href="apps/android/nskeskyen-aps/gowish/README.md"><img src="assets/icons/android/com.gowish.app.jpg" width="56" height="56" alt="GoWish icon"></a><br><a href="apps/android/nskeskyen-aps/gowish/README.md"><sub><b>GoWish</b></sub></a><br><sub>Android · 2026-12-21</sub></td><td align="center" valign="top" width="16%"><a href="apps/android/google-llc/gmail/README.md"><img src="assets/icons/android/com.google.android.gm.png" width="56" height="56" alt="Gmail icon"></a><br><a href="apps/android/google-llc/gmail/README.md"><sub><b>Gmail</b></sub></a><br><sub>Android · 2026-12-20</sub></td><td align="center" valign="top" width="16%"><a href="apps/android/google-llc/google-calendar/README.md"><img src="assets/icons/android/com.google.android.calendar.png" width="56" height="56" alt="Google Calendar icon"></a><br><a href="apps/android/google-llc/google-calendar/README.md"><sub><b>Google Calendar</b></sub></a><br><sub>Android · 2026-12-20</sub></td></tr>
-<tr><td align="center" valign="top" width="16%"><a href="apps/android/google-llc/google-photos/README.md"><img src="assets/icons/android/com.google.android.apps.photos.png" width="56" height="56" alt="Google Photos icon"></a><br><a href="apps/android/google-llc/google-photos/README.md"><sub><b>Google Photos</b></sub></a><br><sub>Android · 2026-12-19</sub></td><td align="center" valign="top" width="16%"><a href="apps/android/anthropic-pbc/claude-duet/README.md"><img src="assets/icons/android/com.anthropic.aibo.png" width="56" height="56" alt="Claude Duet by Anthropic icon"></a><br><a href="apps/android/anthropic-pbc/claude-duet/README.md"><sub><b>Claude Duet by Anthropic</b></sub></a><br><sub>Android · 2026-12-18</sub></td><td align="center" valign="top" width="16%"><a href="apps/android/google-llc/google-drive/README.md"><img src="assets/icons/android/com.google.android.apps.docs.png" width="56" height="56" alt="Google Drive icon"></a><br><a href="apps/android/google-llc/google-drive/README.md"><sub><b>Google Drive</b></sub></a><br><sub>Android · 2026-12-18</sub></td><td align="center" valign="top" width="16%"><a href="apps/android/skywork-ai-pte-ltd/freereels/README.md"><img src="assets/icons/android/com.freereels.app.png" width="56" height="56" alt="FreeReels icon"></a><br><a href="apps/android/skywork-ai-pte-ltd/freereels/README.md"><sub><b>FreeReels</b></sub></a><br><sub>Android · 2026-12-18</sub></td><td align="center" valign="top" width="16%"><a href="apps/android/tiktok-pte-ltd/pinedrama/README.md"><img src="assets/icons/android/com.ss.android.ttmd.video.png" width="56" height="56" alt="PineDrama icon"></a><br><a href="apps/android/tiktok-pte-ltd/pinedrama/README.md"><sub><b>PineDrama</b></sub></a><br><sub>Android · 2026-12-17</sub></td><td align="center" valign="top" width="16%"><a href="apps/android/meta-platforms-inc/facebook/README.md"><img src="assets/icons/android/com.facebook.katana.png" width="56" height="56" alt="Facebook icon"></a><br><a href="apps/android/meta-platforms-inc/facebook/README.md"><sub><b>Facebook</b></sub></a><br><sub>Android · 2026-12-17</sub></td></tr>
+<tr><td align="center" valign="top" width="16%"><a href="apps/android/life360/life360/README.md"><img src="assets/icons/android/com.life360.android.safetymapd.png" width="56" height="56" alt="Life360 icon"></a><br><a href="apps/android/life360/life360/README.md"><sub><b>Life360</b></sub></a><br><sub>Android · 2026-12-22</sub></td><td align="center" valign="top" width="16%"><a href="apps/android/cbs-interactive-inc/cbs-sports/README.md"><img src="assets/icons/android/com.handmark.sportcaster.png" width="56" height="56" alt="CBS Sports icon"></a><br><a href="apps/android/cbs-interactive-inc/cbs-sports/README.md"><sub><b>CBS Sports</b></sub></a><br><sub>Android · 2026-12-22</sub></td><td align="center" valign="top" width="16%"><a href="apps/android/grubhub/grubhub/README.md"><img src="assets/icons/android/com.grubhub.android.png" width="56" height="56" alt="Grubhub icon"></a><br><a href="apps/android/grubhub/grubhub/README.md"><sub><b>Grubhub</b></sub></a><br><sub>Android · 2026-12-22</sub></td><td align="center" valign="top" width="16%"><a href="apps/android/insanity-group/skins-projeto-grau-2/README.md"><img src="assets/icons/android/com.InsanityGroup.SkinsProjetoGrau2.png" width="56" height="56" alt="Skins Projeto Grau 2 icon"></a><br><a href="apps/android/insanity-group/skins-projeto-grau-2/README.md"><sub><b>Skins Projeto Grau 2</b></sub></a><br><sub>Android · 2026-12-21</sub></td><td align="center" valign="top" width="16%"><a href="apps/android/grab-holdings/grab/README.md"><img src="assets/icons/android/com.grabtaxi.passenger.png" width="56" height="56" alt="Grab icon"></a><br><a href="apps/android/grab-holdings/grab/README.md"><sub><b>Grab</b></sub></a><br><sub>Android · 2026-12-21</sub></td><td align="center" valign="top" width="16%"><a href="apps/android/nskeskyen-aps/gowish/README.md"><img src="assets/icons/android/com.gowish.app.jpg" width="56" height="56" alt="GoWish icon"></a><br><a href="apps/android/nskeskyen-aps/gowish/README.md"><sub><b>GoWish</b></sub></a><br><sub>Android · 2026-12-21</sub></td></tr>
+<tr><td align="center" valign="top" width="16%"><a href="apps/android/google-llc/gmail/README.md"><img src="assets/icons/android/com.google.android.gm.png" width="56" height="56" alt="Gmail icon"></a><br><a href="apps/android/google-llc/gmail/README.md"><sub><b>Gmail</b></sub></a><br><sub>Android · 2026-12-20</sub></td><td align="center" valign="top" width="16%"><a href="apps/android/google-llc/google-calendar/README.md"><img src="assets/icons/android/com.google.android.calendar.png" width="56" height="56" alt="Google Calendar icon"></a><br><a href="apps/android/google-llc/google-calendar/README.md"><sub><b>Google Calendar</b></sub></a><br><sub>Android · 2026-12-20</sub></td><td align="center" valign="top" width="16%"><a href="apps/android/google-llc/google-photos/README.md"><img src="assets/icons/android/com.google.android.apps.photos.png" width="56" height="56" alt="Google Photos icon"></a><br><a href="apps/android/google-llc/google-photos/README.md"><sub><b>Google Photos</b></sub></a><br><sub>Android · 2026-12-19</sub></td><td align="center" valign="top" width="16%"><a href="apps/android/anthropic-pbc/claude-duet/README.md"><img src="assets/icons/android/com.anthropic.aibo.png" width="56" height="56" alt="Claude Duet by Anthropic icon"></a><br><a href="apps/android/anthropic-pbc/claude-duet/README.md"><sub><b>Claude Duet by Anthropic</b></sub></a><br><sub>Android · 2026-12-18</sub></td><td align="center" valign="top" width="16%"><a href="apps/android/google-llc/google-drive/README.md"><img src="assets/icons/android/com.google.android.apps.docs.png" width="56" height="56" alt="Google Drive icon"></a><br><a href="apps/android/google-llc/google-drive/README.md"><sub><b>Google Drive</b></sub></a><br><sub>Android · 2026-12-18</sub></td><td align="center" valign="top" width="16%"><a href="apps/android/skywork-ai-pte-ltd/freereels/README.md"><img src="assets/icons/android/com.freereels.app.png" width="56" height="56" alt="FreeReels icon"></a><br><a href="apps/android/skywork-ai-pte-ltd/freereels/README.md"><sub><b>FreeReels</b></sub></a><br><sub>Android · 2026-12-18</sub></td></tr>
 </table>
 
 ### All apps
@@ -446,7 +446,7 @@ Google and Google LLC share the most apps, with 21 each. 298 of 361 companies ha
 </details>
 
 <details>
-<summary>Android (198 apps)</summary>
+<summary>Android (199 apps)</summary>
 
 | | App | Company | Latest | SDKs |
 |---|---|---|---|---|
@@ -469,7 +469,7 @@ Google and Google LLC share the most apps, with 21 each. 298 of 361 companies ha
 | <img src="assets/icons/android/com.emn8.mobilem8.nativeapp.bk.png" width="20" height="20" alt="BURGER KING® App icon"> | [BURGER KING® App](apps/android/burger-king-inc/burger-king-app/README.md) | [Burger King, Inc.](companies/burger-king-inc.md) | 7.88.0 | 46 |
 | <img src="assets/icons/android/com.canva.editor.png" width="20" height="20" alt="Canva icon"> | [Canva: AI Photo & Video Editor](apps/android/canva/canva/README.md) | [Canva](companies/canva.md) | 2.383.0 | 39 |
 | <img src="assets/icons/android/com.lemon.lvoverseas.png" width="20" height="20" alt="CapCut icon"> | [CapCut - Video Editor](apps/android/bytedance-pte-ltd/capcut/README.md) | [Bytedance Pte. Ltd.](companies/bytedance-pte-ltd.md) | 20.2.0 | 37 |
-| <img src="assets/icons/android/com.handmark.sportcaster.png" width="20" height="20" alt="CBS Sports icon"> | [CBS Sports: Live Scores & News](apps/android/cbs-interactive-inc/cbs-sports/README.md) | [CBS Interactive, Inc.](companies/cbs-interactive-inc.md) | 10.78 | 47 |
+| <img src="assets/icons/android/com.handmark.sportcaster.png" width="20" height="20" alt="CBS Sports icon"> | [CBS Sports: Live Scores & News](apps/android/cbs-interactive-inc/cbs-sports/README.md) | [CBS Interactive, Inc.](companies/cbs-interactive-inc.md) | 10.82 | 63 |
 | <img src="assets/icons/android/com.openai.chatgpt.png" width="20" height="20" alt="ChatGPT icon"> | [ChatGPT](apps/android/openai/chatgpt/README.md) | [OpenAI](companies/openai.md) | 1.2026.286 | 36 |
 | <img src="assets/icons/android/com.chickfila.cfaflagship.png" width="20" height="20" alt="Chick-fil-A® icon"> | [Chick-fil-A®](apps/android/chick-fil-a-inc/chick-fil-a/README.md) | [Chick-fil-A, Inc.](companies/chick-fil-a-inc.md) | 2026.24.0 | 35 |
 | <img src="assets/icons/android/com.advitaortho.chime.png" width="20" height="20" alt="Chime icon"> | [Chime](apps/android/advita-ortho-llc/chime/README.md) | [Advita Ortho, LLC](companies/advita-ortho-llc.md) | 1.0.810 | 25 |
@@ -543,6 +543,7 @@ Google and Google LLC share the most apps, with 21 each. 298 of 361 companies ha
 | <img src="assets/icons/android/com.usepepper.kohlwholesaleapp.png" width="20" height="20" alt="Kohl Wholesale icon"> | [Kohl Wholesale](apps/android/pomegranate-technologies/kohl-wholesale/README.md) | [Pomegranate Technologies](companies/pomegranate-technologies.md) | 1.21.33 | 45 |
 | <img src="assets/icons/android/com.kohls.mcommerce.opal.png" width="20" height="20" alt="Kohl's icon"> | [Kohl's - Shopping & More](apps/android/kohls/kohl-s/README.md) | [Kohls](companies/kohls.md) | 26.11.2 | 40 |
 | <img src="assets/icons/android/ai.mistral.chat.png" width="20" height="20" alt="Le Chat by Mistral AI icon"> | [Le Chat by Mistral AI](apps/android/mistral-ai/le-chat/README.md) | [Mistral AI](companies/mistral-ai.md) | 2.21.0 | 26 |
+| <img src="assets/icons/android/com.life360.android.safetymapd.png" width="20" height="20" alt="Life360 icon"> | [Life360: Family Safety & GPS](apps/android/life360/life360/README.md) | [Life360](companies/life360.md) | 26.48.0 | 56 |
 | <img src="assets/icons/android/com.lowes.android.png" width="20" height="20" alt="Lowe's icon"> | [Lowe's](apps/android/lowe-s-companies-inc/lowe-s/README.md) | [Lowe's Companies, Inc.](companies/lowe-s-companies-inc.md) | 26.10.7 | 40 |
 | <img src="assets/icons/android/com.lowes.serviceproviders.png" width="20" height="20" alt="Lowe's Provider icon"> | [Lowe's Provider](apps/android/lowe-s-companies-inc/lowe-s-provider/README.md) | [Lowe's Companies, Inc.](companies/lowe-s-companies-inc.md) | 26.1.13 | 19 |
 | <img src="assets/icons/android/me.lyft.android.png" width="20" height="20" alt="Lyft icon"> | [Lyft](apps/android/lyft-inc/lyft/README.md) | [Lyft, Inc.](companies/lyft-inc.md) | 2026.46.3.1795591425 | 31 |
