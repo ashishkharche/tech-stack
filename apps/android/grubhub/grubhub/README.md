@@ -13,12 +13,12 @@
 | Company | [Grubhub](../../../../companies/grubhub.md) |
 | Store id | `com.grubhub.android` |
 | Bundle / package id | `com.grubhub.android` |
-| Latest version | 2026.45 (analysed 2026-11-18) |
-| Versions tracked | 3 |
-| SDKs in latest version | 45 |
+| Latest version | 2026.50 (analysed 2026-12-22) |
+| Versions tracked | 4 |
+| SDKs in latest version | 52 |
 | Languages | C/C++ (native), Java, Kotlin |
 | UI | Coil, Glide, Jetpack Compose, Lottie, Material Components, Picasso |
-| Build | Gradle (inferred), R8 / ProGuard (name obfuscation detected) |
+| Build | Android Gradle Plugin 8.11.1, Gradle (inferred), R8 / ProGuard (name obfuscation detected) |
 | Minimum OS | API 29, targets API 36 |
 | Devices / ABIs | Android |
 | Capabilities | 12 |
@@ -29,20 +29,22 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/charts/apps/android/grubhub/grubhub-dark.svg"><img alt="SDKs by category" src="../../../../assets/charts/apps/android/grubhub/grubhub-light.svg"></picture>
 
-- **Analytics** (7): Amplitude, AppsFlyer, Branch, Facebook SDK, Firebase Analytics, Google Analytics (legacy), Google App Measurement
+- **Analytics** (10): Amplitude, AppsFlyer, Branch, Facebook SDK, Firebase Analytics 19.0.0, Google Analytics (legacy), Google App Measurement, Google Play In-App Review 2.0.1, mParticle, Play Install Referrer
 - **UI and rendering** (7): AndroidSVG, Coil, Glide, Jetpack Compose, Lottie, Material Components, Picasso
-- **Networking** (6): Cronet, Cronet (Google), Ktor, OkHttp, Retrofit, Volley
+- **Networking** (6): Cronet, Cronet (Google), Ktor, OkHttp 4.12.0, Retrofit, Volley
+- **Sign-in and auth** (4): AppAuth, Facebook Login, Google FIDO2 / Passkeys 20.0.1, Google Sign-In / Auth
 - **Storage** (4): DataStore, Okio, Room, SQLDelight
-- **Sign-in and auth** (3): AppAuth, Facebook Login, Google Sign-In / Auth
 - **Firebase** (3): Firebase, Google DataTransport, Google Play services
-- **Messaging and push** (3): Braze, Firebase Messaging, Zendesk
+- **Messaging and push** (3): Braze, Firebase Messaging 21.0.0, Zendesk
+- **Ads** (2): Google Ads Mobile SDK, Google Mobile Ads (AdMob)
 - **Crash and performance** (2): Datadog, Firebase Crashlytics
-- **Maps and location** (2): Google Location, Google Maps
+- **Maps and location** (2): Google Location 21.3.0, Google Maps 20.0.0
 - **Payments** (2): Braintree, Stripe
 - **Reactive and async** (2): Kotlin Coroutines, RxJava
-- **Ads** (1): Google Mobile Ads (AdMob)
+- **Architecture** (1): Koin
 - **Feature flags** (1): LaunchDarkly
 - **Media** (1): Media3 (ExoPlayer)
+- **Serialization** (1): kotlinx.serialization
 - **Social** (1): Facebook Share
 
 <details>
@@ -56,12 +58,14 @@ Advertising ID, Approximate location, Biometric auth, Camera, Fingerprint auth, 
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
+| 2026.50 | 2026-12-22 |  | 52 | +7 / −0 | Yes | No | [2026.50.json](2026.50.json) |
 | 2026.45 | 2026-11-18 |  | 45 | +1 / −0 | Yes | No | [2026.45.json](2026.45.json) |
 | 2026.43.1 | 2026-11-02 |  | 44 | +2 / −9 | Yes | No | [2026.43.1.json](2026.43.1.json) |
 | 2026.23 | 2026-06-19 |  | 51 |  | Yes | No | [2026.23.json](2026.23.json) |
 
 ### SDK changes between versions
 
+- 2026.45 → 2026.50: added Google Ads Mobile SDK, Google FIDO2 / Passkeys, Google Play In-App Review, Koin, kotlinx.serialization, mParticle, Play Install Referrer
 - 2026.43.1 → 2026.45: added Media3 (ExoPlayer)
 - 2026.23 → 2026.43.1: added Cronet, Cronet (Google); removed axios, Fresco, Google Play Billing, Koin, kotlinx.serialization, mParticle, Play Install Referrer, Play Integrity, Yoga
 

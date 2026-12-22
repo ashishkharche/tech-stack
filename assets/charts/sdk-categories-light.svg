@@ -64,8 +64,8 @@
 <text x="384.0" y="412" font-size="13" fill="#4D5755">153</text>
 <text x="158.17999999999995" y="440" font-size="13" text-anchor="end" fill="#090A0B">Serialization</text>
 <rect x="170.2" y="426" width="114.3" height="18" rx="3" fill="#0088FF"/>
-<rect x="286.5" y="426" width="88.1" height="18" rx="3" fill="#1EA45A"/>
-<text x="382.7" y="440" font-size="13" fill="#4D5755">152</text>
+<rect x="286.5" y="426" width="89.5" height="18" rx="3" fill="#1EA45A"/>
+<text x="384.0" y="440" font-size="13" fill="#4D5755">153</text>
 <text x="158.17999999999995" y="468" font-size="13" text-anchor="end" fill="#090A0B">Feature flags</text>
 <rect x="170.2" y="454" width="20.2" height="18" rx="3" fill="#0088FF"/>
 <rect x="192.4" y="454" width="125.8" height="18" rx="3" fill="#1EA45A"/>
@@ -92,8 +92,8 @@
 <text x="295.2" y="608" font-size="13" fill="#4D5755">87</text>
 <text x="158.17999999999995" y="636" font-size="13" text-anchor="end" fill="#090A0B">Architecture</text>
 <rect x="170.2" y="622" width="56.5" height="18" rx="3" fill="#0088FF"/>
-<rect x="228.7" y="622" width="51.8" height="18" rx="3" fill="#1EA45A"/>
-<text x="288.5" y="636" font-size="13" fill="#4D5755">82</text>
+<rect x="228.7" y="622" width="53.2" height="18" rx="3" fill="#1EA45A"/>
+<text x="289.8" y="636" font-size="13" fill="#4D5755">83</text>
 <text x="158.17999999999995" y="664" font-size="13" text-anchor="end" fill="#090A0B">Voice</text>
 <rect x="170.2" y="650" width="56.5" height="18" rx="3" fill="#0088FF"/>
 <rect x="228.7" y="650" width="39.7" height="18" rx="3" fill="#1EA45A"/>

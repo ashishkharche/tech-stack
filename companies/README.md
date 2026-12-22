@@ -159,7 +159,7 @@
 | <img src="../assets/icons/android/com.grabtaxi.passenger.png" width="20" height="20" alt="Grab icon"> | [Grab Holdings](grab-holdings.md) | 1 | 0 | 1 | 3 | 55 |
 | <img src="../assets/icons/ios/647268330.png" width="20" height="20" alt="Grab icon"> | [Grab.com](grab-com.md) | 1 | 1 | 0 | 1 | 79 |
 | <img src="../assets/icons/ios/6739429409.png" width="20" height="20" alt="Granola icon"> | [Granola inc](granola-inc.md) | 1 | 1 | 0 | 1 | 31 |
-| <img src="../assets/icons/android/com.grubhub.android.png" width="20" height="20" alt="Grubhub icon"> | [Grubhub](grubhub.md) | 1 | 0 | 1 | 3 | 45 |
+| <img src="../assets/icons/android/com.grubhub.android.png" width="20" height="20" alt="Grubhub icon"> | [Grubhub](grubhub.md) | 1 | 0 | 1 | 4 | 52 |
 | <img src="../assets/icons/ios/426644449.png" width="20" height="20" alt="우리동네GS (GS25, GS더프레시, 와인25플러스) icon"> | [GS Retail Co., Ltd.](gs-retail-co-ltd.md) | 1 | 1 | 0 | 1 | 67 |
 | <img src="../assets/icons/android/com.gsm.customer.png" width="20" height="20" alt="Green SM icon"> | [GSM Green and Smart Mobility JSC](gsm-green-and-smart-mobility-jsc.md) | 1 | 0 | 1 | 1 | 53 |
 | <img src="../assets/icons/ios/1139155460.png" width="20" height="20" alt="Gymshark icon"> | [Gymshark Ltd](gymshark-ltd.md) | 1 | 1 | 0 | 3 | 45 |
