@@ -70,7 +70,7 @@
 | <img src="../assets/icons/ios/1386412985.png" width="20" height="20" alt="WhatsApp Business icon"> <img src="../assets/icons/ios/310633997.png" width="20" height="20" alt="WhatsApp Messenger icon"> | [WhatsApp Inc.](whatsapp-inc.md) | 2 | 2 | 0 | 12 | 9 |
 | <img src="../assets/icons/android/com.whatsapp.w4b.png" width="20" height="20" alt="WhatsApp Business icon"> <img src="../assets/icons/android/com.whatsapp.png" width="20" height="20" alt="WhatsApp Messenger icon"> | [WhatsApp LLC](whatsapp-llc.md) | 2 | 0 | 2 | 4 | 25 |
 | <img src="../assets/icons/ios/375279377.png" width="20" height="20" alt="건강보험25시 icon"> <img src="../assets/icons/ios/6444602589.png" width="20" height="20" alt="모바일 건강보험증 icon"> | [국민건강보험공단](or.md) | 2 | 2 | 0 | 2 | 13 |
-| <img src="../assets/icons/android/com.action.consumerapp.png" width="20" height="20" alt="Action icon"> | [Action BV](action-bv.md) | 1 | 0 | 1 | 1 | 30 |
+| <img src="../assets/icons/android/com.action.consumerapp.png" width="20" height="20" alt="Action icon"> | [Action BV](action-bv.md) | 1 | 0 | 1 | 2 | 41 |
 | <img src="../assets/icons/ios/644223359.png" width="20" height="20" alt="운전면허 PLUS icon"> | [Adrock Advertainment](adrock-advertainment.md) | 1 | 1 | 0 | 1 | 36 |
 | <img src="../assets/icons/android/com.advitaortho.chime.png" width="20" height="20" alt="Chime icon"> | [Advita Ortho, LLC](advita-ortho-llc.md) | 1 | 0 | 1 | 1 | 25 |
 | <img src="../assets/icons/android/io.affirmquest.app.png" width="20" height="20" alt="Affirm Quest icon"> | [Affirm Quest](affirm-quest.md) | 1 | 0 | 1 | 1 | 14 |

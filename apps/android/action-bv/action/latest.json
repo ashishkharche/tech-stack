@@ -15,13 +15,13 @@
       "unknown": false
     }
   },
-  "version": "1.135.1",
+  "version": "1.137.0",
   "public_store_build": true,
   "dates": {
-    "captured_at": "2026-11-20T04:46:39Z",
+    "captured_at": "2026-12-23T20:17:43Z",
     "store_first_seen_at": null,
     "store_updated_at": null,
-    "exported_at": "2026-11-20T04:51:13Z"
+    "exported_at": "2026-12-23T20:37:48Z"
   },
   "source": {
     "kind": "static_binary_analysis",
@@ -36,19 +36,22 @@
     "stale": false
   },
   "stack": {
-    "sdk_count": 30,
+    "sdk_count": 41,
     "languages": [
       "C/C++ (native)",
       "Java",
-      "Kotlin"
+      "Kotlin",
+      "Kotlin Multiplatform"
     ],
     "frameworks": [],
     "ui_graphics": [
       "Coil",
+      "Glide",
       "Jetpack Compose",
       "Material Components"
     ],
     "build_system": [
+      "Android Gradle Plugin 9.1.1",
       "Gradle (inferred)"
     ],
     "sdks": [
@@ -60,7 +63,7 @@
       },
       {
         "name": "Firebase Analytics",
-        "version": null,
+        "version": "24.0.0",
         "category": "analytics",
         "confidence": "observed"
       },
@@ -71,14 +74,32 @@
         "confidence": "observed"
       },
       {
+        "name": "Google Play In-App Review",
+        "version": "2.0.1",
+        "category": "analytics",
+        "confidence": "inferred"
+      },
+      {
         "name": "Medallia",
         "version": null,
         "category": "analytics",
         "confidence": "observed"
       },
       {
-        "name": "Firebase Crashlytics",
+        "name": "Play Install Referrer",
         "version": null,
+        "category": "analytics",
+        "confidence": "observed"
+      },
+      {
+        "name": "Google Mobile Ads (AdMob)",
+        "version": null,
+        "category": "ads",
+        "confidence": "observed"
+      },
+      {
+        "name": "Firebase Crashlytics",
+        "version": "21.1.0",
         "category": "crash_perf",
         "confidence": "observed"
       },
@@ -92,6 +113,12 @@
         "name": "Sentry",
         "version": null,
         "category": "crash_perf",
+        "confidence": "observed"
+      },
+      {
+        "name": "Adyen",
+        "version": null,
+        "category": "payments",
         "confidence": "observed"
       },
       {
@@ -125,12 +152,6 @@
         "confidence": "observed"
       },
       {
-        "name": "Retrofit",
-        "version": null,
-        "category": "networking",
-        "confidence": "observed"
-      },
-      {
         "name": "Apollo GraphQL",
         "version": null,
         "category": "graphql",
@@ -144,8 +165,20 @@
       },
       {
         "name": "Google Location",
-        "version": null,
+        "version": "21.4.0",
         "category": "maps",
+        "confidence": "observed"
+      },
+      {
+        "name": "Google Maps",
+        "version": "19.0.0",
+        "category": "maps",
+        "confidence": "observed"
+      },
+      {
+        "name": "CameraX",
+        "version": null,
+        "category": "media",
         "confidence": "observed"
       },
       {
@@ -179,15 +212,21 @@
         "confidence": "observed"
       },
       {
-        "name": "Okio",
+        "name": "Room",
         "version": null,
         "category": "storage",
         "confidence": "observed"
       },
       {
-        "name": "Room",
+        "name": "SQLDelight",
         "version": null,
         "category": "storage",
+        "confidence": "observed"
+      },
+      {
+        "name": "kotlinx.serialization",
+        "version": null,
+        "category": "serialization",
         "confidence": "observed"
       },
       {
@@ -198,7 +237,7 @@
       },
       {
         "name": "Google DataTransport",
-        "version": null,
+        "version": "5.0.0",
         "category": "firebase",
         "confidence": "observed"
       },
@@ -210,6 +249,18 @@
       },
       {
         "name": "Coil",
+        "version": null,
+        "category": "rendering",
+        "confidence": "observed"
+      },
+      {
+        "name": "Glide",
+        "version": null,
+        "category": "rendering",
+        "confidence": "observed"
+      },
+      {
+        "name": "intellij-markdown",
         "version": null,
         "category": "rendering",
         "confidence": "observed"
@@ -231,6 +282,24 @@
         "version": null,
         "category": "feature_flags",
         "confidence": "observed"
+      },
+      {
+        "name": "Google Play In-App Updates",
+        "version": "2.1.0",
+        "category": "architecture",
+        "confidence": "inferred"
+      },
+      {
+        "name": "Koin",
+        "version": null,
+        "category": "architecture",
+        "confidence": "observed"
+      },
+      {
+        "name": "Algolia",
+        "version": null,
+        "category": "other",
+        "confidence": "observed"
       }
     ],
     "platform": {
@@ -243,7 +312,7 @@
         "Android"
       ],
       "abis": [
-        "arm64-v8a"
+        "armeabi-v7a"
       ],
       "localization_count": null
     },
@@ -251,7 +320,9 @@
       "Advertising ID",
       "Camera",
       "Foreground service",
-      "Notifications"
+      "Notifications",
+      "Storage (read)",
+      "Storage (write)"
     ],
     "privacy": {
       "declares_tracking": true,
@@ -264,14 +335,16 @@
         "android.permission.ACCESS_ADSERVICES_CUSTOM_AUDIENCE",
         "android.permission.ACCESS_ADSERVICES_TOPICS",
         "android.permission.ACCESS_NETWORK_STATE",
-        "android.permission.ACCESS_WIFI_STATE",
         "android.permission.CAMERA",
         "android.permission.FOREGROUND_SERVICE",
+        "android.permission.HIDE_OVERLAY_WINDOWS",
         "android.permission.INTERNET",
         "android.permission.POST_NOTIFICATIONS",
+        "android.permission.READ_EXTERNAL_STORAGE",
         "android.permission.RECEIVE_BOOT_COMPLETED",
         "android.permission.VIBRATE",
         "android.permission.WAKE_LOCK",
+        "android.permission.WRITE_EXTERNAL_STORAGE",
         "com.action.consumerapp.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
         "com.google.android.c2dm.permission.RECEIVE",
         "com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE",

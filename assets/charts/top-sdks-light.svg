@@ -29,15 +29,15 @@
 <text x="172.99999999999994" y="216" font-size="13" text-anchor="end" fill="#090A0B">FirebaseCore</text>
 <rect x="185.0" y="202" width="309.4" height="18" rx="3" fill="#0088FF"/>
 <text x="502.4" y="216" font-size="13" fill="#4D5755">184</text>
-<text x="172.99999999999994" y="244" font-size="13" text-anchor="end" fill="#090A0B">FirebaseCoreInternal</text>
-<rect x="185.0" y="230" width="307.7" height="18" rx="3" fill="#0088FF"/>
-<text x="500.7" y="244" font-size="13" fill="#4D5755">183</text>
-<text x="172.99999999999994" y="272" font-size="13" text-anchor="end" fill="#090A0B">FirebaseInstallations</text>
+<text x="172.99999999999994" y="244" font-size="13" text-anchor="end" fill="#090A0B">Google Mobile Ads (AdMob)</text>
+<rect x="185.0" y="230" width="102.6" height="18" rx="3" fill="#0088FF"/>
+<rect x="289.6" y="230" width="204.8" height="18" rx="3" fill="#1EA45A"/>
+<text x="502.4" y="244" font-size="13" fill="#4D5755">184</text>
+<text x="172.99999999999994" y="272" font-size="13" text-anchor="end" fill="#090A0B">FirebaseCoreInternal</text>
 <rect x="185.0" y="258" width="307.7" height="18" rx="3" fill="#0088FF"/>
 <text x="500.7" y="272" font-size="13" fill="#4D5755">183</text>
-<text x="172.99999999999994" y="300" font-size="13" text-anchor="end" fill="#090A0B">Google Mobile Ads (AdMob)</text>
-<rect x="185.0" y="286" width="102.6" height="18" rx="3" fill="#0088FF"/>
-<rect x="289.6" y="286" width="203.1" height="18" rx="3" fill="#1EA45A"/>
+<text x="172.99999999999994" y="300" font-size="13" text-anchor="end" fill="#090A0B">FirebaseInstallations</text>
+<rect x="185.0" y="286" width="307.7" height="18" rx="3" fill="#0088FF"/>
 <text x="500.7" y="300" font-size="13" fill="#4D5755">183</text>
 <text x="172.99999999999994" y="328" font-size="13" text-anchor="end" fill="#090A0B">Material Components</text>
 <rect x="185.0" y="314" width="302.7" height="18" rx="3" fill="#1EA45A"/>

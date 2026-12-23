@@ -4,17 +4,17 @@
 
 The company name is the developer name on the store listing.
 
-**1** apps (0 iOS, 1 Android) · **1** versions · **30** distinct SDKs across their latest versions
+**1** apps (0 iOS, 1 Android) · **2** versions · **41** distinct SDKs across their latest versions
 
 <table>
-<tr><td align="center" valign="top" width="16%"><a href="../apps/android/action-bv/action/README.md"><img src="../assets/icons/android/com.action.consumerapp.png" width="56" height="56" alt="Action icon"></a><br><a href="../apps/android/action-bv/action/README.md"><sub><b>Action</b></sub></a><br><sub>Android · 30 SDKs</sub></td></tr>
+<tr><td align="center" valign="top" width="16%"><a href="../apps/android/action-bv/action/README.md"><img src="../assets/icons/android/com.action.consumerapp.png" width="56" height="56" alt="Action icon"></a><br><a href="../apps/android/action-bv/action/README.md"><sub><b>Action</b></sub></a><br><sub>Android · 41 SDKs</sub></td></tr>
 </table>
 
 ## Apps
 
 | | App | Platform | Versions | Latest | Analysed | SDKs | Tracked |
 |---|---|---|---|---|---|---|---|
-| <img src="../assets/icons/android/com.action.consumerapp.png" width="20" height="20" alt="Action icon"> | [Action](../apps/android/action-bv/action/README.md) | Android | 1 | 1.135.1 | 2026-11-20 | 30 | No |
+| <img src="../assets/icons/android/com.action.consumerapp.png" width="20" height="20" alt="Action icon"> | [Action](../apps/android/action-bv/action/README.md) | Android | 2 | 1.137.0 | 2026-12-23 | 41 | No |
 
 ## SDKs by category
 

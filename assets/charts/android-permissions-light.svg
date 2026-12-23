@@ -32,18 +32,18 @@
 <text x="510.22" y="276" font-size="13" text-anchor="end" fill="#090A0B">com.google.android.gms.permission.AD_ID</text>
 <rect x="522.2" y="262" width="178.1" height="18" rx="3" fill="#1EA45A"/>
 <text x="708.3" y="276" font-size="13" fill="#4D5755">154</text>
-<text x="510.22" y="304" font-size="13" text-anchor="end" fill="#090A0B">ACCESS_WIFI_STATE</text>
+<text x="510.22" y="304" font-size="13" text-anchor="end" fill="#090A0B">CAMERA</text>
 <rect x="522.2" y="290" width="166.5" height="18" rx="3" fill="#1EA45A"/>
 <text x="696.7" y="304" font-size="13" fill="#4D5755">144</text>
-<text x="510.22" y="332" font-size="13" text-anchor="end" fill="#090A0B">CAMERA</text>
-<rect x="522.2" y="318" width="166.5" height="18" rx="3" fill="#1EA45A"/>
-<text x="696.7" y="332" font-size="13" fill="#4D5755">144</text>
+<text x="510.22" y="332" font-size="13" text-anchor="end" fill="#090A0B">ACCESS_WIFI_STATE</text>
+<rect x="522.2" y="318" width="165.3" height="18" rx="3" fill="#1EA45A"/>
+<text x="695.6" y="332" font-size="13" fill="#4D5755">143</text>
 <text x="510.22" y="360" font-size="13" text-anchor="end" fill="#090A0B">WRITE_EXTERNAL_STORAGE</text>
-<rect x="522.2" y="346" width="158.4" height="18" rx="3" fill="#1EA45A"/>
-<text x="688.6" y="360" font-size="13" fill="#4D5755">137</text>
+<rect x="522.2" y="346" width="159.6" height="18" rx="3" fill="#1EA45A"/>
+<text x="689.8" y="360" font-size="13" fill="#4D5755">138</text>
 <text x="510.22" y="388" font-size="13" text-anchor="end" fill="#090A0B">READ_EXTERNAL_STORAGE</text>
-<rect x="522.2" y="374" width="145.7" height="18" rx="3" fill="#1EA45A"/>
-<text x="675.9" y="388" font-size="13" fill="#4D5755">126</text>
+<rect x="522.2" y="374" width="146.8" height="18" rx="3" fill="#1EA45A"/>
+<text x="677.1" y="388" font-size="13" fill="#4D5755">127</text>
 <text x="510.22" y="416" font-size="13" text-anchor="end" fill="#090A0B">ACCESS_COARSE_LOCATION</text>
 <rect x="522.2" y="402" width="143.4" height="18" rx="3" fill="#1EA45A"/>
 <text x="673.6" y="416" font-size="13" fill="#4D5755">124</text>

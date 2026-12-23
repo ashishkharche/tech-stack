@@ -13,15 +13,15 @@
 | Company | [Action BV](../../../../companies/action-bv.md) |
 | Store id | `com.action.consumerapp` |
 | Bundle / package id | `com.action.consumerapp` |
-| Latest version | 1.135.1 (analysed 2026-11-20) |
-| Versions tracked | 1 |
-| SDKs in latest version | 30 |
-| Languages | C/C++ (native), Java, Kotlin |
-| UI | Coil, Jetpack Compose, Material Components |
-| Build | Gradle (inferred) |
+| Latest version | 1.137.0 (analysed 2026-12-23) |
+| Versions tracked | 2 |
+| SDKs in latest version | 41 |
+| Languages | C/C++ (native), Java, Kotlin, Kotlin Multiplatform |
+| UI | Coil, Glide, Jetpack Compose, Material Components |
+| Build | Android Gradle Plugin 9.1.1, Gradle (inferred) |
 | Minimum OS | API 29, targets API 36 |
 | Devices / ABIs | Android |
-| Capabilities | 4 |
+| Capabilities | 6 |
 | Declares tracking | Yes |
 | Tracked | No. Kept for history. |
 
@@ -29,26 +29,31 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/charts/apps/android/action-bv/action-dark.svg"><img alt="SDKs by category" src="../../../../assets/charts/apps/android/action-bv/action-light.svg"></picture>
 
-- **Analytics** (4): Facebook SDK, Firebase Analytics, Google App Measurement, Medallia
-- **Crash and performance** (3): Firebase Crashlytics, Firebase Performance, Sentry
-- **Firebase** (3): Firebase, Google DataTransport, Google Play services
-- **Networking** (3): Ktor, OkHttp, Retrofit
-- **UI and rendering** (3): Coil, Jetpack Compose, Material Components
-- **Storage** (3): DataStore, Okio, Room
+- **Analytics** (6): Facebook SDK, Firebase Analytics 24.0.0, Google App Measurement, Google Play In-App Review 2.0.1, Medallia, Play Install Referrer
+- **UI and rendering** (5): Coil, Glide, intellij-markdown, Jetpack Compose, Material Components
+- **Crash and performance** (3): Firebase Crashlytics 21.1.0, Firebase Performance, Sentry
+- **Firebase** (3): Firebase, Google DataTransport 5.0.0, Google Play services
+- **Storage** (3): DataStore, Room, SQLDelight
+- **Architecture** (2): Google Play In-App Updates 2.1.0, Koin
 - **Sign-in and auth** (2): AppAuth, Google Sign-In / Auth
+- **Maps and location** (2): Google Location 21.4.0, Google Maps 19.0.0
+- **Media** (2): CameraX, Media3 (ExoPlayer)
 - **ML and AI** (2): ML Kit, ML Kit (barcode/vision)
+- **Networking** (2): Ktor, OkHttp
+- **Ads** (1): Google Mobile Ads (AdMob)
 - **Feature flags** (1): Firebase Remote Config
 - **GraphQL** (1): Apollo GraphQL
-- **Maps and location** (1): Google Location
-- **Media** (1): Media3 (ExoPlayer)
 - **Messaging and push** (1): Firebase Messaging
+- **Other** (1): Algolia
+- **Payments** (1): Adyen
 - **Privacy and consent** (1): Usercentrics
 - **Reactive and async** (1): Kotlin Coroutines
+- **Serialization** (1): kotlinx.serialization
 
 <details>
-<summary>Capabilities (4)</summary>
+<summary>Capabilities (6)</summary>
 
-Advertising ID, Camera, Foreground service, Notifications
+Advertising ID, Camera, Foreground service, Notifications, Storage (read), Storage (write)
 
 </details>
 
@@ -56,7 +61,12 @@ Advertising ID, Camera, Foreground service, Notifications
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
+| 1.137.0 | 2026-12-23 |  | 41 | +13 / −2 | No | No | [1.137.0.json](1.137.0.json) |
 | 1.135.1 | 2026-11-20 |  | 30 |  | No | No | [1.135.1.json](1.135.1.json) |
+
+### SDK changes between versions
+
+- 1.135.1 → 1.137.0: added Adyen, Algolia, CameraX, Glide, Google Maps, Google Mobile Ads (AdMob), Google Play In-App Review, Google Play In-App Updates, intellij-markdown, Koin, kotlinx.serialization, Play Install Referrer, SQLDelight; removed Okio, Retrofit
 
 ---
 
