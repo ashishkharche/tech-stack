@@ -15,13 +15,13 @@
       "unknown": false
     }
   },
-  "version": "9.39.2",
+  "version": "9.45.3",
   "public_store_build": true,
   "dates": {
-    "captured_at": "2026-11-03T13:05:12Z",
+    "captured_at": "2026-12-23T17:39:48Z",
     "store_first_seen_at": null,
     "store_updated_at": null,
-    "exported_at": "2026-11-04T16:56:41Z"
+    "exported_at": "2026-12-23T17:59:16Z"
   },
   "source": {
     "kind": "static_binary_analysis",
@@ -36,7 +36,7 @@
     "stale": false
   },
   "stack": {
-    "sdk_count": 47,
+    "sdk_count": 52,
     "languages": [
       "C/C++ (native)",
       "Java",
@@ -51,6 +51,7 @@
       "Material Components"
     ],
     "build_system": [
+      "Android Gradle Plugin 9.3.2",
       "Gradle (inferred)"
     ],
     "sdks": [
@@ -68,12 +69,24 @@
       },
       {
         "name": "Firebase Analytics",
-        "version": null,
+        "version": "24.0.0",
         "category": "analytics",
         "confidence": "observed"
       },
       {
         "name": "Google App Measurement",
+        "version": null,
+        "category": "analytics",
+        "confidence": "observed"
+      },
+      {
+        "name": "Google Play In-App Review",
+        "version": "2.0.2",
+        "category": "analytics",
+        "confidence": "inferred"
+      },
+      {
+        "name": "Play Install Referrer",
         "version": null,
         "category": "analytics",
         "confidence": "observed"
@@ -139,6 +152,12 @@
         "confidence": "observed"
       },
       {
+        "name": "Google FIDO2 / Passkeys",
+        "version": "21.0.0",
+        "category": "auth",
+        "confidence": "inferred"
+      },
+      {
         "name": "Google Sign-In / Auth",
         "version": null,
         "category": "auth",
@@ -188,14 +207,20 @@
       },
       {
         "name": "Google Location",
-        "version": null,
+        "version": "21.4.0",
         "category": "maps",
         "confidence": "observed"
       },
       {
         "name": "Google Maps",
-        "version": null,
+        "version": "20.1.0",
         "category": "maps",
+        "confidence": "observed"
+      },
+      {
+        "name": "CameraX",
+        "version": null,
+        "category": "media",
         "confidence": "observed"
       },
       {
@@ -218,18 +243,6 @@
       },
       {
         "name": "Kotlin Coroutines",
-        "version": null,
-        "category": "reactive",
-        "confidence": "observed"
-      },
-      {
-        "name": "RxJava",
-        "version": null,
-        "category": "reactive",
-        "confidence": "observed"
-      },
-      {
-        "name": "RxJava 3",
         "version": null,
         "category": "reactive",
         "confidence": "observed"
@@ -259,6 +272,12 @@
         "confidence": "observed"
       },
       {
+        "name": "kotlinx.serialization",
+        "version": null,
+        "category": "serialization",
+        "confidence": "observed"
+      },
+      {
         "name": "Firebase",
         "version": null,
         "category": "firebase",
@@ -266,7 +285,7 @@
       },
       {
         "name": "Google DataTransport",
-        "version": null,
+        "version": "5.0.0",
         "category": "firebase",
         "confidence": "observed"
       },
@@ -307,6 +326,12 @@
         "confidence": "observed"
       },
       {
+        "name": "Navigation 3",
+        "version": null,
+        "category": "rendering",
+        "confidence": "observed"
+      },
+      {
         "name": "Facebook Share",
         "version": null,
         "category": "social",
@@ -320,13 +345,13 @@
       },
       {
         "name": "Play Integrity",
-        "version": null,
+        "version": "1.4.0",
         "category": "anti_fraud",
         "confidence": "observed"
       },
       {
         "name": "reCAPTCHA",
-        "version": null,
+        "version": "18.9.3",
         "category": "anti_fraud",
         "confidence": "observed"
       },
@@ -334,6 +359,12 @@
         "name": "Chucker",
         "version": null,
         "category": "debugging",
+        "confidence": "observed"
+      },
+      {
+        "name": "Metro",
+        "version": null,
+        "category": "architecture",
         "confidence": "observed"
       }
     ],

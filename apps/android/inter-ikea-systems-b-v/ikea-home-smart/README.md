@@ -13,12 +13,12 @@
 | Company | [Inter IKEA Systems B.V](../../../../companies/inter-ikea-systems-b-v.md) |
 | Store id | `com.ikea.inter.homesmart.system2` |
 | Bundle / package id | `com.ikea.inter.homesmart.system2` |
-| Latest version | 1.75.0 (analysed 2026-11-19) |
-| Versions tracked | 3 |
-| SDKs in latest version | 18 |
+| Latest version | 1.77.1 (analysed 2026-12-23) |
+| Versions tracked | 4 |
+| SDKs in latest version | 24 |
 | Languages | C/C++ (native), Java, Kotlin |
 | UI | Glide, Jetpack Compose, Material Components |
-| Build | Gradle (inferred) |
+| Build | Android Gradle Plugin 9.2.1, Gradle (inferred) |
 | Minimum OS | API 29, targets API 37 |
 | Devices / ABIs | Android |
 | Capabilities | 10 |
@@ -29,15 +29,17 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/charts/apps/android/inter-ikea-systems-b-v/ikea-home-smart-dark.svg"><img alt="SDKs by category" src="../../../../assets/charts/apps/android/inter-ikea-systems-b-v/ikea-home-smart-light.svg"></picture>
 
-- **Firebase** (3): Firebase, Google DataTransport, Google Play services
-- **UI and rendering** (3): Glide, Jetpack Compose, Material Components
-- **Sign-in and auth** (2): Credential Manager, Google Sign-In / Auth
-- **ML and AI** (2): ML Kit, ML Kit (barcode/vision)
-- **Networking** (2): OkHttp, Retrofit
+- **UI and rendering** (4): Glide, Jetpack Compose, Material Components, Navigation 3
+- **Sign-in and auth** (3): Credential Manager, Google FIDO2 / Passkeys 21.0.0, Google Sign-In / Auth
+- **Firebase** (3): Firebase, Google DataTransport 3.3.0, Google Play services
+- **ML and AI** (3): Google Code Scanner 16.1.0, ML Kit, ML Kit (barcode/vision)
+- **Media** (2): CameraX, Media3 (ExoPlayer)
+- **Networking** (2): OkHttp 5.3.2, Retrofit
 - **Storage** (2): DataStore, Room
-- **Crash and performance** (1): Firebase Crashlytics
-- **Maps and location** (1): Google Location
-- **Media** (1): Media3 (ExoPlayer)
+- **Analytics** (1): Google Play In-App Review 2.0.2
+- **Architecture** (1): Google Play In-App Updates 2.1.0
+- **Crash and performance** (1): Firebase Crashlytics 20.0.4
+- **Maps and location** (1): Google Location 21.3.0
 - **Messaging and push** (1): Firebase Messaging
 
 <details>
@@ -51,12 +53,14 @@ Approximate location, Biometric auth, Bluetooth, Bluetooth (connect), Bluetooth 
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
+| 1.77.1 | 2026-12-23 |  | 24 | +6 / −0 | No | No | [1.77.1.json](1.77.1.json) |
 | 1.75.0 | 2026-11-19 |  | 18 | +0 / −0 | No | No | [1.75.0.json](1.75.0.json) |
 | 1.73.0 | 2026-11-02 | 2026-10-15 | 18 | +0 / −4 | No | No | [1.73.0.json](1.73.0.json) |
 | 1.67.0 | 2026-06-19 |  | 22 |  | No | No | [1.67.0.json](1.67.0.json) |
 
 ### SDK changes between versions
 
+- 1.75.0 → 1.77.1: added CameraX, Google Code Scanner, Google FIDO2 / Passkeys, Google Play In-App Review, Google Play In-App Updates, Navigation 3
 - 1.67.0 → 1.73.0: removed Amplitude, Kotlin Coroutines, kotlinx.serialization, Okio
 
 ---

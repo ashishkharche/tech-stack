@@ -13,12 +13,12 @@
 | Company | [Instacart](../../../../companies/instacart.md) |
 | Store id | `com.instacart.client` |
 | Bundle / package id | `com.instacart.client` |
-| Latest version | 9.39.2 (analysed 2026-11-03) |
-| Versions tracked | 2 |
-| SDKs in latest version | 47 |
+| Latest version | 9.45.3 (analysed 2026-12-23) |
+| Versions tracked | 3 |
+| SDKs in latest version | 52 |
 | Languages | C/C++ (native), Java, Kotlin |
 | UI | Coil, Glide, Jetpack Compose, Lottie, Material Components |
-| Build | Gradle (inferred) |
+| Build | Android Gradle Plugin 9.3.2, Gradle (inferred) |
 | Minimum OS | API 26, targets API 36 |
 | Devices / ABIs | Android |
 | Capabilities | 13 |
@@ -29,23 +29,25 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/charts/apps/android/instacart/instacart-dark.svg"><img alt="SDKs by category" src="../../../../assets/charts/apps/android/instacart/instacart-light.svg"></picture>
 
-- **Analytics** (5): Branch, Facebook SDK, Firebase Analytics, Google App Measurement, Segment
-- **UI and rendering** (5): Coil, Glide, Jetpack Compose, Lottie, Material Components
-- **Sign-in and auth** (4): AppAuth, Credential Manager, Facebook Login, Google Sign-In / Auth
+- **Analytics** (7): Branch, Facebook SDK, Firebase Analytics 24.0.0, Google App Measurement, Google Play In-App Review 2.0.2, Play Install Referrer, Segment
+- **UI and rendering** (6): Coil, Glide, Jetpack Compose, Lottie, Material Components, Navigation 3
+- **Sign-in and auth** (5): AppAuth, Credential Manager, Facebook Login, Google FIDO2 / Passkeys 21.0.0, Google Sign-In / Auth
 - **Networking** (4): Cronet, Ktor, OkHttp, Retrofit
 - **Storage** (4): DataStore, Okio, Room, SQLDelight
 - **Crash and performance** (3): Datadog, Sentry, Sentry (native)
-- **Firebase** (3): Firebase, Google DataTransport, Google Play services
-- **Reactive and async** (3): Kotlin Coroutines, RxJava, RxJava 3
-- **Anti-fraud and integrity** (2): Play Integrity, reCAPTCHA
-- **Maps and location** (2): Google Location, Google Maps
+- **Firebase** (3): Firebase, Google DataTransport 5.0.0, Google Play services
+- **Anti-fraud and integrity** (2): Play Integrity 1.4.0, reCAPTCHA 18.9.3
+- **Maps and location** (2): Google Location 21.4.0, Google Maps 20.1.0
+- **Media** (2): CameraX, Media3 (ExoPlayer)
 - **Messaging and push** (2): Braze, Firebase Messaging
 - **ML and AI** (2): ML Kit, ML Kit (barcode/vision)
 - **Payments** (2): Braintree, Stripe
 - **Ads** (1): Google Mobile Ads (AdMob)
+- **Architecture** (1): Metro
 - **Logging and diagnostics** (1): Chucker
 - **GraphQL** (1): Apollo GraphQL
-- **Media** (1): Media3 (ExoPlayer)
+- **Reactive and async** (1): Kotlin Coroutines
+- **Serialization** (1): kotlinx.serialization
 - **Social** (1): Facebook Share
 - **Telephony** (1): libphonenumber
 
@@ -60,11 +62,13 @@ Advertising ID, Approximate location, Biometric auth, Camera, Fingerprint auth, 
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
+| 9.45.3 | 2026-12-23 |  | 52 | +7 / −2 | No | No | [9.45.3.json](9.45.3.json) |
 | 9.39.2 | 2026-11-03 |  | 47 | +1 / −4 | No | No | [9.39.2.json](9.39.2.json) |
 | 9.19.1 | 2026-06-19 |  | 50 |  | No | No | [9.19.1.json](9.19.1.json) |
 
 ### SDK changes between versions
 
+- 9.39.2 → 9.45.3: added CameraX, Google FIDO2 / Passkeys, Google Play In-App Review, kotlinx.serialization, Metro, Navigation 3, Play Install Referrer; removed RxJava, RxJava 3
 - 9.19.1 → 9.39.2: added Cronet; removed AWS SDK, kotlinx.serialization, Play Install Referrer, Volley
 
 ---

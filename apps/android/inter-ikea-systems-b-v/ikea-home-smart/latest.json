@@ -15,13 +15,13 @@
       "unknown": false
     }
   },
-  "version": "1.75.0",
+  "version": "1.77.1",
   "public_store_build": true,
   "dates": {
-    "captured_at": "2026-11-19T16:39:25Z",
+    "captured_at": "2026-12-23T16:18:04Z",
     "store_first_seen_at": null,
     "store_updated_at": null,
-    "exported_at": "2026-11-19T16:53:28Z"
+    "exported_at": "2026-12-23T17:59:16Z"
   },
   "source": {
     "kind": "static_binary_analysis",
@@ -36,7 +36,7 @@
     "stale": false
   },
   "stack": {
-    "sdk_count": 18,
+    "sdk_count": 24,
     "languages": [
       "C/C++ (native)",
       "Java",
@@ -49,12 +49,19 @@
       "Material Components"
     ],
     "build_system": [
+      "Android Gradle Plugin 9.2.1",
       "Gradle (inferred)"
     ],
     "sdks": [
       {
+        "name": "Google Play In-App Review",
+        "version": "2.0.2",
+        "category": "analytics",
+        "confidence": "inferred"
+      },
+      {
         "name": "Firebase Crashlytics",
-        "version": null,
+        "version": "20.0.4",
         "category": "crash_perf",
         "confidence": "observed"
       },
@@ -65,6 +72,12 @@
         "confidence": "observed"
       },
       {
+        "name": "Google FIDO2 / Passkeys",
+        "version": "21.0.0",
+        "category": "auth",
+        "confidence": "inferred"
+      },
+      {
         "name": "Google Sign-In / Auth",
         "version": null,
         "category": "auth",
@@ -72,7 +85,7 @@
       },
       {
         "name": "OkHttp",
-        "version": null,
+        "version": "5.3.2",
         "category": "networking",
         "confidence": "observed"
       },
@@ -90,8 +103,14 @@
       },
       {
         "name": "Google Location",
-        "version": null,
+        "version": "21.3.0",
         "category": "maps",
+        "confidence": "observed"
+      },
+      {
+        "name": "CameraX",
+        "version": null,
+        "category": "media",
         "confidence": "observed"
       },
       {
@@ -99,6 +118,12 @@
         "version": null,
         "category": "media",
         "confidence": "observed"
+      },
+      {
+        "name": "Google Code Scanner",
+        "version": "16.1.0",
+        "category": "ml_ai",
+        "confidence": "inferred"
       },
       {
         "name": "ML Kit",
@@ -132,7 +157,7 @@
       },
       {
         "name": "Google DataTransport",
-        "version": null,
+        "version": "3.3.0",
         "category": "firebase",
         "confidence": "observed"
       },
@@ -159,6 +184,18 @@
         "version": null,
         "category": "rendering",
         "confidence": "observed"
+      },
+      {
+        "name": "Navigation 3",
+        "version": null,
+        "category": "rendering",
+        "confidence": "observed"
+      },
+      {
+        "name": "Google Play In-App Updates",
+        "version": "2.1.0",
+        "category": "architecture",
+        "confidence": "inferred"
       }
     ],
     "platform": {
