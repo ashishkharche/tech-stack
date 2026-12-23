@@ -13,12 +13,12 @@
 | Company | [Hopper Inc.](../../../../companies/hopper-inc.md) |
 | Store id | `com.hopper.mountainview.play` |
 | Bundle / package id | `com.hopper.mountainview.play` |
-| Latest version | 5.116.0 (analysed 2026-11-19) |
-| Versions tracked | 2 |
-| SDKs in latest version | 37 |
+| Latest version | 5.119.0 (analysed 2026-12-23) |
+| Versions tracked | 3 |
+| SDKs in latest version | 42 |
 | Languages | C/C++ (native), Java, Kotlin |
 | UI | Coil, Glide, Jetpack Compose, Lottie, Material Components |
-| Build | Gradle (inferred) |
+| Build | Android Gradle Plugin 8.13.2, Gradle (inferred) |
 | Minimum OS | API 29, targets API 36 |
 | Devices / ABIs | Android |
 | Capabilities | 7 |
@@ -29,21 +29,23 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/charts/apps/android/hopper-inc/hopper-dark.svg"><img alt="SDKs by category" src="../../../../assets/charts/apps/android/hopper-inc/hopper-light.svg"></picture>
 
+- **Analytics** (7): AppsFlyer, Facebook SDK, Firebase Analytics 23.2.0, Google App Measurement, Google Play In-App Review 2.0.1, Mixpanel, Play Install Referrer
 - **UI and rendering** (6): Coil, Glide, Jetpack Compose, Lottie, Markwon, Material Components
-- **Analytics** (5): AppsFlyer, Facebook SDK, Firebase Analytics, Google App Measurement, Mixpanel
-- **Crash and performance** (3): Datadog, Firebase Crashlytics, Firebase Performance
-- **Firebase** (3): Firebase, Google DataTransport, Google Play services
+- **Crash and performance** (3): Datadog, Firebase Crashlytics 20.1.1, Firebase Performance
+- **Firebase** (3): Firebase, Google DataTransport 3.3.0, Google Play services
 - **Storage** (3): DataStore, Okio, Room
-- **Anti-fraud and integrity** (2): Play Integrity, reCAPTCHA
+- **Anti-fraud and integrity** (2): Play Integrity 1.6.0, reCAPTCHA 18.4.0
 - **Sign-in and auth** (2): Facebook Login, Google Sign-In / Auth
-- **Maps and location** (2): Google Location, Google Maps
-- **Networking** (2): OkHttp, Retrofit
+- **Maps and location** (2): Google Location 18.0.0, Google Maps 18.0.2
+- **Messaging and push** (2): Firebase Messaging, PubNub
+- **Networking** (2): OkHttp 4.12.0, Retrofit
 - **Reactive and async** (2): Kotlin Coroutines, RxJava
 - **Ads** (1): Google Mobile Ads (AdMob)
+- **Architecture** (1): Koin
 - **Feature flags** (1): Firebase Remote Config
 - **Media** (1): Media3 (ExoPlayer)
-- **Messaging and push** (1): Firebase Messaging
 - **Payments** (1): Adyen
+- **Serialization** (1): kotlinx.serialization
 - **Social** (1): Facebook Share
 - **Telephony** (1): libphonenumber
 
@@ -58,11 +60,13 @@ Advertising ID, Approximate location, Foreground service, Microphone, Notificati
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
+| 5.119.0 | 2026-12-23 |  | 42 | +5 / −0 | No | No | [5.119.0.json](5.119.0.json) |
 | 5.116.0 | 2026-11-19 | 2026-10-31 | 37 | +1 / −5 | No | No | [5.116.0.json](5.116.0.json) |
 | 5.107.0 | 2026-06-25 |  | 41 |  | No | No | [5.107.0.json](5.107.0.json) |
 
 ### SDK changes between versions
 
+- 5.116.0 → 5.119.0: added Google Play In-App Review, Koin, kotlinx.serialization, Play Install Referrer, PubNub
 - 5.107.0 → 5.116.0: added DataStore; removed Google Play In-App Review, Koin, kotlinx.serialization, Play Install Referrer, PubNub
 
 ---

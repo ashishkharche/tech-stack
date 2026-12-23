@@ -15,13 +15,13 @@
       "unknown": false
     }
   },
-  "version": "5.116.0",
+  "version": "5.119.0",
   "public_store_build": true,
   "dates": {
-    "captured_at": "2026-11-19T08:39:10Z",
-    "store_first_seen_at": "2026-11-06T00:00:06Z",
-    "store_updated_at": "2026-10-31T01:39:17Z",
-    "exported_at": "2026-11-19T08:53:58Z"
+    "captured_at": "2026-12-23T04:18:40Z",
+    "store_first_seen_at": null,
+    "store_updated_at": null,
+    "exported_at": "2026-12-23T04:38:57Z"
   },
   "source": {
     "kind": "static_binary_analysis",
@@ -36,7 +36,7 @@
     "stale": false
   },
   "stack": {
-    "sdk_count": 37,
+    "sdk_count": 42,
     "languages": [
       "C/C++ (native)",
       "Java",
@@ -51,6 +51,7 @@
       "Material Components"
     ],
     "build_system": [
+      "Android Gradle Plugin 8.13.2",
       "Gradle (inferred)"
     ],
     "sdks": [
@@ -68,7 +69,7 @@
       },
       {
         "name": "Firebase Analytics",
-        "version": null,
+        "version": "23.2.0",
         "category": "analytics",
         "confidence": "observed"
       },
@@ -79,7 +80,19 @@
         "confidence": "observed"
       },
       {
+        "name": "Google Play In-App Review",
+        "version": "2.0.1",
+        "category": "analytics",
+        "confidence": "inferred"
+      },
+      {
         "name": "Mixpanel",
+        "version": null,
+        "category": "analytics",
+        "confidence": "observed"
+      },
+      {
+        "name": "Play Install Referrer",
         "version": null,
         "category": "analytics",
         "confidence": "observed"
@@ -98,7 +111,7 @@
       },
       {
         "name": "Firebase Crashlytics",
-        "version": null,
+        "version": "20.1.1",
         "category": "crash_perf",
         "confidence": "observed"
       },
@@ -128,7 +141,7 @@
       },
       {
         "name": "OkHttp",
-        "version": null,
+        "version": "4.12.0",
         "category": "networking",
         "confidence": "observed"
       },
@@ -145,14 +158,20 @@
         "confidence": "observed"
       },
       {
-        "name": "Google Location",
+        "name": "PubNub",
         "version": null,
+        "category": "messaging",
+        "confidence": "observed"
+      },
+      {
+        "name": "Google Location",
+        "version": "18.0.0",
         "category": "maps",
         "confidence": "observed"
       },
       {
         "name": "Google Maps",
-        "version": null,
+        "version": "18.0.2",
         "category": "maps",
         "confidence": "observed"
       },
@@ -193,6 +212,12 @@
         "confidence": "observed"
       },
       {
+        "name": "kotlinx.serialization",
+        "version": null,
+        "category": "serialization",
+        "confidence": "observed"
+      },
+      {
         "name": "Firebase",
         "version": null,
         "category": "firebase",
@@ -200,7 +225,7 @@
       },
       {
         "name": "Google DataTransport",
-        "version": null,
+        "version": "3.3.0",
         "category": "firebase",
         "confidence": "observed"
       },
@@ -260,13 +285,13 @@
       },
       {
         "name": "Play Integrity",
-        "version": null,
+        "version": "1.6.0",
         "category": "anti_fraud",
         "confidence": "observed"
       },
       {
         "name": "reCAPTCHA",
-        "version": null,
+        "version": "18.4.0",
         "category": "anti_fraud",
         "confidence": "observed"
       },
@@ -274,6 +299,12 @@
         "name": "Firebase Remote Config",
         "version": null,
         "category": "feature_flags",
+        "confidence": "observed"
+      },
+      {
+        "name": "Koin",
+        "version": null,
+        "category": "architecture",
         "confidence": "observed"
       }
     ],

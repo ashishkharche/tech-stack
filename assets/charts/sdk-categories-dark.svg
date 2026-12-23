@@ -60,8 +60,8 @@
 <text x="460.0" y="384" font-size="13" fill="#A9B2BC">210</text>
 <text x="158.17999999999995" y="412" font-size="13" text-anchor="end" fill="#F1F6F3">Serialization</text>
 <rect x="170.2" y="398" width="114.1" height="18" rx="3" fill="#0091FF"/>
-<rect x="286.3" y="398" width="93.3" height="18" rx="3" fill="#3DDC84"/>
-<text x="387.6" y="412" font-size="13" fill="#A9B2BC">156</text>
+<rect x="286.3" y="398" width="94.6" height="18" rx="3" fill="#3DDC84"/>
+<text x="388.9" y="412" font-size="13" fill="#A9B2BC">157</text>
 <text x="158.17999999999995" y="440" font-size="13" text-anchor="end" fill="#F1F6F3">Anti-fraud and integrity</text>
 <rect x="170.2" y="426" width="89.9" height="18" rx="3" fill="#0091FF"/>
 <rect x="262.1" y="426" width="114.8" height="18" rx="3" fill="#3DDC84"/>
@@ -92,8 +92,8 @@
 <text x="296.3" y="608" font-size="13" fill="#A9B2BC">88</text>
 <text x="158.17999999999995" y="636" font-size="13" text-anchor="end" fill="#F1F6F3">Architecture</text>
 <rect x="170.2" y="622" width="56.4" height="18" rx="3" fill="#0091FF"/>
-<rect x="228.6" y="622" width="57.1" height="18" rx="3" fill="#3DDC84"/>
-<text x="293.6" y="636" font-size="13" fill="#A9B2BC">86</text>
+<rect x="228.6" y="622" width="58.4" height="18" rx="3" fill="#3DDC84"/>
+<text x="294.9" y="636" font-size="13" fill="#A9B2BC">87</text>
 <text x="158.17999999999995" y="664" font-size="13" text-anchor="end" fill="#F1F6F3">Voice</text>
 <rect x="170.2" y="650" width="56.4" height="18" rx="3" fill="#0091FF"/>
 <rect x="228.6" y="650" width="39.6" height="18" rx="3" fill="#3DDC84"/>
