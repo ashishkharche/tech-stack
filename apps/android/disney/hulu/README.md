@@ -13,12 +13,12 @@
 | Company | [Disney](../../../../companies/disney.md) |
 | Store id | `com.hulu.plus` |
 | Bundle / package id | `com.hulu.plus` |
-| Latest version | 6.34.0+18552420-google (analysed 2026-11-02) |
-| Versions tracked | 2 |
-| SDKs in latest version | 33 |
+| Latest version | 6.36.0+19534463-google (analysed 2026-12-23) |
+| Versions tracked | 3 |
+| SDKs in latest version | 37 |
 | Languages | C/C++ (native), Java, Kotlin |
 | UI | Coil, Glide, Jetpack Compose, Lottie, Material Components, Picasso |
-| Build | Gradle (inferred) |
+| Build | Android Gradle Plugin 8.12.3, Gradle (inferred) |
 | Minimum OS | API 25, targets API 36 |
 | Devices / ABIs | Android |
 | Capabilities | 5 |
@@ -30,20 +30,22 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/charts/apps/android/disney/hulu-dark.svg"><img alt="SDKs by category" src="../../../../assets/charts/apps/android/disney/hulu-light.svg"></picture>
 
 - **UI and rendering** (7): AndroidSVG, Coil, Glide, Jetpack Compose, Lottie, Material Components, Picasso
-- **Analytics** (3): AppsFlyer, Firebase Analytics, Google App Measurement
-- **Crash and performance** (3): Datadog, Firebase Crashlytics, Firebase Performance
-- **Firebase** (3): Firebase, Google DataTransport, Google Play services
+- **Analytics** (4): AppsFlyer, Firebase Analytics 22.1.0, Google App Measurement, Google Play In-App Review 2.0.1
+- **Sign-in and auth** (3): Credential Manager, Google FIDO2 / Passkeys 20.1.0, Google Sign-In / Auth
+- **Crash and performance** (3): Datadog, Firebase Crashlytics 19.0.3, Firebase Performance
+- **Firebase** (3): Firebase, Google DataTransport 3.3.0, Google Play services
 - **Reactive and async** (3): Kotlin Coroutines, RxJava, RxJava 3
 - **Storage** (3): DataStore, Okio, Room
-- **Sign-in and auth** (2): Credential Manager, Google Sign-In / Auth
-- **Networking** (2): OkHttp, Retrofit
+- **Networking** (2): OkHttp 4.12.0, Retrofit
 - **Ads** (1): Google Mobile Ads (AdMob)
-- **Anti-fraud and integrity** (1): Play Integrity
+- **Anti-fraud and integrity** (1): Play Integrity 1.3.0
+- **Architecture** (1): Google Play In-App Updates 2.1.0
 - **Feature flags** (1): Firebase Remote Config
-- **Maps and location** (1): Google Location
+- **Maps and location** (1): Google Location 21.3.0
 - **Media** (1): Google Cast
 - **Messaging and push** (1): Firebase Messaging
 - **Privacy and consent** (1): OneTrust
+- **Serialization** (1): kotlinx.serialization
 
 <details>
 <summary>Capabilities (5)</summary>
@@ -56,11 +58,13 @@ Advertising ID, Approximate location, Foreground service, Notifications, Precise
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
+| 6.36.0+19534463-google | 2026-12-23 |  | 37 | +4 / −0 | No | No | [6.36.0_19534463-google.json](6.36.0_19534463-google.json) |
 | 6.34.0+18552420-google | 2026-11-02 | 2026-10-01 | 33 | +0 / −3 | No | No | [6.34.0_18552420-google.json](6.34.0_18552420-google.json) |
 | 6.29.0+16756762-google | 2026-06-19 |  | 36 |  | No | No | [6.29.0_16756762-google.json](6.29.0_16756762-google.json) |
 
 ### SDK changes between versions
 
+- 6.34.0+18552420-google → 6.36.0+19534463-google: added Google FIDO2 / Passkeys, Google Play In-App Review, Google Play In-App Updates, kotlinx.serialization
 - 6.29.0+16756762-google → 6.34.0+18552420-google: removed Google Play Billing, kotlinx.serialization, Play Install Referrer
 
 ---

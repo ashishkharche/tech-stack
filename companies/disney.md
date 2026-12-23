@@ -4,10 +4,10 @@
 
 The company name is the developer name on the store listing.
 
-**5** apps (2 iOS, 3 Android) · **13** versions · **143** distinct SDKs across their latest versions
+**5** apps (2 iOS, 3 Android) · **14** versions · **145** distinct SDKs across their latest versions
 
 <table>
-<tr><td align="center" valign="top" width="16%"><a href="../apps/android/disney/disney/README.md"><img src="../assets/icons/android/com.disney.disneyplus.png" width="56" height="56" alt="Disney+ icon"></a><br><a href="../apps/android/disney/disney/README.md"><sub><b>Disney+</b></sub></a><br><sub>Android · 30 SDKs</sub></td><td align="center" valign="top" width="16%"><a href="../apps/ios/disney/disney/README.md"><img src="../assets/icons/ios/1446075923.png" width="56" height="56" alt="Disney+ icon"></a><br><a href="../apps/ios/disney/disney/README.md"><sub><b>Disney+</b></sub></a><br><sub>iOS · 56 SDKs</sub></td><td align="center" valign="top" width="16%"><a href="../apps/android/disney/espn-fantasy-sports/README.md"><img src="../assets/icons/android/com.espn.fantasy.lm.football.png" width="56" height="56" alt="ESPN Fantasy Sports icon"></a><br><a href="../apps/android/disney/espn-fantasy-sports/README.md"><sub><b>ESPN Fantasy Sports</b></sub></a><br><sub>Android · 35 SDKs</sub></td><td align="center" valign="top" width="16%"><a href="../apps/ios/disney/espn/README.md"><img src="../assets/icons/ios/317469184.png" width="56" height="56" alt="ESPN icon"></a><br><a href="../apps/ios/disney/espn/README.md"><sub><b>ESPN</b></sub></a><br><sub>iOS · 59 SDKs</sub></td><td align="center" valign="top" width="16%"><a href="../apps/android/disney/hulu/README.md"><img src="../assets/icons/android/com.hulu.plus.png" width="56" height="56" alt="Hulu icon"></a><br><a href="../apps/android/disney/hulu/README.md"><sub><b>Hulu</b></sub></a><br><sub>Android · 33 SDKs</sub></td></tr>
+<tr><td align="center" valign="top" width="16%"><a href="../apps/android/disney/disney/README.md"><img src="../assets/icons/android/com.disney.disneyplus.png" width="56" height="56" alt="Disney+ icon"></a><br><a href="../apps/android/disney/disney/README.md"><sub><b>Disney+</b></sub></a><br><sub>Android · 30 SDKs</sub></td><td align="center" valign="top" width="16%"><a href="../apps/ios/disney/disney/README.md"><img src="../assets/icons/ios/1446075923.png" width="56" height="56" alt="Disney+ icon"></a><br><a href="../apps/ios/disney/disney/README.md"><sub><b>Disney+</b></sub></a><br><sub>iOS · 56 SDKs</sub></td><td align="center" valign="top" width="16%"><a href="../apps/android/disney/espn-fantasy-sports/README.md"><img src="../assets/icons/android/com.espn.fantasy.lm.football.png" width="56" height="56" alt="ESPN Fantasy Sports icon"></a><br><a href="../apps/android/disney/espn-fantasy-sports/README.md"><sub><b>ESPN Fantasy Sports</b></sub></a><br><sub>Android · 35 SDKs</sub></td><td align="center" valign="top" width="16%"><a href="../apps/ios/disney/espn/README.md"><img src="../assets/icons/ios/317469184.png" width="56" height="56" alt="ESPN icon"></a><br><a href="../apps/ios/disney/espn/README.md"><sub><b>ESPN</b></sub></a><br><sub>iOS · 59 SDKs</sub></td><td align="center" valign="top" width="16%"><a href="../apps/android/disney/hulu/README.md"><img src="../assets/icons/android/com.hulu.plus.png" width="56" height="56" alt="Hulu icon"></a><br><a href="../apps/android/disney/hulu/README.md"><sub><b>Hulu</b></sub></a><br><sub>Android · 37 SDKs</sub></td></tr>
 </table>
 
 ## Apps
@@ -18,7 +18,7 @@ The company name is the developer name on the store listing.
 | <img src="../assets/icons/ios/1446075923.png" width="20" height="20" alt="Disney+ icon"> | [Disney+](../apps/ios/disney/disney/README.md) | iOS | 6 | 5.23.5 | 2026-12-14 | 56 | No |
 | <img src="../assets/icons/android/com.espn.fantasy.lm.football.png" width="20" height="20" alt="ESPN Fantasy Sports icon"> | [ESPN Fantasy Sports](../apps/android/disney/espn-fantasy-sports/README.md) | Android | 3 | 9.13.1 | 2026-12-17 | 35 | No |
 | <img src="../assets/icons/ios/317469184.png" width="20" height="20" alt="ESPN icon"> | [ESPN: Live Sports & Scores](../apps/ios/disney/espn/README.md) | iOS | 1 | 8.19.0 | 2026-06-23 | 59 | No |
-| <img src="../assets/icons/android/com.hulu.plus.png" width="20" height="20" alt="Hulu icon"> | [Hulu: Stream TV shows & movies](../apps/android/disney/hulu/README.md) | Android | 2 | 6.34.0+18552420-google | 2026-11-02 | 33 | No |
+| <img src="../assets/icons/android/com.hulu.plus.png" width="20" height="20" alt="Hulu icon"> | [Hulu: Stream TV shows & movies](../apps/android/disney/hulu/README.md) | Android | 3 | 6.36.0+19534463-google | 2026-12-23 | 37 | No |
 
 ## SDKs by category
 
@@ -43,13 +43,13 @@ Counted across the latest version of each app.
 | Google Sign-In / Auth | 3 of 5 |
 | Jetpack Compose | 3 of 5 |
 | Kotlin Coroutines | 3 of 5 |
+| kotlinx.serialization | 3 of 5 |
 | Material Components | 3 of 5 |
 | OkHttp | 3 of 5 |
 | Okio | 3 of 5 |
 | OneTrust | 3 of 5 |
 | Room | 3 of 5 |
 | RxJava | 3 of 5 |
-| AndroidSVG | 2 of 5 |
 
 ---
 
