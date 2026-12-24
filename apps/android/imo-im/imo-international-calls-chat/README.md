@@ -13,12 +13,12 @@
 | Company | [imo.im](../../../../companies/imo-im.md) |
 | Store id | `com.imo.android.imoim` |
 | Bundle / package id | `com.imo.android.imoim` |
-| Latest version | 2026.10.1041 (analysed 2026-11-20) |
-| Versions tracked | 1 |
-| SDKs in latest version | 37 |
+| Latest version | 2026.11.1041 (analysed 2026-12-24) |
+| Versions tracked | 2 |
+| SDKs in latest version | 42 |
 | Languages | C/C++ (native), Java, Kotlin |
 | UI | Coil, Fresco, Jetpack Compose, Lottie, Material Components |
-| Build | Gradle (inferred) |
+| Build | Android Gradle Plugin 9.1.1, Gradle (inferred) |
 | Minimum OS | API 21, targets API 36 |
 | Devices / ABIs | Android |
 | Capabilities | 28 |
@@ -29,22 +29,24 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/charts/apps/android/imo-im/imo-international-calls-chat-dark.svg"><img alt="SDKs by category" src="../../../../assets/charts/apps/android/imo-im/imo-international-calls-chat-light.svg"></picture>
 
-- **Ads** (5): AppLovin, Fyber, Google Mobile Ads (AdMob), Pangle, Vungle
-- **UI and rendering** (5): Coil, Fresco, Jetpack Compose, Lottie, Material Components
-- **Analytics** (4): AppsFlyer, Facebook SDK, Firebase Analytics, Google App Measurement
-- **Firebase** (3): Firebase, Google DataTransport, Google Play services
+- **Analytics** (6): AppsFlyer, Facebook SDK, Firebase Analytics 22.5.0, Google App Measurement, Google Play In-App Review 2.0.1, Play Install Referrer
+- **UI and rendering** (6): Coil, Fresco, Jetpack Compose, Lottie, Material Components, SVGAPlayer
+- **Ads** (3): Fyber, Google Mobile Ads (AdMob), Moloco
+- **Sign-in and auth** (3): Credential Manager, Google FIDO2 / Passkeys 21.0.0, Google Sign-In / Auth
+- **Firebase** (3): Firebase, Google DataTransport 3.1.9, Google Play services
+- **Media** (3): CameraX, ExoPlayer, Media3 (ExoPlayer)
 - **Networking** (3): Ktor, OkHttp, Volley
-- **Sign-in and auth** (2): Credential Manager, Google Sign-In / Auth
-- **Maps and location** (2): Google Location, Google Maps
-- **Media** (2): ExoPlayer, Media3 (ExoPlayer)
+- **Maps and location** (2): Google Location 21.1.0, Google Maps 17.0.0
 - **Storage** (2): Room, SQLCipher
-- **Anti-fraud and integrity** (1): Play Integrity
+- **Anti-fraud and integrity** (1): Play Integrity 1.3.0
+- **Architecture** (1): Google Play In-App Updates 2.1.0
 - **Logging and diagnostics** (1): LeakCanary
 - **Feature flags** (1): Firebase Remote Config
 - **Messaging and push** (1): Firebase Messaging
 - **ML and AI** (1): ML Kit
-- **Payments** (1): Google Play Billing
+- **Payments** (1): Google Play Billing 8.0.0
 - **Reactive and async** (1): Kotlin Coroutines
+- **Serialization** (1): kotlinx.serialization
 - **Telephony** (1): libphonenumber
 - **Voice** (1): WebRTC
 
@@ -59,7 +61,12 @@ Advertising ID, Approximate location, Background location, Biometric auth, Bluet
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
+| 2026.11.1041 | 2026-12-24 |  | 42 | +8 / −3 | No | No | [2026.11.1041.json](2026.11.1041.json) |
 | 2026.10.1041 | 2026-11-20 |  | 37 |  | No | No | [2026.10.1041.json](2026.10.1041.json) |
+
+### SDK changes between versions
+
+- 2026.10.1041 → 2026.11.1041: added CameraX, Google FIDO2 / Passkeys, Google Play In-App Review, Google Play In-App Updates, kotlinx.serialization, Moloco, Play Install Referrer, SVGAPlayer; removed AppLovin, Pangle, Vungle
 
 ---
 
