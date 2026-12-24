@@ -13,12 +13,12 @@
 | Company | [Kohls](../../../../companies/kohls.md) |
 | Store id | `com.kohls.mcommerce.opal` |
 | Bundle / package id | `com.kohls.mcommerce.opal` |
-| Latest version | 26.11.2 (analysed 2026-11-20) |
-| Versions tracked | 3 |
-| SDKs in latest version | 40 |
+| Latest version | 26.12.2 (analysed 2026-12-24) |
+| Versions tracked | 4 |
+| SDKs in latest version | 47 |
 | Languages | C/C++ (native), Java, Kotlin |
 | UI | Coil, Glide, Jetpack Compose, Lottie, Material Components |
-| Build | Gradle (inferred), R8 / ProGuard (name obfuscation detected) |
+| Build | Android Gradle Plugin 8.13.2, Gradle (inferred), R8 / ProGuard (name obfuscation detected) |
 | Minimum OS | API 28, targets API 36 |
 | Devices / ABIs | Android |
 | Capabilities | 12 |
@@ -29,23 +29,25 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/charts/apps/android/kohls/kohl-s-dark.svg"><img alt="SDKs by category" src="../../../../assets/charts/apps/android/kohls/kohl-s-light.svg"></picture>
 
+- **Analytics** (8): Adobe Experience Platform, AppsFlyer, Contentsquare, Firebase Analytics 23.0.0, Google App Measurement, Google Play In-App Review 2.0.2, mParticle, Play Install Referrer
 - **UI and rendering** (6): AndroidSVG, Coil, Glide, Jetpack Compose, Lottie, Material Components
-- **Analytics** (5): Adobe Experience Platform, AppsFlyer, Contentsquare, Firebase Analytics, Google App Measurement
-- **Sign-in and auth** (3): Auth0, Credential Manager, Google Sign-In / Auth
-- **Firebase** (3): Firebase, Google DataTransport, Google Play services
-- **Networking** (3): OkHttp, Retrofit, Volley
+- **Sign-in and auth** (4): Auth0, Credential Manager, Google FIDO2 / Passkeys 21.0.0, Google Sign-In / Auth
+- **Firebase** (3): Firebase, Google DataTransport 3.3.0, Google Play services
+- **Networking** (3): OkHttp 4.12.0, Retrofit, Volley
 - **Storage** (3): DataStore, Okio, Room
-- **Ads** (2): Google Ad Manager, Google Mobile Ads (AdMob)
-- **Anti-fraud and integrity** (2): Play Integrity, reCAPTCHA
-- **Maps and location** (2): Google Location, Google Maps
+- **Ads** (2): Google Ad Manager, Google Mobile Ads (AdMob) 23.4.0
+- **Anti-fraud and integrity** (2): Play Integrity 1.4.0, reCAPTCHA 18.7.1
+- **Maps and location** (2): Google Location 21.3.0, Google Maps 19.2.0
+- **Media** (2): CameraX, Media3 (ExoPlayer)
 - **Messaging and push** (2): Airship, Firebase Messaging
 - **ML and AI** (2): ML Kit, ML Kit (barcode/vision)
 - **Reactive and async** (2): Kotlin Coroutines, RxJava
-- **Crash and performance** (1): Firebase Crashlytics
+- **Architecture** (1): Google Play In-App Updates 2.1.0
+- **Crash and performance** (1): Firebase Crashlytics 20.0.4
 - **Feature flags** (1): Firebase Remote Config
-- **Media** (1): Media3 (ExoPlayer)
 - **Payments** (1): Braintree
 - **Privacy and consent** (1): OneTrust
+- **Serialization** (1): kotlinx.serialization
 
 <details>
 <summary>Capabilities (12)</summary>
@@ -58,12 +60,14 @@ Advertising ID, Approximate location, Biometric auth, Camera, Fingerprint auth, 
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
+| 26.12.2 | 2026-12-24 |  | 47 | +7 / −0 | Yes | No | [26.12.2.json](26.12.2.json) |
 | 26.11.2 | 2026-11-20 |  | 40 | +0 / −0 | Yes | No | [26.11.2.json](26.11.2.json) |
 | 26.10.5 | 2026-11-03 |  | 40 | +3 / −4 | Yes | No | [26.10.5.json](26.10.5.json) |
 | 8.3.56 | 2026-06-19 |  | 41 |  | No | No | [8.3.56.json](8.3.56.json) |
 
 ### SDK changes between versions
 
+- 26.11.2 → 26.12.2: added CameraX, Google FIDO2 / Passkeys, Google Play In-App Review, Google Play In-App Updates, kotlinx.serialization, mParticle, Play Install Referrer
 - 8.3.56 → 26.10.5: added Auth0, Credential Manager, Lottie; removed Google Play Billing, kotlinx.serialization, mParticle, Play Install Referrer
 
 ---

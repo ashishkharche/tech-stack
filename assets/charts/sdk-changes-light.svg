@@ -10,23 +10,23 @@
 <text x="177.41999999999996" y="47" font-size="13" text-anchor="end" fill="#090A0B">kotlinx.serialization</text>
 <rect x="219.4" y="34" width="275.3" height="16" rx="3" fill="#5F6A6C"/>
 <text x="213.4" y="47" font-size="12" text-anchor="end" fill="#4D5755">42</text>
-<rect x="494.7" y="34" width="157.3" height="16" rx="3" fill="#090A0B"/>
-<text x="658.0" y="47" font-size="12" fill="#4D5755">24</text>
+<rect x="494.7" y="34" width="163.9" height="16" rx="3" fill="#090A0B"/>
+<text x="664.6" y="47" font-size="12" fill="#4D5755">25</text>
 <text x="177.41999999999996" y="72" font-size="13" text-anchor="end" fill="#090A0B">Play Install Referrer</text>
 <rect x="239.1" y="59" width="255.6" height="16" rx="3" fill="#5F6A6C"/>
 <text x="233.1" y="72" font-size="12" text-anchor="end" fill="#4D5755">39</text>
-<rect x="494.7" y="59" width="144.2" height="16" rx="3" fill="#090A0B"/>
-<text x="644.9" y="72" font-size="12" fill="#4D5755">22</text>
+<rect x="494.7" y="59" width="150.8" height="16" rx="3" fill="#090A0B"/>
+<text x="651.5" y="72" font-size="12" fill="#4D5755">23</text>
 <text x="177.41999999999996" y="97" font-size="13" text-anchor="end" fill="#090A0B">Google Play In-App Review</text>
 <rect x="448.8" y="84" width="45.9" height="16" rx="3" fill="#5F6A6C"/>
 <text x="442.8" y="97" font-size="12" text-anchor="end" fill="#4D5755">7</text>
-<rect x="494.7" y="84" width="118.0" height="16" rx="3" fill="#090A0B"/>
-<text x="618.7" y="97" font-size="12" fill="#4D5755">18</text>
+<rect x="494.7" y="84" width="124.5" height="16" rx="3" fill="#090A0B"/>
+<text x="625.2" y="97" font-size="12" fill="#4D5755">19</text>
 <text x="177.41999999999996" y="122" font-size="13" text-anchor="end" fill="#090A0B">Google FIDO2 / Passkeys</text>
 <rect x="468.5" y="109" width="26.2" height="16" rx="3" fill="#5F6A6C"/>
 <text x="462.5" y="122" font-size="12" text-anchor="end" fill="#4D5755">4</text>
-<rect x="494.7" y="109" width="98.3" height="16" rx="3" fill="#090A0B"/>
-<text x="599.0" y="122" font-size="12" fill="#4D5755">15</text>
+<rect x="494.7" y="109" width="104.9" height="16" rx="3" fill="#090A0B"/>
+<text x="605.6" y="122" font-size="12" fill="#4D5755">16</text>
 <text x="177.41999999999996" y="147" font-size="13" text-anchor="end" fill="#090A0B">Yoga</text>
 <rect x="409.5" y="134" width="85.2" height="16" rx="3" fill="#5F6A6C"/>
 <text x="403.5" y="147" font-size="12" text-anchor="end" fill="#4D5755">13</text>
@@ -35,8 +35,8 @@
 <text x="177.41999999999996" y="172" font-size="13" text-anchor="end" fill="#090A0B">CameraX</text>
 <rect x="461.9" y="159" width="32.8" height="16" rx="3" fill="#5F6A6C"/>
 <text x="455.9" y="172" font-size="12" text-anchor="end" fill="#4D5755">5</text>
-<rect x="494.7" y="159" width="78.7" height="16" rx="3" fill="#090A0B"/>
-<text x="579.4" y="172" font-size="12" fill="#4D5755">12</text>
+<rect x="494.7" y="159" width="85.2" height="16" rx="3" fill="#090A0B"/>
+<text x="585.9" y="172" font-size="12" fill="#4D5755">13</text>
 <text x="177.41999999999996" y="197" font-size="13" text-anchor="end" fill="#090A0B">Koin</text>
 <rect x="409.5" y="184" width="85.2" height="16" rx="3" fill="#5F6A6C"/>
 <text x="403.5" y="197" font-size="12" text-anchor="end" fill="#4D5755">13</text>
@@ -55,25 +55,25 @@
 <text x="177.41999999999996" y="272" font-size="13" text-anchor="end" fill="#090A0B">mParticle</text>
 <rect x="442.3" y="259" width="52.4" height="16" rx="3" fill="#5F6A6C"/>
 <text x="436.3" y="272" font-size="12" text-anchor="end" fill="#4D5755">8</text>
-<rect x="494.7" y="259" width="26.2" height="16" rx="3" fill="#090A0B"/>
-<text x="526.9" y="272" font-size="12" fill="#4D5755">4</text>
-<text x="177.41999999999996" y="297" font-size="13" text-anchor="end" fill="#090A0B">Lottie</text>
-<rect x="468.5" y="284" width="26.2" height="16" rx="3" fill="#5F6A6C"/>
-<text x="462.5" y="297" font-size="12" text-anchor="end" fill="#4D5755">4</text>
-<rect x="494.7" y="284" width="45.9" height="16" rx="3" fill="#090A0B"/>
-<text x="546.6" y="297" font-size="12" fill="#4D5755">7</text>
-<text x="177.41999999999996" y="322" font-size="13" text-anchor="end" fill="#090A0B">Okio</text>
-<rect x="422.6" y="309" width="72.1" height="16" rx="3" fill="#5F6A6C"/>
-<text x="416.6" y="322" font-size="12" text-anchor="end" fill="#4D5755">11</text>
-<text x="177.41999999999996" y="347" font-size="13" text-anchor="end" fill="#090A0B">Google Play Billing</text>
-<rect x="442.3" y="334" width="52.4" height="16" rx="3" fill="#5F6A6C"/>
-<text x="436.3" y="347" font-size="12" text-anchor="end" fill="#4D5755">8</text>
-<rect x="494.7" y="334" width="13.1" height="16" rx="3" fill="#090A0B"/>
-<text x="513.8" y="347" font-size="12" fill="#4D5755">2</text>
-<text x="177.41999999999996" y="372" font-size="13" text-anchor="end" fill="#090A0B">Google Play In-App Updates</text>
-<rect x="475.0" y="359" width="19.7" height="16" rx="3" fill="#5F6A6C"/>
-<text x="469.0" y="372" font-size="12" text-anchor="end" fill="#4D5755">3</text>
-<rect x="494.7" y="359" width="45.9" height="16" rx="3" fill="#090A0B"/>
-<text x="546.6" y="372" font-size="12" fill="#4D5755">7</text>
+<rect x="494.7" y="259" width="32.8" height="16" rx="3" fill="#090A0B"/>
+<text x="533.5" y="272" font-size="12" fill="#4D5755">5</text>
+<text x="177.41999999999996" y="297" font-size="13" text-anchor="end" fill="#090A0B">Google Play In-App Updates</text>
+<rect x="475.0" y="284" width="19.7" height="16" rx="3" fill="#5F6A6C"/>
+<text x="469.0" y="297" font-size="12" text-anchor="end" fill="#4D5755">3</text>
+<rect x="494.7" y="284" width="52.4" height="16" rx="3" fill="#090A0B"/>
+<text x="553.1" y="297" font-size="12" fill="#4D5755">8</text>
+<text x="177.41999999999996" y="322" font-size="13" text-anchor="end" fill="#090A0B">Lottie</text>
+<rect x="468.5" y="309" width="26.2" height="16" rx="3" fill="#5F6A6C"/>
+<text x="462.5" y="322" font-size="12" text-anchor="end" fill="#4D5755">4</text>
+<rect x="494.7" y="309" width="45.9" height="16" rx="3" fill="#090A0B"/>
+<text x="546.6" y="322" font-size="12" fill="#4D5755">7</text>
+<text x="177.41999999999996" y="347" font-size="13" text-anchor="end" fill="#090A0B">Okio</text>
+<rect x="422.6" y="334" width="72.1" height="16" rx="3" fill="#5F6A6C"/>
+<text x="416.6" y="347" font-size="12" text-anchor="end" fill="#4D5755">11</text>
+<text x="177.41999999999996" y="372" font-size="13" text-anchor="end" fill="#090A0B">Google Play Billing</text>
+<rect x="442.3" y="359" width="52.4" height="16" rx="3" fill="#5F6A6C"/>
+<text x="436.3" y="372" font-size="12" text-anchor="end" fill="#4D5755">8</text>
+<rect x="494.7" y="359" width="13.1" height="16" rx="3" fill="#090A0B"/>
+<text x="513.8" y="372" font-size="12" fill="#4D5755">2</text>
 </g>
 </svg>
