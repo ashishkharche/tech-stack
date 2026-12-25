@@ -13,12 +13,12 @@
 | Company | [Lowe's Companies, Inc.](../../../../companies/lowe-s-companies-inc.md) |
 | Store id | `com.lowes.android` |
 | Bundle / package id | `com.lowes.android` |
-| Latest version | 26.10.7 (analysed 2026-11-20) |
-| Versions tracked | 2 |
-| SDKs in latest version | 40 |
-| Languages | C/C++ (native), Java, Kotlin |
+| Latest version | 26.12.4 (analysed 2026-12-25) |
+| Versions tracked | 3 |
+| SDKs in latest version | 48 |
+| Languages | C/C++ (native), Java, Kotlin, Kotlin Multiplatform |
 | UI | Coil, Glide, Jetpack Compose, Lottie, Material Components |
-| Build | Gradle (inferred) |
+| Build | Android Gradle Plugin 9.1.1, Gradle (inferred) |
 | Minimum OS | API 32, targets API 37 |
 | Devices / ABIs | Android |
 | Capabilities | 15 |
@@ -29,22 +29,24 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/charts/apps/android/lowe-s-companies-inc/lowe-s-dark.svg"><img alt="SDKs by category" src="../../../../assets/charts/apps/android/lowe-s-companies-inc/lowe-s-light.svg"></picture>
 
-- **Analytics** (6): AppsFlyer, Branch, Firebase Analytics, FullStory, Google App Measurement, Medallia
-- **UI and rendering** (6): AndroidSVG, Coil, Glide, Jetpack Compose, Lottie, Material Components
-- **Sign-in and auth** (4): AppAuth, Credential Manager, Firebase Auth, Google Sign-In / Auth
-- **Firebase** (3): Firebase, Google DataTransport, Google Play services
+- **Analytics** (9): AppsFlyer, Branch, Firebase Analytics 24.0.0, FullStory, Google App Measurement, Google Play In-App Review 2.0.2, Medallia, mParticle, Play Install Referrer
+- **UI and rendering** (7): AndroidSVG, Coil, Glide, Jetpack Compose, Lottie, Material Components, Navigation 3
+- **Sign-in and auth** (5): AppAuth, Credential Manager, Firebase Auth 25.0.0, Google FIDO2 / Passkeys 20.1.0, Google Sign-In / Auth
+- **Firebase** (3): Firebase, Google DataTransport 5.0.0, Google Play services
 - **Networking** (3): Ktor, OkHttp, Retrofit
 - **Storage** (3): DataStore, Okio, Room
-- **Anti-fraud and integrity** (2): Play Integrity, reCAPTCHA
-- **Crash and performance** (2): Firebase Crashlytics, Firebase Performance
-- **Maps and location** (2): Google Location, Google Maps
-- **ML and AI** (2): ML Kit, ML Kit (barcode/vision)
+- **Anti-fraud and integrity** (2): Play Integrity 1.3.0, reCAPTCHA 18.6.1
+- **Crash and performance** (2): Firebase Crashlytics 21.1.0, Firebase Performance
+- **Maps and location** (2): Google Location 21.3.0, Google Maps 20.0.0
+- **Media** (2): CameraX, Media3 (ExoPlayer)
+- **Messaging and push** (2): Firebase Messaging, Google Play Engage 1.5.11
 - **Reactive and async** (2): Kotlin Coroutines, RxJava
-- **Ads** (1): Google Mobile Ads (AdMob)
+- **Ads** (1): Google Mobile Ads (AdMob) 25.0.0
+- **Architecture** (1): Google Play In-App Updates 2.1.0
 - **Feature flags** (1): Firebase Remote Config
-- **Media** (1): Media3 (ExoPlayer)
-- **Messaging and push** (1): Firebase Messaging
+- **ML and AI** (1): ML Kit
 - **Payments** (1): Braintree
+- **Serialization** (1): kotlinx.serialization
 
 <details>
 <summary>Capabilities (15)</summary>
@@ -57,11 +59,13 @@ Advertising ID, Approximate location, Background location, Biometric auth, Camer
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
+| 26.12.4 | 2026-12-25 |  | 48 | +9 / −1 | No | No | [26.12.4.json](26.12.4.json) |
 | 26.10.7 | 2026-11-20 |  | 40 | +3 / −4 | No | No | [26.10.7.json](26.10.7.json) |
 | 25.4.4 | 2026-06-19 |  | 41 |  | No | No | [25.4.4.json](25.4.4.json) |
 
 ### SDK changes between versions
 
+- 26.10.7 → 26.12.4: added CameraX, Google FIDO2 / Passkeys, Google Play Engage, Google Play In-App Review, Google Play In-App Updates, kotlinx.serialization, mParticle, Navigation 3, Play Install Referrer; removed ML Kit (barcode/vision)
 - 25.4.4 → 26.10.7: added AndroidSVG, AppsFlyer, Ktor; removed ARCore, kotlinx.serialization, Picasso, Play Install Referrer
 
 ---

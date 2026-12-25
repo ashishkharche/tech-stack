@@ -13,12 +13,12 @@
 | Company | [Lowe's Companies, Inc.](../../../../companies/lowe-s-companies-inc.md) |
 | Store id | `com.lowes.serviceproviders` |
 | Bundle / package id | `com.lowes.serviceproviders` |
-| Latest version | 26.1.13 (analysed 2026-11-21) |
-| Versions tracked | 2 |
+| Latest version | 26.1.14 (analysed 2026-12-25) |
+| Versions tracked | 3 |
 | SDKs in latest version | 19 |
 | Languages | C/C++ (native), Flutter / Dart, Java, Kotlin |
 | UI | Jetpack Compose, Material Components |
-| Build | Gradle (inferred), Packer/hardening: Google Play (pairip) anti-tamper, R8 / ProGuard (name obfuscation detected) |
+| Build | Android Gradle Plugin 8.12.1, Gradle (inferred), Packer/hardening: Google Play (pairip) anti-tamper, R8 / ProGuard (name obfuscation detected) |
 | Minimum OS | API 24, targets API 36 |
 | Devices / ABIs | Android |
 | Capabilities | 7 |
@@ -29,11 +29,11 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/charts/apps/android/lowe-s-companies-inc/lowe-s-provider-dark.svg"><img alt="SDKs by category" src="../../../../assets/charts/apps/android/lowe-s-companies-inc/lowe-s-provider-light.svg"></picture>
 
-- **Firebase** (3): Firebase, Google DataTransport, Google Play services
-- **Analytics** (2): Firebase Analytics, Google App Measurement
+- **Firebase** (3): Firebase, Google DataTransport 3.3.0, Google Play services
+- **Analytics** (2): Firebase Analytics 23.2.0, Google App Measurement
 - **Sign-in and auth** (2): AppAuth, Google Sign-In / Auth
-- **Crash and performance** (2): Firebase Crashlytics, Firebase Performance
-- **Maps and location** (2): Google Location, Google Maps
+- **Crash and performance** (2): Firebase Crashlytics 20.0.6, Firebase Performance
+- **Maps and location** (2): Google Location 21.2.0, Google Maps 20.0.0
 - **Networking** (2): Cronet, Cronet (Google)
 - **UI and rendering** (2): Jetpack Compose, Material Components
 - **Storage** (2): DataStore, Room
@@ -51,6 +51,7 @@ Advertising ID, Approximate location, Foreground service, Notifications, Phone /
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
+| 26.1.14 | 2026-12-25 |  | 19 | +0 / −0 | Yes | No | [26.1.14.json](26.1.14.json) |
 | 26.1.13 | 2026-11-21 |  | 19 | +4 / −1 | Yes | No | [26.1.13.json](26.1.13.json) |
 | 1.41.3 | 2026-06-19 |  | 16 |  | Yes | No | [1.41.3.json](1.41.3.json) |
 

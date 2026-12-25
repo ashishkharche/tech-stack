@@ -15,13 +15,13 @@
       "unknown": false
     }
   },
-  "version": "26.10.7",
+  "version": "26.12.4",
   "public_store_build": true,
   "dates": {
-    "captured_at": "2026-11-20T20:37:58Z",
+    "captured_at": "2026-12-25T04:19:19Z",
     "store_first_seen_at": null,
     "store_updated_at": null,
-    "exported_at": "2026-11-20T20:58:23Z"
+    "exported_at": "2026-12-25T16:49:42Z"
   },
   "source": {
     "kind": "static_binary_analysis",
@@ -36,11 +36,12 @@
     "stale": false
   },
   "stack": {
-    "sdk_count": 40,
+    "sdk_count": 48,
     "languages": [
       "C/C++ (native)",
       "Java",
-      "Kotlin"
+      "Kotlin",
+      "Kotlin Multiplatform"
     ],
     "frameworks": [],
     "ui_graphics": [
@@ -51,6 +52,7 @@
       "Material Components"
     ],
     "build_system": [
+      "Android Gradle Plugin 9.1.1",
       "Gradle (inferred)"
     ],
     "sdks": [
@@ -68,7 +70,7 @@
       },
       {
         "name": "Firebase Analytics",
-        "version": null,
+        "version": "24.0.0",
         "category": "analytics",
         "confidence": "observed"
       },
@@ -85,20 +87,38 @@
         "confidence": "observed"
       },
       {
+        "name": "Google Play In-App Review",
+        "version": "2.0.2",
+        "category": "analytics",
+        "confidence": "inferred"
+      },
+      {
         "name": "Medallia",
         "version": null,
         "category": "analytics",
         "confidence": "observed"
       },
       {
-        "name": "Google Mobile Ads (AdMob)",
+        "name": "mParticle",
         "version": null,
+        "category": "analytics",
+        "confidence": "observed"
+      },
+      {
+        "name": "Play Install Referrer",
+        "version": null,
+        "category": "analytics",
+        "confidence": "observed"
+      },
+      {
+        "name": "Google Mobile Ads (AdMob)",
+        "version": "25.0.0",
         "category": "ads",
         "confidence": "observed"
       },
       {
         "name": "Firebase Crashlytics",
-        "version": null,
+        "version": "21.1.0",
         "category": "crash_perf",
         "confidence": "observed"
       },
@@ -128,9 +148,15 @@
       },
       {
         "name": "Firebase Auth",
-        "version": null,
+        "version": "25.0.0",
         "category": "auth",
         "confidence": "observed"
+      },
+      {
+        "name": "Google FIDO2 / Passkeys",
+        "version": "20.1.0",
+        "category": "auth",
+        "confidence": "inferred"
       },
       {
         "name": "Google Sign-In / Auth",
@@ -163,15 +189,27 @@
         "confidence": "observed"
       },
       {
+        "name": "Google Play Engage",
+        "version": "1.5.11",
+        "category": "messaging",
+        "confidence": "inferred"
+      },
+      {
         "name": "Google Location",
-        "version": null,
+        "version": "21.3.0",
         "category": "maps",
         "confidence": "observed"
       },
       {
         "name": "Google Maps",
-        "version": null,
+        "version": "20.0.0",
         "category": "maps",
+        "confidence": "observed"
+      },
+      {
+        "name": "CameraX",
+        "version": null,
+        "category": "media",
         "confidence": "observed"
       },
       {
@@ -182,12 +220,6 @@
       },
       {
         "name": "ML Kit",
-        "version": null,
-        "category": "ml_ai",
-        "confidence": "observed"
-      },
-      {
-        "name": "ML Kit (barcode/vision)",
         "version": null,
         "category": "ml_ai",
         "confidence": "observed"
@@ -223,6 +255,12 @@
         "confidence": "observed"
       },
       {
+        "name": "kotlinx.serialization",
+        "version": null,
+        "category": "serialization",
+        "confidence": "observed"
+      },
+      {
         "name": "Firebase",
         "version": null,
         "category": "firebase",
@@ -230,7 +268,7 @@
       },
       {
         "name": "Google DataTransport",
-        "version": null,
+        "version": "5.0.0",
         "category": "firebase",
         "confidence": "observed"
       },
@@ -277,14 +315,20 @@
         "confidence": "observed"
       },
       {
-        "name": "Play Integrity",
+        "name": "Navigation 3",
         "version": null,
+        "category": "rendering",
+        "confidence": "observed"
+      },
+      {
+        "name": "Play Integrity",
+        "version": "1.3.0",
         "category": "anti_fraud",
         "confidence": "observed"
       },
       {
         "name": "reCAPTCHA",
-        "version": null,
+        "version": "18.6.1",
         "category": "anti_fraud",
         "confidence": "observed"
       },
@@ -293,6 +337,12 @@
         "version": null,
         "category": "feature_flags",
         "confidence": "observed"
+      },
+      {
+        "name": "Google Play In-App Updates",
+        "version": "2.1.0",
+        "category": "architecture",
+        "confidence": "inferred"
       }
     ],
     "platform": {
@@ -305,7 +355,7 @@
         "Android"
       ],
       "abis": [
-        "armeabi-v7a"
+        "arm64-v8a"
       ],
       "localization_count": null
     },
@@ -348,6 +398,7 @@
         "android.permission.FOREGROUND_SERVICE_DATA_SYNC",
         "android.permission.FOREGROUND_SERVICE_LOCATION",
         "android.permission.INTERNET",
+        "android.permission.MODIFY_AUDIO_SETTINGS",
         "android.permission.NFC",
         "android.permission.POST_NOTIFICATIONS",
         "android.permission.POST_PROMOTED_NOTIFICATIONS",
