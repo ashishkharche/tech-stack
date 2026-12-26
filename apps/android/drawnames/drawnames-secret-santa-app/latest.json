@@ -15,13 +15,13 @@
       "unknown": false
     }
   },
-  "version": "1.81.19",
+  "version": "1.81.39",
   "public_store_build": true,
   "dates": {
-    "captured_at": "2026-11-21T20:37:24Z",
+    "captured_at": "2026-12-26T20:17:43Z",
     "store_first_seen_at": null,
     "store_updated_at": null,
-    "exported_at": "2026-11-21T20:51:56Z"
+    "exported_at": "2026-12-26T20:36:19Z"
   },
   "source": {
     "kind": "static_binary_analysis",
@@ -36,7 +36,7 @@
     "stale": false
   },
   "stack": {
-    "sdk_count": 15,
+    "sdk_count": 18,
     "languages": [
       "C/C++ (native)",
       "Flutter / Dart",
@@ -48,6 +48,7 @@
       "Android Views (inferred)"
     ],
     "build_system": [
+      "Android Gradle Plugin 8.13.2",
       "Gradle (inferred)",
       "R8 / ProGuard (name obfuscation detected)"
     ],
@@ -60,12 +61,24 @@
       },
       {
         "name": "Firebase Analytics",
-        "version": null,
+        "version": "23.2.0",
         "category": "analytics",
         "confidence": "observed"
       },
       {
         "name": "Google App Measurement",
+        "version": null,
+        "category": "analytics",
+        "confidence": "observed"
+      },
+      {
+        "name": "Google Play In-App Review",
+        "version": "2.0.2",
+        "category": "analytics",
+        "confidence": "inferred"
+      },
+      {
+        "name": "Play Install Referrer",
         "version": null,
         "category": "analytics",
         "confidence": "observed"
@@ -95,6 +108,12 @@
         "confidence": "observed"
       },
       {
+        "name": "Google FIDO2 / Passkeys",
+        "version": "21.0.0",
+        "category": "auth",
+        "confidence": "inferred"
+      },
+      {
         "name": "Google Sign-In / Auth",
         "version": null,
         "category": "auth",
@@ -120,7 +139,7 @@
       },
       {
         "name": "Google DataTransport",
-        "version": null,
+        "version": "3.1.9",
         "category": "firebase",
         "confidence": "observed"
       },

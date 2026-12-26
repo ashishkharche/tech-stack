@@ -128,7 +128,7 @@
 | <img src="../assets/icons/android/com.dominospizza.png" width="20" height="20" alt="Domino's Pizza USA icon"> | [Domino's Pizza LLC](domino-s-pizza-llc.md) | 1 | 0 | 1 | 3 | 25 |
 | <img src="../assets/icons/ios/719972451.png" width="20" height="20" alt="DoorDash icon"> | [DoorDash, Inc.](doordash-inc.md) | 1 | 1 | 0 | 1 | 98 |
 | <img src="../assets/icons/ios/1533612248.png" width="20" height="20" alt="ThaID icon"> | [dopa-bora](dopa-bora.md) | 1 | 1 | 0 | 1 | 49 |
-| <img src="../assets/icons/android/com.meetrixonline.drawnames.png" width="20" height="20" alt="drawnames icon"> | [drawnames](drawnames.md) | 1 | 0 | 1 | 2 | 15 |
+| <img src="../assets/icons/android/com.meetrixonline.drawnames.png" width="20" height="20" alt="drawnames icon"> | [drawnames](drawnames.md) | 1 | 0 | 1 | 3 | 18 |
 | <img src="../assets/icons/ios/327630330.png" width="20" height="20" alt="Dropbox icon"> | [Dropbox, Inc.](dropbox-inc.md) | 1 | 1 | 0 | 2 | 21 |
 | <img src="../assets/icons/android/com.duckduckgo.mobile.android.png" width="20" height="20" alt="DuckDuckGo, optional Duck.ai icon"> | [DuckDuckGo](duckduckgo.md) | 1 | 0 | 1 | 5 | 21 |
 | <img src="../assets/icons/android/com.dunkinbrands.otgo.png" width="20" height="20" alt="Dunkin’ icon"> | [Dunkin' Brands, Inc.](dunkin-brands-inc.md) | 1 | 0 | 1 | 1 | 40 |

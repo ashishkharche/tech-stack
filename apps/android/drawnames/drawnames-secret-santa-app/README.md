@@ -13,12 +13,12 @@
 | Company | [drawnames](../../../../companies/drawnames.md) |
 | Store id | `com.meetrixonline.drawnames` |
 | Bundle / package id | `com.meetrixonline.drawnames` |
-| Latest version | 1.81.19 (analysed 2026-11-21) |
-| Versions tracked | 2 |
-| SDKs in latest version | 15 |
+| Latest version | 1.81.39 (analysed 2026-12-26) |
+| Versions tracked | 3 |
+| SDKs in latest version | 18 |
 | Languages | C/C++ (native), Flutter / Dart, Java, Kotlin |
 | UI | Android Views (inferred) |
-| Build | Gradle (inferred), R8 / ProGuard (name obfuscation detected) |
+| Build | Android Gradle Plugin 8.13.2, Gradle (inferred), R8 / ProGuard (name obfuscation detected) |
 | Minimum OS | API 24, targets API 37 |
 | Devices / ABIs | Android |
 | Capabilities | 6 |
@@ -29,9 +29,9 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/charts/apps/android/drawnames/drawnames-secret-santa-app-dark.svg"><img alt="SDKs by category" src="../../../../assets/charts/apps/android/drawnames/drawnames-secret-santa-app-light.svg"></picture>
 
-- **Analytics** (3): Facebook SDK, Firebase Analytics, Google App Measurement
-- **Sign-in and auth** (3): Credential Manager, Facebook Login, Google Sign-In / Auth
-- **Firebase** (3): Firebase, Google DataTransport, Google Play services
+- **Analytics** (5): Facebook SDK, Firebase Analytics 23.2.0, Google App Measurement, Google Play In-App Review 2.0.2, Play Install Referrer
+- **Sign-in and auth** (4): Credential Manager, Facebook Login, Google FIDO2 / Passkeys 21.0.0, Google Sign-In / Auth
+- **Firebase** (3): Firebase, Google DataTransport 3.1.9, Google Play services
 - **Crash and performance** (2): Sentry, Sentry (native)
 - **Feature flags** (1): Firebase Remote Config
 - **Messaging and push** (1): Firebase Messaging
@@ -49,8 +49,13 @@ Advertising ID, Biometric auth, Camera, Fingerprint auth, Notifications, Storage
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
+| 1.81.39 | 2026-12-26 |  | 18 | +3 / −0 | Yes | No | [1.81.39.json](1.81.39.json) |
 | 1.81.19 | 2026-11-21 |  | 15 | +0 / −0 | Yes | No | [1.81.19.json](1.81.19.json) |
 | 1.81.13 | 2026-11-05 | 2026-11-03 | 15 |  | Yes | No | [1.81.13.json](1.81.13.json) |
+
+### SDK changes between versions
+
+- 1.81.19 → 1.81.39: added Google FIDO2 / Passkeys, Google Play In-App Review, Play Install Referrer
 
 ---
 
