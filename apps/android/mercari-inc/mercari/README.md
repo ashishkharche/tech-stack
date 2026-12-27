@@ -13,12 +13,12 @@
 | Company | [Mercari, Inc](../../../../companies/mercari-inc.md) |
 | Store id | `com.mercariapp.mercari` |
 | Bundle / package id | `com.mercariapp.mercari` |
-| Latest version | 9.47.1 (analysed 2026-11-22) |
-| Versions tracked | 3 |
-| SDKs in latest version | 55 |
+| Latest version | 9.50.0 (analysed 2026-12-27) |
+| Versions tracked | 4 |
+| SDKs in latest version | 71 |
 | Languages | C/C++ (native), Java, Kotlin, React Native / JavaScript |
 | UI | Coil, Fresco, Glide, Jetpack Compose, Lottie, Material Components |
-| Build | Gradle (inferred) |
+| Build | Android Gradle Plugin 8.9.2, Gradle (inferred) |
 | Minimum OS | API 25, targets API 36 |
 | Devices / ABIs | Android |
 | Capabilities | 12 |
@@ -29,22 +29,26 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/charts/apps/android/mercari-inc/mercari-dark.svg"><img alt="SDKs by category" src="../../../../assets/charts/apps/android/mercari-inc/mercari-light.svg"></picture>
 
-- **UI and rendering** (10): AndroidSVG, Coil, FlashList, Fresco, Glide, Jetpack Compose, Lottie, Material Components, React Native Reanimated, react-native-svg
-- **Analytics** (7): Adjust, Amplitude, AppsFlyer, Branch, Facebook SDK, Firebase Analytics, Google App Measurement
+- **UI and rendering** (13): AndroidSVG, Coil, FlashList, FrameAnimation, Fresco, Glide, Hermes, Jetpack Compose, Lottie, Material Components, React Native Reanimated, react-native-svg, Yoga
+- **Analytics** (9): Adjust, Amplitude, AppsFlyer, Branch, Facebook SDK, Firebase Analytics 22.5.0, Google App Measurement, Google Play In-App Review 2.0.1, Play Install Referrer
+- **ML and AI** (5): Google Code Scanner 16.1.0, ML Kit, ML Kit (barcode/vision), TensorFlow, TensorFlow Lite
+- **React native** (5): Nitro Modules, React Native, React Native Gesture Handler, React Native Screens, React Native Worklets
+- **Storage** (5): DataStore, MMKV, Okio, React Native MMKV, Room
+- **Sign-in and auth** (4): Credential Manager, Facebook Login, Google FIDO2 / Passkeys 21.0.0, Google Sign-In / Auth
 - **Crash and performance** (4): Firebase Crashlytics, Firebase Performance, Sentry, Sentry (native)
-- **ML and AI** (4): ML Kit, ML Kit (barcode/vision), TensorFlow, TensorFlow Lite
-- **Networking** (4): axios, OkHttp, Retrofit, Volley
-- **Storage** (4): DataStore, MMKV, Okio, Room
-- **Anti-fraud and integrity** (3): Fingerprint, Play Integrity, reCAPTCHA
-- **Sign-in and auth** (3): Credential Manager, Facebook Login, Google Sign-In / Auth
+- **Networking** (4): axios, OkHttp 4.12.0, Retrofit, Volley
 - **Feature flags** (3): Firebase Remote Config, LaunchDarkly, Statsig
 - **Firebase** (3): Firebase, Google DataTransport, Google Play services
-- **Maps and location** (2): Google Location, Google Maps
+- **Anti-fraud and integrity** (2): Play Integrity 1.3.0, reCAPTCHA 18.5.1
+- **Maps and location** (2): Google Location 21.3.0, Google Maps 18.0.2
+- **Media** (2): CameraX, libavif
 - **Messaging and push** (2): Braze, Firebase Messaging
 - **Reactive and async** (2): Kotlin Coroutines, RxJava
 - **Ads** (1): Google Mobile Ads (AdMob)
 - **Architecture** (1): Redux
+- **Expo** (1): Expo
 - **Payments** (1): Braintree
+- **Serialization** (1): kotlinx.serialization
 - **Social** (1): Facebook Share
 
 <details>
@@ -58,12 +62,14 @@ Advertising ID, Biometric auth, Camera, Contacts (read), Fingerprint auth, Foreg
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
+| 9.50.0 | 2026-12-27 |  | 71 | +17 / −1 | No | No | [9.50.0.json](9.50.0.json) |
 | 9.47.1 | 2026-11-22 |  | 55 | +0 / −0 | No | No | [9.47.1.json](9.47.1.json) |
 | 9.46.2 | 2026-11-04 |  | 55 | +3 / −5 | No | No | [9.46.2.json](9.46.2.json) |
 | 9.36.0 | 2026-06-19 |  | 57 |  | No | No | [9.36.0.json](9.36.0.json) |
 
 ### SDK changes between versions
 
+- 9.47.1 → 9.50.0: added CameraX, Expo, FrameAnimation, Google Code Scanner, Google FIDO2 / Passkeys, Google Play In-App Review, Hermes, kotlinx.serialization, libavif, Nitro Modules, Play Install Referrer, React Native, React Native Gesture Handler, React Native MMKV, React Native Screens, React Native Worklets, Yoga; removed Fingerprint
 - 9.36.0 → 9.46.2: added AppsFlyer, Credential Manager, Fingerprint; removed FrameAnimation, Google Analytics (legacy), kotlinx.serialization, Play Install Referrer, Yoga
 
 ---

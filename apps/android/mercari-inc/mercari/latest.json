@@ -15,13 +15,13 @@
       "unknown": false
     }
   },
-  "version": "9.47.1",
+  "version": "9.50.0",
   "public_store_build": true,
   "dates": {
-    "captured_at": "2026-11-22T16:41:10Z",
+    "captured_at": "2026-12-27T17:34:15Z",
     "store_first_seen_at": null,
     "store_updated_at": null,
-    "exported_at": "2026-11-22T16:57:02Z"
+    "exported_at": "2026-12-27T17:55:43Z"
   },
   "source": {
     "kind": "static_binary_analysis",
@@ -36,7 +36,7 @@
     "stale": false
   },
   "stack": {
-    "sdk_count": 55,
+    "sdk_count": 71,
     "languages": [
       "C/C++ (native)",
       "Java",
@@ -53,6 +53,7 @@
       "Material Components"
     ],
     "build_system": [
+      "Android Gradle Plugin 8.9.2",
       "Gradle (inferred)"
     ],
     "sdks": [
@@ -88,12 +89,24 @@
       },
       {
         "name": "Firebase Analytics",
-        "version": null,
+        "version": "22.5.0",
         "category": "analytics",
         "confidence": "observed"
       },
       {
         "name": "Google App Measurement",
+        "version": null,
+        "category": "analytics",
+        "confidence": "observed"
+      },
+      {
+        "name": "Google Play In-App Review",
+        "version": "2.0.1",
+        "category": "analytics",
+        "confidence": "inferred"
+      },
+      {
+        "name": "Play Install Referrer",
         "version": null,
         "category": "analytics",
         "confidence": "observed"
@@ -147,6 +160,12 @@
         "confidence": "observed"
       },
       {
+        "name": "Google FIDO2 / Passkeys",
+        "version": "21.0.0",
+        "category": "auth",
+        "confidence": "inferred"
+      },
+      {
         "name": "Google Sign-In / Auth",
         "version": null,
         "category": "auth",
@@ -160,7 +179,7 @@
       },
       {
         "name": "OkHttp",
-        "version": null,
+        "version": "4.12.0",
         "category": "networking",
         "confidence": "observed"
       },
@@ -190,15 +209,33 @@
       },
       {
         "name": "Google Location",
-        "version": null,
+        "version": "21.3.0",
         "category": "maps",
         "confidence": "observed"
       },
       {
         "name": "Google Maps",
-        "version": null,
+        "version": "18.0.2",
         "category": "maps",
         "confidence": "observed"
+      },
+      {
+        "name": "CameraX",
+        "version": null,
+        "category": "media",
+        "confidence": "observed"
+      },
+      {
+        "name": "libavif",
+        "version": null,
+        "category": "media",
+        "confidence": "observed"
+      },
+      {
+        "name": "Google Code Scanner",
+        "version": "16.1.0",
+        "category": "ml_ai",
+        "confidence": "inferred"
       },
       {
         "name": "ML Kit",
@@ -255,9 +292,21 @@
         "confidence": "observed"
       },
       {
+        "name": "React Native MMKV",
+        "version": null,
+        "category": "storage",
+        "confidence": "inferred"
+      },
+      {
         "name": "Room",
         "version": null,
         "category": "storage",
+        "confidence": "observed"
+      },
+      {
+        "name": "kotlinx.serialization",
+        "version": null,
+        "category": "serialization",
         "confidence": "observed"
       },
       {
@@ -297,6 +346,12 @@
         "confidence": "inferred"
       },
       {
+        "name": "FrameAnimation",
+        "version": null,
+        "category": "rendering",
+        "confidence": "observed"
+      },
+      {
         "name": "Fresco",
         "version": null,
         "category": "rendering",
@@ -304,6 +359,12 @@
       },
       {
         "name": "Glide",
+        "version": null,
+        "category": "rendering",
+        "confidence": "observed"
+      },
+      {
+        "name": "Hermes",
         "version": null,
         "category": "rendering",
         "confidence": "observed"
@@ -330,7 +391,7 @@
         "name": "React Native Reanimated",
         "version": null,
         "category": "rendering",
-        "confidence": "inferred"
+        "confidence": "observed"
       },
       {
         "name": "react-native-svg",
@@ -339,26 +400,26 @@
         "confidence": "inferred"
       },
       {
+        "name": "Yoga",
+        "version": null,
+        "category": "rendering",
+        "confidence": "observed"
+      },
+      {
         "name": "Facebook Share",
         "version": null,
         "category": "social",
         "confidence": "observed"
       },
       {
-        "name": "Fingerprint",
-        "version": null,
-        "category": "anti_fraud",
-        "confidence": "observed"
-      },
-      {
         "name": "Play Integrity",
-        "version": null,
+        "version": "1.3.0",
         "category": "anti_fraud",
         "confidence": "observed"
       },
       {
         "name": "reCAPTCHA",
-        "version": null,
+        "version": "18.5.1",
         "category": "anti_fraud",
         "confidence": "observed"
       },
@@ -385,6 +446,42 @@
         "version": null,
         "category": "architecture",
         "confidence": "inferred"
+      },
+      {
+        "name": "Expo",
+        "version": null,
+        "category": "expo",
+        "confidence": "observed"
+      },
+      {
+        "name": "Nitro Modules",
+        "version": null,
+        "category": "react_native",
+        "confidence": "observed"
+      },
+      {
+        "name": "React Native",
+        "version": null,
+        "category": "react_native",
+        "confidence": "observed"
+      },
+      {
+        "name": "React Native Gesture Handler",
+        "version": null,
+        "category": "react_native",
+        "confidence": "observed"
+      },
+      {
+        "name": "React Native Screens",
+        "version": null,
+        "category": "react_native",
+        "confidence": "observed"
+      },
+      {
+        "name": "React Native Worklets",
+        "version": null,
+        "category": "react_native",
+        "confidence": "observed"
       }
     ],
     "platform": {

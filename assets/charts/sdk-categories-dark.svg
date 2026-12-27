@@ -46,22 +46,22 @@
 <rect x="170.2" y="286" width="83.0" height="18" rx="3" fill="#0091FF"/>
 <rect x="255.2" y="286" width="208.2" height="18" rx="3" fill="#3DDC84"/>
 <text x="471.4" y="300" font-size="13" fill="#A9B2BC">219</text>
-<text x="158.17999999999995" y="328" font-size="13" text-anchor="end" fill="#F1F6F3">Payments</text>
-<rect x="170.2" y="314" width="115.2" height="18" rx="3" fill="#0091FF"/>
-<rect x="287.3" y="314" width="166.7" height="18" rx="3" fill="#3DDC84"/>
+<text x="158.17999999999995" y="328" font-size="13" text-anchor="end" fill="#F1F6F3">Media</text>
+<rect x="170.2" y="314" width="89.7" height="18" rx="3" fill="#0091FF"/>
+<rect x="261.9" y="314" width="192.2" height="18" rx="3" fill="#3DDC84"/>
 <text x="462.1" y="328" font-size="13" fill="#A9B2BC">212</text>
-<text x="158.17999999999995" y="356" font-size="13" text-anchor="end" fill="#F1F6F3">Media</text>
-<rect x="170.2" y="342" width="89.7" height="18" rx="3" fill="#0091FF"/>
-<rect x="261.9" y="342" width="190.8" height="18" rx="3" fill="#3DDC84"/>
-<text x="460.7" y="356" font-size="13" fill="#A9B2BC">211</text>
+<text x="158.17999999999995" y="356" font-size="13" text-anchor="end" fill="#F1F6F3">Payments</text>
+<rect x="170.2" y="342" width="115.2" height="18" rx="3" fill="#0091FF"/>
+<rect x="287.3" y="342" width="166.7" height="18" rx="3" fill="#3DDC84"/>
+<text x="462.1" y="356" font-size="13" fill="#A9B2BC">212</text>
 <text x="158.17999999999995" y="384" font-size="13" text-anchor="end" fill="#F1F6F3">Reactive and async</text>
 <rect x="170.2" y="370" width="48.2" height="18" rx="3" fill="#0091FF"/>
 <rect x="220.4" y="370" width="231.0" height="18" rx="3" fill="#3DDC84"/>
 <text x="459.4" y="384" font-size="13" fill="#A9B2BC">210</text>
 <text x="158.17999999999995" y="412" font-size="13" text-anchor="end" fill="#F1F6F3">Serialization</text>
 <rect x="170.2" y="398" width="113.8" height="18" rx="3" fill="#0091FF"/>
-<rect x="286.0" y="398" width="103.8" height="18" rx="3" fill="#3DDC84"/>
-<text x="397.8" y="412" font-size="13" fill="#A9B2BC">164</text>
+<rect x="286.0" y="398" width="105.1" height="18" rx="3" fill="#3DDC84"/>
+<text x="399.1" y="412" font-size="13" fill="#A9B2BC">165</text>
 <text x="158.17999999999995" y="440" font-size="13" text-anchor="end" fill="#F1F6F3">Anti-fraud and integrity</text>
 <rect x="170.2" y="426" width="89.7" height="18" rx="3" fill="#0091FF"/>
 <rect x="261.9" y="426" width="114.5" height="18" rx="3" fill="#3DDC84"/>
@@ -111,11 +111,11 @@
 <text x="221.0" y="748" font-size="13" fill="#A9B2BC">32</text>
 <text x="158.17999999999995" y="776" font-size="13" text-anchor="end" fill="#F1F6F3">React native</text>
 <rect x="170.2" y="762" width="13.4" height="18" rx="3" fill="#0091FF"/>
-<rect x="185.6" y="762" width="12.7" height="18" rx="3" fill="#3DDC84"/>
-<text x="206.3" y="776" font-size="13" fill="#A9B2BC">21</text>
+<rect x="185.6" y="762" width="14.1" height="18" rx="3" fill="#3DDC84"/>
+<text x="207.6" y="776" font-size="13" fill="#A9B2BC">22</text>
 <text x="158.17999999999995" y="804" font-size="13" text-anchor="end" fill="#F1F6F3">Expo</text>
 <rect x="170.2" y="790" width="8.0" height="18" rx="3" fill="#0091FF"/>
-<rect x="180.2" y="790" width="6.0" height="18" rx="3" fill="#3DDC84"/>
-<text x="194.2" y="804" font-size="13" fill="#A9B2BC">12</text>
+<rect x="180.2" y="790" width="7.4" height="18" rx="3" fill="#3DDC84"/>
+<text x="195.6" y="804" font-size="13" fill="#A9B2BC">13</text>
 </g>
 </svg>
