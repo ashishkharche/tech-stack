@@ -2,7 +2,7 @@
 
 # Companies
 
-361 companies. Each name is the developer name on the store listing.
+362 companies. Each name is the developer name on the store listing.
 
 | | Company | Apps | iOS | Android | Versions | SDKs (distinct) |
 |---|---|---|---|---|---|---|
@@ -166,6 +166,7 @@
 | <img src="../assets/icons/ios/1139155460.png" width="20" height="20" alt="Gymshark icon"> | [Gymshark Ltd](gymshark-ltd.md) | 1 | 1 | 0 | 3 | 45 |
 | <img src="../assets/icons/ios/1630058362.png" width="20" height="20" alt="はま楽 icon"> | [HAMAZUSHI CO., LTD.](hamazushi-co-ltd.md) | 1 | 1 | 0 | 1 | 17 |
 | <img src="../assets/icons/android/com.ebookpdf.pdfreaderpro.allpdfviewer.png" width="20" height="20" alt="PDF Reader, Annotate on PDF icon"> | [HANLONG GROUP (HK) LIMITED](hanlong-group-hk-limited.md) | 1 | 0 | 1 | 2 | 23 |
+| <img src="../assets/icons/android/jbl.stc.com.png" width="20" height="20" alt="JBL Headphones icon"> | [Harman Consumer, Inc.](harman-consumer-inc.md) | 1 | 0 | 1 | 1 | 18 |
 | <img src="../assets/icons/ios/481035064.png" width="20" height="20" alt="Hepsiburada icon"> | [Hepsiburada](hepsiburada.md) | 1 | 1 | 0 | 1 | 286 |
 | <img src="../assets/icons/android/com.hilton.android.hhonors.png" width="20" height="20" alt="Hilton Honors icon"> | [Hilton](hilton.md) | 1 | 0 | 1 | 4 | 32 |
 | <img src="../assets/icons/android/com.hopper.mountainview.play.png" width="20" height="20" alt="Hopper icon"> | [Hopper Inc.](hopper-inc.md) | 1 | 0 | 1 | 3 | 42 |
@@ -212,7 +213,7 @@
 | <img src="../assets/icons/android/com.mcdonalds.app.png" width="20" height="20" alt="McDonald's icon"> | [McDonalds USA, LLC](mcdonalds-usa-llc.md) | 1 | 0 | 1 | 3 | 49 |
 | <img src="../assets/icons/ios/932002377.png" width="20" height="20" alt="drawnames icon"> | [Meetrix Online](meetrix-online.md) | 1 | 1 | 0 | 1 | 37 |
 | <img src="../assets/icons/ios/416048305.png" width="20" height="20" alt="Meitu icon"> | [Meitu Technology Co., Ltd.](meitu-technology-co-ltd.md) | 1 | 1 | 0 | 1 | 137 |
-| <img src="../assets/icons/android/com.mercadolibre.png" width="20" height="20" alt="Mercado Libre icon"> | [Mercado Libre](mercado-libre.md) | 1 | 0 | 1 | 2 | 44 |
+| <img src="../assets/icons/android/com.mercadolibre.png" width="20" height="20" alt="Mercado Libre icon"> | [Mercado Libre](mercado-libre.md) | 1 | 0 | 1 | 3 | 55 |
 | <img src="../assets/icons/ios/472650686.png" width="20" height="20" alt="Yandex Go icon"> | [Mikromobilnost doo](mikromobilnost-doo.md) | 1 | 1 | 0 | 1 | 110 |
 | <img src="../assets/icons/ios/627410001.png" width="20" height="20" alt="Autofirma App icon"> | [Ministerio de Asuntos Economicos y Transformacion Digital](ministerio-de-asuntos-economicos-y-transformacion-digital.md) | 1 | 1 | 0 | 1 | 0 |
 | <img src="../assets/icons/ios/6836352314.png" width="20" height="20" alt="Elecciones Generales 29N icon"> | [Ministerio del Interior](ministerio-del-interior.md) | 1 | 1 | 0 | 1 | 22 |

@@ -9,7 +9,7 @@
 <!-- ts:begin intro -->
 <p align="center">The SDKs, languages and frameworks in public App Store and Google Play builds, read from the binaries. One JSON file per app version.</p>
 
-<p align="center">501 apps · 807 versions · 361 companies · 6,383 SDKs</p>
+<p align="center">502 apps · 809 versions · 362 companies · 6,383 SDKs</p>
 
 <p align="center"><a href="#how-apps-are-built">Findings</a> · <a href="#explore-the-apps">Browse the apps</a> · <a href="docs/data-notes.md">About the data</a></p>
 
@@ -19,7 +19,7 @@
 <!-- ts:begin story -->
 ## How apps are built
 
-SwiftUI is in 292 of 302 iOS apps, and Jetpack Compose is in 156 of 199 Android apps. 156 apps also use a cross-platform runtime.
+SwiftUI is in 292 of 302 iOS apps, and Jetpack Compose is in 156 of 200 Android apps. 157 apps also use a cross-platform runtime.
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/charts/languages-dark.svg"><img alt="Languages and runtimes" src="assets/charts/languages-light.svg"></picture>
 
@@ -27,7 +27,7 @@ SwiftUI is in 292 of 302 iOS apps, and Jetpack Compose is in 156 of 199 Android 
 
 ## What most apps ship
 
-Firebase is in 336 of 501 apps. 79% of apps ship at least one analytics SDK.
+Firebase is in 337 of 502 apps. 79% of apps ship at least one analytics SDK.
 
 **Most used SDKs**
 
@@ -75,7 +75,7 @@ The median app ships 38 SDKs on iOS and 32 on Android. Whatnot (iOS) has the mos
 
 ## How apps change between versions
 
-181 of 306 updates changed the SDK list. Together they added 616 SDKs and removed 646.
+182 of 307 updates changed the SDK list. Together they added 628 SDKs and removed 647.
 
 **SDKs added and removed between versions**
 
@@ -107,7 +107,7 @@ The most common minimum is iOS 15 and Android API 29. The most common Android ta
 
 ## Who makes the apps
 
-Google and Google LLC share the most apps, with 21 each. 297 of 361 companies have one app each.
+Google and Google LLC share the most apps, with 21 each. 298 of 362 companies have one app each.
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/charts/top-companies-dark.svg"><img alt="Companies with the most apps" src="assets/charts/top-companies-light.svg"></picture>
 
@@ -129,8 +129,8 @@ Google and Google LLC share the most apps, with 21 each. 297 of 361 companies ha
 ### Recently analysed
 
 <table>
-<tr><td align="center" valign="top" width="16%"><a href="apps/android/drawnames/drawnames-secret-santa-app/README.md"><img src="assets/icons/android/com.meetrixonline.drawnames.png" width="56" height="56" alt="drawnames icon"></a><br><a href="apps/android/drawnames/drawnames-secret-santa-app/README.md"><sub><b>drawnames</b></sub></a><br><sub>Android · 2026-12-26</sub></td><td align="center" valign="top" width="16%"><a href="apps/android/lowe-s-companies-inc/lowe-s-provider/README.md"><img src="assets/icons/android/com.lowes.serviceproviders.png" width="56" height="56" alt="Lowe's Provider icon"></a><br><a href="apps/android/lowe-s-companies-inc/lowe-s-provider/README.md"><sub><b>Lowe's Provider</b></sub></a><br><sub>Android · 2026-12-25</sub></td><td align="center" valign="top" width="16%"><a href="apps/android/lowe-s-companies-inc/lowe-s/README.md"><img src="assets/icons/android/com.lowes.android.png" width="56" height="56" alt="Lowe's icon"></a><br><a href="apps/android/lowe-s-companies-inc/lowe-s/README.md"><sub><b>Lowe's</b></sub></a><br><sub>Android · 2026-12-25</sub></td><td align="center" valign="top" width="16%"><a href="apps/android/imo-im/imo-international-calls-chat/README.md"><img src="assets/icons/android/com.imo.android.imoim.jpg" width="56" height="56" alt="imo-International Calls &amp; Chat icon"></a><br><a href="apps/android/imo-im/imo-international-calls-chat/README.md"><sub><b>imo-International Calls &amp; Chat</b></sub></a><br><sub>Android · 2026-12-24</sub></td><td align="center" valign="top" width="16%"><a href="apps/android/kohls/kohl-s/README.md"><img src="assets/icons/android/com.kohls.mcommerce.opal.png" width="56" height="56" alt="Kohl's icon"></a><br><a href="apps/android/kohls/kohl-s/README.md"><sub><b>Kohl's</b></sub></a><br><sub>Android · 2026-12-24</sub></td><td align="center" valign="top" width="16%"><a href="apps/android/action-bv/action/README.md"><img src="assets/icons/android/com.action.consumerapp.png" width="56" height="56" alt="Action icon"></a><br><a href="apps/android/action-bv/action/README.md"><sub><b>Action</b></sub></a><br><sub>Android · 2026-12-23</sub></td></tr>
-<tr><td align="center" valign="top" width="16%"><a href="apps/android/instacart/instacart/README.md"><img src="assets/icons/android/com.instacart.client.png" width="56" height="56" alt="Instacart icon"></a><br><a href="apps/android/instacart/instacart/README.md"><sub><b>Instacart</b></sub></a><br><sub>Android · 2026-12-23</sub></td><td align="center" valign="top" width="16%"><a href="apps/android/inter-ikea-systems-b-v/ikea-home-smart/README.md"><img src="assets/icons/android/com.ikea.inter.homesmart.system2.png" width="56" height="56" alt="IKEA Home smart icon"></a><br><a href="apps/android/inter-ikea-systems-b-v/ikea-home-smart/README.md"><sub><b>IKEA Home smart</b></sub></a><br><sub>Android · 2026-12-23</sub></td><td align="center" valign="top" width="16%"><a href="apps/android/disney/hulu/README.md"><img src="assets/icons/android/com.hulu.plus.png" width="56" height="56" alt="Hulu icon"></a><br><a href="apps/android/disney/hulu/README.md"><sub><b>Hulu</b></sub></a><br><sub>Android · 2026-12-23</sub></td><td align="center" valign="top" width="16%"><a href="apps/android/hopper-inc/hopper/README.md"><img src="assets/icons/android/com.hopper.mountainview.play.png" width="56" height="56" alt="Hopper icon"></a><br><a href="apps/android/hopper-inc/hopper/README.md"><sub><b>Hopper</b></sub></a><br><sub>Android · 2026-12-23</sub></td><td align="center" valign="top" width="16%"><a href="apps/android/hilton/hilton-honors/README.md"><img src="assets/icons/android/com.hilton.android.hhonors.png" width="56" height="56" alt="Hilton Honors icon"></a><br><a href="apps/android/hilton/hilton-honors/README.md"><sub><b>Hilton Honors</b></sub></a><br><sub>Android · 2026-12-22</sub></td><td align="center" valign="top" width="16%"><a href="apps/android/hotels-com-lp/hotels-com/README.md"><img src="assets/icons/android/com.hcom.android.png" width="56" height="56" alt="Hotels.com icon"></a><br><a href="apps/android/hotels-com-lp/hotels-com/README.md"><sub><b>Hotels.com</b></sub></a><br><sub>Android · 2026-12-22</sub></td></tr>
+<tr><td align="center" valign="top" width="16%"><a href="apps/android/harman-consumer-inc/jbl-headphones/README.md"><img src="assets/icons/android/jbl.stc.com.png" width="56" height="56" alt="JBL Headphones icon"></a><br><a href="apps/android/harman-consumer-inc/jbl-headphones/README.md"><sub><b>JBL Headphones</b></sub></a><br><sub>Android · 2026-12-27</sub></td><td align="center" valign="top" width="16%"><a href="apps/android/mercado-libre/mercado-libre/README.md"><img src="assets/icons/android/com.mercadolibre.png" width="56" height="56" alt="Mercado Libre icon"></a><br><a href="apps/android/mercado-libre/mercado-libre/README.md"><sub><b>Mercado Libre</b></sub></a><br><sub>Android · 2026-12-27</sub></td><td align="center" valign="top" width="16%"><a href="apps/android/drawnames/drawnames-secret-santa-app/README.md"><img src="assets/icons/android/com.meetrixonline.drawnames.png" width="56" height="56" alt="drawnames icon"></a><br><a href="apps/android/drawnames/drawnames-secret-santa-app/README.md"><sub><b>drawnames</b></sub></a><br><sub>Android · 2026-12-26</sub></td><td align="center" valign="top" width="16%"><a href="apps/android/lowe-s-companies-inc/lowe-s-provider/README.md"><img src="assets/icons/android/com.lowes.serviceproviders.png" width="56" height="56" alt="Lowe's Provider icon"></a><br><a href="apps/android/lowe-s-companies-inc/lowe-s-provider/README.md"><sub><b>Lowe's Provider</b></sub></a><br><sub>Android · 2026-12-25</sub></td><td align="center" valign="top" width="16%"><a href="apps/android/lowe-s-companies-inc/lowe-s/README.md"><img src="assets/icons/android/com.lowes.android.png" width="56" height="56" alt="Lowe's icon"></a><br><a href="apps/android/lowe-s-companies-inc/lowe-s/README.md"><sub><b>Lowe's</b></sub></a><br><sub>Android · 2026-12-25</sub></td><td align="center" valign="top" width="16%"><a href="apps/android/imo-im/imo-international-calls-chat/README.md"><img src="assets/icons/android/com.imo.android.imoim.jpg" width="56" height="56" alt="imo-International Calls &amp; Chat icon"></a><br><a href="apps/android/imo-im/imo-international-calls-chat/README.md"><sub><b>imo-International Calls &amp; Chat</b></sub></a><br><sub>Android · 2026-12-24</sub></td></tr>
+<tr><td align="center" valign="top" width="16%"><a href="apps/android/kohls/kohl-s/README.md"><img src="assets/icons/android/com.kohls.mcommerce.opal.png" width="56" height="56" alt="Kohl's icon"></a><br><a href="apps/android/kohls/kohl-s/README.md"><sub><b>Kohl's</b></sub></a><br><sub>Android · 2026-12-24</sub></td><td align="center" valign="top" width="16%"><a href="apps/android/action-bv/action/README.md"><img src="assets/icons/android/com.action.consumerapp.png" width="56" height="56" alt="Action icon"></a><br><a href="apps/android/action-bv/action/README.md"><sub><b>Action</b></sub></a><br><sub>Android · 2026-12-23</sub></td><td align="center" valign="top" width="16%"><a href="apps/android/instacart/instacart/README.md"><img src="assets/icons/android/com.instacart.client.png" width="56" height="56" alt="Instacart icon"></a><br><a href="apps/android/instacart/instacart/README.md"><sub><b>Instacart</b></sub></a><br><sub>Android · 2026-12-23</sub></td><td align="center" valign="top" width="16%"><a href="apps/android/inter-ikea-systems-b-v/ikea-home-smart/README.md"><img src="assets/icons/android/com.ikea.inter.homesmart.system2.png" width="56" height="56" alt="IKEA Home smart icon"></a><br><a href="apps/android/inter-ikea-systems-b-v/ikea-home-smart/README.md"><sub><b>IKEA Home smart</b></sub></a><br><sub>Android · 2026-12-23</sub></td><td align="center" valign="top" width="16%"><a href="apps/android/disney/hulu/README.md"><img src="assets/icons/android/com.hulu.plus.png" width="56" height="56" alt="Hulu icon"></a><br><a href="apps/android/disney/hulu/README.md"><sub><b>Hulu</b></sub></a><br><sub>Android · 2026-12-23</sub></td><td align="center" valign="top" width="16%"><a href="apps/android/hopper-inc/hopper/README.md"><img src="assets/icons/android/com.hopper.mountainview.play.png" width="56" height="56" alt="Hopper icon"></a><br><a href="apps/android/hopper-inc/hopper/README.md"><sub><b>Hopper</b></sub></a><br><sub>Android · 2026-12-23</sub></td></tr>
 </table>
 
 ### All apps
@@ -446,7 +446,7 @@ Google and Google LLC share the most apps, with 21 each. 297 of 361 companies ha
 </details>
 
 <details>
-<summary>Android (199 apps)</summary>
+<summary>Android (200 apps)</summary>
 
 | | App | Company | Latest | SDKs |
 |---|---|---|---|---|
@@ -535,6 +535,7 @@ Google and Google LLC share the most apps, with 21 each. 297 of 361 companies ha
 | <img src="assets/icons/android/com.imo.android.imoim.jpg" width="20" height="20" alt="imo-International Calls &amp; Chat icon"> | [imo-International Calls & Chat](apps/android/imo-im/imo-international-calls-chat/README.md) | [imo.im](companies/imo-im.md) | 2026.11.1041 | 42 |
 | <img src="assets/icons/android/uk.co.inpost.inmobile.png" width="20" height="20" alt="InPost icon"> | [InPost](apps/android/inpost-uk-ltd/inpost/README.md) | [InPost UK Ltd](companies/inpost-uk-ltd.md) | 2.21.1 | 38 |
 | <img src="assets/icons/android/com.instacart.client.png" width="20" height="20" alt="Instacart icon"> | [Instacart: Get Food Delivery](apps/android/instacart/instacart/README.md) | [Instacart](companies/instacart.md) | 9.45.3 | 52 |
+| <img src="assets/icons/android/jbl.stc.com.png" width="20" height="20" alt="JBL Headphones icon"> | [JBL Headphones](apps/android/harman-consumer-inc/jbl-headphones/README.md) | [Harman Consumer, Inc.](companies/harman-consumer-inc.md) | 5.38.2 | 18 |
 | <img src="assets/icons/android/cloud.jetbrains.air.mobile.png" width="20" height="20" alt="JetBrains Air icon"> | [JetBrains Air](apps/android/jetbrains-s-r-o/jetbrains-air/README.md) | [JetBrains s.r.o.](companies/jetbrains-s-r-o.md) | 1.261116.2 | 18 |
 | <img src="assets/icons/android/com.joybuy.jdi.png" width="20" height="20" alt="Joybuy-Don't Just Buy! icon"> | [Joybuy-Don't Just Buy!](apps/android/joybuy/joybuy-don-t-just-buy/README.md) | [Joybuy](companies/joybuy.md) | 1.1.7 | 36 |
 | <img src="assets/icons/android/me.karmalab.talk.png" width="20" height="20" alt="KARMA Secure Messenger icon"> | [KARMA Secure Messenger](apps/android/karmalab-inc/karma-secure-messenger/README.md) | [Karmalab Inc.](companies/karmalab-inc.md) | 0.9.8.0 | 28 |
@@ -551,7 +552,7 @@ Google and Google LLC share the most apps, with 21 each. 297 of 361 companies ha
 | <img src="assets/icons/android/com.marriott.mrt.png" width="20" height="20" alt="Marriott Bonvoy icon"> | [Marriott Bonvoy: Book Hotels](apps/android/marriott-international/marriott-bonvoy/README.md) | [Marriott International](companies/marriott-international.md) | 10.68.0 | 29 |
 | <img src="assets/icons/android/com.mcdonalds.mobileapp.png" width="20" height="20" alt="McDonald's icon"> | [McDonald's](apps/android/mcdonald-s-apps/mcdonald-s/README.md) | [McDonald's Apps](companies/mcdonald-s-apps.md) | 3.55.1 | 40 |
 | <img src="assets/icons/android/com.mcdonalds.app.png" width="20" height="20" alt="McDonald's icon"> | [McDonald's](apps/android/mcdonalds-usa-llc/mcdonald-s/README.md) | [McDonalds USA, LLC](companies/mcdonalds-usa-llc.md) | 26.102.0 | 49 |
-| <img src="assets/icons/android/com.mercadolibre.png" width="20" height="20" alt="Mercado Libre icon"> | [Mercado Libre: Compras online](apps/android/mercado-libre/mercado-libre/README.md) | [Mercado Libre](companies/mercado-libre.md) | 10.592.5 | 44 |
+| <img src="assets/icons/android/com.mercadolibre.png" width="20" height="20" alt="Mercado Libre icon"> | [Mercado Libre: Compras online](apps/android/mercado-libre/mercado-libre/README.md) | [Mercado Libre](companies/mercado-libre.md) | 10.603.0 | 55 |
 | <img src="assets/icons/android/com.mercari.global.png" width="20" height="20" alt="Mercari Japan icon"> | [Mercari Japan: Anime Shopping](apps/android/mercari-inc/mercari-japan/README.md) | [Mercari, Inc](companies/mercari-inc.md) | 1.49.0 | 26 |
 | <img src="assets/icons/android/com.mercariapp.mercari.png" width="20" height="20" alt="Mercari icon"> | [Mercari: Buy and Sell App](apps/android/mercari-inc/mercari/README.md) | [Mercari, Inc](companies/mercari-inc.md) | 9.47.1 | 55 |
 | <img src="assets/icons/android/com.facebook.stella.png" width="20" height="20" alt="Meta AI icon"> | [Meta AI](apps/android/meta-platforms-inc/meta-ai/README.md) | [Meta Platforms, Inc.](companies/meta-platforms-inc.md) | 295.0.0.37.164 | 32 |

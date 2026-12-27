@@ -13,13 +13,13 @@
 | Company | [Mercado Libre](../../../../companies/mercado-libre.md) |
 | Store id | `com.mercadolibre` |
 | Bundle / package id | `com.mercadolibre` |
-| Latest version | 10.592.5 (analysed 2026-11-22) |
-| Versions tracked | 2 |
-| SDKs in latest version | 44 |
-| Languages | C/C++ (native), Java, Kotlin |
-| UI | Glide, Jetpack Compose, Lottie, Material Components |
-| Build | Gradle (inferred) |
-| Minimum OS | API 23, targets API 36 |
+| Latest version | 10.603.0 (analysed 2026-12-27) |
+| Versions tracked | 3 |
+| SDKs in latest version | 55 |
+| Languages | C/C++ (native), Java, Kotlin, React Native / JavaScript |
+| UI | Fresco, Glide, Jetpack Compose, Lottie, Material Components |
+| Build | Android Gradle Plugin 9.3.3, Gradle (inferred) |
+| Minimum OS | API 29, targets API 36 |
 | Devices / ABIs | Android |
 | Capabilities | 21 |
 | Declares tracking | Yes |
@@ -29,21 +29,24 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/charts/apps/android/mercado-libre/mercado-libre-dark.svg"><img alt="SDKs by category" src="../../../../assets/charts/apps/android/mercado-libre/mercado-libre-light.svg"></picture>
 
-- **Analytics** (5): Adjust, Facebook SDK, Firebase Analytics, Google Analytics (legacy), Google App Measurement
-- **Networking** (5): Cronet, Cronet (Google), OkHttp, Retrofit, Volley
-- **UI and rendering** (5): AndroidSVG, Glide, Jetpack Compose, Lottie, Material Components
+- **UI and rendering** (8): AndroidSVG, Fresco, Glide, Hermes, Jetpack Compose, Lottie, Material Components, Yoga
+- **Analytics** (7): Adjust, Facebook SDK, Firebase Analytics 21.1.1, Google Analytics (legacy), Google App Measurement, Google Play In-App Review 2.0.0, Play Install Referrer
+- **Networking** (5): Cronet, Cronet (Google), OkHttp 4.9.3, Retrofit, Volley
+- **Media** (4): Bitmovin, CameraX, Google Cast, Media3 (ExoPlayer)
 - **ML and AI** (4): ML Kit, Mobile Vision, TensorFlow, TensorFlow Lite
 - **Storage** (4): DataStore, MMKV, Okio, Room
-- **Sign-in and auth** (3): Credential Manager, Facebook Login, Google Sign-In / Auth
+- **Sign-in and auth** (3): Credential Manager, Google FIDO2 / Passkeys 20.1.0, Google Sign-In / Auth
 - **Crash and performance** (3): Bugsnag, Datadog, OpenTelemetry
-- **Firebase** (3): Firebase, Google DataTransport, Google Play services
-- **Media** (3): Bitmovin, Google Cast, Media3 (ExoPlayer)
-- **Anti-fraud and integrity** (2): Play Integrity, reCAPTCHA
-- **Maps and location** (2): Google Location, Google Maps
+- **Firebase** (3): Firebase, Google DataTransport 3.1.8, Google Play services
+- **Ads** (2): Google Mobile Ads (AdMob), Interactive Media Ads
+- **Anti-fraud and integrity** (2): Play Integrity 1.5.0, reCAPTCHA 18.7.1
+- **Architecture** (2): Google Play In-App Updates 2.1.0, Koin
+- **Maps and location** (2): Google Location 21.0.1, Google Maps 18.2.0
 - **Reactive and async** (2): Kotlin Coroutines, RxJava
-- **Ads** (1): Google Mobile Ads (AdMob)
 - **AWS** (1): AWS SDK
-- **Messaging and push** (1): Firebase Messaging
+- **Messaging and push** (1): Firebase Messaging 23.0.8
+- **React native** (1): React Native
+- **Serialization** (1): kotlinx.serialization
 
 <details>
 <summary>Capabilities (21)</summary>
@@ -56,8 +59,13 @@ Advertising ID, Approximate location, Biometric auth, Bluetooth, Bluetooth (conn
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
+| 10.603.0 | 2026-12-27 |  | 55 | +12 / −1 | No | No | [10.603.0.json](10.603.0.json) |
 | 10.592.5 | 2026-11-22 |  | 44 | +0 / −0 | No | No | [10.592.5.json](10.592.5.json) |
 | 10.589.2 | 2026-11-14 |  | 44 |  | No | No | [10.589.2.json](10.589.2.json) |
+
+### SDK changes between versions
+
+- 10.592.5 → 10.603.0: added CameraX, Fresco, Google FIDO2 / Passkeys, Google Play In-App Review, Google Play In-App Updates, Hermes, Interactive Media Ads, Koin, kotlinx.serialization, Play Install Referrer, React Native, Yoga; removed Facebook Login
 
 ---
 

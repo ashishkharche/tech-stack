@@ -15,13 +15,13 @@
       "unknown": false
     }
   },
-  "version": "10.592.5",
+  "version": "10.603.0",
   "public_store_build": true,
   "dates": {
-    "captured_at": "2026-11-22T04:41:08Z",
+    "captured_at": "2026-12-27T04:21:05Z",
     "store_first_seen_at": null,
     "store_updated_at": null,
-    "exported_at": "2026-11-22T05:01:54Z"
+    "exported_at": "2026-12-27T04:40:39Z"
   },
   "source": {
     "kind": "static_binary_analysis",
@@ -36,20 +36,23 @@
     "stale": false
   },
   "stack": {
-    "sdk_count": 44,
+    "sdk_count": 55,
     "languages": [
       "C/C++ (native)",
       "Java",
-      "Kotlin"
+      "Kotlin",
+      "React Native / JavaScript"
     ],
     "frameworks": [],
     "ui_graphics": [
+      "Fresco",
       "Glide",
       "Jetpack Compose",
       "Lottie",
       "Material Components"
     ],
     "build_system": [
+      "Android Gradle Plugin 9.3.3",
       "Gradle (inferred)"
     ],
     "sdks": [
@@ -67,7 +70,7 @@
       },
       {
         "name": "Firebase Analytics",
-        "version": null,
+        "version": "21.1.1",
         "category": "analytics",
         "confidence": "observed"
       },
@@ -84,7 +87,25 @@
         "confidence": "observed"
       },
       {
+        "name": "Google Play In-App Review",
+        "version": "2.0.0",
+        "category": "analytics",
+        "confidence": "inferred"
+      },
+      {
+        "name": "Play Install Referrer",
+        "version": null,
+        "category": "analytics",
+        "confidence": "observed"
+      },
+      {
         "name": "Google Mobile Ads (AdMob)",
+        "version": null,
+        "category": "ads",
+        "confidence": "observed"
+      },
+      {
+        "name": "Interactive Media Ads",
         "version": null,
         "category": "ads",
         "confidence": "observed"
@@ -114,10 +135,10 @@
         "confidence": "observed"
       },
       {
-        "name": "Facebook Login",
-        "version": null,
+        "name": "Google FIDO2 / Passkeys",
+        "version": "20.1.0",
         "category": "auth",
-        "confidence": "observed"
+        "confidence": "inferred"
       },
       {
         "name": "Google Sign-In / Auth",
@@ -139,7 +160,7 @@
       },
       {
         "name": "OkHttp",
-        "version": null,
+        "version": "4.9.3",
         "category": "networking",
         "confidence": "observed"
       },
@@ -157,24 +178,30 @@
       },
       {
         "name": "Firebase Messaging",
-        "version": null,
+        "version": "23.0.8",
         "category": "messaging",
         "confidence": "observed"
       },
       {
         "name": "Google Location",
-        "version": null,
+        "version": "21.0.1",
         "category": "maps",
         "confidence": "observed"
       },
       {
         "name": "Google Maps",
-        "version": null,
+        "version": "18.2.0",
         "category": "maps",
         "confidence": "observed"
       },
       {
         "name": "Bitmovin",
+        "version": null,
+        "category": "media",
+        "confidence": "observed"
+      },
+      {
+        "name": "CameraX",
         "version": null,
         "category": "media",
         "confidence": "observed"
@@ -252,6 +279,12 @@
         "confidence": "observed"
       },
       {
+        "name": "kotlinx.serialization",
+        "version": null,
+        "category": "serialization",
+        "confidence": "observed"
+      },
+      {
         "name": "AWS SDK",
         "version": null,
         "category": "aws",
@@ -265,7 +298,7 @@
       },
       {
         "name": "Google DataTransport",
-        "version": null,
+        "version": "3.1.8",
         "category": "firebase",
         "confidence": "observed"
       },
@@ -282,7 +315,19 @@
         "confidence": "observed"
       },
       {
+        "name": "Fresco",
+        "version": null,
+        "category": "rendering",
+        "confidence": "observed"
+      },
+      {
         "name": "Glide",
+        "version": null,
+        "category": "rendering",
+        "confidence": "observed"
+      },
+      {
+        "name": "Hermes",
         "version": null,
         "category": "rendering",
         "confidence": "observed"
@@ -306,21 +351,45 @@
         "confidence": "observed"
       },
       {
-        "name": "Play Integrity",
+        "name": "Yoga",
         "version": null,
+        "category": "rendering",
+        "confidence": "observed"
+      },
+      {
+        "name": "Play Integrity",
+        "version": "1.5.0",
         "category": "anti_fraud",
         "confidence": "observed"
       },
       {
         "name": "reCAPTCHA",
-        "version": null,
+        "version": "18.7.1",
         "category": "anti_fraud",
+        "confidence": "observed"
+      },
+      {
+        "name": "Google Play In-App Updates",
+        "version": "2.1.0",
+        "category": "architecture",
+        "confidence": "inferred"
+      },
+      {
+        "name": "Koin",
+        "version": null,
+        "category": "architecture",
+        "confidence": "observed"
+      },
+      {
+        "name": "React Native",
+        "version": null,
+        "category": "react_native",
         "confidence": "observed"
       }
     ],
     "platform": {
-      "min_os": "Android API 23",
-      "min_sdk": "23",
+      "min_os": "Android API 29",
+      "min_sdk": "29",
       "target_sdk": "36",
       "build_sdk": null,
       "xcode": null,
@@ -328,7 +397,7 @@
         "Android"
       ],
       "abis": [
-        "arm64-v8a"
+        "armeabi-v7a"
       ],
       "localization_count": null
     },

@@ -4,48 +4,48 @@
 <g transform="translate(20 20)">
 <text x="510.22" y="24" font-size="13" text-anchor="end" fill="#090A0B">ACCESS_NETWORK_STATE</text>
 <rect x="522.2" y="10" width="227.8" height="18" rx="3" fill="#1EA45A"/>
-<text x="758.0" y="24" font-size="13" fill="#4D5755">197</text>
+<text x="758.0" y="24" font-size="13" fill="#4D5755">198</text>
 <text x="510.22" y="52" font-size="13" text-anchor="end" fill="#090A0B">INTERNET</text>
 <rect x="522.2" y="38" width="226.6" height="18" rx="3" fill="#1EA45A"/>
-<text x="756.8" y="52" font-size="13" fill="#4D5755">196</text>
+<text x="756.8" y="52" font-size="13" fill="#4D5755">197</text>
 <text x="510.22" y="80" font-size="13" text-anchor="end" fill="#090A0B">WAKE_LOCK</text>
 <rect x="522.2" y="66" width="224.3" height="18" rx="3" fill="#1EA45A"/>
-<text x="754.5" y="80" font-size="13" fill="#4D5755">194</text>
+<text x="754.5" y="80" font-size="13" fill="#4D5755">195</text>
 <text x="510.22" y="108" font-size="13" text-anchor="end" fill="#090A0B">POST_NOTIFICATIONS</text>
-<rect x="522.2" y="94" width="218.5" height="18" rx="3" fill="#1EA45A"/>
-<text x="748.8" y="108" font-size="13" fill="#4D5755">189</text>
+<rect x="522.2" y="94" width="218.6" height="18" rx="3" fill="#1EA45A"/>
+<text x="748.8" y="108" font-size="13" fill="#4D5755">190</text>
 <text x="510.22" y="136" font-size="13" text-anchor="end" fill="#090A0B">FOREGROUND_SERVICE</text>
-<rect x="522.2" y="122" width="212.7" height="18" rx="3" fill="#1EA45A"/>
-<text x="743.0" y="136" font-size="13" fill="#4D5755">184</text>
+<rect x="522.2" y="122" width="212.8" height="18" rx="3" fill="#1EA45A"/>
+<text x="743.0" y="136" font-size="13" fill="#4D5755">185</text>
 <text x="510.22" y="164" font-size="13" text-anchor="end" fill="#090A0B">com.google.android.c2dm.permission.RECEIVE</text>
-<rect x="522.2" y="150" width="203.5" height="18" rx="3" fill="#1EA45A"/>
-<text x="733.7" y="164" font-size="13" fill="#4D5755">176</text>
+<rect x="522.2" y="150" width="203.6" height="18" rx="3" fill="#1EA45A"/>
+<text x="733.8" y="164" font-size="13" fill="#4D5755">177</text>
 <text x="510.22" y="192" font-size="13" text-anchor="end" fill="#090A0B">com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE</text>
-<rect x="522.2" y="178" width="183.8" height="18" rx="3" fill="#1EA45A"/>
-<text x="714.1" y="192" font-size="13" fill="#4D5755">159</text>
-<text x="510.22" y="220" font-size="13" text-anchor="end" fill="#090A0B">RECEIVE_BOOT_COMPLETED</text>
-<rect x="522.2" y="206" width="180.4" height="18" rx="3" fill="#1EA45A"/>
-<text x="710.6" y="220" font-size="13" fill="#4D5755">156</text>
-<text x="510.22" y="248" font-size="13" text-anchor="end" fill="#090A0B">VIBRATE</text>
-<rect x="522.2" y="234" width="180.4" height="18" rx="3" fill="#1EA45A"/>
-<text x="710.6" y="248" font-size="13" fill="#4D5755">156</text>
+<rect x="522.2" y="178" width="184.1" height="18" rx="3" fill="#1EA45A"/>
+<text x="714.3" y="192" font-size="13" fill="#4D5755">160</text>
+<text x="510.22" y="220" font-size="13" text-anchor="end" fill="#090A0B">VIBRATE</text>
+<rect x="522.2" y="206" width="180.6" height="18" rx="3" fill="#1EA45A"/>
+<text x="710.8" y="220" font-size="13" fill="#4D5755">157</text>
+<text x="510.22" y="248" font-size="13" text-anchor="end" fill="#090A0B">RECEIVE_BOOT_COMPLETED</text>
+<rect x="522.2" y="234" width="179.5" height="18" rx="3" fill="#1EA45A"/>
+<text x="709.7" y="248" font-size="13" fill="#4D5755">156</text>
 <text x="510.22" y="276" font-size="13" text-anchor="end" fill="#090A0B">com.google.android.gms.permission.AD_ID</text>
-<rect x="522.2" y="262" width="178.1" height="18" rx="3" fill="#1EA45A"/>
-<text x="708.3" y="276" font-size="13" fill="#4D5755">154</text>
+<rect x="522.2" y="262" width="178.3" height="18" rx="3" fill="#1EA45A"/>
+<text x="708.5" y="276" font-size="13" fill="#4D5755">155</text>
 <text x="510.22" y="304" font-size="13" text-anchor="end" fill="#090A0B">CAMERA</text>
-<rect x="522.2" y="290" width="166.5" height="18" rx="3" fill="#1EA45A"/>
-<text x="696.7" y="304" font-size="13" fill="#4D5755">144</text>
+<rect x="522.2" y="290" width="166.8" height="18" rx="3" fill="#1EA45A"/>
+<text x="697.0" y="304" font-size="13" fill="#4D5755">145</text>
 <text x="510.22" y="332" font-size="13" text-anchor="end" fill="#090A0B">ACCESS_WIFI_STATE</text>
-<rect x="522.2" y="318" width="165.3" height="18" rx="3" fill="#1EA45A"/>
-<text x="695.6" y="332" font-size="13" fill="#4D5755">143</text>
+<rect x="522.2" y="318" width="164.5" height="18" rx="3" fill="#1EA45A"/>
+<text x="694.7" y="332" font-size="13" fill="#4D5755">143</text>
 <text x="510.22" y="360" font-size="13" text-anchor="end" fill="#090A0B">WRITE_EXTERNAL_STORAGE</text>
-<rect x="522.2" y="346" width="159.6" height="18" rx="3" fill="#1EA45A"/>
-<text x="689.8" y="360" font-size="13" fill="#4D5755">138</text>
+<rect x="522.2" y="346" width="159.9" height="18" rx="3" fill="#1EA45A"/>
+<text x="690.1" y="360" font-size="13" fill="#4D5755">139</text>
 <text x="510.22" y="388" font-size="13" text-anchor="end" fill="#090A0B">READ_EXTERNAL_STORAGE</text>
-<rect x="522.2" y="374" width="146.8" height="18" rx="3" fill="#1EA45A"/>
-<text x="677.1" y="388" font-size="13" fill="#4D5755">127</text>
+<rect x="522.2" y="374" width="147.3" height="18" rx="3" fill="#1EA45A"/>
+<text x="677.5" y="388" font-size="13" fill="#4D5755">128</text>
 <text x="510.22" y="416" font-size="13" text-anchor="end" fill="#090A0B">ACCESS_COARSE_LOCATION</text>
-<rect x="522.2" y="402" width="143.4" height="18" rx="3" fill="#1EA45A"/>
-<text x="673.6" y="416" font-size="13" fill="#4D5755">124</text>
+<rect x="522.2" y="402" width="143.8" height="18" rx="3" fill="#1EA45A"/>
+<text x="674.0" y="416" font-size="13" fill="#4D5755">125</text>
 </g>
 </svg>
