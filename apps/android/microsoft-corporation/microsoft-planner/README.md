@@ -13,13 +13,13 @@
 | Company | [Microsoft Corporation](../../../../companies/microsoft-corporation.md) |
 | Store id | `com.microsoft.planner` |
 | Bundle / package id | `com.microsoft.planner` |
-| Latest version | 1.18.40 (analysed 2026-11-04) |
-| Versions tracked | 2 |
-| SDKs in latest version | 16 |
+| Latest version | 1.18.45 (analysed 2026-12-28) |
+| Versions tracked | 3 |
+| SDKs in latest version | 18 |
 | Languages | C/C++ (native), Java, Kotlin |
 | UI | Jetpack Compose, Material Components, Picasso |
-| Build | Gradle (inferred) |
-| Minimum OS | API 24, targets API 35 |
+| Build | Android Gradle Plugin 8.11.1, Gradle (inferred) |
+| Minimum OS | API 24, targets API 36 |
 | Devices / ABIs | Android |
 | Capabilities | 6 |
 | Declares tracking | Yes |
@@ -29,14 +29,14 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/charts/apps/android/microsoft-corporation/microsoft-planner-dark.svg"><img alt="SDKs by category" src="../../../../assets/charts/apps/android/microsoft-corporation/microsoft-planner-light.svg"></picture>
 
-- **Firebase** (3): Firebase, Google DataTransport, Google Play services
+- **Sign-in and auth** (3): Credential Manager, Google FIDO2 / Passkeys 20.1.0, Google Sign-In / Auth
+- **Firebase** (3): Firebase, Google DataTransport 3.1.8, Google Play services
 - **UI and rendering** (3): Jetpack Compose, Material Components, Picasso
-- **Sign-in and auth** (2): Credential Manager, Google Sign-In / Auth
-- **Networking** (2): OkHttp, Retrofit
+- **Analytics** (2): Firebase Analytics, Play Install Referrer
+- **Networking** (2): OkHttp 4.10.0, Retrofit
 - **Storage** (2): DataStore, Okio
-- **Analytics** (1): Firebase Analytics
 - **Crash and performance** (1): OpenTelemetry
-- **Messaging and push** (1): Firebase Messaging
+- **Messaging and push** (1): Firebase Messaging 23.1.0
 - **Reactive and async** (1): Kotlin Coroutines
 
 <details>
@@ -50,11 +50,13 @@ Camera, Foreground service, NFC, Notifications, Phone / carrier info, Storage (w
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
+| 1.18.45 | 2026-12-28 |  | 18 | +2 / −0 | No | No | [1.18.45.json](1.18.45.json) |
 | 1.18.40 | 2026-11-04 | 2026-09-24 | 16 | +0 / −1 | No | No | [1.18.40.json](1.18.40.json) |
 | 1.18.38 | 2026-06-19 |  | 17 |  | No | No | [1.18.38.json](1.18.38.json) |
 
 ### SDK changes between versions
 
+- 1.18.40 → 1.18.45: added Google FIDO2 / Passkeys, Play Install Referrer
 - 1.18.38 → 1.18.40: removed Play Install Referrer
 
 ---
