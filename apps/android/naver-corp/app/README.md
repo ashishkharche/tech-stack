@@ -4,7 +4,7 @@
 
 # 네이버플러스 스토어
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/badges/android-dark.svg"><img alt="Android" src="../../../../assets/badges/android-light.svg"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/badges/inactive-dark.svg"><img alt="No longer tracked" src="../../../../assets/badges/inactive-light.svg"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/badges/android-dark.svg"><img alt="Android" src="../../../../assets/badges/android-light.svg"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/badges/inactive-dark.svg"><img alt="No longer tracked" src="../../../../assets/badges/inactive-light.svg"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/badges/floor-dark.svg"><img alt="SDK list is a floor" src="../../../../assets/badges/floor-light.svg"></picture>
 
 [Google Play](https://play.google.com/store/apps/details?id=com.navercorp.navershopping) · [latest.json](latest.json)
 
@@ -13,15 +13,15 @@
 | Company | [NAVER Corp.](../../../../companies/naver-corp.md) |
 | Store id | `com.navercorp.navershopping` |
 | Bundle / package id | `com.navercorp.navershopping` |
-| Latest version | 2.10.1 (analysed 2026-11-25) |
-| Versions tracked | 2 |
-| SDKs in latest version | 27 |
+| Latest version | 2.11.0 (analysed 2026-12-29) |
+| Versions tracked | 3 |
+| SDKs in latest version | 31 |
 | Languages | C/C++ (native), Java, Kotlin |
 | UI | Coil, Glide, Jetpack Compose, Lottie, Material Components, Picasso |
-| Build | Gradle (inferred) |
+| Build | Android Gradle Plugin 8.10.1, Gradle (inferred), R8 / ProGuard (name obfuscation detected) |
 | Minimum OS | API 28, targets API 36 |
 | Devices / ABIs | Android |
-| Capabilities | 11 |
+| Capabilities | 10 |
 | Declares tracking | Yes |
 | Tracked | No. Kept for history. |
 
@@ -30,21 +30,24 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/charts/apps/android/naver-corp/app-dark.svg"><img alt="SDKs by category" src="../../../../assets/charts/apps/android/naver-corp/app-light.svg"></picture>
 
 - **UI and rendering** (6): Coil, Glide, Jetpack Compose, Lottie, Material Components, Picasso
-- **Networking** (4): Cronet, Cronet (Google), OkHttp, Retrofit
-- **Firebase** (3): Firebase, Google DataTransport, Google Play services
-- **Storage** (3): DataStore, Okio, Room
-- **Analytics** (2): AppsFlyer, Firebase Analytics
-- **Sign-in and auth** (2): Credential Manager, Google Sign-In / Auth
+- **Networking** (4): Cronet, Cronet (Google), OkHttp 4.12.0, Retrofit
+- **Analytics** (3): AppsFlyer, Google Play In-App Review 2.0.2, Play Install Referrer
+- **Sign-in and auth** (3): Credential Manager, Google FIDO2 / Passkeys 21.0.0, Google Sign-In / Auth
+- **Firebase** (3): Firebase, Google DataTransport 3.1.9, Google Play services
 - **Messaging and push** (2): Braze, Firebase Messaging
 - **Reactive and async** (2): Kotlin Coroutines, RxJava
+- **Storage** (2): DataStore, Room
 - **Ads** (1): Google Mobile Ads (AdMob)
-- **Maps and location** (1): Google Location
+- **Architecture** (1): Google Play In-App Updates 2.1.0
+- **Maps and location** (1): Google Location 21.3.0
+- **Media** (1): CameraX
 - **ML and AI** (1): OpenCV
+- **Serialization** (1): kotlinx.serialization
 
 <details>
-<summary>Capabilities (11)</summary>
+<summary>Capabilities (10)</summary>
 
-Advertising ID, Approximate location, Biometric auth, Camera, Draw over other apps, Fingerprint auth, Foreground service, Notifications, Precise location, Storage (read), Storage (write)
+Advertising ID, Approximate location, Biometric auth, Camera, Draw over other apps, Fingerprint auth, Foreground service, Notifications, Precise location, Storage (write)
 
 </details>
 
@@ -52,8 +55,13 @@ Advertising ID, Approximate location, Biometric auth, Camera, Draw over other ap
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
+| 2.11.0 | 2026-12-29 |  | 31 | +6 / −2 | Yes | No | [2.11.0.json](2.11.0.json) |
 | 2.10.1 | 2026-11-25 |  | 27 | +0 / −0 | No | No | [2.10.1.json](2.10.1.json) |
 | 2.9.10 | 2026-11-05 | 2026-10-29 | 27 |  | No | No | [2.9.10.json](2.9.10.json) |
+
+### SDK changes between versions
+
+- 2.10.1 → 2.11.0: added CameraX, Google FIDO2 / Passkeys, Google Play In-App Review, Google Play In-App Updates, kotlinx.serialization, Play Install Referrer; removed Firebase Analytics, Okio
 
 ---
 

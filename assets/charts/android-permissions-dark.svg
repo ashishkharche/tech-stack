@@ -42,8 +42,8 @@
 <rect x="522.2" y="346" width="160.2" height="18" rx="3" fill="#3DDC84"/>
 <text x="690.5" y="360" font-size="13" fill="#A9B2BC">140</text>
 <text x="510.22" y="388" font-size="13" text-anchor="end" fill="#F1F6F3">READ_EXTERNAL_STORAGE</text>
-<rect x="522.2" y="374" width="147.7" height="18" rx="3" fill="#3DDC84"/>
-<text x="677.9" y="388" font-size="13" fill="#A9B2BC">129</text>
+<rect x="522.2" y="374" width="146.5" height="18" rx="3" fill="#3DDC84"/>
+<text x="676.7" y="388" font-size="13" fill="#A9B2BC">128</text>
 <text x="510.22" y="416" font-size="13" text-anchor="end" fill="#F1F6F3">ACCESS_COARSE_LOCATION</text>
 <rect x="522.2" y="402" width="143.1" height="18" rx="3" fill="#3DDC84"/>
 <text x="673.3" y="416" font-size="13" fill="#A9B2BC">125</text>
