@@ -9,7 +9,7 @@
 <!-- ts:begin intro -->
 <p align="center">The SDKs, languages and frameworks in public App Store and Google Play builds, read from the binaries. One JSON file per app version.</p>
 
-<p align="center">502 apps · 811 versions · 362 companies · 6,383 SDKs</p>
+<p align="center">503 apps · 812 versions · 363 companies · 6,383 SDKs</p>
 
 <p align="center"><a href="#how-apps-are-built">Findings</a> · <a href="#explore-the-apps">Browse the apps</a> · <a href="docs/data-notes.md">About the data</a></p>
 
@@ -19,7 +19,7 @@
 <!-- ts:begin story -->
 ## How apps are built
 
-SwiftUI is in 292 of 302 iOS apps, and Jetpack Compose is in 156 of 200 Android apps. 157 apps also use a cross-platform runtime.
+SwiftUI is in 292 of 302 iOS apps, and Jetpack Compose is in 157 of 201 Android apps. 157 apps also use a cross-platform runtime.
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/charts/languages-dark.svg"><img alt="Languages and runtimes" src="assets/charts/languages-light.svg"></picture>
 
@@ -27,7 +27,7 @@ SwiftUI is in 292 of 302 iOS apps, and Jetpack Compose is in 156 of 200 Android 
 
 ## What most apps ship
 
-Firebase is in 337 of 502 apps. 79% of apps ship at least one analytics SDK.
+Firebase is in 338 of 503 apps. 79% of apps ship at least one analytics SDK.
 
 **Most used SDKs**
 
@@ -107,7 +107,7 @@ The most common minimum is iOS 15 and Android API 29. The most common Android ta
 
 ## Who makes the apps
 
-Google and Google LLC share the most apps, with 21 each. 298 of 362 companies have one app each.
+Google and Google LLC share the most apps, with 21 each. 299 of 363 companies have one app each.
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/charts/top-companies-dark.svg"><img alt="Companies with the most apps" src="assets/charts/top-companies-light.svg"></picture>
 
@@ -129,8 +129,8 @@ Google and Google LLC share the most apps, with 21 each. 298 of 362 companies ha
 ### Recently analysed
 
 <table>
-<tr><td align="center" valign="top" width="16%"><a href="apps/android/microsoft-corporation/microsoft-planner/README.md"><img src="assets/icons/android/com.microsoft.planner.png" width="56" height="56" alt="Microsoft Planner icon"></a><br><a href="apps/android/microsoft-corporation/microsoft-planner/README.md"><sub><b>Microsoft Planner</b></sub></a><br><sub>Android · 2026-12-28</sub></td><td align="center" valign="top" width="16%"><a href="apps/android/mercari-inc/mercari/README.md"><img src="assets/icons/android/com.mercariapp.mercari.png" width="56" height="56" alt="Mercari icon"></a><br><a href="apps/android/mercari-inc/mercari/README.md"><sub><b>Mercari</b></sub></a><br><sub>Android · 2026-12-27</sub></td><td align="center" valign="top" width="16%"><a href="apps/android/harman-consumer-inc/jbl-headphones/README.md"><img src="assets/icons/android/jbl.stc.com.png" width="56" height="56" alt="JBL Headphones icon"></a><br><a href="apps/android/harman-consumer-inc/jbl-headphones/README.md"><sub><b>JBL Headphones</b></sub></a><br><sub>Android · 2026-12-27</sub></td><td align="center" valign="top" width="16%"><a href="apps/android/mercado-libre/mercado-libre/README.md"><img src="assets/icons/android/com.mercadolibre.png" width="56" height="56" alt="Mercado Libre icon"></a><br><a href="apps/android/mercado-libre/mercado-libre/README.md"><sub><b>Mercado Libre</b></sub></a><br><sub>Android · 2026-12-27</sub></td><td align="center" valign="top" width="16%"><a href="apps/android/drawnames/drawnames-secret-santa-app/README.md"><img src="assets/icons/android/com.meetrixonline.drawnames.png" width="56" height="56" alt="drawnames icon"></a><br><a href="apps/android/drawnames/drawnames-secret-santa-app/README.md"><sub><b>drawnames</b></sub></a><br><sub>Android · 2026-12-26</sub></td><td align="center" valign="top" width="16%"><a href="apps/android/lowe-s-companies-inc/lowe-s-provider/README.md"><img src="assets/icons/android/com.lowes.serviceproviders.png" width="56" height="56" alt="Lowe's Provider icon"></a><br><a href="apps/android/lowe-s-companies-inc/lowe-s-provider/README.md"><sub><b>Lowe's Provider</b></sub></a><br><sub>Android · 2026-12-25</sub></td></tr>
-<tr><td align="center" valign="top" width="16%"><a href="apps/android/lowe-s-companies-inc/lowe-s/README.md"><img src="assets/icons/android/com.lowes.android.png" width="56" height="56" alt="Lowe's icon"></a><br><a href="apps/android/lowe-s-companies-inc/lowe-s/README.md"><sub><b>Lowe's</b></sub></a><br><sub>Android · 2026-12-25</sub></td><td align="center" valign="top" width="16%"><a href="apps/android/imo-im/imo-international-calls-chat/README.md"><img src="assets/icons/android/com.imo.android.imoim.jpg" width="56" height="56" alt="imo-International Calls &amp; Chat icon"></a><br><a href="apps/android/imo-im/imo-international-calls-chat/README.md"><sub><b>imo-International Calls &amp; Chat</b></sub></a><br><sub>Android · 2026-12-24</sub></td><td align="center" valign="top" width="16%"><a href="apps/android/kohls/kohl-s/README.md"><img src="assets/icons/android/com.kohls.mcommerce.opal.png" width="56" height="56" alt="Kohl's icon"></a><br><a href="apps/android/kohls/kohl-s/README.md"><sub><b>Kohl's</b></sub></a><br><sub>Android · 2026-12-24</sub></td><td align="center" valign="top" width="16%"><a href="apps/android/action-bv/action/README.md"><img src="assets/icons/android/com.action.consumerapp.png" width="56" height="56" alt="Action icon"></a><br><a href="apps/android/action-bv/action/README.md"><sub><b>Action</b></sub></a><br><sub>Android · 2026-12-23</sub></td><td align="center" valign="top" width="16%"><a href="apps/android/instacart/instacart/README.md"><img src="assets/icons/android/com.instacart.client.png" width="56" height="56" alt="Instacart icon"></a><br><a href="apps/android/instacart/instacart/README.md"><sub><b>Instacart</b></sub></a><br><sub>Android · 2026-12-23</sub></td><td align="center" valign="top" width="16%"><a href="apps/android/inter-ikea-systems-b-v/ikea-home-smart/README.md"><img src="assets/icons/android/com.ikea.inter.homesmart.system2.png" width="56" height="56" alt="IKEA Home smart icon"></a><br><a href="apps/android/inter-ikea-systems-b-v/ikea-home-smart/README.md"><sub><b>IKEA Home smart</b></sub></a><br><sub>Android · 2026-12-23</sub></td></tr>
+<tr><td align="center" valign="top" width="16%"><a href="apps/android/storymatrix/dramabox/README.md"><img src="assets/icons/android/com.storymatrix.drama.png" width="56" height="56" alt="DramaBox icon"></a><br><a href="apps/android/storymatrix/dramabox/README.md"><sub><b>DramaBox</b></sub></a><br><sub>Android · 2026-12-29</sub></td><td align="center" valign="top" width="16%"><a href="apps/android/microsoft-corporation/microsoft-planner/README.md"><img src="assets/icons/android/com.microsoft.planner.png" width="56" height="56" alt="Microsoft Planner icon"></a><br><a href="apps/android/microsoft-corporation/microsoft-planner/README.md"><sub><b>Microsoft Planner</b></sub></a><br><sub>Android · 2026-12-28</sub></td><td align="center" valign="top" width="16%"><a href="apps/android/mercari-inc/mercari/README.md"><img src="assets/icons/android/com.mercariapp.mercari.png" width="56" height="56" alt="Mercari icon"></a><br><a href="apps/android/mercari-inc/mercari/README.md"><sub><b>Mercari</b></sub></a><br><sub>Android · 2026-12-27</sub></td><td align="center" valign="top" width="16%"><a href="apps/android/harman-consumer-inc/jbl-headphones/README.md"><img src="assets/icons/android/jbl.stc.com.png" width="56" height="56" alt="JBL Headphones icon"></a><br><a href="apps/android/harman-consumer-inc/jbl-headphones/README.md"><sub><b>JBL Headphones</b></sub></a><br><sub>Android · 2026-12-27</sub></td><td align="center" valign="top" width="16%"><a href="apps/android/mercado-libre/mercado-libre/README.md"><img src="assets/icons/android/com.mercadolibre.png" width="56" height="56" alt="Mercado Libre icon"></a><br><a href="apps/android/mercado-libre/mercado-libre/README.md"><sub><b>Mercado Libre</b></sub></a><br><sub>Android · 2026-12-27</sub></td><td align="center" valign="top" width="16%"><a href="apps/android/drawnames/drawnames-secret-santa-app/README.md"><img src="assets/icons/android/com.meetrixonline.drawnames.png" width="56" height="56" alt="drawnames icon"></a><br><a href="apps/android/drawnames/drawnames-secret-santa-app/README.md"><sub><b>drawnames</b></sub></a><br><sub>Android · 2026-12-26</sub></td></tr>
+<tr><td align="center" valign="top" width="16%"><a href="apps/android/lowe-s-companies-inc/lowe-s-provider/README.md"><img src="assets/icons/android/com.lowes.serviceproviders.png" width="56" height="56" alt="Lowe's Provider icon"></a><br><a href="apps/android/lowe-s-companies-inc/lowe-s-provider/README.md"><sub><b>Lowe's Provider</b></sub></a><br><sub>Android · 2026-12-25</sub></td><td align="center" valign="top" width="16%"><a href="apps/android/lowe-s-companies-inc/lowe-s/README.md"><img src="assets/icons/android/com.lowes.android.png" width="56" height="56" alt="Lowe's icon"></a><br><a href="apps/android/lowe-s-companies-inc/lowe-s/README.md"><sub><b>Lowe's</b></sub></a><br><sub>Android · 2026-12-25</sub></td><td align="center" valign="top" width="16%"><a href="apps/android/imo-im/imo-international-calls-chat/README.md"><img src="assets/icons/android/com.imo.android.imoim.jpg" width="56" height="56" alt="imo-International Calls &amp; Chat icon"></a><br><a href="apps/android/imo-im/imo-international-calls-chat/README.md"><sub><b>imo-International Calls &amp; Chat</b></sub></a><br><sub>Android · 2026-12-24</sub></td><td align="center" valign="top" width="16%"><a href="apps/android/kohls/kohl-s/README.md"><img src="assets/icons/android/com.kohls.mcommerce.opal.png" width="56" height="56" alt="Kohl's icon"></a><br><a href="apps/android/kohls/kohl-s/README.md"><sub><b>Kohl's</b></sub></a><br><sub>Android · 2026-12-24</sub></td><td align="center" valign="top" width="16%"><a href="apps/android/action-bv/action/README.md"><img src="assets/icons/android/com.action.consumerapp.png" width="56" height="56" alt="Action icon"></a><br><a href="apps/android/action-bv/action/README.md"><sub><b>Action</b></sub></a><br><sub>Android · 2026-12-23</sub></td><td align="center" valign="top" width="16%"><a href="apps/android/instacart/instacart/README.md"><img src="assets/icons/android/com.instacart.client.png" width="56" height="56" alt="Instacart icon"></a><br><a href="apps/android/instacart/instacart/README.md"><sub><b>Instacart</b></sub></a><br><sub>Android · 2026-12-23</sub></td></tr>
 </table>
 
 ### All apps
@@ -446,7 +446,7 @@ Google and Google LLC share the most apps, with 21 each. 298 of 362 companies ha
 </details>
 
 <details>
-<summary>Android (200 apps)</summary>
+<summary>Android (201 apps)</summary>
 
 | | App | Company | Latest | SDKs |
 |---|---|---|---|---|
@@ -487,6 +487,7 @@ Google and Google LLC share the most apps, with 21 each. 298 of 362 companies ha
 | <img src="assets/icons/android/com.discord.png" width="20" height="20" alt="Discord icon"> | [Discord - Talk, Play, Hang Out](apps/android/discord-inc/discord/README.md) | [Discord Inc.](companies/discord-inc.md) | 357.17 - Stable | 38 |
 | <img src="assets/icons/android/com.disney.disneyplus.png" width="20" height="20" alt="Disney+ icon"> | [Disney+](apps/android/disney/disney/README.md) | [Disney](companies/disney.md) | 26.9.0+rc2-2026.06.01 | 30 |
 | <img src="assets/icons/android/com.dominospizza.png" width="20" height="20" alt="Domino's Pizza USA icon"> | [Domino's Pizza USA](apps/android/domino-s-pizza-llc/domino-s-pizza-usa/README.md) | [Domino's Pizza LLC](companies/domino-s-pizza-llc.md) | 13.13.0 | 25 |
+| <img src="assets/icons/android/com.storymatrix.drama.png" width="20" height="20" alt="DramaBox icon"> | [DramaBox - Stream Drama Shorts](apps/android/storymatrix/dramabox/README.md) | [STORYMATRIX](companies/storymatrix.md) | 7.4.1 | 50 |
 | <img src="assets/icons/android/com.meetrixonline.drawnames.png" width="20" height="20" alt="drawnames icon"> | [drawnames \| Secret Santa app](apps/android/drawnames/drawnames-secret-santa-app/README.md) | [drawnames](companies/drawnames.md) | 1.81.39 | 18 |
 | <img src="assets/icons/android/duleaf.duapp.splash.png" width="20" height="20" alt="du icon"> | [du](apps/android/eitc-du-telecom-uae/du/README.md) | [EITC, du telecom UAE](companies/eitc-du-telecom-uae.md) | 9.0.3 | 36 |
 | <img src="assets/icons/android/com.duckduckgo.mobile.android.png" width="20" height="20" alt="DuckDuckGo, optional Duck.ai icon"> | [DuckDuckGo, optional Duck.ai](apps/android/duckduckgo/duckduckgo-optional-duck-ai/README.md) | [DuckDuckGo](companies/duckduckgo.md) | 5.307.0 | 21 |

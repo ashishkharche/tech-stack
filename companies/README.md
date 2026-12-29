@@ -2,7 +2,7 @@
 
 # Companies
 
-362 companies. Each name is the developer name on the store listing.
+363 companies. Each name is the developer name on the store listing.
 
 | | Company | Apps | iOS | Android | Versions | SDKs (distinct) |
 |---|---|---|---|---|---|---|
@@ -304,6 +304,7 @@
 | <img src="../assets/icons/ios/6786701577.png" width="20" height="20" alt="mystc SA icon"> | [STC](stc.md) | 1 | 1 | 0 | 1 | 31 |
 | <img src="../assets/icons/ios/6741806791.png" width="20" height="20" alt="Stichting Zevenheuvelenloop icon"> | [Stichting Zevenheuvelenloop](stichting-zevenheuvelenloop.md) | 1 | 1 | 0 | 1 | 15 |
 | <img src="../assets/icons/ios/6741477140.png" width="20" height="20" alt="Stockmann icon"> | [Stockmann](stockmann.md) | 1 | 1 | 0 | 1 | 34 |
+| <img src="../assets/icons/android/com.storymatrix.drama.png" width="20" height="20" alt="DramaBox icon"> | [STORYMATRIX](storymatrix.md) | 1 | 0 | 1 | 1 | 50 |
 | <img src="../assets/icons/ios/426826309.png" width="20" height="20" alt="Strava icon"> | [Strava, Inc.](strava-inc.md) | 1 | 1 | 0 | 1 | 50 |
 | <img src="../assets/icons/android/com.subway.mobile.subwayapp03.png" width="20" height="20" alt="Subway® icon"> | [SUBWAY Restaurants](subway-restaurants.md) | 1 | 0 | 1 | 2 | 38 |
 | <img src="../assets/icons/ios/6813649254.png" width="20" height="20" alt="Rex by Superlogical icon"> | [Superlogical](superlogical.md) | 1 | 1 | 0 | 1 | 5 |
