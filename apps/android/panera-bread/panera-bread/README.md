@@ -13,12 +13,12 @@
 | Company | [Panera Bread](../../../../companies/panera-bread.md) |
 | Store id | `com.panera.bread` |
 | Bundle / package id | `com.panera.bread` |
-| Latest version | 7.5.0 (analysed 2026-11-25) |
-| Versions tracked | 2 |
-| SDKs in latest version | 34 |
+| Latest version | 7.7.0 (analysed 2026-12-30) |
+| Versions tracked | 3 |
+| SDKs in latest version | 39 |
 | Languages | C/C++ (native), Java, Kotlin |
 | UI | Coil, Jetpack Compose, Lottie, Material Components |
-| Build | Gradle (inferred), R8 / ProGuard (name obfuscation detected) |
+| Build | Android Gradle Plugin 8.10.1, Gradle (inferred), R8 / ProGuard (name obfuscation detected) |
 | Minimum OS | API 26, targets API 36 |
 | Devices / ABIs | Android |
 | Capabilities | 10 |
@@ -29,11 +29,11 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/charts/apps/android/panera-bread/panera-bread-dark.svg"><img alt="SDKs by category" src="../../../../assets/charts/apps/android/panera-bread/panera-bread-light.svg"></picture>
 
+- **Analytics** (7): Adobe Experience Platform, AppsFlyer, Firebase Analytics 21.5.0, Google App Measurement, Google Play In-App Review 2.0.2, Play Install Referrer, Quantum Metric
 - **UI and rendering** (5): AndroidSVG, Coil, Jetpack Compose, Lottie, Material Components
-- **Analytics** (4): Adobe Experience Platform, AppsFlyer, Firebase Analytics, Google App Measurement
-- **Firebase** (3): Firebase, Google DataTransport, Google Play services
-- **Maps and location** (3): Google Location, Google Maps, Mapbox
-- **Networking** (3): OkHttp, Retrofit, Volley
+- **Firebase** (3): Firebase, Google DataTransport 3.1.9, Google Play services
+- **Maps and location** (3): Google Location 21.3.0, Google Maps 18.0.2, Mapbox
+- **Networking** (3): OkHttp 4.12.0, Retrofit, Volley
 - **Reactive and async** (3): Kotlin Coroutines, RxJava, RxJava 3
 - **Storage** (3): DataStore, Okio, Room
 - **Messaging and push** (2): Braze, Firebase Messaging
@@ -41,8 +41,10 @@
 - **Payments** (2): Braintree, Stripe
 - **Ads** (1): Google Mobile Ads (AdMob)
 - **Sign-in and auth** (1): Google Sign-In / Auth
-- **Crash and performance** (1): Firebase Crashlytics
+- **Crash and performance** (1): Firebase Crashlytics 18.6.1
 - **Feature flags** (1): Firebase Remote Config
+- **Media** (1): CameraX
+- **Serialization** (1): kotlinx.serialization
 
 <details>
 <summary>Capabilities (10)</summary>
@@ -55,11 +57,13 @@ Approximate location, Background location, Bluetooth (connect), Camera, Foregrou
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
+| 7.7.0 | 2026-12-30 |  | 39 | +5 / −0 | Yes | No | [7.7.0.json](7.7.0.json) |
 | 7.5.0 | 2026-11-25 |  | 34 | +1 / −5 | Yes | No | [7.5.0.json](7.5.0.json) |
 | 6.6.1 | 2026-06-25 |  | 38 |  | Yes | No | [6.6.1.json](6.6.1.json) |
 
 ### SDK changes between versions
 
+- 7.5.0 → 7.7.0: added CameraX, Google Play In-App Review, kotlinx.serialization, Play Install Referrer, Quantum Metric
 - 6.6.1 → 7.5.0: added Lottie; removed CameraX, Google Play In-App Review, kotlinx.serialization, Play Install Referrer, Quantum Metric
 
 ---

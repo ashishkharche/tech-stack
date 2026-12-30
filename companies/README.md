@@ -240,7 +240,7 @@
 | <img src="../assets/icons/ios/1276437113.png" width="20" height="20" alt="Otter icon"> | [Otter.ai, Inc.](otter-ai-inc.md) | 1 | 1 | 0 | 2 | 36 |
 | <img src="../assets/icons/android/com.scannerreader.qrcode.creatorfree.png" width="20" height="20" alt="QR Scanner icon"> | [P & L Studio](p-l-studio.md) | 1 | 0 | 1 | 1 | 30 |
 | <img src="../assets/icons/ios/284035177.png" width="20" height="20" alt="Pandora icon"> | [Pandora Media, LLC](pandora-media-llc.md) | 1 | 1 | 0 | 1 | 41 |
-| <img src="../assets/icons/android/com.panera.bread.png" width="20" height="20" alt="Panera Bread icon"> | [Panera Bread](panera-bread.md) | 1 | 0 | 1 | 2 | 34 |
+| <img src="../assets/icons/android/com.panera.bread.png" width="20" height="20" alt="Panera Bread icon"> | [Panera Bread](panera-bread.md) | 1 | 0 | 1 | 3 | 39 |
 | <img src="../assets/icons/ios/6657993734.png" width="20" height="20" alt="Parkin icon"> | [Parkin PJSC](parkin-pjsc.md) | 1 | 1 | 0 | 1 | 38 |
 | <img src="../assets/icons/ios/1662982304.png" width="20" height="20" alt="Partiful icon"> | [Partiful](partiful.md) | 1 | 1 | 0 | 1 | 23 |
 | <img src="../assets/icons/ios/1508186374.png" width="20" height="20" alt="Peacock TV icon"> | [Peacock TV LLC](peacock-tv-llc.md) | 1 | 1 | 0 | 1 | 40 |
