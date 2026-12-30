@@ -13,12 +13,12 @@
 | Company | [Pandora](../../../../companies/pandora.md) |
 | Store id | `com.pandora.android` |
 | Bundle / package id | `com.pandora.android` |
-| Latest version | 2611.3 (analysed 2026-11-25) |
-| Versions tracked | 2 |
-| SDKs in latest version | 35 |
-| Languages | C/C++ (native), Java, Kotlin |
+| Latest version | 2612.1.0 (analysed 2026-12-30) |
+| Versions tracked | 3 |
+| SDKs in latest version | 41 |
+| Languages | C/C++ (native), Java, Kotlin, Kotlin Multiplatform |
 | UI | Coil, Glide, Jetpack Compose, Lottie, Material Components |
-| Build | Gradle (inferred) |
+| Build | Android Gradle Plugin 8.13.2, Gradle (inferred) |
 | Minimum OS | API 24, targets API 36 |
 | Devices / ABIs | Android |
 | Capabilities | 9 |
@@ -29,21 +29,23 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/charts/apps/android/pandora/pandora-dark.svg"><img alt="SDKs by category" src="../../../../assets/charts/apps/android/pandora/pandora-light.svg"></picture>
 
-- **Analytics** (5): Adobe Experience Platform, Branch, comScore, Firebase Analytics, Google App Measurement
+- **Analytics** (6): Adobe Experience Platform, Branch, comScore, Firebase Analytics 21.3.0, Google App Measurement, Play Install Referrer
 - **UI and rendering** (5): Coil, Glide, Jetpack Compose, Lottie, Material Components
+- **Media** (4): ExoPlayer, Google Cast, Media3 (ExoPlayer), Wear OS SDK 18.1.0
 - **Firebase** (3): Firebase, Google DataTransport, Google Play services
-- **Media** (3): ExoPlayer, Google Cast, Media3 (ExoPlayer)
-- **Networking** (3): Ktor, OkHttp, Retrofit
+- **Messaging and push** (3): Airship, Firebase Messaging, Google Play Engage 1.4.0
+- **Networking** (3): Ktor, OkHttp 4.12.0, Retrofit
 - **Storage** (3): DataStore, Room, SQLDelight
-- **Ads** (2): Google Ad Manager, Google Mobile Ads (AdMob)
-- **Crash and performance** (2): Datadog, Firebase Performance
-- **Messaging and push** (2): Airship, Firebase Messaging
+- **Ads** (2): Google Ad Manager, Google Mobile Ads (AdMob) 22.2.0
+- **Sign-in and auth** (2): Google FIDO2 / Passkeys 20.0.1, Google Sign-In / Auth
+- **Crash and performance** (2): Datadog, Firebase Performance 16.2.5
 - **Reactive and async** (2): Kotlin Coroutines, RxJava
-- **Sign-in and auth** (1): Google Sign-In / Auth
-- **Feature flags** (1): Firebase Remote Config
+- **Logging and diagnostics** (1): Napier
+- **Feature flags** (1): Firebase Remote Config 16.4.0
 - **GraphQL** (1): Apollo GraphQL
-- **Maps and location** (1): Google Location
-- **Payments** (1): Google Play Billing
+- **Maps and location** (1): Google Location 21.0.1
+- **Payments** (1): Google Play Billing 8.0.0
+- **Social** (1): Snap Creative Kit
 
 <details>
 <summary>Capabilities (9)</summary>
@@ -56,11 +58,13 @@ Advertising ID, Bluetooth, Bluetooth (connect), Foreground service, Foreground s
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
+| 2612.1.0 | 2026-12-30 |  | 41 | +6 / −0 | No | No | [2612.1.0.json](2612.1.0.json) |
 | 2611.3 | 2026-11-25 |  | 35 | +1 / −4 | No | No | [2611.3.json](2611.3.json) |
 | 2606.1 | 2026-06-19 |  | 38 |  | Yes | No | [2606.1.json](2606.1.json) |
 
 ### SDK changes between versions
 
+- 2611.3 → 2612.1.0: added Google FIDO2 / Passkeys, Google Play Engage, Napier, Play Install Referrer, Snap Creative Kit, Wear OS SDK
 - 2606.1 → 2611.3: added Lottie; removed kotlinx.serialization, Picasso, Play Install Referrer, Snap Creative Kit
 
 ---

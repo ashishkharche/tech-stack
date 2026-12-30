@@ -88,12 +88,12 @@
 <text x="306.4" y="580" font-size="13" fill="#4D5755">96</text>
 <text x="158.17999999999995" y="608" font-size="13" text-anchor="end" fill="#090A0B">Social</text>
 <rect x="170.2" y="594" width="62.8" height="18" rx="3" fill="#0088FF"/>
-<rect x="235.0" y="594" width="55.4" height="18" rx="3" fill="#1EA45A"/>
-<text x="298.4" y="608" font-size="13" fill="#4D5755">90</text>
+<rect x="235.0" y="594" width="56.8" height="18" rx="3" fill="#1EA45A"/>
+<text x="299.8" y="608" font-size="13" fill="#4D5755">91</text>
 <text x="158.17999999999995" y="636" font-size="13" text-anchor="end" fill="#090A0B">Logging and diagnostics</text>
 <rect x="170.2" y="622" width="85.5" height="18" rx="3" fill="#0088FF"/>
-<rect x="257.7" y="622" width="30.1" height="18" rx="3" fill="#1EA45A"/>
-<text x="295.7" y="636" font-size="13" fill="#4D5755">88</text>
+<rect x="257.7" y="622" width="31.4" height="18" rx="3" fill="#1EA45A"/>
+<text x="297.1" y="636" font-size="13" fill="#4D5755">89</text>
 <text x="158.17999999999995" y="664" font-size="13" text-anchor="end" fill="#090A0B">Voice</text>
 <rect x="170.2" y="650" width="56.1" height="18" rx="3" fill="#0088FF"/>
 <rect x="228.3" y="650" width="39.4" height="18" rx="3" fill="#1EA45A"/>
