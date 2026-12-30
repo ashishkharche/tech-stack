@@ -179,7 +179,7 @@
 | <img src="../assets/icons/ios/483017239.png" width="20" height="20" alt="iFood icon"> | [iFood](ifood.md) | 1 | 1 | 0 | 1 | 35 |
 | <img src="../assets/icons/ios/290638154.png" width="20" height="20" alt="iHeart icon"> | [iHeartMedia Management Services, Inc.](iheartmedia-management-services-inc.md) | 1 | 1 | 0 | 1 | 90 |
 | <img src="../assets/icons/android/com.imo.android.imoim.jpg" width="20" height="20" alt="imo-International Calls &amp; Chat icon"> | [imo.im](imo-im.md) | 1 | 0 | 1 | 2 | 42 |
-| <img src="../assets/icons/android/com.glassdoor.app.png" width="20" height="20" alt="Glassdoor icon"> | [Indeed, Inc.](indeed-inc.md) | 1 | 0 | 1 | 1 | 16 |
+| <img src="../assets/icons/android/com.glassdoor.app.png" width="20" height="20" alt="Glassdoor icon"> | [Indeed, Inc.](indeed-inc.md) | 1 | 0 | 1 | 2 | 20 |
 | <img src="../assets/icons/ios/6762150545.png" width="20" height="20" alt="InfoMentor icon"> | [InfoMentor P.O.D.B AB](infomentor-p-o-d-b-ab.md) | 1 | 1 | 0 | 1 | 8 |
 | <img src="../assets/icons/android/uk.co.inpost.inmobile.png" width="20" height="20" alt="InPost icon"> | [InPost UK Ltd](inpost-uk-ltd.md) | 1 | 0 | 1 | 2 | 38 |
 | <img src="../assets/icons/android/com.InsanityGroup.SkinsProjetoGrau2.png" width="20" height="20" alt="Skins Projeto Grau 2 icon"> | [Insanity Group](insanity-group.md) | 1 | 0 | 1 | 2 | 8 |

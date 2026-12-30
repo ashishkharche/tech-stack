@@ -13,12 +13,12 @@
 | Company | [Indeed, Inc.](../../../../companies/indeed-inc.md) |
 | Store id | `com.glassdoor.app` |
 | Bundle / package id | `com.glassdoor.app` |
-| Latest version | 13.16.0 (analysed 2026-11-26) |
-| Versions tracked | 1 |
-| SDKs in latest version | 16 |
-| Languages | C/C++ (native), Java, Kotlin |
+| Latest version | 13.18.1 (analysed 2026-12-30) |
+| Versions tracked | 2 |
+| SDKs in latest version | 20 |
+| Languages | C/C++ (native), Java, Kotlin, Kotlin Multiplatform |
 | UI | Glide, Jetpack Compose, Material Components |
-| Build | Gradle (inferred), Packer/hardening: Google Play (pairip) anti-tamper |
+| Build | Android Gradle Plugin 9.3.2, Gradle (inferred), Packer/hardening: Google Play (pairip) anti-tamper |
 | Minimum OS | API 29, targets API 36 |
 | Devices / ABIs | Android |
 | Capabilities | 6 |
@@ -29,15 +29,15 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/charts/apps/android/indeed-inc/glassdoor-jobs-careers-dark.svg"><img alt="SDKs by category" src="../../../../assets/charts/apps/android/indeed-inc/glassdoor-jobs-careers-light.svg"></picture>
 
-- **Firebase** (3): Firebase, Google DataTransport, Google Play services
-- **UI and rendering** (3): Glide, Jetpack Compose, Material Components
-- **Crash and performance** (2): Datadog, Firebase Crashlytics
+- **UI and rendering** (4): Compose Multiplatform 1.9.0-beta03, Glide, Jetpack Compose, Material Components
+- **Analytics** (3): AppsFlyer, Google Play In-App Review 2.0.1, Play Install Referrer
+- **Firebase** (3): Firebase, Google DataTransport 3.3.0, Google Play services
+- **Sign-in and auth** (2): Google FIDO2 / Passkeys 20.0.1, Google Sign-In / Auth
+- **Crash and performance** (2): Datadog, Firebase Crashlytics 20.1.0
 - **Messaging and push** (2): Firebase Messaging, Iterable
 - **Storage** (2): DataStore, Room
-- **Analytics** (1): AppsFlyer
-- **Anti-fraud and integrity** (1): Play Integrity
-- **Sign-in and auth** (1): Google Sign-In / Auth
-- **Networking** (1): OkHttp
+- **Anti-fraud and integrity** (1): Play Integrity 1.3.0
+- **Networking** (1): OkHttp 5.4.0
 
 <details>
 <summary>Capabilities (6)</summary>
@@ -50,7 +50,12 @@ Advertising ID, Approximate location, Foreground service, Microphone, Notificati
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
+| 13.18.1 | 2026-12-30 |  | 20 | +4 / −0 | Yes | No | [13.18.1.json](13.18.1.json) |
 | 13.16.0 | 2026-11-26 |  | 16 |  | Yes | No | [13.16.0.json](13.16.0.json) |
+
+### SDK changes between versions
+
+- 13.16.0 → 13.18.1: added Compose Multiplatform, Google FIDO2 / Passkeys, Google Play In-App Review, Play Install Referrer
 
 ---
 

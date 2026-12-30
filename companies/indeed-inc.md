@@ -4,17 +4,17 @@
 
 The company name is the developer name on the store listing.
 
-**1** apps (0 iOS, 1 Android) · **1** versions · **16** distinct SDKs across their latest versions
+**1** apps (0 iOS, 1 Android) · **2** versions · **20** distinct SDKs across their latest versions
 
 <table>
-<tr><td align="center" valign="top" width="16%"><a href="../apps/android/indeed-inc/glassdoor-jobs-careers/README.md"><img src="../assets/icons/android/com.glassdoor.app.png" width="56" height="56" alt="Glassdoor icon"></a><br><a href="../apps/android/indeed-inc/glassdoor-jobs-careers/README.md"><sub><b>Glassdoor</b></sub></a><br><sub>Android · 16 SDKs</sub></td></tr>
+<tr><td align="center" valign="top" width="16%"><a href="../apps/android/indeed-inc/glassdoor-jobs-careers/README.md"><img src="../assets/icons/android/com.glassdoor.app.png" width="56" height="56" alt="Glassdoor icon"></a><br><a href="../apps/android/indeed-inc/glassdoor-jobs-careers/README.md"><sub><b>Glassdoor</b></sub></a><br><sub>Android · 20 SDKs</sub></td></tr>
 </table>
 
 ## Apps
 
 | | App | Platform | Versions | Latest | Analysed | SDKs | Tracked |
 |---|---|---|---|---|---|---|---|
-| <img src="../assets/icons/android/com.glassdoor.app.png" width="20" height="20" alt="Glassdoor icon"> | [Glassdoor \| Jobs & Careers](../apps/android/indeed-inc/glassdoor-jobs-careers/README.md) | Android | 1 | 13.16.0 | 2026-11-26 | 16 | No |
+| <img src="../assets/icons/android/com.glassdoor.app.png" width="20" height="20" alt="Glassdoor icon"> | [Glassdoor \| Jobs & Careers](../apps/android/indeed-inc/glassdoor-jobs-careers/README.md) | Android | 2 | 13.18.1 | 2026-12-30 | 20 | No |
 
 ## SDKs by category
 
