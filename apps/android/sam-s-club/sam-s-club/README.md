@@ -13,13 +13,13 @@
 | Company | [Sam's Club](../../../../companies/sam-s-club.md) |
 | Store id | `com.rfi.sams.android` |
 | Bundle / package id | `com.rfi.sams.android` |
-| Latest version | 26.11.50 (analysed 2026-11-27) |
-| Versions tracked | 2 |
-| SDKs in latest version | 41 |
+| Latest version | 26.12.20 (analysed 2026-12-31) |
+| Versions tracked | 3 |
+| SDKs in latest version | 48 |
 | Languages | C/C++ (native), Java, Kotlin |
 | UI | Coil, Glide, Jetpack Compose, Lottie, Material Components |
-| Build | Gradle (inferred) |
-| Minimum OS | API 28, targets API 36 |
+| Build | Android Gradle Plugin 8.10.1, Gradle (inferred) |
+| Minimum OS | API 28, targets API 37 |
 | Devices / ABIs | Android |
 | Capabilities | 14 |
 | Declares tracking | Yes |
@@ -29,23 +29,24 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/charts/apps/android/sam-s-club/sam-s-club-dark.svg"><img alt="SDKs by category" src="../../../../assets/charts/apps/android/sam-s-club/sam-s-club-light.svg"></picture>
 
-- **UI and rendering** (6): AndroidSVG, Coil, Glide, Jetpack Compose, Lottie, Material Components
+- **UI and rendering** (7): AndroidSVG, Coil, Filament, Glide, Jetpack Compose, Lottie, Material Components
+- **Analytics** (6): Branch, Firebase Analytics 23.0.0, Google App Measurement, Google Play In-App Review 2.0.1, Play Install Referrer, Quantum Metric
 - **Storage** (5): DataStore, Okio, Room, SQLCipher, SQLDelight
-- **Analytics** (3): Branch, Firebase Analytics, Google App Measurement
-- **Sign-in and auth** (3): Credential Manager, Firebase Auth, Google Sign-In / Auth
-- **Firebase** (3): Firebase, Google DataTransport, Google Play services
+- **Sign-in and auth** (4): Credential Manager, Firebase Auth 24.0.1, Google FIDO2 / Passkeys 20.1.0, Google Sign-In / Auth
+- **Firebase** (3): Firebase, Google DataTransport 3.3.0, Google Play services
+- **ML and AI** (3): ARCore, ML Kit, ML Kit (barcode/vision)
 - **Networking** (3): Ktor, OkHttp, Retrofit
-- **Anti-fraud and integrity** (2): Play Integrity, reCAPTCHA
-- **Crash and performance** (2): Firebase Crashlytics, Firebase Performance
-- **Maps and location** (2): Google Location, Google Maps
-- **Media** (2): ExoPlayer, Media3 (ExoPlayer)
+- **Anti-fraud and integrity** (2): Play Integrity 1.3.0, reCAPTCHA 18.6.1
+- **Crash and performance** (2): Firebase Crashlytics 20.0.4, Firebase Performance
+- **Maps and location** (2): Google Location 21.3.0, Google Maps 18.2.0
+- **Media** (2): CameraX, Media3 (ExoPlayer)
 - **Messaging and push** (2): Airship, Firebase Messaging
-- **ML and AI** (2): ML Kit, ML Kit (barcode/vision)
 - **Ads** (1): Google Mobile Ads (AdMob)
-- **Logging and diagnostics** (1): Flipper
+- **Architecture** (1): Google Play In-App Updates 2.1.0
 - **Feature flags** (1): Firebase Remote Config
 - **GraphQL** (1): Apollo GraphQL
 - **Reactive and async** (1): Kotlin Coroutines
+- **Serialization** (1): kotlinx.serialization
 - **Telephony** (1): libphonenumber
 
 <details>
@@ -59,11 +60,13 @@ Advertising ID, Approximate location, Biometric auth, Calendar (write), Camera, 
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
+| 26.12.20 | 2026-12-31 |  | 48 | +9 / −2 | No | No | [26.12.20.json](26.12.20.json) |
 | 26.11.50 | 2026-11-27 |  | 41 | +3 / −5 | No | No | [26.11.50.json](26.11.50.json) |
 | 26.6.20 | 2026-06-19 |  | 43 |  | No | No | [26.6.20.json](26.6.20.json) |
 
 ### SDK changes between versions
 
+- 26.11.50 → 26.12.20: added ARCore, CameraX, Filament, Google FIDO2 / Passkeys, Google Play In-App Review, Google Play In-App Updates, kotlinx.serialization, Play Install Referrer, Quantum Metric; removed ExoPlayer, Flipper
 - 26.6.20 → 26.11.50: added AndroidSVG, Firebase Performance, Media3 (ExoPlayer); removed ARCore, Filament, kotlinx.serialization, Play Install Referrer, Quantum Metric
 
 ---
