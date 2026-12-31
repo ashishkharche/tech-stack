@@ -13,12 +13,12 @@
 | Company | [Pickle, Inc.](../../../../companies/pickle-inc.md) |
 | Store id | `com.pickle.client` |
 | Bundle / package id | `com.pickle.client` |
-| Latest version | 1.1.20 (analysed 2026-11-26) |
-| Versions tracked | 2 |
-| SDKs in latest version | 28 |
+| Latest version | 1.1.33 (analysed 2026-12-31) |
+| Versions tracked | 3 |
+| SDKs in latest version | 33 |
 | Languages | C/C++ (native), Java, Kotlin |
 | UI | Coil, Glide, Jetpack Compose, Material Components, Picasso |
-| Build | Gradle (inferred) |
+| Build | Android Gradle Plugin 9.3.2, Gradle (inferred) |
 | Minimum OS | API 32, targets API 36 |
 | Devices / ABIs | Android |
 | Capabilities | 16 |
@@ -30,18 +30,20 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/charts/apps/android/pickle-inc/pickle-dark.svg"><img alt="SDKs by category" src="../../../../assets/charts/apps/android/pickle-inc/pickle-light.svg"></picture>
 
 - **UI and rendering** (6): AndroidSVG, Coil, Glide, Jetpack Compose, Material Components, Picasso
-- **Sign-in and auth** (3): Auth0, Credential Manager, Google Sign-In / Auth
-- **Firebase** (3): Firebase, Google DataTransport, Google Play services
-- **Anti-fraud and integrity** (2): Play Integrity, reCAPTCHA
-- **Maps and location** (2): Google Location, Google Maps
+- **Sign-in and auth** (4): Auth0, Credential Manager, Google FIDO2 / Passkeys 21.0.0, Google Sign-In / Auth
+- **Firebase** (3): Firebase, Google DataTransport 5.0.0, Google Play services
+- **Anti-fraud and integrity** (2): Play Integrity 1.6.0, reCAPTCHA 18.7.0
+- **Maps and location** (2): Google Location 21.4.0, Google Maps 20.0.0
+- **Media** (2): CameraX, Media3 (ExoPlayer)
 - **ML and AI** (2): ML Kit, ML Kit (barcode/vision)
 - **Networking** (2): OkHttp, Retrofit
+- **Storage** (2): DataStore, SQLCipher
 - **Voice** (2): LiveKit, WebRTC
-- **Media** (1): Media3 (ExoPlayer)
+- **Analytics** (1): Google Play In-App Review 2.0.2
 - **Messaging and push** (1): Firebase Messaging
-- **Payments** (1): Google Play Billing
+- **Payments** (1): Google Play Billing 9.1.0
 - **Reactive and async** (1): Kotlin Coroutines
-- **Storage** (1): DataStore
+- **Serialization** (1): kotlinx.serialization
 - **Telephony** (1): libphonenumber
 
 <details>
@@ -55,8 +57,13 @@ Approximate location, Biometric auth, Bluetooth, Bluetooth (connect), Calendar (
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
+| 1.1.33 | 2026-12-31 |  | 33 | +5 / −0 | No | No | [1.1.33.json](1.1.33.json) |
 | 1.1.20 | 2026-11-26 |  | 28 | +0 / −0 | No | No | [1.1.20.json](1.1.20.json) |
 | 1.1.18 | 2026-11-19 |  | 28 |  | No | No | [1.1.18.json](1.1.18.json) |
+
+### SDK changes between versions
+
+- 1.1.20 → 1.1.33: added CameraX, Google FIDO2 / Passkeys, Google Play In-App Review, kotlinx.serialization, SQLCipher
 
 ---
 

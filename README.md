@@ -9,7 +9,7 @@
 <!-- ts:begin intro -->
 <p align="center">The SDKs, languages and frameworks in public App Store and Google Play builds, read from the binaries. One JSON file per app version.</p>
 
-<p align="center">503 apps · 816 versions · 363 companies · 6,384 SDKs</p>
+<p align="center">504 apps · 818 versions · 364 companies · 6,384 SDKs</p>
 
 <p align="center"><a href="#how-apps-are-built">Findings</a> · <a href="#explore-the-apps">Browse the apps</a> · <a href="docs/data-notes.md">About the data</a></p>
 
@@ -19,7 +19,7 @@
 <!-- ts:begin story -->
 ## How apps are built
 
-SwiftUI is in 292 of 302 iOS apps, and Jetpack Compose is in 157 of 201 Android apps. 159 apps also use a cross-platform runtime.
+SwiftUI is in 292 of 302 iOS apps, and Jetpack Compose is in 157 of 202 Android apps. 160 apps also use a cross-platform runtime.
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/charts/languages-dark.svg"><img alt="Languages and runtimes" src="assets/charts/languages-light.svg"></picture>
 
@@ -27,7 +27,7 @@ SwiftUI is in 292 of 302 iOS apps, and Jetpack Compose is in 157 of 201 Android 
 
 ## What most apps ship
 
-Firebase is in 338 of 503 apps. 79% of apps ship at least one analytics SDK.
+Firebase is in 339 of 504 apps. 80% of apps ship at least one analytics SDK.
 
 **Most used SDKs**
 
@@ -51,9 +51,9 @@ The median app ships 38 SDKs on iOS and 32 on Android. Whatnot (iOS) has the mos
 
 <br>
 
-**The same app on both stores (16 largest of 83)**
+**The same app on both stores (16 largest of 84)**
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/charts/both-platforms-dark.svg"><img alt="The same app on both stores (16 largest of 83)" src="assets/charts/both-platforms-light.svg"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/charts/both-platforms-dark.svg"><img alt="The same app on both stores (16 largest of 84)" src="assets/charts/both-platforms-light.svg"></picture>
 
 <br>
 
@@ -75,7 +75,7 @@ The median app ships 38 SDKs on iOS and 32 on Android. Whatnot (iOS) has the mos
 
 ## How apps change between versions
 
-188 of 313 updates changed the SDK list. Together they added 668 SDKs and removed 650.
+189 of 314 updates changed the SDK list. Together they added 673 SDKs and removed 650.
 
 **SDKs added and removed between versions**
 
@@ -107,7 +107,7 @@ The most common minimum is iOS 15 and Android API 29. The most common Android ta
 
 ## Who makes the apps
 
-Google and Google LLC share the most apps, with 21 each. 299 of 363 companies have one app each.
+Google and Google LLC share the most apps, with 21 each. 300 of 364 companies have one app each.
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/charts/top-companies-dark.svg"><img alt="Companies with the most apps" src="assets/charts/top-companies-light.svg"></picture>
 
@@ -129,8 +129,8 @@ Google and Google LLC share the most apps, with 21 each. 299 of 363 companies ha
 ### Recently analysed
 
 <table>
-<tr><td align="center" valign="top" width="16%"><a href="apps/android/indeed-inc/glassdoor-jobs-careers/README.md"><img src="assets/icons/android/com.glassdoor.app.png" width="56" height="56" alt="Glassdoor icon"></a><br><a href="apps/android/indeed-inc/glassdoor-jobs-careers/README.md"><sub><b>Glassdoor</b></sub></a><br><sub>Android · 2026-12-30</sub></td><td align="center" valign="top" width="16%"><a href="apps/android/panera-bread/panera-bread/README.md"><img src="assets/icons/android/com.panera.bread.png" width="56" height="56" alt="Panera Bread icon"></a><br><a href="apps/android/panera-bread/panera-bread/README.md"><sub><b>Panera Bread</b></sub></a><br><sub>Android · 2026-12-30</sub></td><td align="center" valign="top" width="16%"><a href="apps/android/pandora/pandora/README.md"><img src="assets/icons/android/com.pandora.android.png" width="56" height="56" alt="Pandora icon"></a><br><a href="apps/android/pandora/pandora/README.md"><sub><b>Pandora</b></sub></a><br><sub>Android · 2026-12-30</sub></td><td align="center" valign="top" width="16%"><a href="apps/android/naver-corp/app/README.md"><img src="assets/icons/android/com.navercorp.navershopping.jpg" width="56" height="56" alt="네이버플러스 스토어 icon"></a><br><a href="apps/android/naver-corp/app/README.md"><sub><b>네이버플러스 스토어</b></sub></a><br><sub>Android · 2026-12-29</sub></td><td align="center" valign="top" width="16%"><a href="apps/android/storymatrix/dramabox/README.md"><img src="assets/icons/android/com.storymatrix.drama.png" width="56" height="56" alt="DramaBox icon"></a><br><a href="apps/android/storymatrix/dramabox/README.md"><sub><b>DramaBox</b></sub></a><br><sub>Android · 2026-12-29</sub></td><td align="center" valign="top" width="16%"><a href="apps/android/microsoft-corporation/microsoft-planner/README.md"><img src="assets/icons/android/com.microsoft.planner.png" width="56" height="56" alt="Microsoft Planner icon"></a><br><a href="apps/android/microsoft-corporation/microsoft-planner/README.md"><sub><b>Microsoft Planner</b></sub></a><br><sub>Android · 2026-12-28</sub></td></tr>
-<tr><td align="center" valign="top" width="16%"><a href="apps/android/mercari-inc/mercari/README.md"><img src="assets/icons/android/com.mercariapp.mercari.png" width="56" height="56" alt="Mercari icon"></a><br><a href="apps/android/mercari-inc/mercari/README.md"><sub><b>Mercari</b></sub></a><br><sub>Android · 2026-12-27</sub></td><td align="center" valign="top" width="16%"><a href="apps/android/harman-consumer-inc/jbl-headphones/README.md"><img src="assets/icons/android/jbl.stc.com.png" width="56" height="56" alt="JBL Headphones icon"></a><br><a href="apps/android/harman-consumer-inc/jbl-headphones/README.md"><sub><b>JBL Headphones</b></sub></a><br><sub>Android · 2026-12-27</sub></td><td align="center" valign="top" width="16%"><a href="apps/android/mercado-libre/mercado-libre/README.md"><img src="assets/icons/android/com.mercadolibre.png" width="56" height="56" alt="Mercado Libre icon"></a><br><a href="apps/android/mercado-libre/mercado-libre/README.md"><sub><b>Mercado Libre</b></sub></a><br><sub>Android · 2026-12-27</sub></td><td align="center" valign="top" width="16%"><a href="apps/android/drawnames/drawnames-secret-santa-app/README.md"><img src="assets/icons/android/com.meetrixonline.drawnames.png" width="56" height="56" alt="drawnames icon"></a><br><a href="apps/android/drawnames/drawnames-secret-santa-app/README.md"><sub><b>drawnames</b></sub></a><br><sub>Android · 2026-12-26</sub></td><td align="center" valign="top" width="16%"><a href="apps/android/lowe-s-companies-inc/lowe-s-provider/README.md"><img src="assets/icons/android/com.lowes.serviceproviders.png" width="56" height="56" alt="Lowe's Provider icon"></a><br><a href="apps/android/lowe-s-companies-inc/lowe-s-provider/README.md"><sub><b>Lowe's Provider</b></sub></a><br><sub>Android · 2026-12-25</sub></td><td align="center" valign="top" width="16%"><a href="apps/android/lowe-s-companies-inc/lowe-s/README.md"><img src="assets/icons/android/com.lowes.android.png" width="56" height="56" alt="Lowe's icon"></a><br><a href="apps/android/lowe-s-companies-inc/lowe-s/README.md"><sub><b>Lowe's</b></sub></a><br><sub>Android · 2026-12-25</sub></td></tr>
+<tr><td align="center" valign="top" width="16%"><a href="apps/android/codeway-technologies/cleanup/README.md"><img src="assets/icons/android/com.storage.androidcleaner.png" width="56" height="56" alt="Cleanup icon"></a><br><a href="apps/android/codeway-technologies/cleanup/README.md"><sub><b>Cleanup</b></sub></a><br><sub>Android · 2026-12-31</sub></td><td align="center" valign="top" width="16%"><a href="apps/android/pickle-inc/pickle/README.md"><img src="assets/icons/android/com.pickle.client.png" width="56" height="56" alt="Pickle icon"></a><br><a href="apps/android/pickle-inc/pickle/README.md"><sub><b>Pickle</b></sub></a><br><sub>Android · 2026-12-31</sub></td><td align="center" valign="top" width="16%"><a href="apps/android/indeed-inc/glassdoor-jobs-careers/README.md"><img src="assets/icons/android/com.glassdoor.app.png" width="56" height="56" alt="Glassdoor icon"></a><br><a href="apps/android/indeed-inc/glassdoor-jobs-careers/README.md"><sub><b>Glassdoor</b></sub></a><br><sub>Android · 2026-12-30</sub></td><td align="center" valign="top" width="16%"><a href="apps/android/panera-bread/panera-bread/README.md"><img src="assets/icons/android/com.panera.bread.png" width="56" height="56" alt="Panera Bread icon"></a><br><a href="apps/android/panera-bread/panera-bread/README.md"><sub><b>Panera Bread</b></sub></a><br><sub>Android · 2026-12-30</sub></td><td align="center" valign="top" width="16%"><a href="apps/android/pandora/pandora/README.md"><img src="assets/icons/android/com.pandora.android.png" width="56" height="56" alt="Pandora icon"></a><br><a href="apps/android/pandora/pandora/README.md"><sub><b>Pandora</b></sub></a><br><sub>Android · 2026-12-30</sub></td><td align="center" valign="top" width="16%"><a href="apps/android/naver-corp/app/README.md"><img src="assets/icons/android/com.navercorp.navershopping.jpg" width="56" height="56" alt="네이버플러스 스토어 icon"></a><br><a href="apps/android/naver-corp/app/README.md"><sub><b>네이버플러스 스토어</b></sub></a><br><sub>Android · 2026-12-29</sub></td></tr>
+<tr><td align="center" valign="top" width="16%"><a href="apps/android/storymatrix/dramabox/README.md"><img src="assets/icons/android/com.storymatrix.drama.png" width="56" height="56" alt="DramaBox icon"></a><br><a href="apps/android/storymatrix/dramabox/README.md"><sub><b>DramaBox</b></sub></a><br><sub>Android · 2026-12-29</sub></td><td align="center" valign="top" width="16%"><a href="apps/android/microsoft-corporation/microsoft-planner/README.md"><img src="assets/icons/android/com.microsoft.planner.png" width="56" height="56" alt="Microsoft Planner icon"></a><br><a href="apps/android/microsoft-corporation/microsoft-planner/README.md"><sub><b>Microsoft Planner</b></sub></a><br><sub>Android · 2026-12-28</sub></td><td align="center" valign="top" width="16%"><a href="apps/android/mercari-inc/mercari/README.md"><img src="assets/icons/android/com.mercariapp.mercari.png" width="56" height="56" alt="Mercari icon"></a><br><a href="apps/android/mercari-inc/mercari/README.md"><sub><b>Mercari</b></sub></a><br><sub>Android · 2026-12-27</sub></td><td align="center" valign="top" width="16%"><a href="apps/android/harman-consumer-inc/jbl-headphones/README.md"><img src="assets/icons/android/jbl.stc.com.png" width="56" height="56" alt="JBL Headphones icon"></a><br><a href="apps/android/harman-consumer-inc/jbl-headphones/README.md"><sub><b>JBL Headphones</b></sub></a><br><sub>Android · 2026-12-27</sub></td><td align="center" valign="top" width="16%"><a href="apps/android/mercado-libre/mercado-libre/README.md"><img src="assets/icons/android/com.mercadolibre.png" width="56" height="56" alt="Mercado Libre icon"></a><br><a href="apps/android/mercado-libre/mercado-libre/README.md"><sub><b>Mercado Libre</b></sub></a><br><sub>Android · 2026-12-27</sub></td><td align="center" valign="top" width="16%"><a href="apps/android/drawnames/drawnames-secret-santa-app/README.md"><img src="assets/icons/android/com.meetrixonline.drawnames.png" width="56" height="56" alt="drawnames icon"></a><br><a href="apps/android/drawnames/drawnames-secret-santa-app/README.md"><sub><b>drawnames</b></sub></a><br><sub>Android · 2026-12-26</sub></td></tr>
 </table>
 
 ### All apps
@@ -446,7 +446,7 @@ Google and Google LLC share the most apps, with 21 each. 299 of 363 companies ha
 </details>
 
 <details>
-<summary>Android (201 apps)</summary>
+<summary>Android (202 apps)</summary>
 
 | | App | Company | Latest | SDKs |
 |---|---|---|---|---|
@@ -475,6 +475,7 @@ Google and Google LLC share the most apps, with 21 each. 299 of 363 companies ha
 | <img src="assets/icons/android/com.advitaortho.chime.png" width="20" height="20" alt="Chime icon"> | [Chime](apps/android/advita-ortho-llc/chime/README.md) | [Advita Ortho, LLC](companies/advita-ortho-llc.md) | 1.0.810 | 25 |
 | <img src="assets/icons/android/com.classdojo.android.png" width="20" height="20" alt="ClassDojo icon"> | [ClassDojo](apps/android/classdojo/classdojo/README.md) | [ClassDojo](companies/classdojo.md) | 8.59.0 | 51 |
 | <img src="assets/icons/android/com.anthropic.aibo.png" width="20" height="20" alt="Claude Duet by Anthropic icon"> | [Claude Duet by Anthropic](apps/android/anthropic-pbc/claude-duet/README.md) | [Anthropic PBC](companies/anthropic-pbc.md) | 1.261217.17 | 33 |
+| <img src="assets/icons/android/com.storage.androidcleaner.png" width="20" height="20" alt="Cleanup icon"> | [Cleanup: Phone Storage Cleaner](apps/android/codeway-technologies/cleanup/README.md) | [Codeway Technologies](companies/codeway-technologies.md) | 1.5.4 | 23 |
 | <img src="assets/icons/android/com.clubhouse.app.png" width="20" height="20" alt="Clubhouse icon"> | [Clubhouse](apps/android/alpha-exploration-co/clubhouse/README.md) | [Alpha Exploration Co.](companies/alpha-exploration-co.md) | 26.12.08 | 43 |
 | <img src="assets/icons/android/ai.perplexity.comet.png" width="20" height="20" alt="Comet icon"> | [Comet - AI Browser & Assistant](apps/android/perplexity-ai-inc/perplexity-comet/README.md) | [Perplexity AI, Inc.](companies/perplexity-ai-inc.md) | 1.40.0 | 46 |
 | <img src="assets/icons/android/com.crunchyroll.manga.png" width="20" height="20" alt="Crunchyroll Manga icon"> | [Crunchyroll Manga](apps/android/crunchyroll-llc/crunchyroll-manga/README.md) | [Crunchyroll, LLC](companies/crunchyroll-llc.md) | 1.1.3 | 27 |
@@ -583,7 +584,7 @@ Google and Google LLC share the most apps, with 21 each. 299 of 363 companies ha
 | <img src="assets/icons/android/ai.perplexity.app.android.png" width="20" height="20" alt="Perplexity icon"> | [Perplexity - AI Search & Chat](apps/android/perplexityai/perplexity/README.md) | [PerplexityAI](companies/perplexityai.md) | 2.101.0 | 37 |
 | <img src="assets/icons/android/com.google.android.dialer.png" width="20" height="20" alt="Phone by Google icon"> | [Phone by Google](apps/android/google-llc/phone-by-google/README.md) | [Google LLC](companies/google-llc.md) | 224.0.924927661-go | 16 |
 | <img src="assets/icons/android/com.photoroom.app.png" width="20" height="20" alt="Photoroom icon"> | [Photoroom: AI Photo Editor](apps/android/photoroom-ai-photo-editor/photoroom/README.md) | [Photoroom AI Photo Editor](companies/photoroom-ai-photo-editor.md) | 2026.43.04 | 37 |
-| <img src="assets/icons/android/com.pickle.client.png" width="20" height="20" alt="Pickle icon"> | [Pickle: Your personal AI agent](apps/android/pickle-inc/pickle/README.md) | [Pickle, Inc.](companies/pickle-inc.md) | 1.1.20 | 28 |
+| <img src="assets/icons/android/com.pickle.client.png" width="20" height="20" alt="Pickle icon"> | [Pickle: Your personal AI agent](apps/android/pickle-inc/pickle/README.md) | [Pickle, Inc.](companies/pickle-inc.md) | 1.1.33 | 33 |
 | <img src="assets/icons/android/com.ss.android.ttmd.video.png" width="20" height="20" alt="PineDrama icon"> | [PineDrama - Short Dramas](apps/android/tiktok-pte-ltd/pinedrama/README.md) | [TikTok Pte. Ltd.](companies/tiktok-pte-ltd.md) | 48.2.4 | 38 |
 | <img src="assets/icons/android/com.pinterest.png" width="20" height="20" alt="Pinterest icon"> | [Pinterest](apps/android/pinterest/pinterest/README.md) | [Pinterest](companies/pinterest.md) | 14.21.0 | 38 |
 | <img src="assets/icons/android/com.yum.pizzahut.png" width="20" height="20" alt="Pizza Hut icon"> | [Pizza Hut - Delivery & Takeout](apps/android/pizza-hut-inc/pizza-hut/README.md) | [Pizza Hut Inc](companies/pizza-hut-inc.md) | 6.1.18 | 40 |

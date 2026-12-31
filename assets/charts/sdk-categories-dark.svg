@@ -7,115 +7,115 @@
 <rect x="230.71999999999994" y="8" width="12" height="12" rx="3" fill="#3DDC84"/>
 <text x="248.71999999999994" y="18" font-size="13" fill="#A9B2BC">Android</text>
 <text x="158.17999999999995" y="48" font-size="13" text-anchor="end" fill="#F1F6F3">UI and rendering</text>
-<rect x="170.2" y="34" width="320.6" height="18" rx="3" fill="#0091FF"/>
-<rect x="492.8" y="34" width="257.2" height="18" rx="3" fill="#3DDC84"/>
-<text x="758.0" y="48" font-size="13" fill="#A9B2BC">434</text>
+<rect x="170.2" y="34" width="319.9" height="18" rx="3" fill="#0091FF"/>
+<rect x="492.1" y="34" width="257.9" height="18" rx="3" fill="#3DDC84"/>
+<text x="758.0" y="48" font-size="13" fill="#A9B2BC">435</text>
 <text x="158.17999999999995" y="76" font-size="13" text-anchor="end" fill="#F1F6F3">Firebase</text>
-<rect x="170.2" y="62" width="295.3" height="18" rx="3" fill="#0091FF"/>
-<rect x="467.4" y="62" width="258.5" height="18" rx="3" fill="#3DDC84"/>
-<text x="734.0" y="76" font-size="13" fill="#A9B2BC">416</text>
+<rect x="170.2" y="62" width="294.6" height="18" rx="3" fill="#0091FF"/>
+<rect x="466.8" y="62" width="259.3" height="18" rx="3" fill="#3DDC84"/>
+<text x="734.0" y="76" font-size="13" fill="#A9B2BC">417</text>
 <text x="158.17999999999995" y="104" font-size="13" text-anchor="end" fill="#F1F6F3">Analytics</text>
-<rect x="170.2" y="90" width="304.6" height="18" rx="3" fill="#0091FF"/>
-<rect x="476.8" y="90" width="226.5" height="18" rx="3" fill="#3DDC84"/>
-<text x="711.2" y="104" font-size="13" fill="#A9B2BC">399</text>
+<rect x="170.2" y="90" width="303.9" height="18" rx="3" fill="#0091FF"/>
+<rect x="476.1" y="90" width="228.6" height="18" rx="3" fill="#3DDC84"/>
+<text x="712.7" y="104" font-size="13" fill="#A9B2BC">401</text>
 <text x="158.17999999999995" y="132" font-size="13" text-anchor="end" fill="#F1F6F3">Sign-in and auth</text>
-<rect x="170.2" y="118" width="228.5" height="18" rx="3" fill="#0091FF"/>
-<rect x="400.6" y="118" width="257.2" height="18" rx="3" fill="#3DDC84"/>
-<text x="665.8" y="132" font-size="13" fill="#A9B2BC">365</text>
+<rect x="170.2" y="118" width="227.9" height="18" rx="3" fill="#0091FF"/>
+<rect x="400.1" y="118" width="257.9" height="18" rx="3" fill="#3DDC84"/>
+<text x="666.0" y="132" font-size="13" fill="#A9B2BC">366</text>
 <text x="158.17999999999995" y="160" font-size="13" text-anchor="end" fill="#F1F6F3">Networking</text>
-<rect x="170.2" y="146" width="216.4" height="18" rx="3" fill="#0091FF"/>
-<rect x="388.6" y="146" width="251.8" height="18" rx="3" fill="#3DDC84"/>
-<text x="648.4" y="160" font-size="13" fill="#A9B2BC">352</text>
+<rect x="170.2" y="146" width="215.9" height="18" rx="3" fill="#0091FF"/>
+<rect x="388.1" y="146" width="251.3" height="18" rx="3" fill="#3DDC84"/>
+<text x="647.4" y="160" font-size="13" fill="#A9B2BC">352</text>
 <text x="158.17999999999995" y="188" font-size="13" text-anchor="end" fill="#F1F6F3">Crash and performance</text>
-<rect x="170.2" y="174" width="253.8" height="18" rx="3" fill="#0091FF"/>
-<rect x="426.0" y="174" width="194.4" height="18" rx="3" fill="#3DDC84"/>
-<text x="628.4" y="188" font-size="13" fill="#A9B2BC">337</text>
+<rect x="170.2" y="174" width="253.3" height="18" rx="3" fill="#0091FF"/>
+<rect x="425.4" y="174" width="195.3" height="18" rx="3" fill="#3DDC84"/>
+<text x="628.7" y="188" font-size="13" fill="#A9B2BC">338</text>
 <text x="158.17999999999995" y="216" font-size="13" text-anchor="end" fill="#F1F6F3">Messaging and push</text>
-<rect x="170.2" y="202" width="207.1" height="18" rx="3" fill="#0091FF"/>
-<rect x="379.3" y="202" width="238.5" height="18" rx="3" fill="#3DDC84"/>
-<text x="625.7" y="216" font-size="13" fill="#A9B2BC">335</text>
+<rect x="170.2" y="202" width="206.6" height="18" rx="3" fill="#0091FF"/>
+<rect x="378.8" y="202" width="239.3" height="18" rx="3" fill="#3DDC84"/>
+<text x="626.0" y="216" font-size="13" fill="#A9B2BC">336</text>
 <text x="158.17999999999995" y="244" font-size="13" text-anchor="end" fill="#F1F6F3">Storage</text>
-<rect x="170.2" y="230" width="173.7" height="18" rx="3" fill="#0091FF"/>
-<rect x="345.9" y="230" width="254.5" height="18" rx="3" fill="#3DDC84"/>
-<text x="608.4" y="244" font-size="13" fill="#A9B2BC">322</text>
+<rect x="170.2" y="230" width="173.3" height="18" rx="3" fill="#0091FF"/>
+<rect x="345.5" y="230" width="255.3" height="18" rx="3" fill="#3DDC84"/>
+<text x="608.7" y="244" font-size="13" fill="#A9B2BC">323</text>
 <text x="158.17999999999995" y="272" font-size="13" text-anchor="end" fill="#F1F6F3">Ads</text>
-<rect x="170.2" y="258" width="168.3" height="18" rx="3" fill="#0091FF"/>
-<rect x="340.5" y="258" width="166.3" height="18" rx="3" fill="#3DDC84"/>
-<text x="514.8" y="272" font-size="13" fill="#A9B2BC">252</text>
+<rect x="170.2" y="258" width="167.9" height="18" rx="3" fill="#0091FF"/>
+<rect x="340.1" y="258" width="167.3" height="18" rx="3" fill="#3DDC84"/>
+<text x="515.4" y="272" font-size="13" fill="#A9B2BC">253</text>
 <text x="158.17999999999995" y="300" font-size="13" text-anchor="end" fill="#F1F6F3">Maps and location</text>
-<rect x="170.2" y="286" width="82.8" height="18" rx="3" fill="#0091FF"/>
-<rect x="255.0" y="286" width="207.8" height="18" rx="3" fill="#3DDC84"/>
-<text x="470.8" y="300" font-size="13" fill="#A9B2BC">219</text>
+<rect x="170.2" y="286" width="82.6" height="18" rx="3" fill="#0091FF"/>
+<rect x="254.8" y="286" width="207.3" height="18" rx="3" fill="#3DDC84"/>
+<text x="470.1" y="300" font-size="13" fill="#A9B2BC">219</text>
 <text x="158.17999999999995" y="328" font-size="13" text-anchor="end" fill="#F1F6F3">Media</text>
-<rect x="170.2" y="314" width="89.5" height="18" rx="3" fill="#0091FF"/>
-<rect x="261.7" y="314" width="195.7" height="18" rx="3" fill="#3DDC84"/>
-<text x="465.4" y="328" font-size="13" fill="#A9B2BC">215</text>
+<rect x="170.2" y="314" width="89.3" height="18" rx="3" fill="#0091FF"/>
+<rect x="261.5" y="314" width="196.6" height="18" rx="3" fill="#3DDC84"/>
+<text x="466.1" y="328" font-size="13" fill="#A9B2BC">216</text>
 <text x="158.17999999999995" y="356" font-size="13" text-anchor="end" fill="#F1F6F3">Payments</text>
-<rect x="170.2" y="342" width="114.9" height="18" rx="3" fill="#0091FF"/>
-<rect x="287.1" y="342" width="167.7" height="18" rx="3" fill="#3DDC84"/>
-<text x="462.7" y="356" font-size="13" fill="#A9B2BC">213</text>
+<rect x="170.2" y="342" width="114.6" height="18" rx="3" fill="#0091FF"/>
+<rect x="286.8" y="342" width="168.6" height="18" rx="3" fill="#3DDC84"/>
+<text x="463.4" y="356" font-size="13" fill="#A9B2BC">214</text>
 <text x="158.17999999999995" y="384" font-size="13" text-anchor="end" fill="#F1F6F3">Reactive and async</text>
-<rect x="170.2" y="370" width="48.1" height="18" rx="3" fill="#0091FF"/>
-<rect x="220.3" y="370" width="231.8" height="18" rx="3" fill="#3DDC84"/>
-<text x="460.1" y="384" font-size="13" fill="#A9B2BC">211</text>
+<rect x="170.2" y="370" width="48.0" height="18" rx="3" fill="#0091FF"/>
+<rect x="220.2" y="370" width="231.3" height="18" rx="3" fill="#3DDC84"/>
+<text x="459.4" y="384" font-size="13" fill="#A9B2BC">211</text>
 <text x="158.17999999999995" y="412" font-size="13" text-anchor="end" fill="#F1F6F3">Serialization</text>
-<rect x="170.2" y="398" width="113.6" height="18" rx="3" fill="#0091FF"/>
-<rect x="285.7" y="398" width="108.9" height="18" rx="3" fill="#3DDC84"/>
-<text x="402.6" y="412" font-size="13" fill="#A9B2BC">168</text>
+<rect x="170.2" y="398" width="113.3" height="18" rx="3" fill="#0091FF"/>
+<rect x="285.5" y="398" width="110.0" height="18" rx="3" fill="#3DDC84"/>
+<text x="403.4" y="412" font-size="13" fill="#A9B2BC">169</text>
 <text x="158.17999999999995" y="440" font-size="13" text-anchor="end" fill="#F1F6F3">Anti-fraud and integrity</text>
-<rect x="170.2" y="426" width="89.5" height="18" rx="3" fill="#0091FF"/>
-<rect x="261.7" y="426" width="115.6" height="18" rx="3" fill="#3DDC84"/>
-<text x="385.3" y="440" font-size="13" fill="#A9B2BC">155</text>
+<rect x="170.2" y="426" width="89.3" height="18" rx="3" fill="#0091FF"/>
+<rect x="261.5" y="426" width="115.3" height="18" rx="3" fill="#3DDC84"/>
+<text x="384.8" y="440" font-size="13" fill="#A9B2BC">155</text>
 <text x="158.17999999999995" y="468" font-size="13" text-anchor="end" fill="#F1F6F3">Feature flags</text>
 <rect x="170.2" y="454" width="20.0" height="18" rx="3" fill="#0091FF"/>
-<rect x="192.2" y="454" width="128.9" height="18" rx="3" fill="#3DDC84"/>
-<text x="329.1" y="468" font-size="13" fill="#A9B2BC">113</text>
+<rect x="192.2" y="454" width="130.0" height="18" rx="3" fill="#3DDC84"/>
+<text x="330.1" y="468" font-size="13" fill="#A9B2BC">114</text>
 <text x="158.17999999999995" y="496" font-size="13" text-anchor="end" fill="#F1F6F3">ML and AI</text>
 <rect x="170.2" y="482" width="10.7" height="18" rx="3" fill="#0091FF"/>
-<rect x="182.9" y="482" width="134.3" height="18" rx="3" fill="#3DDC84"/>
-<text x="325.1" y="496" font-size="13" fill="#A9B2BC">110</text>
+<rect x="182.8" y="482" width="134.0" height="18" rx="3" fill="#3DDC84"/>
+<text x="324.8" y="496" font-size="13" fill="#A9B2BC">110</text>
 <text x="158.17999999999995" y="524" font-size="13" text-anchor="end" fill="#F1F6F3">Privacy and consent</text>
-<rect x="170.2" y="510" width="105.5" height="18" rx="3" fill="#0091FF"/>
-<rect x="277.7" y="510" width="32.7" height="18" rx="3" fill="#3DDC84"/>
-<text x="318.5" y="524" font-size="13" fill="#A9B2BC">105</text>
+<rect x="170.2" y="510" width="105.3" height="18" rx="3" fill="#0091FF"/>
+<rect x="277.5" y="510" width="32.7" height="18" rx="3" fill="#3DDC84"/>
+<text x="318.1" y="524" font-size="13" fill="#A9B2BC">105</text>
 <text x="158.17999999999995" y="552" font-size="13" text-anchor="end" fill="#F1F6F3">Architecture</text>
-<rect x="170.2" y="538" width="56.1" height="18" rx="3" fill="#0091FF"/>
-<rect x="228.3" y="538" width="70.1" height="18" rx="3" fill="#3DDC84"/>
-<text x="306.4" y="552" font-size="13" fill="#A9B2BC">96</text>
+<rect x="170.2" y="538" width="56.0" height="18" rx="3" fill="#0091FF"/>
+<rect x="228.2" y="538" width="70.0" height="18" rx="3" fill="#3DDC84"/>
+<text x="306.1" y="552" font-size="13" fill="#A9B2BC">96</text>
 <text x="158.17999999999995" y="580" font-size="13" text-anchor="end" fill="#F1F6F3">Telephony</text>
-<rect x="170.2" y="566" width="70.8" height="18" rx="3" fill="#0091FF"/>
-<rect x="243.0" y="566" width="55.4" height="18" rx="3" fill="#3DDC84"/>
-<text x="306.4" y="580" font-size="13" fill="#A9B2BC">96</text>
+<rect x="170.2" y="566" width="70.6" height="18" rx="3" fill="#0091FF"/>
+<rect x="242.8" y="566" width="55.3" height="18" rx="3" fill="#3DDC84"/>
+<text x="306.1" y="580" font-size="13" fill="#A9B2BC">96</text>
 <text x="158.17999999999995" y="608" font-size="13" text-anchor="end" fill="#F1F6F3">Social</text>
-<rect x="170.2" y="594" width="62.8" height="18" rx="3" fill="#0091FF"/>
-<rect x="235.0" y="594" width="56.8" height="18" rx="3" fill="#3DDC84"/>
-<text x="299.8" y="608" font-size="13" fill="#A9B2BC">91</text>
+<rect x="170.2" y="594" width="62.6" height="18" rx="3" fill="#0091FF"/>
+<rect x="234.8" y="594" width="58.0" height="18" rx="3" fill="#3DDC84"/>
+<text x="300.8" y="608" font-size="13" fill="#A9B2BC">92</text>
 <text x="158.17999999999995" y="636" font-size="13" text-anchor="end" fill="#F1F6F3">Logging and diagnostics</text>
-<rect x="170.2" y="622" width="85.5" height="18" rx="3" fill="#0091FF"/>
-<rect x="257.7" y="622" width="31.4" height="18" rx="3" fill="#3DDC84"/>
-<text x="297.1" y="636" font-size="13" fill="#A9B2BC">89</text>
+<rect x="170.2" y="622" width="85.3" height="18" rx="3" fill="#0091FF"/>
+<rect x="257.5" y="622" width="31.3" height="18" rx="3" fill="#3DDC84"/>
+<text x="296.8" y="636" font-size="13" fill="#A9B2BC">89</text>
 <text x="158.17999999999995" y="664" font-size="13" text-anchor="end" fill="#F1F6F3">Voice</text>
-<rect x="170.2" y="650" width="56.1" height="18" rx="3" fill="#0091FF"/>
-<rect x="228.3" y="650" width="39.4" height="18" rx="3" fill="#3DDC84"/>
-<text x="275.7" y="664" font-size="13" fill="#A9B2BC">73</text>
+<rect x="170.2" y="650" width="56.0" height="18" rx="3" fill="#0091FF"/>
+<rect x="228.2" y="650" width="39.3" height="18" rx="3" fill="#3DDC84"/>
+<text x="275.5" y="664" font-size="13" fill="#A9B2BC">73</text>
 <text x="158.17999999999995" y="692" font-size="13" text-anchor="end" fill="#F1F6F3">GraphQL</text>
 <rect x="170.2" y="678" width="30.7" height="18" rx="3" fill="#0091FF"/>
-<rect x="202.9" y="678" width="47.4" height="18" rx="3" fill="#3DDC84"/>
-<text x="258.3" y="692" font-size="13" fill="#A9B2BC">60</text>
+<rect x="202.8" y="678" width="47.3" height="18" rx="3" fill="#3DDC84"/>
+<text x="258.2" y="692" font-size="13" fill="#A9B2BC">60</text>
 <text x="158.17999999999995" y="720" font-size="13" text-anchor="end" fill="#F1F6F3">Apple frameworks</text>
-<rect x="170.2" y="706" width="50.8" height="18" rx="3" fill="#0091FF"/>
-<text x="228.9" y="720" font-size="13" fill="#A9B2BC">38</text>
+<rect x="170.2" y="706" width="50.7" height="18" rx="3" fill="#0091FF"/>
+<text x="228.8" y="720" font-size="13" fill="#A9B2BC">38</text>
 <text x="158.17999999999995" y="748" font-size="13" text-anchor="end" fill="#F1F6F3">AWS</text>
-<rect x="170.2" y="734" width="17.4" height="18" rx="3" fill="#0091FF"/>
-<rect x="189.5" y="734" width="23.4" height="18" rx="3" fill="#3DDC84"/>
-<text x="220.9" y="748" font-size="13" fill="#A9B2BC">32</text>
+<rect x="170.2" y="734" width="17.3" height="18" rx="3" fill="#0091FF"/>
+<rect x="189.5" y="734" width="23.3" height="18" rx="3" fill="#3DDC84"/>
+<text x="220.8" y="748" font-size="13" fill="#A9B2BC">32</text>
 <text x="158.17999999999995" y="776" font-size="13" text-anchor="end" fill="#F1F6F3">React native</text>
-<rect x="170.2" y="762" width="13.4" height="18" rx="3" fill="#0091FF"/>
+<rect x="170.2" y="762" width="13.3" height="18" rx="3" fill="#0091FF"/>
 <rect x="185.5" y="762" width="14.0" height="18" rx="3" fill="#3DDC84"/>
-<text x="207.6" y="776" font-size="13" fill="#A9B2BC">22</text>
+<text x="207.5" y="776" font-size="13" fill="#A9B2BC">22</text>
 <text x="158.17999999999995" y="804" font-size="13" text-anchor="end" fill="#F1F6F3">Expo</text>
 <rect x="170.2" y="790" width="8.0" height="18" rx="3" fill="#0091FF"/>
-<rect x="180.2" y="790" width="7.4" height="18" rx="3" fill="#3DDC84"/>
+<rect x="180.2" y="790" width="7.3" height="18" rx="3" fill="#3DDC84"/>
 <text x="195.5" y="804" font-size="13" fill="#A9B2BC">13</text>
 </g>
 </svg>

@@ -2,7 +2,7 @@
 
 # Companies
 
-363 companies. Each name is the developer name on the store listing.
+364 companies. Each name is the developer name on the store listing.
 
 | | Company | Apps | iOS | Android | Versions | SDKs (distinct) |
 |---|---|---|---|---|---|---|
@@ -105,6 +105,7 @@
 | <img src="../assets/icons/android/com.chickfila.cfaflagship.png" width="20" height="20" alt="Chick-fil-A® icon"> | [Chick-fil-A, Inc.](chick-fil-a-inc.md) | 1 | 0 | 1 | 3 | 35 |
 | <img src="../assets/icons/ios/873779010.png" width="20" height="20" alt="올리브영 icon"> | [CJ Olive Young Corporation](cj-olive-young-corporation.md) | 1 | 1 | 0 | 1 | 42 |
 | <img src="../assets/icons/android/com.classdojo.android.png" width="20" height="20" alt="ClassDojo icon"> | [ClassDojo](classdojo.md) | 1 | 0 | 1 | 1 | 51 |
+| <img src="../assets/icons/android/com.storage.androidcleaner.png" width="20" height="20" alt="Cleanup icon"> | [Codeway Technologies](codeway-technologies.md) | 1 | 0 | 1 | 1 | 23 |
 | <img src="../assets/icons/android/com.coretoolslab.pdfreader.pdfeditor.png" width="20" height="20" alt="PDF Reader &amp; PDF Viewer icon"> | [CoreTools Lab](coretools-lab.md) | 1 | 0 | 1 | 1 | 33 |
 | <img src="../assets/icons/android/io.poshwatch.mobile.png" width="20" height="20" alt="Poshmark Bot icon"> | [Cosmic Kettle Software OÜ](cosmic-kettle-software-ou.md) | 1 | 0 | 1 | 1 | 21 |
 | <img src="../assets/icons/android/com.ms.costco.png" width="20" height="20" alt="MyCostco Employee Portal icon"> | [Costco Wholesale](costco-wholesale.md) | 1 | 0 | 1 | 1 | 36 |
@@ -248,7 +249,7 @@
 | <img src="../assets/icons/ios/1455009060.png" width="20" height="20" alt="Photoroom icon"> | [Photoroom](photoroom.md) | 1 | 1 | 0 | 7 | 93 |
 | <img src="../assets/icons/android/com.photoroom.app.png" width="20" height="20" alt="Photoroom icon"> | [Photoroom AI Photo Editor](photoroom-ai-photo-editor.md) | 1 | 0 | 1 | 1 | 37 |
 | <img src="../assets/icons/ios/538795756.png" width="20" height="20" alt="PhotoSi icon"> | [PhotoSì](photosi.md) | 1 | 1 | 0 | 1 | 61 |
-| <img src="../assets/icons/android/com.pickle.client.png" width="20" height="20" alt="Pickle icon"> | [Pickle, Inc.](pickle-inc.md) | 1 | 0 | 1 | 2 | 28 |
+| <img src="../assets/icons/android/com.pickle.client.png" width="20" height="20" alt="Pickle icon"> | [Pickle, Inc.](pickle-inc.md) | 1 | 0 | 1 | 3 | 33 |
 | <img src="../assets/icons/ios/587366035.png" width="20" height="20" alt="Picsart AI Photo Editor, Video icon"> | [PicsArt, Inc.](picsart-inc.md) | 1 | 1 | 0 | 1 | 47 |
 | <img src="../assets/icons/ios/6819133786.png" width="20" height="20" alt="YOASOBI LIGHT &quot;SUPER PLANET&quot; icon"> | [PIKABON CO. LTD.](pikabon-co-ltd.md) | 1 | 1 | 0 | 1 | 2 |
 | <img src="../assets/icons/android/com.pinterest.png" width="20" height="20" alt="Pinterest icon"> | [Pinterest](pinterest.md) | 1 | 0 | 1 | 1 | 38 |
