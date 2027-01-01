@@ -239,7 +239,7 @@
 | <img src="../assets/icons/ios/1605170923.png" width="20" height="20" alt="GoWish icon"> | [Onskeskyen ApS](onskeskyen-aps.md) | 1 | 1 | 0 | 1 | 45 |
 | <img src="../assets/icons/android/com.openai.chatgpt.png" width="20" height="20" alt="ChatGPT icon"> | [OpenAI](openai.md) | 1 | 0 | 1 | 1 | 36 |
 | <img src="../assets/icons/ios/1276437113.png" width="20" height="20" alt="Otter icon"> | [Otter.ai, Inc.](otter-ai-inc.md) | 1 | 1 | 0 | 2 | 36 |
-| <img src="../assets/icons/android/com.scannerreader.qrcode.creatorfree.png" width="20" height="20" alt="QR Scanner icon"> | [P & L Studio](p-l-studio.md) | 1 | 0 | 1 | 1 | 30 |
+| <img src="../assets/icons/android/com.scannerreader.qrcode.creatorfree.png" width="20" height="20" alt="QR Scanner icon"> | [P & L Studio](p-l-studio.md) | 1 | 0 | 1 | 2 | 33 |
 | <img src="../assets/icons/ios/284035177.png" width="20" height="20" alt="Pandora icon"> | [Pandora Media, LLC](pandora-media-llc.md) | 1 | 1 | 0 | 1 | 41 |
 | <img src="../assets/icons/android/com.panera.bread.png" width="20" height="20" alt="Panera Bread icon"> | [Panera Bread](panera-bread.md) | 1 | 0 | 1 | 3 | 39 |
 | <img src="../assets/icons/ios/6657993734.png" width="20" height="20" alt="Parkin icon"> | [Parkin PJSC](parkin-pjsc.md) | 1 | 1 | 0 | 1 | 38 |

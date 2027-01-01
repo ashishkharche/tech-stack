@@ -4,17 +4,17 @@
 
 The company name is the developer name on the store listing.
 
-**1** apps (0 iOS, 1 Android) · **1** versions · **30** distinct SDKs across their latest versions
+**1** apps (0 iOS, 1 Android) · **2** versions · **33** distinct SDKs across their latest versions
 
 <table>
-<tr><td align="center" valign="top" width="16%"><a href="../apps/android/p-l-studio/qr-scanner/README.md"><img src="../assets/icons/android/com.scannerreader.qrcode.creatorfree.png" width="56" height="56" alt="QR Scanner icon"></a><br><a href="../apps/android/p-l-studio/qr-scanner/README.md"><sub><b>QR Scanner</b></sub></a><br><sub>Android · 30 SDKs</sub></td></tr>
+<tr><td align="center" valign="top" width="16%"><a href="../apps/android/p-l-studio/qr-scanner/README.md"><img src="../assets/icons/android/com.scannerreader.qrcode.creatorfree.png" width="56" height="56" alt="QR Scanner icon"></a><br><a href="../apps/android/p-l-studio/qr-scanner/README.md"><sub><b>QR Scanner</b></sub></a><br><sub>Android · 33 SDKs</sub></td></tr>
 </table>
 
 ## Apps
 
 | | App | Platform | Versions | Latest | Analysed | SDKs | Tracked |
 |---|---|---|---|---|---|---|---|
-| <img src="../assets/icons/android/com.scannerreader.qrcode.creatorfree.png" width="20" height="20" alt="QR Scanner icon"> | [QR Scanner](../apps/android/p-l-studio/qr-scanner/README.md) | Android | 1 | 1.8.3 | 2026-11-09 | 30 | No |
+| <img src="../assets/icons/android/com.scannerreader.qrcode.creatorfree.png" width="20" height="20" alt="QR Scanner icon"> | [QR Scanner](../apps/android/p-l-studio/qr-scanner/README.md) | Android | 2 | 1.8.4 | 2027-01-01 | 33 | No |
 
 ## SDKs by category
 

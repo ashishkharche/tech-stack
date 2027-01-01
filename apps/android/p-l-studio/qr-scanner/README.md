@@ -13,13 +13,13 @@
 | Company | [P & L Studio](../../../../companies/p-l-studio.md) |
 | Store id | `com.scannerreader.qrcode.creatorfree` |
 | Bundle / package id | `com.scannerreader.qrcode.creatorfree` |
-| Latest version | 1.8.3 (analysed 2026-11-09) |
-| Versions tracked | 1 |
-| SDKs in latest version | 30 |
+| Latest version | 1.8.4 (analysed 2027-01-01) |
+| Versions tracked | 2 |
+| SDKs in latest version | 33 |
 | Languages | C/C++ (native), Java, Kotlin |
-| UI | Glide, Material Components |
-| Build | Gradle (inferred) |
-| Minimum OS | API 24, targets API 35 |
+| UI | Glide, Lottie, Material Components |
+| Build | Android Gradle Plugin 8.13.2, Gradle (inferred) |
+| Minimum OS | API 24, targets API 36 |
 | Devices / ABIs | Android |
 | Capabilities | 7 |
 | Declares tracking | Yes |
@@ -29,16 +29,16 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/charts/apps/android/p-l-studio/qr-scanner-dark.svg"><img alt="SDKs by category" src="../../../../assets/charts/apps/android/p-l-studio/qr-scanner-light.svg"></picture>
 
-- **Ads** (7): AppLovin, Google Ad Manager, Google Mobile Ads (AdMob), Meta Audience Network, Mintegral, Pangle, Vungle
-- **Analytics** (5): Adjust, AppsFlyer, Facebook SDK, Firebase Analytics, Google App Measurement
-- **Firebase** (3): Firebase, Google DataTransport, Google Play services
-- **Anti-fraud and integrity** (2): Play Integrity, RootBeer
+- **Ads** (7): AppLovin, Google Ad Manager, Google Mobile Ads (AdMob) 25.4.0, Meta Audience Network, Mintegral, Pangle, Vungle
+- **Analytics** (6): Adjust, AppsFlyer, Facebook SDK, Firebase Analytics 22.1.2, Google App Measurement, Play Install Referrer
+- **UI and rendering** (4): Glide, Lottie, Material Components, SVGAPlayer
+- **Firebase** (3): Firebase, Google DataTransport 3.3.0, Google Play services
+- **Anti-fraud and integrity** (2): Play Integrity 1.3.0, RootBeer
 - **Sign-in and auth** (2): Facebook Login, Google Sign-In / Auth
 - **ML and AI** (2): ML Kit, ML Kit (barcode/vision)
-- **UI and rendering** (2): Glide, Material Components
 - **Storage** (2): DataStore, Room
-- **Crash and performance** (1): Firebase Crashlytics
-- **Feature flags** (1): Firebase Remote Config
+- **Crash and performance** (1): Firebase Crashlytics 19.3.0
+- **Media** (1): CameraX
 - **Messaging and push** (1): Firebase Messaging
 - **Networking** (1): OkHttp
 - **Social** (1): Facebook Share
@@ -54,7 +54,12 @@ Advertising ID, Camera, Contacts (read), Foreground service, Notifications, Stor
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
+| 1.8.4 | 2027-01-01 |  | 33 | +4 / −1 | No | No | [1.8.4.json](1.8.4.json) |
 | 1.8.3 | 2026-11-09 |  | 30 |  | No | No | [1.8.3.json](1.8.3.json) |
+
+### SDK changes between versions
+
+- 1.8.3 → 1.8.4: added CameraX, Lottie, Play Install Referrer, SVGAPlayer; removed Firebase Remote Config
 
 ---
 

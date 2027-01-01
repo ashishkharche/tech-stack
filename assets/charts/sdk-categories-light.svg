@@ -48,8 +48,8 @@
 <text x="470.1" y="300" font-size="13" fill="#4D5755">219</text>
 <text x="158.17999999999995" y="328" font-size="13" text-anchor="end" fill="#090A0B">Media</text>
 <rect x="170.2" y="314" width="89.3" height="18" rx="3" fill="#0088FF"/>
-<rect x="261.5" y="314" width="196.6" height="18" rx="3" fill="#1EA45A"/>
-<text x="466.1" y="328" font-size="13" fill="#4D5755">216</text>
+<rect x="261.5" y="314" width="197.9" height="18" rx="3" fill="#1EA45A"/>
+<text x="467.4" y="328" font-size="13" fill="#4D5755">217</text>
 <text x="158.17999999999995" y="356" font-size="13" text-anchor="end" fill="#090A0B">Payments</text>
 <rect x="170.2" y="342" width="114.6" height="18" rx="3" fill="#0088FF"/>
 <rect x="286.8" y="342" width="168.6" height="18" rx="3" fill="#1EA45A"/>
@@ -68,8 +68,8 @@
 <text x="384.8" y="440" font-size="13" fill="#4D5755">155</text>
 <text x="158.17999999999995" y="468" font-size="13" text-anchor="end" fill="#090A0B">Feature flags</text>
 <rect x="170.2" y="454" width="20.0" height="18" rx="3" fill="#0088FF"/>
-<rect x="192.2" y="454" width="130.0" height="18" rx="3" fill="#1EA45A"/>
-<text x="330.1" y="468" font-size="13" fill="#4D5755">114</text>
+<rect x="192.2" y="454" width="128.6" height="18" rx="3" fill="#1EA45A"/>
+<text x="328.8" y="468" font-size="13" fill="#4D5755">113</text>
 <text x="158.17999999999995" y="496" font-size="13" text-anchor="end" fill="#090A0B">ML and AI</text>
 <rect x="170.2" y="482" width="10.7" height="18" rx="3" fill="#0088FF"/>
 <rect x="182.8" y="482" width="134.0" height="18" rx="3" fill="#1EA45A"/>
