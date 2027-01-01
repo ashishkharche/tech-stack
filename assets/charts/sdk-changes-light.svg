@@ -20,13 +20,13 @@
 <text x="177.41999999999996" y="97" font-size="13" text-anchor="end" fill="#090A0B">Google Play In-App Review</text>
 <rect x="448.8" y="84" width="45.9" height="16" rx="3" fill="#5F6A6C"/>
 <text x="442.8" y="97" font-size="12" text-anchor="end" fill="#4D5755">7</text>
-<rect x="494.7" y="84" width="190.1" height="16" rx="3" fill="#090A0B"/>
-<text x="690.8" y="97" font-size="12" fill="#4D5755">29</text>
+<rect x="494.7" y="84" width="196.6" height="16" rx="3" fill="#090A0B"/>
+<text x="697.3" y="97" font-size="12" fill="#4D5755">30</text>
 <text x="177.41999999999996" y="122" font-size="13" text-anchor="end" fill="#090A0B">Google FIDO2 / Passkeys</text>
 <rect x="468.5" y="109" width="26.2" height="16" rx="3" fill="#5F6A6C"/>
 <text x="462.5" y="122" font-size="12" text-anchor="end" fill="#4D5755">4</text>
-<rect x="494.7" y="109" width="177.0" height="16" rx="3" fill="#090A0B"/>
-<text x="677.7" y="122" font-size="12" fill="#4D5755">27</text>
+<rect x="494.7" y="109" width="183.5" height="16" rx="3" fill="#090A0B"/>
+<text x="684.2" y="122" font-size="12" fill="#4D5755">28</text>
 <text x="177.41999999999996" y="147" font-size="13" text-anchor="end" fill="#090A0B">CameraX</text>
 <rect x="461.9" y="134" width="32.8" height="16" rx="3" fill="#5F6A6C"/>
 <text x="455.9" y="147" font-size="12" text-anchor="end" fill="#4D5755">5</text>

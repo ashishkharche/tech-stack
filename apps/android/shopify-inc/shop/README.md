@@ -13,12 +13,12 @@
 | Company | [Shopify Inc.](../../../../companies/shopify-inc.md) |
 | Store id | `com.shopify.arrive` |
 | Bundle / package id | `com.shopify.arrive` |
-| Latest version | 3.18.0 (analysed 2026-11-14) |
-| Versions tracked | 1 |
-| SDKs in latest version | 15 |
-| Languages | C/C++ (native), Java |
+| Latest version | 3.28.0 (analysed 2027-01-01) |
+| Versions tracked | 2 |
+| SDKs in latest version | 16 |
+| Languages | C/C++ (native), Java, Kotlin Multiplatform |
 | UI | Jetpack Compose |
-| Build | Gradle (inferred) |
+| Build | Android Gradle Plugin 9.5.2, Gradle (inferred) |
 | Minimum OS | API 29, targets API 36 |
 | Devices / ABIs | Android |
 | Capabilities | 8 |
@@ -29,16 +29,15 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/charts/apps/android/shopify-inc/shop-dark.svg"><img alt="SDKs by category" src="../../../../assets/charts/apps/android/shopify-inc/shop-light.svg"></picture>
 
-- **Firebase** (3): Firebase, Google DataTransport, Google Play services
-- **Analytics** (2): Firebase Analytics, Google App Measurement
-- **Sign-in and auth** (2): Credential Manager, Google Sign-In / Auth
+- **Analytics** (3): Firebase Analytics 21.5.0, Google App Measurement, Google Play In-App Review 2.0.2
+- **Sign-in and auth** (3): Credential Manager, Google FIDO2 / Passkeys 21.0.0, Google Sign-In / Auth
+- **Firebase** (3): Firebase, Google DataTransport 3.1.8, Google Play services
 - **Crash and performance** (1): Bugsnag
 - **GraphQL** (1): Apollo GraphQL
-- **Maps and location** (1): Google Maps
+- **Maps and location** (1): Google Maps 19.2.0
 - **Media** (1): Media3 (ExoPlayer)
 - **Messaging and push** (1): Firebase Messaging
-- **ML and AI** (1): ML Kit
-- **Networking** (1): OkHttp
+- **Networking** (1): OkHttp 5.5.1
 - **UI and rendering** (1): Jetpack Compose
 
 <details>
@@ -52,7 +51,12 @@ Advertising ID, Approximate location, Biometric auth, Camera, Fingerprint auth, 
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
+| 3.28.0 | 2027-01-01 |  | 16 | +2 / −1 | No | No | [3.28.0.json](3.28.0.json) |
 | 3.18.0 | 2026-11-14 |  | 15 |  | No | No | [3.18.0.json](3.18.0.json) |
+
+### SDK changes between versions
+
+- 3.18.0 → 3.28.0: added Google FIDO2 / Passkeys, Google Play In-App Review; removed ML Kit
 
 ---
 

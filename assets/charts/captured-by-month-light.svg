@@ -23,8 +23,8 @@
 <rect x="547.0" y="93.7" width="46.0" height="45.0" rx="2" fill="#1EA45A"/>
 <text x="570.0" y="87.7" font-size="12" text-anchor="middle" fill="#4D5755">217</text>
 <text x="570.0" y="218.0" font-size="12" text-anchor="middle" fill="#090A0B">2026-12</text>
-<rect x="707.0" y="199.5" width="46.0" height="1.5" rx="2" fill="#1EA45A"/>
-<text x="730.0" y="193.5" font-size="12" text-anchor="middle" fill="#4D5755">1</text>
+<rect x="707.0" y="199.0" width="46.0" height="1.5" rx="2" fill="#1EA45A"/>
+<text x="730.0" y="193.0" font-size="12" text-anchor="middle" fill="#4D5755">2</text>
 <text x="730.0" y="218.0" font-size="12" text-anchor="middle" fill="#090A0B">2027-01</text>
 </g>
 </svg>
