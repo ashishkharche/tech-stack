@@ -4,17 +4,17 @@
 
 The company name is the developer name on the store listing.
 
-**2** apps (1 iOS, 1 Android) · **3** versions · **35** distinct SDKs across their latest versions
+**2** apps (1 iOS, 1 Android) · **4** versions · **39** distinct SDKs across their latest versions
 
 <table>
-<tr><td align="center" valign="top" width="16%"><a href="../apps/android/snap-inc/snapchat/README.md"><img src="../assets/icons/android/com.snapchat.android.png" width="56" height="56" alt="Snapchat icon"></a><br><a href="../apps/android/snap-inc/snapchat/README.md"><sub><b>Snapchat</b></sub></a><br><sub>Android · 29 SDKs</sub></td><td align="center" valign="top" width="16%"><a href="../apps/ios/snap-inc/snapchat/README.md"><img src="../assets/icons/ios/447188370.png" width="56" height="56" alt="Snapchat icon"></a><br><a href="../apps/ios/snap-inc/snapchat/README.md"><sub><b>Snapchat</b></sub></a><br><sub>iOS · 7 SDKs</sub></td></tr>
+<tr><td align="center" valign="top" width="16%"><a href="../apps/android/snap-inc/snapchat/README.md"><img src="../assets/icons/android/com.snapchat.android.png" width="56" height="56" alt="Snapchat icon"></a><br><a href="../apps/android/snap-inc/snapchat/README.md"><sub><b>Snapchat</b></sub></a><br><sub>Android · 33 SDKs</sub></td><td align="center" valign="top" width="16%"><a href="../apps/ios/snap-inc/snapchat/README.md"><img src="../assets/icons/ios/447188370.png" width="56" height="56" alt="Snapchat icon"></a><br><a href="../apps/ios/snap-inc/snapchat/README.md"><sub><b>Snapchat</b></sub></a><br><sub>iOS · 7 SDKs</sub></td></tr>
 </table>
 
 ## Apps
 
 | | App | Platform | Versions | Latest | Analysed | SDKs | Tracked |
 |---|---|---|---|---|---|---|---|
-| <img src="../assets/icons/android/com.snapchat.android.png" width="20" height="20" alt="Snapchat icon"> | [Snapchat](../apps/android/snap-inc/snapchat/README.md) | Android | 2 | 14.33.1.0 | 2026-11-28 | 29 | No |
+| <img src="../assets/icons/android/com.snapchat.android.png" width="20" height="20" alt="Snapchat icon"> | [Snapchat](../apps/android/snap-inc/snapchat/README.md) | Android | 3 | 14.37.1.0 | 2027-01-01 | 33 | No |
 | <img src="../assets/icons/ios/447188370.png" width="20" height="20" alt="Snapchat icon"> | [Snapchat](../apps/ios/snap-inc/snapchat/README.md) | iOS | 1 | 13.95.1 | 2026-06-19 | 7 | No |
 
 ## SDKs by category

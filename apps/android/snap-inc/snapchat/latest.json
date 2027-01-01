@@ -15,13 +15,13 @@
       "unknown": false
     }
   },
-  "version": "14.33.1.0",
+  "version": "14.37.1.0",
   "public_store_build": true,
   "dates": {
-    "captured_at": "2026-11-28T17:27:04Z",
+    "captured_at": "2027-01-01T20:19:25Z",
     "store_first_seen_at": null,
     "store_updated_at": null,
-    "exported_at": "2026-11-28T17:48:00Z"
+    "exported_at": "2027-01-01T20:40:37Z"
   },
   "source": {
     "kind": "static_binary_analysis",
@@ -36,11 +36,12 @@
     "stale": false
   },
   "stack": {
-    "sdk_count": 29,
+    "sdk_count": 33,
     "languages": [
       "C/C++ (native)",
       "Java",
-      "Kotlin"
+      "Kotlin",
+      "Kotlin Multiplatform"
     ],
     "frameworks": [],
     "ui_graphics": [
@@ -60,6 +61,12 @@
         "confidence": "observed"
       },
       {
+        "name": "Google Play In-App Review",
+        "version": "2.0.1",
+        "category": "analytics",
+        "confidence": "inferred"
+      },
+      {
         "name": "Google Ad Manager",
         "version": null,
         "category": "ads",
@@ -73,7 +80,7 @@
       },
       {
         "name": "Google Play Billing",
-        "version": null,
+        "version": "9.0.0",
         "category": "payments",
         "confidence": "observed"
       },
@@ -132,6 +139,12 @@
         "confidence": "observed"
       },
       {
+        "name": "ARCore",
+        "version": null,
+        "category": "ml_ai",
+        "confidence": "observed"
+      },
+      {
         "name": "ML Kit",
         "version": null,
         "category": "ml_ai",
@@ -181,7 +194,7 @@
       },
       {
         "name": "Google DataTransport",
-        "version": null,
+        "version": "3.1.8",
         "category": "firebase",
         "confidence": "observed"
       },
@@ -222,10 +235,22 @@
         "confidence": "observed"
       },
       {
+        "name": "Snap Creative Kit",
+        "version": null,
+        "category": "social",
+        "confidence": "observed"
+      },
+      {
         "name": "WebRTC",
         "version": null,
         "category": "voice",
         "confidence": "observed"
+      },
+      {
+        "name": "Google Play In-App Updates",
+        "version": "2.1.0",
+        "category": "architecture",
+        "confidence": "inferred"
       }
     ],
     "platform": {

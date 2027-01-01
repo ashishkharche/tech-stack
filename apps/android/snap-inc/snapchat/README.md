@@ -13,10 +13,10 @@
 | Company | [Snap Inc](../../../../companies/snap-inc.md) |
 | Store id | `com.snapchat.android` |
 | Bundle / package id | `com.snapchat.android` |
-| Latest version | 14.33.1.0 (analysed 2026-11-28) |
-| Versions tracked | 2 |
-| SDKs in latest version | 29 |
-| Languages | C/C++ (native), Java, Kotlin |
+| Latest version | 14.37.1.0 (analysed 2027-01-01) |
+| Versions tracked | 3 |
+| SDKs in latest version | 33 |
+| Languages | C/C++ (native), Java, Kotlin, Kotlin Multiplatform |
 | UI | Fresco, Glide, Jetpack Compose, Material Components |
 | Build | Gradle (inferred) |
 | Minimum OS | API 23, targets API 36 |
@@ -30,17 +30,19 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/charts/apps/android/snap-inc/snapchat-dark.svg"><img alt="SDKs by category" src="../../../../assets/charts/apps/android/snap-inc/snapchat-light.svg"></picture>
 
 - **UI and rendering** (5): AndroidSVG, Fresco, Glide, Jetpack Compose, Material Components
-- **Firebase** (3): Firebase, Google DataTransport, Google Play services
-- **ML and AI** (3): ML Kit, Mobile Vision, OpenCV
+- **ML and AI** (4): ARCore, ML Kit, Mobile Vision, OpenCV
+- **Firebase** (3): Firebase, Google DataTransport 3.1.8, Google Play services
 - **Reactive and async** (3): Kotlin Coroutines, RxJava, RxJava 3
+- **Analytics** (2): Firebase Analytics, Google Play In-App Review 2.0.1
 - **Sign-in and auth** (2): Credential Manager, Google Sign-In / Auth
 - **Maps and location** (2): Google Location, Mapbox
 - **Media** (2): ExoPlayer, FFmpeg
 - **Networking** (2): Cronet, OkHttp
-- **Payments** (2): Braintree, Google Play Billing
+- **Payments** (2): Braintree, Google Play Billing 9.0.0
 - **Ads** (1): Google Ad Manager
-- **Analytics** (1): Firebase Analytics
+- **Architecture** (1): Google Play In-App Updates 2.1.0
 - **Messaging and push** (1): Firebase Messaging
+- **Social** (1): Snap Creative Kit
 - **Storage** (1): Room
 - **Voice** (1): WebRTC
 
@@ -55,8 +57,13 @@ Advertising ID, Background location, Biometric auth, Bluetooth, Bluetooth (conne
 
 | Version | Analysed | Store update | SDKs | Change | SDK list is a floor | Binary encrypted | File |
 |---|---|---|---|---|---|---|---|
+| 14.37.1.0 | 2027-01-01 |  | 33 | +4 / −0 | No | No | [14.37.1.0.json](14.37.1.0.json) |
 | 14.33.1.0 | 2026-11-28 |  | 29 | +0 / −0 | No | No | [14.33.1.0.json](14.33.1.0.json) |
 | 14.29.0.50 | 2026-10-24 | 2026-10-21 | 29 |  | No | No | [14.29.0.50.json](14.29.0.50.json) |
+
+### SDK changes between versions
+
+- 14.33.1.0 → 14.37.1.0: added ARCore, Google Play In-App Review, Google Play In-App Updates, Snap Creative Kit
 
 ---
 
